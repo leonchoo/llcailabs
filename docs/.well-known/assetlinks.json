@@ -1,11 +1,25 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.llcailabs.agecalculator",
       "sha256_cert_fingerprints": [
         "12:A4:6D:63:F1:82:E5:4C:80:A6:34:42:D1:11:55:BA:42:61:40:DC:5E:74:C9:0C:5B:CB:12:2C:91:8D:F1:30"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.llcailabs.freetalk",
+      "sha256_cert_fingerprints": [
+        "92:E2:3E:C5:D4:73:C2:44:C4:5A:EF:DA:C1:4B:1E:FB:15:CA:2B:AC:51:87:D6:C9:E1:6E:E7:5A:C8:AE:B6:2A"
       ]
     }
   }
