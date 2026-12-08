@@ -20,6 +20,7 @@ const SRC = path.join(ROOT, 'src');
 const DOMAIN = 'https://llcailabs.com';
 const OG_IMAGE = `${DOMAIN}/assets/og/default.png`;
 const BRAND = 'LLC AI LABS';
+const GA_ID = 'G-TGVF5SEVYD'; // Google Analytics 4 — llcailabs.com (property 568191545)
 const CHECK = process.argv.includes('--check');
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'products.json'), 'utf8'));
@@ -113,6 +114,14 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
   <meta name="twitter:image" content="${OG_IMAGE}">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/styles.css">${jsonld ? `\n  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
+  <!-- Google tag (gtag.js) — GA4 ${GA_ID} -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '${GA_ID}');
+  </script>
 </head>`;
 }
 
