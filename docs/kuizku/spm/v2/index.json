@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0",
+  "packVersion": "2.0.0",
+  "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
+  "generatedAt": "2026-12-26",
+  "subjects": [
+    {
+      "subjectCode": "sejarah",
+      "nameMs": "Sejarah",
+      "nameEn": "History",
+      "nameZh": "历史",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2018,
+              "file": "sejarah/k1/2018.json",
+              "questionCount": 39,
+              "bytes": 93578,
+              "sha256": "1d19ed66dd64849f76a6b8c32300b1961bfd492f924a0c35aba6f069a0428327",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "sejarah/k1/2021.json",
+              "questionCount": 40,
+              "bytes": 58805,
+              "sha256": "840c5329e5cc33891bf47c0e60a0c26a9c464cefae2340b086e663134575e65f",
+              "languages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "sejarah/k1/2023.json",
+              "questionCount": 40,
+              "bytes": 58623,
+              "sha256": "7707171e04f5fc46beb79210e12ae02282cbbcb4f90104d78b84e4062d4a142a",
+              "languages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

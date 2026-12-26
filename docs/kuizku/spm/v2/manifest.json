@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "2.0",
+  "packVersion": "2.0.0",
+  "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
+  "files": [
+    {
+      "path": "sejarah/k1/2018.json",
+      "bytes": 93578,
+      "sha256": "1d19ed66dd64849f76a6b8c32300b1961bfd492f924a0c35aba6f069a0428327",
+      "questionCount": 39
+    },
+    {
+      "path": "sejarah/k1/2021.json",
+      "bytes": 58805,
+      "sha256": "840c5329e5cc33891bf47c0e60a0c26a9c464cefae2340b086e663134575e65f",
+      "questionCount": 40
+    },
+    {
+      "path": "sejarah/k1/2023.json",
+      "bytes": 58623,
+      "sha256": "7707171e04f5fc46beb79210e12ae02282cbbcb4f90104d78b84e4062d4a142a",
+      "questionCount": 40
+    }
+  ],
+  "index": {
+    "path": "index.json",
+    "bytes": 1562,
+    "sha256": "fc9a395a7a3e2fba437e3c94d7d1b5a5b723e810121168f720f5d29d41cc5f9d"
+  }
+}
