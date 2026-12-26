@@ -1,48 +1,54 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.3.0",
+  "packVersion": "2.4.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
   "files": [
     {
       "path": "sejarah/k1/2018.json",
       "bytes": 93578,
-      "sha256": "4c64bca965f00e8aa2b39115643682465837a169b843d6ee24fa00778ae83830",
+      "sha256": "e22df08cb6cd3897aaacadf83a838063a1b0b426d33a45b0894bb4828af4ac90",
       "questionCount": 39
     },
     {
       "path": "sejarah/k1/2021.json",
       "bytes": 95201,
-      "sha256": "a3ebfc61e406f673828d4cdc7983549e43a60d94bd75d3cdad4d5859b23fab3e",
+      "sha256": "953c564d706923d61af09a7ca04ee2bd32d9c3eaf3b70d72945ae221268775ff",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2023.json",
       "bytes": 95541,
-      "sha256": "1b1eb500923840a054a82e6e66e26e382214e047c47a062828b1ccc076d930d9",
+      "sha256": "6cfaf32477700c05c0a0c1954e394ed587d919cc72ff0a1c1845347644be17c2",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2016.json",
       "bytes": 89771,
-      "sha256": "b262d3425a62b333a5ed1f7e5538ba0735f0764a286413056b37ce92df851963",
+      "sha256": "91fe29e2313fb940c4297eb31bb679f08ad81b506edddeb37ab87b82bcaf474b",
       "questionCount": 40
+    },
+    {
+      "path": "sejarah/k1u/2017.json",
+      "bytes": 89424,
+      "sha256": "4096ccc185ee446f9cf3fd6670f9ccfcaf720adea6e7de74b493a7195501daef",
+      "questionCount": 39
     },
     {
       "path": "sejarah/k1u/2019.json",
       "bytes": 86010,
-      "sha256": "ea2787909bbc7993b841cc2e6586ff3fa26409c1b0c982219a6da0d516abec17",
+      "sha256": "2212709749a5aba41a10f550616d7c1d8c13b076ad9039f109d2a6992e0741ec",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2020.json",
       "bytes": 83839,
-      "sha256": "966e6f251e00bc86005a7d81be6f310be6ef05b5a4caa46b1167e1722e5357d7",
+      "sha256": "2873472d8c2419d36b544cff5fa4e3dbd697e8e6ccaa5a9ed42e2595203f9e07",
       "questionCount": 40
     }
   ],
   "index": {
     "path": "index.json",
-    "bytes": 3006,
-    "sha256": "02f92682b6ba28a1e40fed3e0aa28f3a36f6ac3164f22b008dc47678405fe5e9"
+    "bytes": 3377,
+    "sha256": "86a6db7e6f2924710aa13fb6b953ea13405ef7c6d70085b9ecdbf4f6443301ed"
   }
 }
