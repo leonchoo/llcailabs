@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "biologi",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 20,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Mitokondria telah diuraikan di dalam komponen P.\n\nApakah komponen P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jalinan endoplasma kasar"
+        },
+        {
+          "label": "B",
+          "text": "Jasad golgi"
+        },
+        {
+          "label": "C",
+          "text": "Lisosom"
+        },
+        {
+          "label": "D",
+          "text": "Ribosom"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Mitokondria yang sudah diuraikan perlu dicerna oleh enzim. Organel yang mengandungi enzim litik untuk mencerna komponen sel yang rosak ialah lisosom, jadi komponen P ialah lisosom. Jalinan endoplasma kasar terlibat dalam sintesis protein, jasad Golgi memproses dan membungkus rembesan, manakala ribosom ialah tapak sintesis protein; ketiga-tiganya bukan tempat pencernaan mitokondria. Jawapan: C.",
+      "explanations": {
+        "ms": "Mitokondria yang sudah diuraikan perlu dicerna oleh enzim. Organel yang mengandungi enzim litik untuk mencerna komponen sel yang rosak ialah lisosom, jadi komponen P ialah lisosom. Jalinan endoplasma kasar terlibat dalam sintesis protein, jasad Golgi memproses dan membungkus rembesan, manakala ribosom ialah tapak sintesis protein; ketiga-tiganya bukan tempat pencernaan mitokondria. Jawapan: C.",
+        "en": "Hydrolysed mitochondria must be digested by enzymes. The organelle that holds lytic enzymes for digesting damaged cell components is the lisosom (lysosome), so component P is a lisosom. Jalinan endoplasma kasar builds protein, jasad Golgi processes and packages secretions, and ribosom is the site of protein synthesis; none of them is where mitochondria are digested. Answer: C.",
+        "zh": "被水解（diuraikan）的 mitokondria（线粒体）必须由酶消化。含有 litik 酶、负责消化受损细胞组分的细胞器是 lisosom（溶酶体），所以 komponen P 就是 lisosom。Jalinan endoplasma kasar（粗面内质网）负责蛋白质合成，jasad Golgi（高尔基体）负责加工与包装分泌物，ribosom（核糖体）是蛋白质合成场所，三者都不是消化线粒体的地方。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 2,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-06",
+      "questionNo": 6,
+      "questionText": "Antara yang berikut, padanan manakah yang betul bagi DNA dan RNA?",
+      "options": [
+        {
+          "label": "A",
+          "text": "DNA: Mengandungi gula ribosa | RNA: Mengandungi gula deoksiribosa"
+        },
+        {
+          "label": "B",
+          "text": "DNA: Adenina berpasangan dengan timina | RNA: Adenina berpasangan dengan urasil"
+        },
+        {
+          "label": "C",
+          "text": "DNA: Terdiri daripada rantai polinukleotida tunggal | RNA: Terdiri daripada dua rantai polinukleotida"
+        },
+        {
+          "label": "D",
+          "text": "DNA: Polimer lebih pendek | RNA: Polimer lebih panjang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "DNA mengandungi gula deoksiribosa serta dua rantai polinukleotida, manakala RNA mengandungi gula ribosa serta satu rantai polinukleotida. Pasangan bes nitrogen yang betul ialah DNA: adenina berpasangan dengan timina, RNA: adenina berpasangan dengan urasil. Pilihan A, C dan D tersongsang antara DNA dan RNA. Jawapan: B.",
+      "explanations": {
+        "ms": "DNA mengandungi gula deoksiribosa serta dua rantai polinukleotida, manakala RNA mengandungi gula ribosa serta satu rantai polinukleotida. Pasangan bes nitrogen yang betul ialah DNA: adenina berpasangan dengan timina, RNA: adenina berpasangan dengan urasil. Pilihan A, C dan D tersongsang antara DNA dan RNA. Jawapan: B.",
+        "en": "DNA carries deoxyribose sugar and two polynucleotide chains, while RNA carries ribose sugar and a single polynucleotide chain. The correct nitrogenous base pairing is DNA: adenine pairs with thymine, RNA: adenine pairs with uracil. Options A, C and D swap the two nucleic acids. Answer: B.",
+        "zh": "DNA 含 deoksiribosa（脱氧核糖）与双链 polinukleotida，RNA 含 ribosa（核糖）与单链 polinukleotida。碱基配对正确的是：DNA 的 adenina 与 timina（胸腺嘧啶）配对，RNA 的 adenina 与 urasil（尿嘧啶）配对。A、C、D 都把 DNA 与 RNA 的特征对调了。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 6,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Antara yang berikut, pasangan enzim manakah digunakan dalam penghasilan bio detergen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lipase dan tripsin"
+        },
+        {
+          "label": "B",
+          "text": "Amilase dan lipase"
+        },
+        {
+          "label": "C",
+          "text": "Amilase dan laktase"
+        },
+        {
+          "label": "D",
+          "text": "Protease dan pektinase"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bio detergen dihasilkan melalui teknologi DNA rekombinan dan mengandungi tiga jenis enzim, iaitu protease, lipase dan amilase. Protease memecahkan protein, lipase memecahkan lipid dan amilase memecahkan kanji walaupun pada suhu rendah. Tripsin, laktase dan pektinase bukan pasangan enzim yang digunakan dalam bio detergen. Jawapan: B.",
+      "explanations": {
+        "ms": "Bio detergen dihasilkan melalui teknologi DNA rekombinan dan mengandungi tiga jenis enzim, iaitu protease, lipase dan amilase. Protease memecahkan protein, lipase memecahkan lipid dan amilase memecahkan kanji walaupun pada suhu rendah. Tripsin, laktase dan pektinase bukan pasangan enzim yang digunakan dalam bio detergen. Jawapan: B.",
+        "en": "Bio detergen is produced through recombinant DNA technology and contains three enzymes: protease, lipase and amylase. Protease breaks down protein, lipase breaks down lipid and amylase breaks down starch even at low temperature. Tripsin, laktase and pektinase are not the enzyme pair used in bio detergen. Answer: B.",
+        "zh": "Bio detergen（生物洗衣剂）通过 DNA rekombinan（重组 DNA）技术生产，含三种酶：protease（蛋白酶）、lipase（脂肪酶）与 amilase（淀粉酶）。protease 分解蛋白质，lipase 分解脂质，amilase 即使在低温下也能分解 kanji（淀粉）。Tripsin（胰蛋白酶）、laktase（乳糖酶）与 pektinase（果胶酶）都不是生物洗衣剂所用的酶组合。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 7,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Antara yang berikut, yang manakah akan berlaku semasa anafasa dalam pembahagian sel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kromatin menebal dan memendek"
+        },
+        {
+          "label": "B",
+          "text": "Bivalen tersusun di satah khatulistiwa"
+        },
+        {
+          "label": "C",
+          "text": "Kromosom berada dalam nukleus semula"
+        },
+        {
+          "label": "D",
+          "text": "Kromatid kembar berpisah pada sentromer"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Anafasa ialah fasa kromatid kembar berpisah pada sentromer dan bergerak ke kutub yang bertentangan. Kromatin menebal dan memendek berlaku pada profasa, bivalen tersusun di satah khatulistiwa pada metafasa, dan kromosom kembali berada dalam nukleus pada telofasa. Jawapan: D.",
+      "explanations": {
+        "ms": "Anafasa ialah fasa kromatid kembar berpisah pada sentromer dan bergerak ke kutub yang bertentangan. Kromatin menebal dan memendek berlaku pada profasa, bivalen tersusun di satah khatulistiwa pada metafasa, dan kromosom kembali berada dalam nukleus pada telofasa. Jawapan: D.",
+        "en": "Anafasa is the phase in which sister chromatids separate at the centromere and move to opposite poles. Chromatin thickens and shortens during profasa, bivalents line up on the equatorial plane during metafasa, and chromosomes are back inside the nucleus during telofasa. Answer: D.",
+        "zh": "Anafasa（后期）是 sister kromatid（姐妹染色单体）在 sentromer（着丝点）分离并移向两极的阶段。Kromatin 增厚变短发生在 profasa（前期）；bivalen 排列在赤道面发生在 metafasa（中期）；kromosom 回到细胞核内发生在 telofasa（末期）。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 8,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Rajah 5: Glukosa → (proses glikolisis, enzim) → S → (T) → Karbon dioksida + Air + ATP\n\nAntara yang berikut, yang manakah adalah S dan T?",
+      "options": [
+        {
+          "label": "A",
+          "text": "S: Piruvat | T: Oksigen"
+        },
+        {
+          "label": "B",
+          "text": "S: Maltosa | T: Oksigen"
+        },
+        {
+          "label": "C",
+          "text": "S: Piruvat | T: Asid laktik"
+        },
+        {
+          "label": "D",
+          "text": "S: Maltosa | T: Asid laktik"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Proses glikolisis memecahkan glukosa kepada piruvat di dalam sitoplasma, jadi S ialah piruvat. Piruvat kemudian dioksidakan dalam mitokondria dengan kehadiran oksigen untuk menghasilkan karbon dioksida, air dan ATP, jadi T ialah oksigen. Maltosa ialah disakarida yang tidak terhasil daripada glikolisis, manakala asid laktik pula terbentuk dalam respirasi anaerob tanpa oksigen. Jawapan: A.",
+      "explanations": {
+        "ms": "Proses glikolisis memecahkan glukosa kepada piruvat di dalam sitoplasma, jadi S ialah piruvat. Piruvat kemudian dioksidakan dalam mitokondria dengan kehadiran oksigen untuk menghasilkan karbon dioksida, air dan ATP, jadi T ialah oksigen. Maltosa ialah disakarida yang tidak terhasil daripada glikolisis, manakala asid laktik pula terbentuk dalam respirasi anaerob tanpa oksigen. Jawapan: A.",
+        "en": "Glikolisis splits glucose into piruvat inside the cytoplasm, so S is piruvat. Piruvat is then oxidised in the mitochondria in the presence of oxygen to give karbon dioksida, air and ATP, so T is oksigen. Maltosa is a disaccharide that glikolisis does not produce, and asid laktik is formed only in anaerobic respiration without oxygen. Answer: A.",
+        "zh": "Glikolisis（糖解作用）在细胞质中把 glukosa 分解成 piruvat（丙酮酸），所以 S 是 piruvat。piruvat 随后在有 oksigen（氧）的情况下于 mitokondria 内氧化，生成 karbon dioksida、air 与 ATP，所以 T 是 oksigen。Maltosa（麦芽糖）是双糖，不是 glikolisis 的产物；asid laktik（乳酸）只在无氧的 anaerob 呼吸中产生。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 10,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-11",
+      "questionNo": 11,
+      "questionText": "Maklumat berikut menunjukkan dua jenis sel, Sel P dan Sel Q yang menghasilkan jumlah tenaga yang berbeza selepas menjalani proses respirasi.\n\nTenaga Sel P: 2 898 kJ\nTenaga Sel Q: 150 kJ\n\nAntara yang berikut, yang manakah berlaku di dalam Sel P dan Sel Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sel P: Tidak menghasilkan air | Sel Q: Menghasilkan air"
+        },
+        {
+          "label": "B",
+          "text": "Sel P: Berlaku dalam sitoplasma | Sel Q: Berlaku dalam mitokondria"
+        },
+        {
+          "label": "C",
+          "text": "Sel P: Menghasilkan asid laktik | Sel Q: Tidak menghasilkan asid laktik"
+        },
+        {
+          "label": "D",
+          "text": "Sel P: Pengoksidaan glukosa yang lengkap | Sel Q: Pengoksidaan glukosa yang tidak lengkap"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sel P membebaskan 2 898 kJ, iaitu jumlah tenaga bagi pengoksidaan glukosa yang lengkap secara aerobik dalam mitokondria. Sel Q hanya membebaskan 150 kJ kerana glukosa dipecahkan secara tidak lengkap kepada asid laktik dalam sitoplasma. Oleh itu air dihasilkan dalam Sel P sahaja, Sel P berlaku dalam mitokondria manakala Sel Q dalam sitoplasma, dan asid laktik dihasilkan oleh Sel Q. Jawapan: D.",
+      "explanations": {
+        "ms": "Sel P membebaskan 2 898 kJ, iaitu jumlah tenaga bagi pengoksidaan glukosa yang lengkap secara aerobik dalam mitokondria. Sel Q hanya membebaskan 150 kJ kerana glukosa dipecahkan secara tidak lengkap kepada asid laktik dalam sitoplasma. Oleh itu air dihasilkan dalam Sel P sahaja, Sel P berlaku dalam mitokondria manakala Sel Q dalam sitoplasma, dan asid laktik dihasilkan oleh Sel Q. Jawapan: D.",
+        "en": "Sel P releases 2 898 kJ, the energy of a complete aerobic oxidation of glucose in the mitochondria. Sel Q releases only 150 kJ because glucose is broken down incompletely into asid laktik in the cytoplasm. So air is produced only in Sel P, Sel P works in the mitochondria while Sel Q works in the cytoplasm, and asid laktik is produced by Sel Q. Answer: D.",
+        "zh": "Sel P 释放 2 898 kJ，那是 glukosa 在 mitokondria 内完全有氧氧化的能量。Sel Q 只释放 150 kJ，因为 glukosa 在细胞质内被不完全分解为 asid laktik。因此 air 只在 Sel P 产生；Sel P 的反应在 mitokondria 进行，Sel Q 在细胞质；asid laktik 由 Sel Q 产生。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 11,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-14",
+      "questionNo": 14,
+      "questionText": "Satu eksperimen telah dijalankan untuk mengkaji kepekatan asid askorbik dalam sampel jus limau. Asid askorbik 0.1% digunakan untuk melunturkan 1 ml larutan DCPIP. Jadual 1 menunjukkan keputusan eksperimen.\n\nIsipadu larutan atau jus yang diperlukan untuk melunturkan warna larutan DCPIP (ml)\nAsid askorbik: 1.0\nJus limau: 2.5\n\nApakah kepekatan asid askorbik dalam jus limau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.04 mg ml-1"
+        },
+        {
+          "label": "B",
+          "text": "0.25 mg ml-1"
+        },
+        {
+          "label": "C",
+          "text": "0.40 mg ml-1"
+        },
+        {
+          "label": "D",
+          "text": "2.50 mg ml-1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kepekatan asid askorbik dalam jus limau = isi padu asid askorbik 0.1% yang diperlukan untuk melunturkan 1 ml larutan DCPIP ÷ isi padu jus limau yang diperlukan = 1.0 ÷ 2.5 = 0.40 mg ml-1. Nilai 0.04, 0.25 dan 2.50 mg ml-1 salah kerana terhasil daripada pembahagian atau pendaraban yang terbalik. Jawapan: C.",
+      "explanations": {
+        "ms": "Kepekatan asid askorbik dalam jus limau = isi padu asid askorbik 0.1% yang diperlukan untuk melunturkan 1 ml larutan DCPIP ÷ isi padu jus limau yang diperlukan = 1.0 ÷ 2.5 = 0.40 mg ml-1. Nilai 0.04, 0.25 dan 2.50 mg ml-1 salah kerana terhasil daripada pembahagian atau pendaraban yang terbalik. Jawapan: C.",
+        "en": "Concentration of asid askorbik in lime juice = volume of 0.1% asid askorbik needed to decolourise 1 ml of DCPIP solution divided by volume of lime juice needed = 1.0 / 2.5 = 0.40 mg ml-1. The values 0.04, 0.25 and 2.50 mg ml-1 are wrong because they come from an inverted division or a wrong multiplication. Answer: C.",
+        "zh": "Jus limau 中 asid askorbik 的浓度 = 使 1 ml DCPIP 溶液褪色所需的 0.1% asid askorbik 体积 ÷ 所需 jus limau 体积 = 1.0 ÷ 2.5 = 0.40 mg ml-1。0.04、0.25 与 2.50 mg ml-1 都错，因为它们来自颠倒的除法或错误的乘法。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 14,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-15",
+      "questionNo": 15,
+      "questionText": "Rajah 8 menunjukkan infografik kesihatan.\n\n• Badan tidak bertindak balas sepenuhnya terhadap insulin yang dihasilkan.\n• Akibat: Diabetes boleh mengarah kepada komplikasi pada banyak bahagian badan dan meningkatkan risiko kematian pra matang.\n\nApakah tindakan terbaik yang perlu diambil untuk mengurangkan komplikasi penyakit tersebut dalam jangka masa yang pendek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suntikan insulin"
+        },
+        {
+          "label": "B",
+          "text": "Pemakanan sihat"
+        },
+        {
+          "label": "C",
+          "text": "Pemindahan pankreas"
+        },
+        {
+          "label": "D",
+          "text": "Bersenam dengan kerap"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diabetes jenis 2 berlaku apabila badan tidak bertindak balas sepenuhnya terhadap insulin yang dihasilkan, sehingga glukosa darah kekal tinggi dan komplikasi seperti strok, buta, serangan jantung, kegagalan buah pinggang serta amputasi boleh berlaku. Untuk mengurangkan komplikasi dalam jangka masa pendek, suntikan insulin paling berkesan kerana insulin menukar glukosa berlebihan dalam darah kepada glikogen dengan segera. Pemakanan sihat dan senaman hanya berkesan dalam jangka panjang, manakala pemindahan pankreas bukan rawatan lini pertama. Jawapan: A.",
+      "explanations": {
+        "ms": "Diabetes jenis 2 berlaku apabila badan tidak bertindak balas sepenuhnya terhadap insulin yang dihasilkan, sehingga glukosa darah kekal tinggi dan komplikasi seperti strok, buta, serangan jantung, kegagalan buah pinggang serta amputasi boleh berlaku. Untuk mengurangkan komplikasi dalam jangka masa pendek, suntikan insulin paling berkesan kerana insulin menukar glukosa berlebihan dalam darah kepada glikogen dengan segera. Pemakanan sihat dan senaman hanya berkesan dalam jangka panjang, manakala pemindahan pankreas bukan rawatan lini pertama. Jawapan: A.",
+        "en": "Diabetes jenis 2 happens when the body does not respond fully to the insulin it produces, so blood glucose stays high and complications such as strok, buta, serangan jantung, kegagalan buah pinggang and amputasi can follow. To cut the complications within a short period, a suntikan insulin works best because insulin immediately converts excess blood glucose into glikogen. Healthy diet and exercise act only in the long run, and pemindahan pankreas is not a first-line treatment. Answer: A.",
+        "zh": "Diabetes jenis 2（第 2 型糖尿病）是因身体对自身分泌的 insulin 反应不完全，导致血糖长期偏高，进而出现 strok（中风）、buta（失明）、serangan jantung（心脏病发作）、kegagalan buah pinggang（肾衰竭）与 amputasi（截肢）等并发症。要在短期内减少并发症，suntikan insulin（注射胰岛素）最有效，因为 insulin 能立刻把血中过多的 glukosa 转为 glikogen（糖原）。健康饮食与运动只在长期见效；pemindahan pankreas（胰腺移植）不是首选治疗。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 15,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Maklumat berikut adalah tentang pengawalaturan tekanan separa karbon dioksida dalam darah.\n\n• Aktiviti S\n• Respirasi sel meningkat\n• Tekanan separa karbon dioksida meningkat\n• Kemoreseptor mengesan perubahan pH\n• Impuls dihantar ke pusat kawalan respirasi\n• Otot interkosta, diafragma dan otot kardium mengecut dan mengendur\n• Gerak balas T\n\nAntara yang berikut, padanan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aktiviti S: Memancing | Gerak balas T: Kadar denyutan jantung menurun"
+        },
+        {
+          "label": "B",
+          "text": "Aktiviti S: Berlari maraton | Gerak balas T: Kadar ventilasi meningkat"
+        },
+        {
+          "label": "C",
+          "text": "Aktiviti S: Membaca buku | Gerak balas T: Kadar pernafasan meningkat"
+        },
+        {
+          "label": "D",
+          "text": "Aktiviti S: Menyelam di dasar laut | Gerak balas T: Kadar ventilasi menurun"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aktiviti S ialah aktiviti cergas. Semasa berlari maraton, respirasi sel meningkat, tekanan separa karbon dioksida dalam darah meningkat, kemoreseptor mengesan perubahan pH dan impuls dihantar ke pusat kawalan respirasi, lalu kadar ventilasi meningkat untuk mengeluarkan lebih banyak karbon dioksida dari peparu. Memancing dan membaca buku tidak meningkatkan respirasi sel, manakala menyelam di dasar laut tidak menurunkan kadar ventilasi. Jawapan: B.",
+      "explanations": {
+        "ms": "Aktiviti S ialah aktiviti cergas. Semasa berlari maraton, respirasi sel meningkat, tekanan separa karbon dioksida dalam darah meningkat, kemoreseptor mengesan perubahan pH dan impuls dihantar ke pusat kawalan respirasi, lalu kadar ventilasi meningkat untuk mengeluarkan lebih banyak karbon dioksida dari peparu. Memancing dan membaca buku tidak meningkatkan respirasi sel, manakala menyelam di dasar laut tidak menurunkan kadar ventilasi. Jawapan: B.",
+        "en": "Aktiviti S is a vigorous activity. Running a marathon raises cell respiration, so the partial pressure of karbon dioksida in the blood rises, kemoreseptor detect the pH change and an impulse reaches the pusat kawalan respirasi, which raises the kadar ventilasi to expel more karbon dioksida from the lungs. Fishing or reading a book does not raise cell respiration, and scuba diving does not lower the kadar ventilasi. Answer: B.",
+        "zh": "Aktiviti S 是剧烈活动。跑马拉松时 respirasi sel（细胞呼吸）增加，血中 karbon dioksida 的分压上升，kemoreseptor（化学感受器）侦测到 pH 变化并把 impuls 送到 pusat kawalan respirasi（呼吸控制中枢），于是 kadar ventilasi（换气率）提高，把更多 karbon dioksida 排出肺部。Memancing（钓鱼）与 Membaca buku（看书）不会增加细胞呼吸；Menyelam di dasar laut（深海潜水）不会降低换气率。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 19,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Maklumat berikut adalah simptom suatu penyakit berkaitan sistem endokrin manusia.\n\n• Kerap buang air kencing\n• Sentiasa berasa haus\n• Luka lambat sembuh\n• Rasa kebas pada tapak kaki\n\nApakah penyakit tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hipoglisemia"
+        },
+        {
+          "label": "B",
+          "text": "Hipertiroidisme"
+        },
+        {
+          "label": "C",
+          "text": "Diabetes melitus"
+        },
+        {
+          "label": "D",
+          "text": "Diabetes insipidus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kerap buang air kencing, sentiasa berasa haus, luka lambat sembuh dan rasa kebas pada tapak kaki ialah simptom klasik diabetes melitus. Glukosa darah tinggi berlaku kerana kekurangan atau ketidakberkesanan insulin untuk menukar glukosa berlebihan kepada glikogen, dan glukosa berlebihan dibuang melalui air kencing. Hipoglisemia, hipertiroidisme dan diabetes insipidus tidak menghasilkan kesemua empat simptom tersebut. Jawapan: C.",
+      "explanations": {
+        "ms": "Kerap buang air kencing, sentiasa berasa haus, luka lambat sembuh dan rasa kebas pada tapak kaki ialah simptom klasik diabetes melitus. Glukosa darah tinggi berlaku kerana kekurangan atau ketidakberkesanan insulin untuk menukar glukosa berlebihan kepada glikogen, dan glukosa berlebihan dibuang melalui air kencing. Hipoglisemia, hipertiroidisme dan diabetes insipidus tidak menghasilkan kesemua empat simptom tersebut. Jawapan: C.",
+        "en": "Urinating frequently, always thirsty, wounds that heal slowly and numbness in the soles of the feet are the classic symptoms of diabetes melitus. Blood glucose is high because insulin is lacking or ineffective at converting excess glucose into glikogen, and the excess glucose is excreted in urine. Hipoglisemia, hipertiroidisme and diabetes insipidus do not produce all four symptoms. Answer: C.",
+        "zh": "频尿、常口渴、伤口愈合缓慢、脚底发麻是 diabetes melitus（糖尿病）的典型症状。血糖偏高是因为 insulin 不足或失效，无法把过多 glukosa 转为 glikogen，多余的 glukosa 随尿液排出。Hipoglisemia（低血糖）、hipertiroidisme（甲状腺功能亢进）与 diabetes insipidus（尿崩症）都不会同时出现这四项症状。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 22,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Seorang suami mengalami masalah kemandulan iaitu saluran duktus sperma tersumbat.\n\nAntara yang berikut, rawatan manakah yang terbaik bagi mengatasi masalah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Persenyawaan in vitro"
+        },
+        {
+          "label": "B",
+          "text": "Bank sperma"
+        },
+        {
+          "label": "C",
+          "text": "Rawatan hormon"
+        },
+        {
+          "label": "D",
+          "text": "Pembedahan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Duktus sperma yang tersumbat menyebabkan sperma yang dihasilkan dalam testis tidak dapat diangkut keluar, jadi masalahnya ialah pengangkutan sperma dan bukan pembentukan sperma. Rawatan terbaik ialah bank sperma, iaitu sperma diambil terus dan disimpan untuk digunakan kemudian. Rawatan hormon tidak membuka semula duktus yang tersumbat, manakala pembedahan dan persenyawaan in vitro bukan pilihan terbaik bagi kes penyumbatan ini. Jawapan: B.",
+      "explanations": {
+        "ms": "Duktus sperma yang tersumbat menyebabkan sperma yang dihasilkan dalam testis tidak dapat diangkut keluar, jadi masalahnya ialah pengangkutan sperma dan bukan pembentukan sperma. Rawatan terbaik ialah bank sperma, iaitu sperma diambil terus dan disimpan untuk digunakan kemudian. Rawatan hormon tidak membuka semula duktus yang tersumbat, manakala pembedahan dan persenyawaan in vitro bukan pilihan terbaik bagi kes penyumbatan ini. Jawapan: B.",
+        "en": "A blocked duktus sperma stops the sperm produced in the testes from being transported out, so the problem is sperm transport, not sperm production. The best treatment is a bank sperma: sperm is collected directly and stored for later use. Hormonal therapy does not reopen a blocked duct, and surgery or IVF is not the best choice for this blockage. Answer: B.",
+        "zh": "Duktus sperma（输精管）阻塞会使 testis（睾丸）产生的 sperma 无法被输送出去，所以问题在于 sperma 的运送而非生成。最佳治疗是 bank sperma（精子库）：直接采集 sperma 并冷冻保存备用。Rawatan hormon（激素治疗）无法打通阻塞的管道；pembedahan（手术）与 persenyawaan in vitro（体外受精）都不是这种阻塞情况下的最佳选择。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 23,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Antara yang berikut, yang manakah betul tentang fotosintesis?\n\nTindak balas bersandarkan cahaya",
+      "options": [
+        {
+          "label": "A",
+          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Glukosa | Proses: Penurunan karbon dioksida"
+        },
+        {
+          "label": "B",
+          "text": "Substrat: Air | Hasil tindak balas: Glukosa | Proses: Fotolisis air"
+        },
+        {
+          "label": "C",
+          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Oksigen | Proses: Penurunan karbon dioksida"
+        },
+        {
+          "label": "D",
+          "text": "Substrat: Air | Hasil tindak balas: Oksigen | Proses: Fotolisis air"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tindak balas bersandarkan cahaya berlaku dalam tilakoid. Substratnya ialah air, yang dipecahkan melalui fotolisis air untuk menghasilkan oksigen, ATP dan NADPH. Karbon dioksida bukan substrat tindak balas ini tetapi bahan mentah tindak balas gelap, dan penurunan karbon dioksida menghasilkan glukosa, bukan oksigen. Jawapan: D.",
+      "explanations": {
+        "ms": "Tindak balas bersandarkan cahaya berlaku dalam tilakoid. Substratnya ialah air, yang dipecahkan melalui fotolisis air untuk menghasilkan oksigen, ATP dan NADPH. Karbon dioksida bukan substrat tindak balas ini tetapi bahan mentah tindak balas gelap, dan penurunan karbon dioksida menghasilkan glukosa, bukan oksigen. Jawapan: D.",
+        "en": "The tindak balas bersandarkan cahaya takes place in the tilakoid. Its substrate is air, split by fotolisis air to give oksigen, ATP and NADPH. Karbon dioksida is not a substrate of this reaction but the raw material of the dark reaction, and penurunan karbon dioksida yields glukosa, not oksigen. Answer: D.",
+        "zh": "Tindak balas bersandarkan cahaya（光反应）发生在 tilakoid（类囊体）中。其 substrat 是 air，通过 fotolisis air（水的光解）产生 oksigen、ATP 与 NADPH。Karbon dioksida 不是光反应的 substrat，而是暗反应的原料；penurunan karbon dioksida（二氧化碳还原）的产物是 glukosa，不是 oksigen。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 27,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-29",
+      "questionNo": 29,
+      "questionText": "Rajah 17 menunjukkan kesan kekurangan nutrien pada sejenis tumbuhan dengan pertumbuhan daun yang tidak normal.\n\nDaun menjadi herot dan bercuping\n\nAntara yang berikut, nutrien manakah yang diperlukan untuk mengatasi masalah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ferum"
+        },
+        {
+          "label": "B",
+          "text": "Kalsium"
+        },
+        {
+          "label": "C",
+          "text": "Kalium"
+        },
+        {
+          "label": "D",
+          "text": "Magnesium"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kekurangan kalsium menyebabkan daun menjadi herot dan bercuping kerana kalsium diperlukan untuk pembentukan lamela dinding sel dan pembahagian sel. Ferum diperlukan untuk pembentukan klorofil dan kekurangannya menyebabkan daun muda menguning, kalium terlibat dalam metabolisme karbohidrat dan sintesis protein, manakala magnesium ialah komponen klorofil yang menyebabkan klorosis antara urat daun. Jawapan: B.",
+      "explanations": {
+        "ms": "Kekurangan kalsium menyebabkan daun menjadi herot dan bercuping kerana kalsium diperlukan untuk pembentukan lamela dinding sel dan pembahagian sel. Ferum diperlukan untuk pembentukan klorofil dan kekurangannya menyebabkan daun muda menguning, kalium terlibat dalam metabolisme karbohidrat dan sintesis protein, manakala magnesium ialah komponen klorofil yang menyebabkan klorosis antara urat daun. Jawapan: B.",
+        "en": "Lack of kalsium makes the leaves distorted and lobed because calcium is needed to form the lamella of the cell wall and for cell division. Ferum is needed for chlorophyll formation and its shortage yellows young leaves, kalium is involved in carbohydrate metabolism and protein synthesis, while magnesium is part of chlorophyll and its shortage causes chlorosis between the leaf veins. Answer: B.",
+        "zh": "缺乏 kalsium（钙）会使叶片 herot dan bercuping（扭曲、呈裂片状），因为钙是形成 dinding sel 的 lamela（细胞壁中层）与细胞分裂所需。Ferum（铁）用于形成 klorofil，缺铁会使嫩叶黄化；Kalium（钾）参与碳水化合物代谢与蛋白质合成；Magnesium（镁）是 klorofil 的组成成分，缺镁会造成叶脉间黄化（klorosis）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 29,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-32",
+      "questionNo": 32,
+      "questionText": "Pernyataan berikut merupakan ciri-ciri sejenis tumbuhan R di suatu habitat.\n\n• Lapisan kutikel berlilin yang tebal pada batang dan daun\n• Mempunyai akar yang tumbuh secara meluas\n\nAntara yang berikut, padanan manakah yang betul mengenai pengelasan tumbuhan R berdasarkan habitatnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kelas tumbuhan R: Halofit | Habitat: Hutan paya bakau"
+        },
+        {
+          "label": "B",
+          "text": "Kelas tumbuhan R: Xerofit | Habitat: Padang pasir"
+        },
+        {
+          "label": "C",
+          "text": "Kelas tumbuhan R: Hidrofit | Habitat: Hutan paya air tawar"
+        },
+        {
+          "label": "D",
+          "text": "Kelas tumbuhan R: Mesofit | Habitat: Hutan hujan tropika"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lapisan kutikel berlilin yang tebal mengurangkan kehilangan air melalui transpirasi, dan akar yang tumbuh secara meluas membolehkan tumbuhan mencari serta menyerap air dari kawasan yang luas. Kedua-dua ciri ini ialah ciri xerofit yang hidup di padang pasir. Halofit hidup di hutan paya bakau dan bertoleransi terhadap garam, hidrofit hidup di hutan paya air tawar, manakala mesofit hidup di hutan hujan tropika. Jawapan: B.",
+      "explanations": {
+        "ms": "Lapisan kutikel berlilin yang tebal mengurangkan kehilangan air melalui transpirasi, dan akar yang tumbuh secara meluas membolehkan tumbuhan mencari serta menyerap air dari kawasan yang luas. Kedua-dua ciri ini ialah ciri xerofit yang hidup di padang pasir. Halofit hidup di hutan paya bakau dan bertoleransi terhadap garam, hidrofit hidup di hutan paya air tawar, manakala mesofit hidup di hutan hujan tropika. Jawapan: B.",
+        "en": "A thick waxy kutikel layer cuts water loss by transpirasi, and roots that grow widely let the plant find and absorb water over a large area. Both features belong to a xerofit living in the padang pasir. A halofit lives in the hutan paya bakau and tolerates salt, a hidrofit lives in the hutan paya air tawar, and a mesofit lives in the hutan hujan tropika. Answer: B.",
+        "zh": "厚厚的蜡质 kutikel（角质层）减少 transpirasi（蒸腾）造成的水分散失；根系广泛生长让植株能在广大范围寻找并吸收水分。这两项都是生长在 padang pasir（沙漠）的 xerofit（旱生植物）特征。Halofit（盐生植物）生于 hutan paya bakau（红树林）并能耐盐；Hidrofit（水生植物）生于 hutan paya air tawar（淡水沼泽林）；Mesofit（中生植物）生于 hutan hujan tropika（热带雨林）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 32,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Satu tumbuhan homozigot berbunga ungu dan pod licin dikacukkan dengan satu tumbuhan homozigot berbunga putih dan pod berkedut. Semua generasi F1 menunjukkan fenotip bunga ungu dan pod licin. Generasi F1 kemudiannya dikacuk dengan tumbuhan homozigot resesif.\n\nApakah nisbah fenotip bagi kacukan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1:1"
+        },
+        {
+          "label": "B",
+          "text": "3:1"
+        },
+        {
+          "label": "C",
+          "text": "1:1:1:1"
+        },
+        {
+          "label": "D",
+          "text": "9:3:3:1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ibu bapa homozigot berbunga ungu pod licin (dominan) dan berbunga putih pod berkedut (resesif) menghasilkan generasi F1 heterozigot dengan fenotip ungu dan pod licin. Apabila F1 dikacuk dengan tumbuhan homozigot resesif, iaitu kacukan ujian, gamet F1 (FB, Fb, fB, fb) bersenyawa dengan gamet fb lalu menghasilkan empat fenotip, iaitu ungu licin, ungu berkedut, putih licin dan putih berkedut dalam nisbah 1:1:1:1. Nisbah 3:1 dan 9:3:3:1 berlaku dalam kacukan F1 dengan F1, bukan dalam kacukan ujian. Jawapan: C.",
+      "explanations": {
+        "ms": "Ibu bapa homozigot berbunga ungu pod licin (dominan) dan berbunga putih pod berkedut (resesif) menghasilkan generasi F1 heterozigot dengan fenotip ungu dan pod licin. Apabila F1 dikacuk dengan tumbuhan homozigot resesif, iaitu kacukan ujian, gamet F1 (FB, Fb, fB, fb) bersenyawa dengan gamet fb lalu menghasilkan empat fenotip, iaitu ungu licin, ungu berkedut, putih licin dan putih berkedut dalam nisbah 1:1:1:1. Nisbah 3:1 dan 9:3:3:1 berlaku dalam kacukan F1 dengan F1, bukan dalam kacukan ujian. Jawapan: C.",
+        "en": "Homozygous purple-flower inflated-pod (dominant) parents crossed with white-flower constricted-pod (recessive) parents give a heterozygous F1 with the purple and inflated phenotype. Crossing F1 with a homozygous recessive plant is a test cross: the F1 gametes FB, Fb, fB and fb join the fb gamete to give four phenotypes, purple inflated, purple constricted, white inflated and white constricted, in a 1:1:1:1 ratio. The 3:1 and 9:3:3:1 ratios belong to an F1 x F1 cross, not to a test cross. Answer: C.",
+        "zh": "纯合紫花、光滑 pod（荚）的亲本（显性）与纯合白花、皱缩 pod 的亲本（隐性）杂交，得到表现型为紫花光滑荚的杂合 F1。把 F1 与纯合隐性植株杂交即 kacukan ujian（测交）：F1 的 gamet（FB、Fb、fB、fb）与 fb gamet 结合，产生紫花光滑、紫花皱缩、白花光滑、白花皱缩四种表现型，比例为 1:1:1:1。3:1 与 9:3:3:1 属于 F1×F1 杂交，不属于测交。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 33,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-35",
+      "questionNo": 35,
+      "questionText": "Rajah 21 menunjukkan satu bencana alam yang berlaku dalam suatu ekosistem.\n\nI Membiak baka spesies organisma di habitat semula jadi\nII Memindahkan spesies organisma keluar dari habitat semula jadi\nIII Menjalankan teknik kultur tisu untuk memperbanyakkan bilangan organisma\nIV Menanam semula anak pokok di taman botani\n\nApakah langkah pemuliharaan ex situ yang perlu dilakukan untuk memastikan kemandirian spesies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pemuliharaan ex situ mengekalkan spesies hidupan liar di luar habitat asalnya, jadi langkah yang betul ialah memindahkan spesies organisma keluar dari habitat semula jadi (II) dan menanam semula anak pokok di taman botani (IV). Membiak baka di habitat semula jadi (I) ialah pemuliharaan in situ, manakala kultur tisu (III) ialah teknik memperbanyak organisma dan bukan langkah pemuliharaan ex situ itu sendiri. Jawapan: C.",
+      "explanations": {
+        "ms": "Pemuliharaan ex situ mengekalkan spesies hidupan liar di luar habitat asalnya, jadi langkah yang betul ialah memindahkan spesies organisma keluar dari habitat semula jadi (II) dan menanam semula anak pokok di taman botani (IV). Membiak baka di habitat semula jadi (I) ialah pemuliharaan in situ, manakala kultur tisu (III) ialah teknik memperbanyak organisma dan bukan langkah pemuliharaan ex situ itu sendiri. Jawapan: C.",
+        "en": "Ex situ conservation keeps wildlife outside its original habitat, so the correct measures are transferring the organism out of the natural habitat (II) and replanting plantlets in a botanical garden (IV). Breeding in the natural habitat (I) is in situ conservation, while tissue culture (III) is a technique for multiplying organisms rather than an ex situ measure itself. Answer: C.",
+        "zh": "Pemuliharaan ex situ（迁地保育）是把野生物种保存在原栖息地之外，所以正确做法是把物种移出自然栖息地（II）以及在植物园重新栽种小苗（IV）。在自然栖息地繁殖（I）属于 in situ（就地保育）；kultur tisu（组织培养，III）只是繁殖个体的技术，本身不算迁地保育措施。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 35,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-37",
+      "questionNo": 37,
+      "questionText": "Pernyataan berikut adalah berkaitan alel.\n\nAlel merupakan satu daripada dua bentuk alternatif gen yang terletak pada lokus yang sama pada kromosom homolog.\n\nAntara yang berikut, alel manakah merujuk kepada heterozigot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "t dan t"
+        },
+        {
+          "label": "B",
+          "text": "T dan R"
+        },
+        {
+          "label": "C",
+          "text": "T dan r"
+        },
+        {
+          "label": "D",
+          "text": "T dan t"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Heterozigot bermaksud sepasang alel pada lokus yang sama terdiri daripada satu alel dominan dan satu alel resesif. Pasangan T dan t memenuhi syarat ini. Pasangan t dan t ialah homozigot resesif, manakala T dan R serta T dan r merujuk gen yang berbeza pada lokus yang berlainan, bukan sepasang alel bagi ciri yang sama. Jawapan: D.",
+      "explanations": {
+        "ms": "Heterozigot bermaksud sepasang alel pada lokus yang sama terdiri daripada satu alel dominan dan satu alel resesif. Pasangan T dan t memenuhi syarat ini. Pasangan t dan t ialah homozigot resesif, manakala T dan R serta T dan r merujuk gen yang berbeza pada lokus yang berlainan, bukan sepasang alel bagi ciri yang sama. Jawapan: D.",
+        "en": "A heterozygote means a pair of alleles at the same locus made of one dominant and one recessive allele. The pair T and t satisfies this. The pair t and t is a recessive homozygote, while T and R and T and r refer to different genes at different loci, not a pair of alleles for one characteristic. Answer: D.",
+        "zh": "Heterozigot（杂合子）指同一位点上的两个 alel 由一个显性 alel 与一个隐性 alel 组成。T 与 t 这一对符合条件。t 与 t 是隐性纯合子；T 与 R、T 与 r 则是不同位点上的不同 gen，不是同一性状的一对 alel。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 37,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-38",
+      "questionNo": 38,
+      "questionText": "Rajah 23 menunjukkan satu carta palang bagi sejenis variasi pada manusia.\n\n• Bilangan sampel\n• Jenis rambut: Lurus\n• Jenis rambut: Kerinting\n\nApakah ciri-ciri variasi yang ditunjukkan dalam Rajah 23?\n\nI Dikawal oleh banyak pasangan alel\nII Terdapat ciri-ciri perantaraan\nIII Tidak dipengaruhi oleh faktor persekitaran\nIV Dikawal oleh satu gen",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jenis rambut lurus dan kerinting ialah variasi tak selanjar, iaitu ciri kualitatif yang dapat dibezakan dengan jelas tanpa ciri perantaraan. Variasi tak selanjar dikawal oleh satu gen dan tidak dipengaruhi oleh faktor persekitaran. Pernyataan I dan II menerangkan variasi selanjar seperti tinggi badan dan jisim badan, bukan variasi jenis rambut. Jawapan: D.",
+      "explanations": {
+        "ms": "Jenis rambut lurus dan kerinting ialah variasi tak selanjar, iaitu ciri kualitatif yang dapat dibezakan dengan jelas tanpa ciri perantaraan. Variasi tak selanjar dikawal oleh satu gen dan tidak dipengaruhi oleh faktor persekitaran. Pernyataan I dan II menerangkan variasi selanjar seperti tinggi badan dan jisim badan, bukan variasi jenis rambut. Jawapan: D.",
+        "en": "Straight and curly hair types are variasi tak selanjar, a qualitative characteristic that can be told apart clearly with no intermediate form. Variasi tak selanjar is controlled by a gene and is not influenced by environmental factors. Statements I and II describe variasi selanjar such as body height and body mass, not hair type. Answer: D.",
+        "zh": "Lurus 与 Kerinting 两种发型属于 variasi tak selanjar（不连续变异），是能清楚区分、没有中间型的 kualitatif（质量性状）。不连续变异由单个 gen 控制，不受 persekitaran（环境）影响。I 与 II 描述的是 variasi selanjar（连续变异），如身高、体重，而不是发型。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 38,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Sekumpulan murid telah menjalankan satu eksperimen untuk mengkaji peratus litupan Pleurococcus sp. pada kulit sebatang pokok.\n\nNombor kuadrat: 1, 2, 3, 4, 5\nSaiz kuadrat: 10 cm × 10 cm\nLuas litupan Pleurococcus sp.: 65, 38, 43, 0, 51\n\nApakah peratus litupan untuk Pleurococcus sp.?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.39 %"
+        },
+        {
+          "label": "B",
+          "text": "39.40 %"
+        },
+        {
+          "label": "C",
+          "text": "49.25 %"
+        },
+        {
+          "label": "D",
+          "text": "80.00 %"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Peratus litupan = luas litupan Pleurococcus sp. ÷ (bilangan kuadrat × luas kuadrat) × 100% = (65 + 38 + 43 + 0 + 51) ÷ (5 × 10 cm × 10 cm) × 100% = 197 ÷ 500 × 100% = 39.40%. Nilai 0.39% terlupa mendarab 100%, manakala 49.25% dan 80.00% terhasil daripada pengiraan yang salah. Jawapan: B.",
+      "explanations": {
+        "ms": "Peratus litupan = luas litupan Pleurococcus sp. ÷ (bilangan kuadrat × luas kuadrat) × 100% = (65 + 38 + 43 + 0 + 51) ÷ (5 × 10 cm × 10 cm) × 100% = 197 ÷ 500 × 100% = 39.40%. Nilai 0.39% terlupa mendarab 100%, manakala 49.25% dan 80.00% terhasil daripada pengiraan yang salah. Jawapan: B.",
+        "en": "Percentage coverage = area covered by Pleurococcus sp. divided by (number of quadrats x area of one quadrat) x 100% = (65 + 38 + 43 + 0 + 51) / (5 x 10 cm x 10 cm) x 100% = 197 / 500 x 100% = 39.40%. The value 0.39% forgets the x 100%, while 49.25% and 80.00% come from wrong arithmetic. Answer: B.",
+        "zh": "Peratus litupan（覆盖率）= Pleurococcus sp. 的覆盖面积 ÷（kuadrat 数目 × 单个 kuadrat 面积）× 100% =（65 + 38 + 43 + 0 + 51）÷（5 × 10 cm × 10 cm）× 100% = 197 ÷ 500 × 100% = 39.40%。0.39% 是漏乘 100%；49.25% 与 80.00% 来自错误计算。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 39,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2021-40",
+      "questionNo": 40,
+      "questionText": "Kejuruteraan genetik merupakan satu teknik manipulasi gen.\n\nAntara yang berikut, hasil kejuruteraan genetik manakah yang menggunakan bakteria untuk kelangsungan kesihatan manusia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hormon insulin"
+        },
+        {
+          "label": "B",
+          "text": "Hormon progesteron"
+        },
+        {
+          "label": "C",
+          "text": "Hormon glukagon"
+        },
+        {
+          "label": "D",
+          "text": "Hormon estrogen"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hormon insulin manusia dihasilkan oleh bakteria yang diubah suai secara genetik melalui teknologi DNA rekombinan, iaitu gen manusia bagi insulin disisipkan ke dalam plasmid bakteria dan bakteria itu kemudian menghasilkan insulin. Hormon progesteron, glukagon dan estrogen tidak dihasilkan oleh bakteria untuk tujuan kesihatan manusia dalam konteks kejuruteraan genetik. Jawapan: A.",
+      "explanations": {
+        "ms": "Hormon insulin manusia dihasilkan oleh bakteria yang diubah suai secara genetik melalui teknologi DNA rekombinan, iaitu gen manusia bagi insulin disisipkan ke dalam plasmid bakteria dan bakteria itu kemudian menghasilkan insulin. Hormon progesteron, glukagon dan estrogen tidak dihasilkan oleh bakteria untuk tujuan kesihatan manusia dalam konteks kejuruteraan genetik. Jawapan: A.",
+        "en": "Human insulin hormone is produced by genetically modified bacteria through recombinant DNA technology: the human insulin gene is inserted into a bacterial plasmid and the bacteria then make insulin. Progesterone, glucagon and oestrogen hormones are not produced by bacteria for human health in genetic engineering. Answer: A.",
+        "zh": "人类 insulin（胰岛素）是由基因改造的 bakteria 通过 DNA rekombinan 技术生产的：把人类的 insulin gen 插入 bakteria 的 plasmid，bakteria 便会生产 insulin。Progesteron（黄体酮）、glukagon（升糖素）与 estrogen（雌激素）在 kejuruteraan genetik（基因工程）中并非靠 bakteria 生产以供人类健康之用。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
+        "questionNo": 40,
+        "file": "01_KSsSPM_Biologi2021_K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.21.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    1,
+    3,
+    4,
+    5,
+    9,
+    12,
+    13,
+    16,
+    17,
+    18,
+    20,
+    21,
+    24,
+    25,
+    26,
+    28,
+    30,
+    31,
+    34,
+    36
+  ],
+  "omittedNote": "Q1 Rajah 1, Q3 (four tissue option pictures), Q4 Rajah 2 + red-cell pictures, Q5 Rajah 3, Q9 Rajah 4, Q12 Rajah 6, Q13 Rajah 7, Q16 Rajah 9, Q17 Rajah 10, Q18 Rajah 11, Q20 Rajah 12, Q21 Rajah 13, Q25 Rajah 14, Q26 Rajah 15, Q28 Rajah 16, Q30 Rajah 18, Q31 Rajah 19, Q36 Rajah 22: the answer depends on identifying an unlabelled structure, curve or picture, so no text form exists. Q24 and Q34 print only options A, B and C (option D is missing from the paper).",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, Kertas Soalan Peperiksaan Sebenar SPM Biologi (Jwp compilation) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
