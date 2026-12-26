@@ -1,96 +1,102 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.11.0",
+  "packVersion": "2.12.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
   "files": [
     {
       "path": "sejarah/k1/2018.json",
       "bytes": 93579,
-      "sha256": "7ba22bb33f31ea8c2fbe353d647d14b78494b0da166bae4e07d3002e2372da00",
+      "sha256": "a8d84bcb682ea4267d0e8a1aa7d726a5dbd50964745539e0512b1b44a1f7948b",
       "questionCount": 39
     },
     {
       "path": "sejarah/k1/2021.json",
       "bytes": 95202,
-      "sha256": "dfd281fef25fccfda543861ba8e46eb5dac8f164fa398591be57f5439298a691",
+      "sha256": "d456714db2cc0f46a675c6eb2d4af1a1c62c53b5bf97f60f14fbc8ee4de5a1f7",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2023.json",
       "bytes": 95542,
-      "sha256": "cddbf7c38517aa8c7609ed8a95487c156d1a1f459e25f54664cf331f4439764e",
+      "sha256": "36d12e330405bd0721c7ee26782a300b841b61d5855f059c6566b1dd40cc6646",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2016.json",
       "bytes": 91252,
-      "sha256": "7b8e20ac886b42bc9a0fc5f9ae252a3b6069ade2dc530dab9ce6b54c03c67f49",
+      "sha256": "c40f3d92cf2eb1060080207ccc60d787710591adefc3a38c85dc574c91071002",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2017.json",
       "bytes": 90868,
-      "sha256": "66b7d52f67a4e04304851f467cf7f61f8987959ad2c992d082992d9f7ee33e0d",
+      "sha256": "19934fb7dd6b842d860dee99e8b2368bb0edd724bf51394c1e47dd0c94f187fd",
       "questionCount": 39
     },
     {
       "path": "sejarah/k1u/2018.json",
       "bytes": 90715,
-      "sha256": "ba1b508669cdef24dd089b8b7292b1d4bfaec0ec80e486c10a2071ab1f766d47",
+      "sha256": "0ab494d5e842a2da73e90502b49074acdc2788713655e77cb69d93fda3b52228",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2019.json",
       "bytes": 87491,
-      "sha256": "51b329e915ca7fe8159e9cc2a09d1e0ba1f5e06044dc19162e967e024d04f233",
+      "sha256": "f9b619e5e76587ef1caa47b36c95dbf8f2b9c2eae9e0707ba30e589b12264b09",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2020.json",
       "bytes": 85320,
-      "sha256": "11ded08fb573a78c1a0000a9f6f28843a245cb53c15d66686e1ad9ee747a79e8",
+      "sha256": "d752ebb88ce6c5b12768a802f90a848dec9098c40c263eafb55c3c6bf5c53b59",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2022.json",
       "bytes": 94165,
-      "sha256": "93dbdc18ae28c111133e8636f47ef1dc5a44905a5bbf89564c8b6a10ad3a31f7",
+      "sha256": "3ce9cb9e8911892943bcb7f0b786db0fa2adaa451571c0d8d70afa96c0e55d25",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2024.json",
       "bytes": 96669,
-      "sha256": "cc8cd3b5bcc0217755de163a307ef7f297b8c8f68ee08a61097891070ed183bd",
+      "sha256": "48d3fecfd375794494c9a7dc5ae4cfb4b9ffc4bdafebbb227f643daebec8139b",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2025.json",
       "bytes": 92192,
-      "sha256": "cbff71507092422bd16750761d3c38d1db319d13671cbce9ff48759345108ea1",
+      "sha256": "54c8d94841f84e7dc34a7f9b1cb22df8fe2ee619d46b969d287477d07229a983",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2015.json",
       "bytes": 119594,
-      "sha256": "7613f2092f84ea2d87c06e48742807c94255bb083fc44791b6f8519f2987ac9a",
+      "sha256": "de2734f808025c00fb127c1dceab0782d1b6323ea31ea7b31cc53cf584ea3d12",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2022.json",
       "bytes": 90287,
-      "sha256": "d384f37bf9b48c3eebfc87adc4ac807a41a0cdc18104abfd82fe783b53c08a28",
+      "sha256": "654c20af9f23842a5438c03859220eeb4963ba9fd65c2da848baa0a2df48dc7a",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2024.json",
       "bytes": 112327,
-      "sha256": "3a8199225aca8c0dd9a72ba4187f8a367addbf7827760fdf3ca79b67ab86f111",
+      "sha256": "5edc0ff25542915aa1ed487c0d5a3611aba8ee74f017ef926c494a0b72264cdb",
+      "questionCount": 40
+    },
+    {
+      "path": "prinsip-perakaunan/k1/2023.json",
+      "bytes": 95968,
+      "sha256": "515b28bd2dbf6bae26302faf67553aed886105a2704f42d523b68f5937a59fd2",
       "questionCount": 40
     }
   ],
   "index": {
     "path": "index.json",
-    "bytes": 5974,
-    "sha256": "503b2aacd6ffad90d9a30544365a93b998be9bb78ef36129a8229c84851bec41"
+    "bytes": 6766,
+    "sha256": "6de666c9f32b89eea5484baa2cfdf7837199c41eab5fa5ebd1eae8127290a717"
   }
 }
