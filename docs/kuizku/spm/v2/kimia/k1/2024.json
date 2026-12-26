@@ -1,0 +1,1573 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "kimia",
+  "paperCode": "k1",
+  "year": 2024,
+  "questionCount": 29,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-01",
+      "questionNo": 1,
+      "questionText": "Jadual 1 menunjukkan maklumat takat lebur dan takat didih bagi empat bahan.\nJadual 1: P — takat lebur -101.0 °C, takat didih -35.0 °C | Q — takat lebur -94.0 °C, takat didih 65.0 °C | R — takat lebur 17.8 °C, takat didih 290.0 °C | S — takat lebur 97.8 °C, takat didih 883.0 °C\nApakah keadaan fizik bagi setiap bahan itu pada suhu 30°C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Pepejal | Q: Cecair | R: Cecair | S: Gas"
+        },
+        {
+          "label": "B",
+          "text": "P: Pepejal | Q: Pepejal | R: Gas | S: Gas"
+        },
+        {
+          "label": "C",
+          "text": "P: Gas | Q: Gas | R: Pepejal | S: Pepejal"
+        },
+        {
+          "label": "D",
+          "text": "P: Gas | Q: Cecair | R: Cecair | S: Pepejal"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pada suhu 30 °C: bahan P mempunyai takat didih -35.0 °C, jadi P ialah gas; bahan Q (takat lebur -94.0 °C, takat didih 65.0 °C) dan bahan R (takat lebur 17.8 °C, takat didih 290.0 °C) berada antara takat lebur dan takat didih, jadi kedua-duanya cecair; bahan S mempunyai takat lebur 97.8 °C, jadi S masih pepejal. Susunan P: Gas, Q: Cecair, R: Cecair, S: Pepejal. Jawapan: D",
+      "explanations": {
+        "ms": "Pada suhu 30 °C: bahan P mempunyai takat didih -35.0 °C, jadi P ialah gas; bahan Q (takat lebur -94.0 °C, takat didih 65.0 °C) dan bahan R (takat lebur 17.8 °C, takat didih 290.0 °C) berada antara takat lebur dan takat didih, jadi kedua-duanya cecair; bahan S mempunyai takat lebur 97.8 °C, jadi S masih pepejal. Susunan P: Gas, Q: Cecair, R: Cecair, S: Pepejal. Jawapan: D",
+        "en": "At 30 °C: substance P has a boiling point of -35.0 °C, so P is a gas; substance Q (melting point -94.0 °C, boiling point 65.0 °C) and substance R (melting point 17.8 °C, boiling point 290.0 °C) both sit between their melting and boiling points, so both are liquids; substance S has a melting point of 97.8 °C, so S is still solid. The order is P: Gas, Q: Liquid, R: Liquid, S: Solid. Answer: D",
+        "zh": "在 30 °C 时：P 的 takat didih（沸点）是 -35.0 °C，所以 P 是 gas（气体）；Q（熔点 -94.0 °C、沸点 65.0 °C）与 R（熔点 17.8 °C、沸点 290.0 °C）都处在 takat lebur 与 takat didih 之间，所以两者都是 cecair（液体）；S 的熔点 97.8 °C，所以 S 仍是 pepejal（固体）。顺序为 P: Gas、Q: Cecair、R: Cecair、S: Pepejal。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 1,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-05",
+      "questionNo": 5,
+      "questionText": "J ialah unsur Kumpulan 1 yang bertindak balas dengan unsur M untuk membentuk suatu sebatian.\nAntara yang berikut, formula kimia manakah yang betul bagi sebatian itu?\n[Nombor proton, M = 16]",
+      "options": [
+        {
+          "label": "A",
+          "text": "JM"
+        },
+        {
+          "label": "B",
+          "text": "JM2"
+        },
+        {
+          "label": "C",
+          "text": "J2M"
+        },
+        {
+          "label": "D",
+          "text": "J2M3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "J ialah unsur Kumpulan 1, jadi ionnya J+. Unsur M mempunyai nombor proton 16, iaitu sulfur dengan susunan elektron 2.8.6; untuk mencapai oktet, atom M menerima dua elektron dan membentuk ion M2-. Oleh itu dua ion J+ bergabung dengan satu ion M2-, iaitu J2M. Jawapan: C",
+      "explanations": {
+        "ms": "J ialah unsur Kumpulan 1, jadi ionnya J+. Unsur M mempunyai nombor proton 16, iaitu sulfur dengan susunan elektron 2.8.6; untuk mencapai oktet, atom M menerima dua elektron dan membentuk ion M2-. Oleh itu dua ion J+ bergabung dengan satu ion M2-, iaitu J2M. Jawapan: C",
+        "en": "J is a Group 1 element, so its ion is J+. Element M has proton number 16, which is sulphur with the electron arrangement 2.8.6; to complete its octet an M atom gains two electrons and forms M2-. So two J+ ions pair with one M2- ion, giving J2M. Answer: C",
+        "zh": "J 是 Kumpulan 1（第 1 族）元素，所以它的 ion 是 J+。元素 M 的 nombor proton（质子数）为 16，即 sulfur（硫），susunan elektron（电子排布）2.8.6；为达到八隅体，M 原子接受两个 elektron 成为 M2-。因此两个 J+ 与一个 M2- 结合，化学式为 J2M。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 5,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-07",
+      "questionNo": 7,
+      "questionText": "Susunan elektron bagi atom L ialah 2.8.3.\nBerapakah bilangan elektron bagi unsur yang terletak dalam kumpulan yang sama dengan L dalam Jadual Berkala Unsur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Atom L mempunyai susunan elektron 2.8.3, iaitu unsur Kumpulan 13 (aluminium). Dalam kumpulan yang sama, boron mempunyai susunan elektron 2.3, jadi bilangan elektronnya ialah 5. Jawapan: B",
+      "explanations": {
+        "ms": "Atom L mempunyai susunan elektron 2.8.3, iaitu unsur Kumpulan 13 (aluminium). Dalam kumpulan yang sama, boron mempunyai susunan elektron 2.3, jadi bilangan elektronnya ialah 5. Jawapan: B",
+        "en": "Atom L has the electron arrangement 2.8.3, which places it in Group 13 (aluminium). The other element of the same group listed in the syllabus table is boron, with the electron arrangement 2.3, so it has 5 electrons. Answer: B",
+        "zh": "原子 L 的 susunan elektron 是 2.8.3，属 Kumpulan 13（即 aluminium，铝）。同族中 boron（硼）的 susunan elektron 为 2.3，因此它的 elektron 数是 5。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 7,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-08",
+      "questionNo": 8,
+      "questionText": "Antara yang berikut, yang manakah ciri-ciri istimewa unsur peralihan?\nI  Bertindak sebagai mangkin\nII  Mempunyai permukaan berkilat\nIII  Membentuk ion berwarna\nIV  Wujud sebagai pepejal pada suhu bilik",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ciri istimewa unsur peralihan termasuk bertindak sebagai mangkin (I) dan membentuk ion berwarna (III). Permukaan berkilat (II) dan wujud sebagai pepejal pada suhu bilik (IV) juga dimiliki oleh logam lain, jadi bukan ciri istimewa. Jawapan: B",
+      "explanations": {
+        "ms": "Ciri istimewa unsur peralihan termasuk bertindak sebagai mangkin (I) dan membentuk ion berwarna (III). Permukaan berkilat (II) dan wujud sebagai pepejal pada suhu bilik (IV) juga dimiliki oleh logam lain, jadi bukan ciri istimewa. Jawapan: B",
+        "en": "The special characteristics of transition elements include acting as a catalyst (I) and forming coloured ions (III). A shiny surface (II) and existing as a solid at room temperature (IV) are shared with ordinary metals, so they are not special characteristics. Answer: B",
+        "zh": "unsur peralihan（过渡元素）的 istimewa 特征是：bertindak sebagai mangkin（作催化剂，I）与 membentuk ion berwarna（形成有色离子，III）。permukaan berkilat（表面有光泽，II）和 suhu bilik 下为 pepejal（IV）普通金属也有，不算 istimewa。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 8,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-09",
+      "questionNo": 9,
+      "questionText": "Ikatan hidrogen ialah daya tarikan antara atom hidrogen yang mempunyai ikatan dengan atom yang tinggi keelektronegatifan dalam molekul lain.\nAntara yang berikut, atom manakah yang terlibat dalam pembentukan ikatan hidrogen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Klorin"
+        },
+        {
+          "label": "B",
+          "text": "Sulfur"
+        },
+        {
+          "label": "C",
+          "text": "Fosforus"
+        },
+        {
+          "label": "D",
+          "text": "Nitrogen"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ikatan hidrogen terbentuk apabila atom hidrogen berikatan dengan atom yang sangat keelektronegatif, iaitu N, O atau F. Antara pilihan yang diberi, hanya nitrogen termasuk dalam kumpulan itu; klorin, sulfur dan fosforus kurang keelektronegatif. Jawapan: D",
+      "explanations": {
+        "ms": "Ikatan hidrogen terbentuk apabila atom hidrogen berikatan dengan atom yang sangat keelektronegatif, iaitu N, O atau F. Antara pilihan yang diberi, hanya nitrogen termasuk dalam kumpulan itu; klorin, sulfur dan fosforus kurang keelektronegatif. Jawapan: D",
+        "en": "A hydrogen bond forms when a hydrogen atom is bonded to a highly electronegative atom, namely N, O or F. Of the options given only nitrogen belongs to that group; chlorine, sulphur and phosphorus are not electronegative enough. Answer: D",
+        "zh": "ikatan hidrogen（氢键）发生在 H 与 keelektronegatifan（电负性）很高的原子（N、O、F）之间。选项中只有 nitrogen（氮）属于这一类，klorin、sulfur、fosforus 的电负性不足。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 9,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-10",
+      "questionNo": 10,
+      "questionText": "Antara yang berikut, yang manakah larutan dengan isi padu dan kepekatan yang sama mempunyai bilangan ion hidrogen per unit isi padu paling tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kalium hidroksida"
+        },
+        {
+          "label": "B",
+          "text": "Larutan ammonia"
+        },
+        {
+          "label": "C",
+          "text": "Asid hidroklorik"
+        },
+        {
+          "label": "D",
+          "text": "Asid sulfurik"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pada isi padu dan kepekatan yang sama, bilangan ion hidrogen bergantung pada kebasaan asid. Asid sulfurik ialah asid diprotik: setiap molekul membebaskan dua ion H+, manakala asid hidroklorik hanya satu. Kalium hidroksida dan larutan ammonia pula adalah alkali, jadi bilangan ion H+ paling rendah. Jawapan: D",
+      "explanations": {
+        "ms": "Pada isi padu dan kepekatan yang sama, bilangan ion hidrogen bergantung pada kebasaan asid. Asid sulfurik ialah asid diprotik: setiap molekul membebaskan dua ion H+, manakala asid hidroklorik hanya satu. Kalium hidroksida dan larutan ammonia pula adalah alkali, jadi bilangan ion H+ paling rendah. Jawapan: D",
+        "en": "For the same volume and concentration the number of hydrogen ions depends on the basicity of the acid. Sulphuric acid is diprotic: each molecule releases two H+ ions, while hydrochloric acid releases only one. Potassium hydroxide and ammonia solution are alkalis, so their H+ count is the lowest. Answer: D",
+        "zh": "在 isi padu（体积）与 kepekatan（浓度）相同时，ion hidrogen 的数量取决于酸的 kebasaan（元数）。asid sulfurik（硫酸）是二元酸，每分子放出两个 H+；asid hidroklorik（盐酸）只放一个。kalium hidroksida 与 larutan ammonia 是 alkali，H+ 最少。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 10,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-11",
+      "questionNo": 11,
+      "questionText": "Maklumat berikut menunjukkan pernyataan bagi sifat fizik untuk sebatian Q dan sebatian R.\nQ dan R tidak boleh mengkonduksikan elektrik dalam semua keadaan.\nQ mempunyai takat lebur dan takat didih yang rendah.\nR mempunyai takat lebur dan takat didih yang tinggi.\nQ larut dalam air, R tidak larut dalam air.\nAntara yang berikut, sebatian manakah yang mewakili Q dan R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q: Karbon dioksida | R: Silikon dioksida"
+        },
+        {
+          "label": "B",
+          "text": "Q: Aluminium klorida | R: Natrium klorida"
+        },
+        {
+          "label": "C",
+          "text": "Q: Silikon dioksida | R: Aluminium klorida"
+        },
+        {
+          "label": "D",
+          "text": "Q: Natrium klorida | R: Karbon dioksida"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sebatian Q tidak mengkonduksi elektrik, mempunyai takat lebur dan takat didih rendah serta larut dalam air: ini ciri sebatian kovalen ringkas, contohnya karbon dioksida. Sebatian R juga tidak mengkonduksi elektrik tetapi mempunyai takat lebur dan takat didih tinggi serta tidak larut dalam air: ini ciri sebatian kovalen gergasi, contohnya silikon dioksida. Jawapan: A",
+      "explanations": {
+        "ms": "Sebatian Q tidak mengkonduksi elektrik, mempunyai takat lebur dan takat didih rendah serta larut dalam air: ini ciri sebatian kovalen ringkas, contohnya karbon dioksida. Sebatian R juga tidak mengkonduksi elektrik tetapi mempunyai takat lebur dan takat didih tinggi serta tidak larut dalam air: ini ciri sebatian kovalen gergasi, contohnya silikon dioksida. Jawapan: A",
+        "en": "Compound Q does not conduct electricity, has low melting and boiling points and is soluble in water: these are the properties of a simple covalent compound such as carbon dioxide. Compound R also does not conduct but has high melting and boiling points and is insoluble in water: these fit a giant covalent compound such as silicon dioxide. Answer: A",
+        "zh": "Q 不导电、takat lebur 与 takat didih 都低、能溶于水，符合 sebatian kovalen ringkas（简单共价化合物），例如 karbon dioksida（二氧化碳）。R 也不导电，但 takat lebur 与 takat didih 很高、不溶于水，符合 sebatian kovalen gergasi（巨型共价化合物），例如 silikon dioksida（二氧化硅）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 11,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-12",
+      "questionNo": 12,
+      "questionText": "Rajah 4 menunjukkan susunan radas untuk mengkaji salah satu sifat bagi bahan X.\nRajah 4: Tabung uji I — Pepejal X + kertas litmus biru | Tabung uji II — Larutan X + pelarut Y + kertas litmus biru\nDidapati kertas litmus biru dalam tabung uji I tidak berubah warna manakala kertas litmus biru dalam tabung uji II bertukar warna.\nApakah kesimpulan tentang sifat bahan X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X telah menunjukkan sifat keasidannya dengan kehadiran Y"
+        },
+        {
+          "label": "B",
+          "text": "X telah menunjukkan sifat kealkaliannya dengan kehadiran Y"
+        },
+        {
+          "label": "C",
+          "text": "Larutan X menghasilkan nilai pH 9 dalam tabung uji II"
+        },
+        {
+          "label": "D",
+          "text": "Larutan X menghasilkan nilai pH 7 dalam tabung uji II"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kertas litmus biru dalam pepejal X tidak berubah warna kerana tiada ion H+ bebas. Apabila X dilarutkan dalam pelarut Y (air), litmus biru bertukar merah, menandakan ion H+ terhasil. Jadi X hanya menunjukkan sifat keasidan apabila air hadir. Pilihan C dan D salah kerana litmus biru tidak bertukar merah pada pH 7 atau pH 9. Jawapan: A",
+      "explanations": {
+        "ms": "Kertas litmus biru dalam pepejal X tidak berubah warna kerana tiada ion H+ bebas. Apabila X dilarutkan dalam pelarut Y (air), litmus biru bertukar merah, menandakan ion H+ terhasil. Jadi X hanya menunjukkan sifat keasidan apabila air hadir. Pilihan C dan D salah kerana litmus biru tidak bertukar merah pada pH 7 atau pH 9. Jawapan: A",
+        "en": "The blue litmus paper in solid X does not change colour because there are no free H+ ions. Once X dissolves in solvent Y (water) the blue litmus turns red, showing that H+ ions appear. So X only shows acidic behaviour when water is present. Options C and D are wrong because blue litmus does not turn red at pH 7 or pH 9. Answer: A",
+        "zh": "pepejal X 上的 kertas litmus biru（蓝色石蕊试纸）不变色，因为没有自由的 H+。把 X 溶于 pelarut Y（水）后 litmus biru 变红，说明产生了 H+，所以 X 只有在 Y（air）存在时才显示 sifat keasidan（酸性）。C、D 错，因为 pH 7 或 pH 9 都不会使蓝色石蕊变红。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 12,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-13",
+      "questionNo": 13,
+      "questionText": "Maklumat berikut menunjukkan tiga daripada langkah yang terlibat dalam satu eksperimen untuk menentukan kadar tindak balas purata antara zink dengan larutan asid.\nJ : Masukkan satu spatula serbuk zink\nL : Tuangkan 20 cm3 larutan asid ke dalam kelalang kon\nM : Isikan buret dengan air dan telangkupkan ke dalam besen yang berisi air\nAntara yang berikut, urutan langkah manakah yang betul dalam eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "J, L, M"
+        },
+        {
+          "label": "B",
+          "text": "J, M, L"
+        },
+        {
+          "label": "C",
+          "text": "M, J, L"
+        },
+        {
+          "label": "D",
+          "text": "M, L, J"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Langkah pertama ialah M, iaitu mengisi buret dengan air dan mentelangkupkannya ke dalam besen berisi air supaya gas yang terkumpul boleh diukur. Kemudian L, iaitu menuang larutan asid ke dalam kelalang kon. Langkah terakhir J, iaitu memasukkan serbuk zink supaya tindak balas bermula serta-merta. Jawapan: D",
+      "explanations": {
+        "ms": "Langkah pertama ialah M, iaitu mengisi buret dengan air dan mentelangkupkannya ke dalam besen berisi air supaya gas yang terkumpul boleh diukur. Kemudian L, iaitu menuang larutan asid ke dalam kelalang kon. Langkah terakhir J, iaitu memasukkan serbuk zink supaya tindak balas bermula serta-merta. Jawapan: D",
+        "en": "The first step is M: fill the burette with water and invert it into the basin of water so the collected gas can be measured. Then L: pour the acid solution into the conical flask. The last step is J: add the zinc powder so the reaction starts immediately. Answer: D",
+        "zh": "第一步是 M：把 buret 装满 air 并倒置在装水的 basen（水槽）里，以便收集并测量气体。第二步 L：把 larutan asid 倒入 kelalang kon（锥形瓶）。最后 J：加入 serbuk zink，让tindak balas 马上开始计时。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 13,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-14",
+      "questionNo": 14,
+      "questionText": "Sedikit serbuk kuprum(II) sulfat ditambah kepada campuran serbuk zink dan asid hidroklorik cair untuk menghasilkan gas hidrogen dengan lebih cepat.\nApakah peranan kuprum(II) sulfat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengurangkan haba tindak balas"
+        },
+        {
+          "label": "B",
+          "text": "Mengurangkan tenaga pengaktifan tindak balas"
+        },
+        {
+          "label": "C",
+          "text": "Menambah bilangan zarah bahan tindak balas"
+        },
+        {
+          "label": "D",
+          "text": "Menambah jumlah luas permukaan bahan tindak balas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kuprum(II) sulfat bertindak sebagai mangkin. Mangkin menyediakan lintasan alternatif dengan tenaga pengaktifan yang lebih rendah, jadi lebih banyak zarah dapat melintasi halangan tenaga dan gas hidrogen terbentuk lebih cepat. Mangkin tidak menambah bilangan zarah atau luas permukaan bahan tindak balas. Jawapan: B",
+      "explanations": {
+        "ms": "Kuprum(II) sulfat bertindak sebagai mangkin. Mangkin menyediakan lintasan alternatif dengan tenaga pengaktifan yang lebih rendah, jadi lebih banyak zarah dapat melintasi halangan tenaga dan gas hidrogen terbentuk lebih cepat. Mangkin tidak menambah bilangan zarah atau luas permukaan bahan tindak balas. Jawapan: B",
+        "en": "Copper(II) sulphate acts as a catalyst. A catalyst provides an alternative pathway with lower activation energy, so more particles can cross the energy barrier and hydrogen gas forms faster. A catalyst does not increase the number of particles or the surface area of the reactants. Answer: B",
+        "zh": "kuprum(II) sulfat 在这里是 mangkin（催化剂）：它提供一条 tenaga pengaktifan（活化能）更低的 lintasan alternatif（替代反应途径），让更多 zarah 越过能垒，gas hidrogen 生成得更快。mangkin 不会增加 zarah 数量或 bahan tindak balas 的表面积。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 14,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-15",
+      "questionNo": 15,
+      "questionText": "Kereta api laju ialah sejenis pengangkutan yang boleh mencapai kelajuan sehingga 500 km/j disebabkan oleh penggunaan bahan Z. Bahan ini tidak mempunyai rintangan elektrik apabila digunakan pada suhu yang sangat rendah.\nAntara yang berikut, yang manakah merupakan bahan Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kaca fotokromik"
+        },
+        {
+          "label": "B",
+          "text": "Superkonduktor"
+        },
+        {
+          "label": "C",
+          "text": "Silikon karbida"
+        },
+        {
+          "label": "D",
+          "text": "Duralumin"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bahan Z tidak mempunyai rintangan elektrik pada suhu yang sangat rendah, iaitu ciri superkonduktor. Superkonduktor digunakan pada kereta api laju (maglev) kerana arus besar dapat mengalir tanpa kehilangan tenaga. Kaca fotokromik, silikon karbida dan duralumin tidak mempunyai sifat ini. Jawapan: B",
+      "explanations": {
+        "ms": "Bahan Z tidak mempunyai rintangan elektrik pada suhu yang sangat rendah, iaitu ciri superkonduktor. Superkonduktor digunakan pada kereta api laju (maglev) kerana arus besar dapat mengalir tanpa kehilangan tenaga. Kaca fotokromik, silikon karbida dan duralumin tidak mempunyai sifat ini. Jawapan: B",
+        "en": "Substance Z has no electrical resistance at a very low temperature, which is the defining property of a superconductor. Superconductors are used in bullet trains (maglev) because a large current flows without energy loss. Photochromic glass, silicon carbide and duralumin do not behave this way. Answer: B",
+        "zh": "bahan Z 在极低温下没有 rintangan elektrik（电阻），这正是 superkonduktor（超导体）的特征，因此用于 kereta api laju（高速列车）。kaca fotokromik、silikon karbida、duralumin 都没有这个性质。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 15,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-16",
+      "questionNo": 16,
+      "questionText": "Ahmad merupakan seorang pelajar dalam bidang kejuruteraan. Dia perlu menghasilkan prototaip cakera brek sebagai salah satu projeknya. Ahmad memilih keluli untuk membinanya. Apabila cakera brek itu diuji, dia mendapati cakera brek itu mempunyai rintangan rendah terhadap haba dan tidak tahan kejutan terma.\nAntara yang berikut, bahan manakah yang sesuai untuk menggantikan keluli bagi mengatasi masalah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aluminium oksida"
+        },
+        {
+          "label": "B",
+          "text": "Itrium(III) karbonat"
+        },
+        {
+          "label": "C",
+          "text": "Plumbum(II) oksida"
+        },
+        {
+          "label": "D",
+          "text": "Silikon karbida"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cakera brek perlu tahan haba dan tahan kejutan terma. Silikon karbida ialah bahan seramik yang mempunyai rintangan tinggi terhadap haba dan tahan kejutan terma, jadi sesuai menggantikan keluli. Aluminium oksida, itrium(III) karbonat dan plumbum(II) oksida tidak memberi gabungan sifat itu. Jawapan: D",
+      "explanations": {
+        "ms": "Cakera brek perlu tahan haba dan tahan kejutan terma. Silikon karbida ialah bahan seramik yang mempunyai rintangan tinggi terhadap haba dan tahan kejutan terma, jadi sesuai menggantikan keluli. Aluminium oksida, itrium(III) karbonat dan plumbum(II) oksida tidak memberi gabungan sifat itu. Jawapan: D",
+        "en": "A brake disc must resist heat and thermal shock. Silicon carbide is a ceramic with high resistance to heat and good thermal shock resistance, so it is a suitable replacement for steel. Aluminium oxide, yttrium(III) carbonate and lead(II) oxide do not offer that combination. Answer: D",
+        "zh": "cakera brek 要能耐热并抗 kejutan terma（热冲击）。silikon karbida（碳化硅）是陶瓷材料，rintangan terhadap haba 高且抗热冲击，适合替代 keluli（钢）。aluminium oksida、itrium(III) karbonat、plumbum(II) oksida 都不具备这组性质。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 16,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-17",
+      "questionNo": 17,
+      "questionText": "Antara yang berikut, yang manakah betul tentang tindak balas penurunan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penerimaan elektron"
+        },
+        {
+          "label": "B",
+          "text": "Penambahan oksigen"
+        },
+        {
+          "label": "C",
+          "text": "Kehilangan hidrogen"
+        },
+        {
+          "label": "D",
+          "text": "Penambahan nombor pengoksidaan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tindak balas penurunan ialah proses menerima elektron, di samping kehilangan oksigen, penambahan hidrogen dan penurunan nombor pengoksidaan. Penambahan oksigen, kehilangan hidrogen dan penambahan nombor pengoksidaan adalah ciri pengoksidaan. Jawapan: A",
+      "explanations": {
+        "ms": "Tindak balas penurunan ialah proses menerima elektron, di samping kehilangan oksigen, penambahan hidrogen dan penurunan nombor pengoksidaan. Penambahan oksigen, kehilangan hidrogen dan penambahan nombor pengoksidaan adalah ciri pengoksidaan. Jawapan: A",
+        "en": "Reduction is the gain of electrons, together with the loss of oxygen, the gain of hydrogen and a decrease in oxidation number. Gain of oxygen, loss of hydrogen and an increase in oxidation number all belong to oxidation. Answer: A",
+        "zh": "tindak balas penurunan（还原反应）的本质是 menerima elektron（得到电子），同时也表现为失去 oksigen、得到 hidrogen、nombor pengoksidaan（氧化数）下降。加氧、失氢、氧化数升高属于 pengoksidaan（氧化）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-18",
+      "questionNo": 18,
+      "questionText": "Rajah 5 menunjukkan susunan radas bagi satu sel elektrolitik.\nRajah 5: Dua elektrod karbon dalam larutan CuSO4 pekat, disambungkan kepada sumber arus\nDiberi sebahagian daripada Siri Keupayaan Elektrod Piawai:\nCu2+ + 2e- ⇌ Cu (+0.34 V) | 2H+ + 2e- ⇌ H2 (0.00 V) | O2 + 2H2O + 4e- ⇌ 4OH- (+0.40 V) | S2O8^2- + 2e- ⇌ 2SO4^2- (+2.01 V)\nAntara yang berikut, pernyataan manakah menerangkan faktor yang mempengaruhi pemerhatian di anod?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karbon adalah elektrod lengai"
+        },
+        {
+          "label": "B",
+          "text": "Tiada kehadiran ion halida"
+        },
+        {
+          "label": "C",
+          "text": "Elektrolit yang pekat digunakan"
+        },
+        {
+          "label": "D",
+          "text": "Nilai E° bagi ion yang dipilih untuk dinyahcas adalah kurang positif"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Di anod, ion yang dinyahcas ialah ion yang nilai E° paling kurang positif (paling negatif) antara ion yang hadir. Antara OH- (+0.40 V) dan SO4^2- (+2.01 V), OH- mempunyai nilai E° yang lebih rendah, jadi ion hidroksida dinyahcas dan gas oksigen terbentuk. Kepekatan elektrolit dan bahan elektrod tidak mengubah prinsip ini. Jawapan: D",
+      "explanations": {
+        "ms": "Di anod, ion yang dinyahcas ialah ion yang nilai E° paling kurang positif (paling negatif) antara ion yang hadir. Antara OH- (+0.40 V) dan SO4^2- (+2.01 V), OH- mempunyai nilai E° yang lebih rendah, jadi ion hidroksida dinyahcas dan gas oksigen terbentuk. Kepekatan elektrolit dan bahan elektrod tidak mengubah prinsip ini. Jawapan: D",
+        "en": "At the anode the ion discharged is the one with the least positive (most negative) E° value among the ions present. Between OH- (+0.40 V) and SO4^2- (+2.01 V), OH- has the lower E°, so hydroxide ions are discharged and oxygen gas is produced. Neither electrolyte concentration nor electrode material changes this principle. Answer: D",
+        "zh": "在 anod（阳极）上被 dinyahcas（放电）的是 E° 值最小（最不负/least positive）的 ion。本装置里 OH- (+0.40 V) 与 SO4^2- (+2.01 V) 相比，OH- 的 E° 更低，所以 ion hidroksida 放电并生成 gas oksigen（氧气）。elektrolit 浓度与电极材料都不改变这条原则。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 18,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-20",
+      "questionNo": 20,
+      "questionText": "Rajah 7 menunjukkan satu sel kimia.\nRajah 7: Elektrod L dalam larutan L nitrat | Elektrod Q dalam larutan Q nitrat, disambungkan dengan voltmeter\nDiberi sebahagian daripada Siri Keupayaan Elektrod Piawai:\nQ^n+ + n e ⇌ Q (-0.76 V) | 2H+ + 2e ⇌ H2 (0.00 V) | L^m+ + m e ⇌ L (+0.80 V)\nApakah terminal positif dan nilai E° bagi sel kimia itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Terminal positif: L | E° sel: +1.56"
+        },
+        {
+          "label": "B",
+          "text": "Terminal positif: L | E° sel: +0.76"
+        },
+        {
+          "label": "C",
+          "text": "Terminal positif: Q | E° sel: +0.80"
+        },
+        {
+          "label": "D",
+          "text": "Terminal positif: Q | E° sel: +1.56"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "L mempunyai nilai E° +0.80 V yang lebih positif, jadi L ialah terminal positif (katod) dan Q (-0.76 V) ialah terminal negatif. Nilai E° sel = E° katod - E° anod = +0.80 - (-0.76) = +1.56 V. Jawapan: A",
+      "explanations": {
+        "ms": "L mempunyai nilai E° +0.80 V yang lebih positif, jadi L ialah terminal positif (katod) dan Q (-0.76 V) ialah terminal negatif. Nilai E° sel = E° katod - E° anod = +0.80 - (-0.76) = +1.56 V. Jawapan: A",
+        "en": "L has the more positive E° of +0.80 V, so L is the positive terminal (cathode) and Q (-0.76 V) is the negative terminal. E° cell = E° cathode - E° anode = +0.80 - (-0.76) = +1.56 V. Answer: A",
+        "zh": "L 的 E° 为 +0.80 V 更正，所以 L 是 terminal positif（正极/katod），Q (-0.76 V) 是终端 negatif（负极）。E° sel = +0.80 - (-0.76) = +1.56 V。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 20,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-21",
+      "questionNo": 21,
+      "questionText": "Antara yang berikut, yang manakah berlaku pada atom ferum apabila besi mengalami pengaratan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kehilangan elektron"
+        },
+        {
+          "label": "B",
+          "text": "Menerima hidrogen"
+        },
+        {
+          "label": "C",
+          "text": "Kehilangan oksigen"
+        },
+        {
+          "label": "D",
+          "text": "Pengurangan nombor pengoksidaan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Apabila besi berkarat, atom ferum mengalami pengoksidaan dengan kehilangan elektron membentuk ion Fe2+: Fe → Fe2+ + 2e-. Jadi yang berlaku pada atom ferum ialah kehilangan elektron. Menerima hidrogen dan menurunkan nombor pengoksidaan adalah penurunan, bukan pengaratan. Jawapan: A",
+      "explanations": {
+        "ms": "Apabila besi berkarat, atom ferum mengalami pengoksidaan dengan kehilangan elektron membentuk ion Fe2+: Fe → Fe2+ + 2e-. Jadi yang berlaku pada atom ferum ialah kehilangan elektron. Menerima hidrogen dan menurunkan nombor pengoksidaan adalah penurunan, bukan pengaratan. Jawapan: A",
+        "en": "When iron rusts the iron atom is oxidised and loses electrons to form Fe2+: Fe → Fe2+ + 2e-. So what happens to the iron atom is loss of electrons. Gaining hydrogen and a decrease in oxidation number are reduction, not rusting. Answer: A",
+        "zh": "besi 生锈时，atom ferum 被 pengoksidaan（氧化），失去 elektron 生成 Fe2+：Fe → Fe2+ + 2e-。所以发生在 atom ferum 上的是 kehilangan elektron（失去电子）。得到 hidrogen 或 nombor pengoksidaan 下降属于 penurunan，不是 pengaratan。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 21,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-22",
+      "questionNo": 22,
+      "questionText": "Perisa pisang adalah pentil etanoat.\nAntara yang berikut, persamaan manakah yang mewakili penghasilan perisa itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C5H11OH + CH3COOH → CH3COOC5H11 + H2O"
+        },
+        {
+          "label": "B",
+          "text": "C2H5OH + C4H9COOH → C4H9COOC2H5 + H2O"
+        },
+        {
+          "label": "C",
+          "text": "C4H9OH + C2H5COOH → C2H5COOC4H9 + H2O"
+        },
+        {
+          "label": "D",
+          "text": "C3H7OH + C3H7COOH → C3H7COOC3H7 + H2O"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pentil etanoat terbentuk melalui pengesteran antara pentanol (C5H11OH) dan asid etanoik (CH3COOH): C5H11OH + CH3COOH → CH3COOC5H11 + H2O. Pilihan lain memasang alkohol dan asid dengan bilangan karbon yang salah, jadi ester yang terhasil bukan pentil etanoat. Jawapan: A",
+      "explanations": {
+        "ms": "Pentil etanoat terbentuk melalui pengesteran antara pentanol (C5H11OH) dan asid etanoik (CH3COOH): C5H11OH + CH3COOH → CH3COOC5H11 + H2O. Pilihan lain memasang alkohol dan asid dengan bilangan karbon yang salah, jadi ester yang terhasil bukan pentil etanoat. Jawapan: A",
+        "en": "Pentyl ethanoate is made by esterification of pentanol (C5H11OH) with ethanoic acid (CH3COOH): C5H11OH + CH3COOH → CH3COOC5H11 + H2O. The other options pair the wrong alcohol and acid carbon counts, so they do not give pentyl ethanoate. Answer: A",
+        "zh": "pentil etanoat 由 pentanol（C5H11OH）与 asid etanoik（CH3COOH）经 pengesteran（酯化）生成：C5H11OH + CH3COOH → CH3COOC5H11 + H2O。其余选项把醇和酸的碳数配错，得不到 pentil etanoat。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 22,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-23",
+      "questionNo": 23,
+      "questionText": "Rajah 8 menunjukkan formula kimia bagi dua sebatian karbon.\nRajah 8: T: C6H12 | Z: C6H14\nAntara yang berikut, sifat manakah yang betul bagi kedua-dua sebatian itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T: Tidak melunturkan warna perang air bromin | Z: Melunturkan warna perang air bromin"
+        },
+        {
+          "label": "B",
+          "text": "T: Menghasilkan asid karboksilik apabila bertindak balas dengan stim | Z: Menghasilkan alkohol apabila bertindak balas dengan stim"
+        },
+        {
+          "label": "C",
+          "text": "T: Lebih banyak jelaga terbentuk apabila dibakar dalam oksigen | Z: Kurang jelaga terbentuk apabila dibakar dalam oksigen"
+        },
+        {
+          "label": "D",
+          "text": "T: Warna jingga larutan kalium dikromat(VI) berasid tidak berubah | Z: Menukar warna jingga larutan kalium dikromat(VI) berasid kepada hijau"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "T ialah heksena (C6H12), hidrokarbon tak tepu; Z ialah heksana (C6H14), hidrokarbon tepu. Peratus jisim karbon heksena (72/84 = 85.7 %) lebih tinggi daripada heksana (72/86 = 83.7 %), jadi heksena membakar dengan lebih banyak jelaga. Heksena juga melunturkan air bromin dan kalium dikromat(VI) berasid, sedangkan heksana tidak. Jawapan: C",
+      "explanations": {
+        "ms": "T ialah heksena (C6H12), hidrokarbon tak tepu; Z ialah heksana (C6H14), hidrokarbon tepu. Peratus jisim karbon heksena (72/84 = 85.7 %) lebih tinggi daripada heksana (72/86 = 83.7 %), jadi heksena membakar dengan lebih banyak jelaga. Heksena juga melunturkan air bromin dan kalium dikromat(VI) berasid, sedangkan heksana tidak. Jawapan: C",
+        "en": "T is hexene (C6H12), an unsaturated hydrocarbon; Z is hexane (C6H14), a saturated hydrocarbon. The percentage of carbon by mass in hexene (72/84 = 85.7 %) is higher than in hexane (72/86 = 83.7 %), so hexene burns with more soot. Hexene also decolourises bromine water and acidified dichromate(VI) while hexane does not. Answer: C",
+        "zh": "T 是 heksena（己烯，C6H12），不饱和烃；Z 是 heksana（己烷，C6H14），饱和烃。heksena 的碳质量分数 72/84 = 85.7 % 高于 heksana 的 72/86 = 83.7 %，所以燃烧时 jelaga（烟灰）更多。heksena 还能使 air bromin 与酸性 kalium dikromat(VI) 褪色，heksana 不能。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 23,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-24",
+      "questionNo": 24,
+      "questionText": "Antara yang berikut, pasangan manakah yang dipadankan dengan betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Siri Homolog: Alkohol | Kumpulan berfungsi: Karboksilat | Formula kimia: C2H6O"
+        },
+        {
+          "label": "B",
+          "text": "Siri Homolog: Alkohol | Kumpulan berfungsi: Hidroksil | Formula kimia: C2H4O2"
+        },
+        {
+          "label": "C",
+          "text": "Siri Homolog: Asid karboksilik | Kumpulan berfungsi: Karboksilat | Formula kimia: C2H6O"
+        },
+        {
+          "label": "D",
+          "text": "Siri Homolog: Asid karboksilik | Kumpulan berfungsi: Karboksil | Formula kimia: C2H4O2"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Asid karboksilik mempunyai kumpulan berfungsi karboksil (-COOH) dan formula am CnH2n+1COOH; asid etanoik ialah C2H4O2. Alkohol pula mempunyai kumpulan hidroksil (-OH) dengan formula C2H6O bagi etanol. Pasangan D memadankan asid karboksilik dengan karboksil dan C2H4O2, iaitu betul. Jawapan: D",
+      "explanations": {
+        "ms": "Asid karboksilik mempunyai kumpulan berfungsi karboksil (-COOH) dan formula am CnH2n+1COOH; asid etanoik ialah C2H4O2. Alkohol pula mempunyai kumpulan hidroksil (-OH) dengan formula C2H6O bagi etanol. Pasangan D memadankan asid karboksilik dengan karboksil dan C2H4O2, iaitu betul. Jawapan: D",
+        "en": "A carboxylic acid has the carboxyl group (-COOH) and the general formula CnH2n+1COOH; ethanoic acid is C2H4O2. An alcohol has the hydroxyl group (-OH), with C2H6O for ethanol. Pair D correctly matches carboxylic acid with carboxyl and C2H4O2. Answer: D",
+        "zh": "asid karboksilik（羧酸）的 kumpulan berfungsi（官能团）是 karboksil（-COOH），通式 CnH2n+1COOH，asid etanoik 即 C2H4O2。alkohol 的官能团是 hidroksil（-OH），etanol 为 C2H6O。D 把 asid karboksilik 配 karboksil 与 C2H4O2，正确。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 24,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-26",
+      "questionNo": 26,
+      "questionText": "Rajah 10 menunjukkan gambar rajah aras tenaga bagi suatu tindak balas.\nRajah 10: X2 + Y2 → 2XY, ΔH = +180 kJ mol-1\nAntara yang berikut, yang manakah betul tentang gambar rajah aras tenaga itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tindak balas adalah eksotermik"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga haba dibebaskan ke persekitaran"
+        },
+        {
+          "label": "C",
+          "text": "Suhu campuran menurun semasa tindak balas"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah kandungan tenaga hasil tindak balas lebih rendah daripada jumlah kandungan tenaga bahan tindak balas"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "ΔH = +180 kJ mol-1 bernilai positif, jadi tindak balas ini endotermik: sistem menyerap tenaga haba daripada persekitaran dan suhu campuran menurun. Pilihan A dan B menerangkan tindak balas eksotermik; pilihan D salah kerana hasil tindak balas mempunyai kandungan tenaga yang lebih tinggi, bukan lebih rendah. Jawapan: C",
+      "explanations": {
+        "ms": "ΔH = +180 kJ mol-1 bernilai positif, jadi tindak balas ini endotermik: sistem menyerap tenaga haba daripada persekitaran dan suhu campuran menurun. Pilihan A dan B menerangkan tindak balas eksotermik; pilihan D salah kerana hasil tindak balas mempunyai kandungan tenaga yang lebih tinggi, bukan lebih rendah. Jawapan: C",
+        "en": "ΔH = +180 kJ mol-1 is positive, so the reaction is endothermic: the system absorbs heat energy from the surroundings and the temperature of the mixture falls. Options A and B describe an exothermic reaction; option D is wrong because the products hold more energy, not less. Answer: C",
+        "zh": "ΔH = +180 kJ mol-1 为正，说明这是 endotermik（吸热）反应：体系从环境吸收 tenaga haba，混合物的 suhu 下降。A、B 描述的是 eksotermik（放热）反应；D 错，因为 hasil tindak balas 的 tenaga 含量更高而不是更低。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 26,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-27",
+      "questionNo": 27,
+      "questionText": "Persamaan berikut mewakili satu tindak balas kimia bagi menentukan haba penyesaran.\nX + 2AgNO3 → X(NO3)2 + 2Ag\nDidapati larutan tidak berwarna berubah menjadi biru dan pepejal kelabu terbentuk apabila logam X ditambahkan.\nAntara yang berikut, logam manakah yang boleh menggantikan X untuk mendapatkan perubahan suhu yang paling tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al"
+        },
+        {
+          "label": "B",
+          "text": "Zn"
+        },
+        {
+          "label": "C",
+          "text": "Sn"
+        },
+        {
+          "label": "D",
+          "text": "Pb"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Larutan tidak berwarna berubah biru menunjukkan ion X2+ berwarna biru terbentuk, iaitu X ialah kuprum, dan argentum kelabu termendak. Haba penyesaran lebih besar jika logam pengganti lebih elektropositif. Antara Al, Zn, Sn dan Pb, aluminium paling elektropositif, jadi perbezaan E° terbesar dan perubahan suhu paling tinggi. Jawapan: A",
+      "explanations": {
+        "ms": "Larutan tidak berwarna berubah biru menunjukkan ion X2+ berwarna biru terbentuk, iaitu X ialah kuprum, dan argentum kelabu termendak. Haba penyesaran lebih besar jika logam pengganti lebih elektropositif. Antara Al, Zn, Sn dan Pb, aluminium paling elektropositif, jadi perbezaan E° terbesar dan perubahan suhu paling tinggi. Jawapan: A",
+        "en": "The colourless solution turning blue shows that blue X2+ ions form, so X is copper, while grey silver is deposited. The heat of displacement is larger when the replacing metal is more electropositive. Among Al, Zn, Sn and Pb, aluminium is the most electropositive, giving the largest E° difference and the highest temperature change. Answer: A",
+        "zh": "无色溶液变蓝说明生成了蓝色的 X2+，即 X 是 kuprum（铜），同时析出灰色 argentum（银）。替代金属越 elektropositif（活泼），haba penyesaran（置换热）越大。Al、Zn、Sn、Pb 中 aluminium 最活泼，E° 差最大，温度变化最高。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-28",
+      "questionNo": 28,
+      "questionText": "Jadual 2 menunjukkan nilai bahan api bagi bahan api L dan bahan api M.\nJadual 2: L — 20 kJ g-1 | M — 30 kJ g-1\nAntara yang berikut, pernyataan manakah yang betul bagi pemilihan bahan api yang sesuai untuk membakar sate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahan api: L | Sebab pemilihan: Nilai bahan api lebih rendah"
+        },
+        {
+          "label": "B",
+          "text": "Bahan api: M | Sebab pemilihan: Membebaskan haba per unit jisim yang lebih tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Bahan api: L | Sebab pemilihan: Mempunyai jisim lebih kecil daripada M"
+        },
+        {
+          "label": "D",
+          "text": "Bahan api: M | Sebab pemilihan: Haba pembakaran lebih rendah"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Nilai bahan api M ialah 30 kJ g-1, lebih tinggi daripada L (20 kJ g-1). Ini bermakna setiap gram M membebaskan lebih banyak haba, sesuai untuk membakar sate dengan jisim bahan api yang lebih kecil. Pilihan D salah kerana nilai bahan api M lebih tinggi, bukan lebih rendah. Jawapan: B",
+      "explanations": {
+        "ms": "Nilai bahan api M ialah 30 kJ g-1, lebih tinggi daripada L (20 kJ g-1). Ini bermakna setiap gram M membebaskan lebih banyak haba, sesuai untuk membakar sate dengan jisim bahan api yang lebih kecil. Pilihan D salah kerana nilai bahan api M lebih tinggi, bukan lebih rendah. Jawapan: B",
+        "en": "Fuel M has a fuel value of 30 kJ g-1, higher than L (20 kJ g-1). That means each gram of M releases more heat, which suits grilling satay with a smaller mass of fuel. Option D is wrong because M's fuel value is higher, not lower. Answer: B",
+        "zh": "bahan api M 的 nilai bahan api（热值）是 30 kJ g-1，高于 L 的 20 kJ g-1，即每克 M 放出更多 haba，用更少的燃料就能烤 sate。D 错，因为 M 的热值更高而不是更低。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 28,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-30",
+      "questionNo": 30,
+      "questionText": "Rajah 12 menunjukkan perbualan antara seorang ibu dan anaknya.\nRajah 12: Ibu — Mula-mula masukkan sabun ke dalam air, kemudian baru kita masukkan pakaian kotor | Anak — Ibu, kenapa bukan letak baju kotor terlebih dahulu?\nAntara yang berikut, yang manakah menerangkan sebab kepada tindakan ibu itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Untuk menghasilkan larutan beralkali"
+        },
+        {
+          "label": "B",
+          "text": "Untuk menghasilkan lebih banyak buih"
+        },
+        {
+          "label": "C",
+          "text": "Untuk mengurangkan kepekatan air sabun"
+        },
+        {
+          "label": "D",
+          "text": "Untuk mengurangkan ketegangan permukaan air"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sabun dimasukkan ke dalam air terlebih dahulu supaya ia larut dan mengurangkan ketegangan permukaan air. Air sabun kemudian dapat meresap ke dalam fabrik dan mengangkat kotoran. Jika pakaian kotor dimasukkan dahulu, sabun belum larut dan kesannya kurang. Jawapan: D",
+      "explanations": {
+        "ms": "Sabun dimasukkan ke dalam air terlebih dahulu supaya ia larut dan mengurangkan ketegangan permukaan air. Air sabun kemudian dapat meresap ke dalam fabrik dan mengangkat kotoran. Jika pakaian kotor dimasukkan dahulu, sabun belum larut dan kesannya kurang. Jawapan: D",
+        "en": "The soap is put into the water first so that it dissolves and lowers the surface tension of the water. The soapy water can then penetrate the fabric and lift the dirt. If the dirty clothes go in first the soap has not dissolved yet and works less effectively. Answer: D",
+        "zh": "先把 sabun 放进 air，让它溶解并降低 air 的 ketegangan permukaan（表面张力），肥皂水才能渗入布料把污垢带走。若先放脏衣服，sabun 还没溶解，效果差。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 30,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-31",
+      "questionNo": 31,
+      "questionText": "Rajah 13 menunjukkan maklumat bagi pembuatan bahan X.\nRajah 13: P — memberikan warna agar lebih menarik | Q — mengelakkan kerosakan | R — mengekalkan kelembapan | S — membentuk campuran homogen antara air dan minyak\nApakah P, Q, R dan S?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Lesitin | Q: Ferum(III) oksida | R: Paraben | S: Natrium laktat"
+        },
+        {
+          "label": "B",
+          "text": "P: Ferum(III) oksida | Q: Paraben | R: Natrium laktat | S: Lesitin"
+        },
+        {
+          "label": "C",
+          "text": "P: Natrium laktat | Q: Lesitin | R: Ferum(III) oksida | S: Paraben"
+        },
+        {
+          "label": "D",
+          "text": "P: Paraben | Q: Natrium laktat | R: Lesitin | S: Ferum(III) oksida"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bahan X ialah kosmetik. P memberi warna, jadi P ialah ferum(III) oksida iaitu pigmen. Q mengelakkan kerosakan, jadi Q ialah paraben (pengawet). R mengekalkan kelembapan, jadi R ialah natrium laktat (pelembap). S membentuk campuran homogen antara air dan minyak, jadi S ialah lesitin (pengemulsi). Jawapan: B",
+      "explanations": {
+        "ms": "Bahan X ialah kosmetik. P memberi warna, jadi P ialah ferum(III) oksida iaitu pigmen. Q mengelakkan kerosakan, jadi Q ialah paraben (pengawet). R mengekalkan kelembapan, jadi R ialah natrium laktat (pelembap). S membentuk campuran homogen antara air dan minyak, jadi S ialah lesitin (pengemulsi). Jawapan: B",
+        "en": "Substance X is a cosmetic. P gives colour, so P is iron(III) oxide, a pigment. Q prevents spoilage, so Q is paraben, a preservative. R retains moisture, so R is sodium lactate, a humectant. S forms a homogeneous mixture of water and oil, so S is lecithin, an emulsifier. Answer: B",
+        "zh": "bahan X 是 kosmetik（化妆品）。P 提供颜色，所以 P 是 ferum(III) oksida（氧化铁）颜料；Q 防止变质，是 paraben（防腐剂）；R 保持 kelembapan（保湿），是 natrium laktat（乳酸钠）；S 使 air 与 minyak 形成 homogen 混合物，是 lesitin（卵磷脂，pengemulsi）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 31,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-33",
+      "questionNo": 33,
+      "questionText": "Persamaan kimia berikut mewakili penguraian kalium klorat(V), KClO3 apabila dipanaskan.\n2KClO3 → 2KCl + 3O2\nBerapakah isi padu gas oksigen yang terbebas pada keadaan bilik apabila 0.3 mol KClO3 terurai?\n[Isi padu molar gas pada keadaan bilik = 24 dm3 mol-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.8 dm3"
+        },
+        {
+          "label": "B",
+          "text": "7.2 dm3"
+        },
+        {
+          "label": "C",
+          "text": "10.8 dm3"
+        },
+        {
+          "label": "D",
+          "text": "21.6 dm3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Daripada persamaan 2KClO3 → 2KCl + 3O2, 2 mol KClO3 menghasilkan 3 mol O2, jadi 0.3 mol KClO3 menghasilkan 0.45 mol O2. Isi padu gas = 0.45 × 24 dm3 mol-1 = 10.8 dm3. Jawapan: C",
+      "explanations": {
+        "ms": "Daripada persamaan 2KClO3 → 2KCl + 3O2, 2 mol KClO3 menghasilkan 3 mol O2, jadi 0.3 mol KClO3 menghasilkan 0.45 mol O2. Isi padu gas = 0.45 × 24 dm3 mol-1 = 10.8 dm3. Jawapan: C",
+        "en": "From 2KClO3 → 2KCl + 3O2, 2 mol of KClO3 give 3 mol of O2, so 0.3 mol of KClO3 gives 0.45 mol of O2. Gas volume = 0.45 × 24 dm3 mol-1 = 10.8 dm3. Answer: C",
+        "zh": "由 2KClO3 → 2KCl + 3O2 可知，2 mol KClO3 生成 3 mol O2，所以 0.3 mol KClO3 生成 0.45 mol O2。isi padu gas = 0.45 × 24 dm3 mol-1 = 10.8 dm3。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 33,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-34",
+      "questionNo": 34,
+      "questionText": "Magnesium wujud secara semula jadi dalam tiga isotop. Rajah 15 menunjukkan kelimpahan semula jadi melawan jisim isotop bagi magnesium.\nRajah 15: Jisim isotop 24 — 79.0 % | Jisim isotop 25 — 10.0 % | Jisim isotop 26 — 11.0 %\nApakah jisim atom relatif bagi magnesium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "24.32"
+        },
+        {
+          "label": "B",
+          "text": "25.00"
+        },
+        {
+          "label": "C",
+          "text": "50.68"
+        },
+        {
+          "label": "D",
+          "text": "75.00"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jisim atom relatif ialah purata berwajaran kelimpahan isotop: (79.0 × 24 + 10.0 × 25 + 11.0 × 26) / 100 = (1896 + 250 + 286) / 100 = 24.32. Jawapan: A",
+      "explanations": {
+        "ms": "Jisim atom relatif ialah purata berwajaran kelimpahan isotop: (79.0 × 24 + 10.0 × 25 + 11.0 × 26) / 100 = (1896 + 250 + 286) / 100 = 24.32. Jawapan: A",
+        "en": "Relative atomic mass is the weighted average of the isotope abundances: (79.0 × 24 + 10.0 × 25 + 11.0 × 26) / 100 = (1896 + 250 + 286) / 100 = 24.32. Answer: A",
+        "zh": "jisim atom relatif（相对原子质量）是各 isotop 丰度的加权平均：(79.0 × 24 + 10.0 × 25 + 11.0 × 26) / 100 = (1896 + 250 + 286) / 100 = 24.32。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 34,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-35",
+      "questionNo": 35,
+      "questionText": "Apakah nilai pH bagi larutan kalium hidroksida 0.01 mol dm-3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12.3"
+        },
+        {
+          "label": "B",
+          "text": "12.0"
+        },
+        {
+          "label": "C",
+          "text": "2.0"
+        },
+        {
+          "label": "D",
+          "text": "1.7"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kalium hidroksida ialah alkali kuat, jadi [OH-] = 0.01 mol dm-3. pOH = -log(0.01) = 2.0, maka pH = 14.0 - 2.0 = 12.0. Jawapan: B",
+      "explanations": {
+        "ms": "Kalium hidroksida ialah alkali kuat, jadi [OH-] = 0.01 mol dm-3. pOH = -log(0.01) = 2.0, maka pH = 14.0 - 2.0 = 12.0. Jawapan: B",
+        "en": "Potassium hydroxide is a strong alkali, so [OH-] = 0.01 mol dm-3. pOH = -log(0.01) = 2.0, hence pH = 14.0 - 2.0 = 12.0. Answer: B",
+        "zh": "kalium hidroksida 是强碱，[OH-] = 0.01 mol dm-3。pOH = -log(0.01) = 2.0，因此 pH = 14.0 - 2.0 = 12.0。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 35,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-37",
+      "questionNo": 37,
+      "questionText": "KClO4 merupakan salah satu bahan yang digunakan untuk menghasilkan bunga api.\nApakah nombor pengoksidaan bagi klorin dalam bahan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+1"
+        },
+        {
+          "label": "B",
+          "text": "-1"
+        },
+        {
+          "label": "C",
+          "text": "+7"
+        },
+        {
+          "label": "D",
+          "text": "-7"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam KClO4, nombor pengoksidaan K ialah +1 dan O ialah -2. Dengan jumlah cas sifar: (+1) + x + 4(-2) = 0, jadi x - 7 = 0 dan x = +7. Nombor pengoksidaan klorin ialah +7. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam KClO4, nombor pengoksidaan K ialah +1 dan O ialah -2. Dengan jumlah cas sifar: (+1) + x + 4(-2) = 0, jadi x - 7 = 0 dan x = +7. Nombor pengoksidaan klorin ialah +7. Jawapan: C",
+        "en": "In KClO4 the oxidation number of K is +1 and of O is -2. With a total charge of zero: (+1) + x + 4(-2) = 0, so x - 7 = 0 and x = +7. The oxidation number of chlorine is +7. Answer: C",
+        "zh": "在 KClO4 中 K 的 nombor pengoksidaan 是 +1，O 是 -2。总电荷为零：(+1) + x + 4(-2) = 0，所以 x - 7 = 0，x = +7，即 klorin 的氧化数为 +7。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 37,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-40",
+      "questionNo": 40,
+      "questionText": "Rajah 19 menunjukkan carta alir untuk mengkaji kehadiran kation dalam garam J.\nRajah 19: Garam J + HCl → Larutan Q + CO2 + H2O | Larutan Q + sedikit NaOH → mendakan putih | + NaOH berlebihan → mendakan putih larut dalam larutan NaOH berlebihan | Larutan Q + sedikit NH3 → mendakan putih | + NH3 berlebihan → mendakan putih tidak larut dalam larutan NH3 berlebihan\nApakah kation yang mungkin hadir dalam garam J?\nI  Al3+\nII  Ca2+\nIII  Pb2+\nIV  Zn2+",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Garam J bertindak balas dengan HCl menghasilkan CO2 dan H2O, jadi garam itu ialah karbonat. Larutan Q memberi mendakan putih dengan sedikit NaOH dan mendakan itu larut dalam NaOH berlebihan, jadi kationnya amfoterik: Al3+ atau Pb2+ (Zn2+ juga, tetapi Zn2+ akan larut dalam NH3 berlebihan). Mendakan putih tidak larut dalam NH3 berlebihan mengecualikan Zn2+, dan Ca2+ tidak memberi mendakan putih yang larut dalam NaOH berlebihan. Jadi kation yang mungkin ialah Al3+ (I) dan Pb2+ (III). Jawapan: A",
+      "explanations": {
+        "ms": "Garam J bertindak balas dengan HCl menghasilkan CO2 dan H2O, jadi garam itu ialah karbonat. Larutan Q memberi mendakan putih dengan sedikit NaOH dan mendakan itu larut dalam NaOH berlebihan, jadi kationnya amfoterik: Al3+ atau Pb2+ (Zn2+ juga, tetapi Zn2+ akan larut dalam NH3 berlebihan). Mendakan putih tidak larut dalam NH3 berlebihan mengecualikan Zn2+, dan Ca2+ tidak memberi mendakan putih yang larut dalam NaOH berlebihan. Jadi kation yang mungkin ialah Al3+ (I) dan Pb2+ (III). Jawapan: A",
+        "en": "Salt J reacts with HCl to give CO2 and H2O, so it is a carbonate. Solution Q gives a white precipitate with a little NaOH and that precipitate dissolves in excess NaOH, so the cation is amphoteric: Al3+ or Pb2+ (Zn2+ also is, but Zn2+ dissolves in excess NH3). The white precipitate staying undissolved in excess NH3 rules out Zn2+, and Ca2+ does not give a white precipitate that dissolves in excess NaOH. So the possible cations are Al3+ (I) and Pb2+ (III). Answer: A",
+        "zh": "garam J 与 HCl 反应放出 CO2 和 H2O，说明它是 karbonat（碳酸盐）。Larutan Q 加少量 NaOH 得 mendakan putih（白色沉淀），且该沉淀在过量 NaOH 中溶解，所以 kation 具 amfoterik（两性）：Al3+ 或 Pb2+（Zn2+ 也是，但 Zn2+ 会溶于过量 NH3）。沉淀在过量 NH3 中不溶，排除 Zn2+；Ca2+ 也不会生成溶于过量 NaOH 的白色沉淀。故可能的是 Al3+（I）与 Pb2+（III）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 40,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.24.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    2,
+    3,
+    4,
+    6,
+    19,
+    25,
+    29,
+    32,
+    36,
+    38,
+    39
+  ],
+  "omittedNote": "Soalan 2, 3, 6, 19, 25, 29, 32, 36, 38 dan 39 memerlukan rajah, graf, gambar rajah aras tenaga, formula struktur atau carta alir bergambar untuk menentukan jawapan, jadi ia tidak dimasukkan ke dalam pek teks ini. Soalan 4 hanya mempunyai tiga pilihan jawapan (A, B dan C) seperti yang tercetak pada kertas asal, manakala format pek ini memerlukan empat pilihan, jadi soalan itu juga ditinggalkan. Semua 40 jawapan rasmi penerbit disimpan dalam ANSWER_ALL untuk rujukan. / Items 2, 3, 6, 19, 25, 29, 32, 36, 38 and 39 need a diagram, graph, energy profile, structural formula or flow chart to answer and are left out of this text pack; item 4 has only three printed options (A, B, C) while this pack format requires four, so it is also left out. All 40 publisher answers are kept in ANSWER_ALL for reference.",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2024 Kimia Jawapan (J41-J50) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
