@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.5.0",
+  "packVersion": "2.6.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
   "generatedAt": "2026-12-26",
   "subjects": [
@@ -21,7 +21,7 @@
               "file": "sejarah/k1/2018.json",
               "questionCount": 39,
               "bytes": 93578,
-              "sha256": "c975ad1978cc27cbd8f0f80705ba008691ae1560cb141a76ebe0b70a03cc2c17",
+              "sha256": "9777dcea8a70a59911b3977b424b3b50414791482c5dab3718485ddfe8025c5b",
               "languages": [
                 "ms",
                 "en",
@@ -33,7 +33,7 @@
               "file": "sejarah/k1/2021.json",
               "questionCount": 40,
               "bytes": 95201,
-              "sha256": "b850e4c21121fd081376c0d9fecfe925e89772bf0c9974fcc8ed20a7c6f8fb68",
+              "sha256": "9e83efa5f632ffe953f464082231f9a597e8403baba4b20641d93d6fc9767836",
               "languages": [
                 "ms",
                 "en",
@@ -45,7 +45,7 @@
               "file": "sejarah/k1/2023.json",
               "questionCount": 40,
               "bytes": 95541,
-              "sha256": "a4131ecfb6fe760792e438b4919504b0953aa0c00d2fdd03e2f08cdb37f96409",
+              "sha256": "cf882b69c980743a9324db46de4aad10847fd6b6cf0e7216dbec82117cb5d983",
               "languages": [
                 "ms",
                 "en",
@@ -65,7 +65,7 @@
               "file": "sejarah/k1u/2016.json",
               "questionCount": 40,
               "bytes": 91251,
-              "sha256": "f1c992852b9e2ef8c14b51f5abcb8777f6d711fee5a1ff2c1d45089ea420d001",
+              "sha256": "2875cde78028f512726f3607c1f3bb8526f9c8714081ff15a05f243a5f4737c1",
               "languages": [
                 "ms",
                 "en",
@@ -77,7 +77,7 @@
               "file": "sejarah/k1u/2017.json",
               "questionCount": 39,
               "bytes": 90867,
-              "sha256": "1ff9ed88e85cd1babff14989e85322ff2a2d95ceddbcf37b7baedaf2ede3eaee",
+              "sha256": "bb2e95e6fb055fa95400b9880a2fd129051f9a2928013838429abb1a18c2126a",
               "languages": [
                 "ms",
                 "en",
@@ -89,7 +89,7 @@
               "file": "sejarah/k1u/2019.json",
               "questionCount": 40,
               "bytes": 87490,
-              "sha256": "970f5dfe68fbf2a039002aaa1f68415cbaa26a0468cd3c67ffc3173e14d04eba",
+              "sha256": "d54db43ee98dffb9bf10a0e0931b5c32772e18b17c8b04b43f773041d85ca8a1",
               "languages": [
                 "ms",
                 "en",
@@ -101,7 +101,19 @@
               "file": "sejarah/k1u/2020.json",
               "questionCount": 40,
               "bytes": 85319,
-              "sha256": "b2aba645964d0c8571df9a4ddb84fae0379474f9c3a32166b33b33b4a9cebbf2",
+              "sha256": "758c655223045b8b5ed882170b271fc0ab28d5085b038590197c48578369af8a",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "sejarah/k1u/2024.json",
+              "questionCount": 40,
+              "bytes": 96668,
+              "sha256": "871dfe1176e16b39dab4394809be8b30e9d50ae6c219bde6a14f41be63ba6628",
               "languages": [
                 "ms",
                 "en",
@@ -113,7 +125,7 @@
               "file": "sejarah/k1u/2025.json",
               "questionCount": 40,
               "bytes": 92191,
-              "sha256": "2e3d4f8cbd3bcfe3f4d364b4323cfefbd3fe5fe5eeb1a6654e1ece7a7417fb8a",
+              "sha256": "9652f25b1ad53628e7ea117cdfc39e0dff0db26601343f03188cea88789f0ed1",
               "languages": [
                 "ms",
                 "en",
