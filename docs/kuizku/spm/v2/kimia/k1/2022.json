@@ -1,0 +1,1781 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "kimia",
+  "paperCode": "k1",
+  "year": 2022,
+  "questionCount": 33,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-02",
+      "questionNo": 2,
+      "questionText": "Antara yang berikut, padanan manakah yang betul bagi setiap bahan dan jenis zarahnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Parasetamol: Molekul | Detergen: Ion | Gas belon kaji cuaca: Atom"
+        },
+        {
+          "label": "B",
+          "text": "Parasetamol: Atom | Detergen: Molekul | Gas belon kaji cuaca: Ion"
+        },
+        {
+          "label": "C",
+          "text": "Parasetamol: Ion | Detergen: Atom | Gas belon kaji cuaca: Molekul"
+        },
+        {
+          "label": "D",
+          "text": "Parasetamol: Ion | Detergen: Molekul | Gas belon kaji cuaca: Atom"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Parasetamol ialah sebatian kovalen molekul, jadi zarahnya molekul. Detergen ialah garam natrium asid sulfonik yang mengion dalam air, jadi zarahnya ion. Gas belon kaji cuaca ialah helium, gas monoatom yang zarahnya atom. Jawapan: A",
+      "explanations": {
+        "ms": "Parasetamol ialah sebatian kovalen molekul, jadi zarahnya molekul. Detergen ialah garam natrium asid sulfonik yang mengion dalam air, jadi zarahnya ion. Gas belon kaji cuaca ialah helium, gas monoatom yang zarahnya atom. Jawapan: A",
+        "en": "Paracetamol is a covalent molecular compound, so its particles are molecules. Detergent is a sodium salt of a sulphonic acid that ionises in water, so its particles are ions. The weather balloon gas is helium, a monatomic gas whose particles are atoms. Answer: A",
+        "zh": "Parasetamol（扑热息痛）是共价分子化合物，粒子是 molekul（分子）。Detergen（洗涤剂）是可溶于水并电离的磺酸钠盐，粒子是 ion（离子）。气象气球用的气体是 helium（氦），属单原子气体，粒子是 atom（原子）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 2,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-03",
+      "questionNo": 3,
+      "questionText": "Rajah 2 menunjukkan suatu kegunaan bahan X.\nRajah 2: Sebatang pensel; X ialah mata pensel\nAntara berikut, pernyataan manakah yang betul tentang X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tidak boleh mengkonduksikan arus elektrik"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai takat lebur dan takat didih yang rendah"
+        },
+        {
+          "label": "C",
+          "text": "Isotop bagi X boleh digunakan untuk mengesan kebocoran paip dalam tanah"
+        },
+        {
+          "label": "D",
+          "text": "Digunakan sebagai atom piawai dalam menentukan jisim atom relatif suatu unsur"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "X ialah mata pensel yang diperbuat daripada grafit. Grafit ialah alotrop karbon yang takat lebur dan takat didihnya rendah dan mudah menyublim apabila dipanaskan. Grafit mengkonduksi elektrik (A salah), bukan isotop untuk mengesan kebocoran paip (C salah), dan pilihan D merujuk kegunaan karbon-12 dalam penentuan jisim atom relatif, bukan kegunaan mata pensel. Jawapan: B",
+      "explanations": {
+        "ms": "X ialah mata pensel yang diperbuat daripada grafit. Grafit ialah alotrop karbon yang takat lebur dan takat didihnya rendah dan mudah menyublim apabila dipanaskan. Grafit mengkonduksi elektrik (A salah), bukan isotop untuk mengesan kebocoran paip (C salah), dan pilihan D merujuk kegunaan karbon-12 dalam penentuan jisim atom relatif, bukan kegunaan mata pensel. Jawapan: B",
+        "en": "X is the pencil lead, which is made of graphite. Graphite is a carbon allotrope with a low melting and boiling point that sublimes easily when heated. Graphite conducts electricity (A is wrong), it is not the isotope used to trace pipe leakage (C is wrong), and option D describes carbon-12 as the standard atom for relative atomic mass, not the use of pencil lead. Answer: B",
+        "zh": "X 是铅笔芯，由 grafit（石墨）制成。Grafit 是碳的同素异形体，takat lebur 与 takat didih 较低，受热容易升华。石墨能导电（A 错）；它不是用来探测地下水管泄漏的同位素（C 错）；D 说的是以 karbon-12 作原子量标准，并非铅笔芯的用途。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 3,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-04",
+      "questionNo": 4,
+      "questionText": "Apabila Ahmad menjalankan satu eksperimen dengan menambahkan larutan kalium iodida kepada larutan plumbum(II) nitrat, mendakan kuning dan larutan tidak berwarna terhasil.\nAntara yang berikut, pernyataan manakah yang betul untuk menerangkan eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 1 mol kalium nitrat"
+        },
+        {
+          "label": "B",
+          "text": "1 mol kalium iodida bertindak balas dengan 2 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 1 mol kalium nitrat"
+        },
+        {
+          "label": "C",
+          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 2 mol kalium nitrat"
+        },
+        {
+          "label": "D",
+          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 2 mol kalium nitrat"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persamaan ion yang betul ialah 2KI + Pb(NO3)2 → PbI2 + 2KNO3. Jadi 2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat untuk menghasilkan 1 mol plumbum(II) iodida (mendakan kuning) dan 2 mol kalium nitrat. Jawapan: C",
+      "explanations": {
+        "ms": "Persamaan ion yang betul ialah 2KI + Pb(NO3)2 → PbI2 + 2KNO3. Jadi 2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat untuk menghasilkan 1 mol plumbum(II) iodida (mendakan kuning) dan 2 mol kalium nitrat. Jawapan: C",
+        "en": "The balanced ionic equation is 2KI + Pb(NO3)2 → PbI2 + 2KNO3. So 2 moles of potassium iodide react with 1 mole of lead(II) nitrate to give 1 mole of lead(II) iodide (the yellow precipitate) and 2 moles of potassium nitrate. Answer: C",
+        "zh": "正确配平式为 2KI + Pb(NO3)2 → PbI2 + 2KNO3。因此 2 mol kalium iodida（碘化钾）与 1 mol plumbum(II) nitrat（硝酸铅）反应，生成 1 mol plumbum(II) iodida（黄色 mendakan）与 2 mol kalium nitrat。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 4,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-05",
+      "questionNo": 5,
+      "questionText": "Pasangan manakah yang dipadankan dengan betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Argon: Digunakan dalam laser untuk merawat retina mata"
+        },
+        {
+          "label": "B",
+          "text": "Kripton: Digunakan dalam ubat bius"
+        },
+        {
+          "label": "C",
+          "text": "Xenon: Digunakan dalam lampu denyar kilat pada kamera"
+        },
+        {
+          "label": "D",
+          "text": "Radon: Digunakan untuk merawat kanser"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Mengikut jadual kegunaan gas adi dalam buku teks, radon digunakan untuk merawat kanser. Argon digunakan dalam lampu filamen dan sebagai gas pelindung dalam kimpalan, kripton dalam lampu denyar berkelajuan tinggi, manakala xenon dalam lampu kilat berintensiti tinggi — padanan yang dinyatakan dalam pilihan lain tidak sepadan dengan jadual itu. Jawapan: D",
+      "explanations": {
+        "ms": "Mengikut jadual kegunaan gas adi dalam buku teks, radon digunakan untuk merawat kanser. Argon digunakan dalam lampu filamen dan sebagai gas pelindung dalam kimpalan, kripton dalam lampu denyar berkelajuan tinggi, manakala xenon dalam lampu kilat berintensiti tinggi — padanan yang dinyatakan dalam pilihan lain tidak sepadan dengan jadual itu. Jawapan: D",
+        "en": "According to the noble-gas uses table in the textbook, radon is used to treat cancer. Argon is used in filament lamps and as a shielding gas in welding, krypton in high-speed flash lamps and xenon in high-intensity flash lamps — the pairings in the other options do not match that table. Answer: D",
+        "zh": "按课本中 gas adi（稀有气体）用途表：Radon（氡）用于治疗癌症。Argon 用于白炽灯与焊接保护气，Kripton 用于高速闪光灯，Xenon 用于高强度闪光灯；其余选项的配对与该表不符。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 5,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-06",
+      "questionNo": 6,
+      "questionText": "Jadual 1 menunjukkan keadaan jirim bagi dua unsur dalam kumpulan 17 pada suhu bilik.\nJadual 1: Unsur X: Gas | Unsur Y: Pepejal\nAntara yang berikut, pernyataan manakah yang betul tentang unsur-unsur itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Y boleh mengkonduksikan arus elektrik dalam keadaan leburan manakala X tidak boleh mengkonduksikan arus elektrik dalam semua keadaan"
+        },
+        {
+          "label": "B",
+          "text": "Y larut dalam air manakala X tidak larut dalam air"
+        },
+        {
+          "label": "C",
+          "text": "Saiz atom Y lebih kecil daripada X"
+        },
+        {
+          "label": "D",
+          "text": "Warna Y lebih gelap daripada X"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Unsur X ialah gas klorin (kuning kehijauan) dan unsur Y ialah pepejal iodin (hitam keunguan). Kedua-duanya bukan konduktor dalam keadaan pepejal atau leburan, iodin kurang larut dalam air, dan saiz atom iodin lebih besar daripada klorin. Yang betul hanya warna: iodin lebih gelap daripada klorin. Jawapan: D",
+      "explanations": {
+        "ms": "Unsur X ialah gas klorin (kuning kehijauan) dan unsur Y ialah pepejal iodin (hitam keunguan). Kedua-duanya bukan konduktor dalam keadaan pepejal atau leburan, iodin kurang larut dalam air, dan saiz atom iodin lebih besar daripada klorin. Yang betul hanya warna: iodin lebih gelap daripada klorin. Jawapan: D",
+        "en": "Element X is chlorine gas (greenish yellow) and element Y is solid iodine (purplish black). Neither conducts in the solid or molten state, iodine is only slightly soluble in water, and iodine atoms are larger than chlorine atoms. Only the colour statement holds: iodine is darker than chlorine. Answer: D",
+        "zh": "Unsur X 是 klorin（黄绿色气体），unsur Y 是 iodin（紫黑色固体）。两者在固态或熔融态都不导电；iodin 在水中溶解度很小；iodin 原子半径大于 klorin。只有颜色描述正确：iodin 比 klorin 更暗。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 6,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-07",
+      "questionNo": 7,
+      "questionText": "Rajah 3 menunjukkan formula kimia bagi oksida unsur dalam kala 3 dalam Jadual Berkala Unsur.\nRajah 3: Na2O | MgO | Al2O3 | XO2 | P4O10 | SO2 | Cl2O7\nApakah kegunaan unsur X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sebagai bahan dalam bunga api"
+        },
+        {
+          "label": "B",
+          "text": "Sebagai bahan semikonduktor"
+        },
+        {
+          "label": "C",
+          "text": "Sebagai bahan dalam racun kulat"
+        },
+        {
+          "label": "D",
+          "text": "Sebagai bahan dalam pembuatan tin"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam kala 3, oksida dengan formula XO2 ialah SiO2, jadi unsur X ialah silikon. Silikon digunakan sebagai bahan semikonduktor dalam transistor, cip komputer dan sel solar. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam kala 3, oksida dengan formula XO2 ialah SiO2, jadi unsur X ialah silikon. Silikon digunakan sebagai bahan semikonduktor dalam transistor, cip komputer dan sel solar. Jawapan: B",
+        "en": "In period 3 the oxide with formula XO2 is SiO2, so element X is silicon. Silicon is used as a semiconductor material in transistors, computer chips and solar cells. Answer: B",
+        "zh": "第 3 周期的 XO2 型氧化物是 SiO2，故 unsur X 是 silikon（硅）。Silikon 用作 semikonduktor（半导体）材料，用于晶体管、芯片与太阳能电池。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 7,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-09",
+      "questionNo": 9,
+      "questionText": "Antara yang berikut, zarah manakah yang terbentuk daripada ikatan datif?\nI  H3O+\nII  NH4+\nIII  NO3-\nIV  CH3COO-",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Ikatan datif terbentuk apabila pasangan elektron yang dikongsi datang daripada satu atom sahaja. H3O+ terbentuk apabila pasangan elektron bebas oksigen dalam H2O menderma kepada H+, dan NH4+ terbentuk apabila pasangan elektron bebas nitrogen dalam NH3 menderma kepada H+. Jawapan: A",
+      "explanations": {
+        "ms": "Ikatan datif terbentuk apabila pasangan elektron yang dikongsi datang daripada satu atom sahaja. H3O+ terbentuk apabila pasangan elektron bebas oksigen dalam H2O menderma kepada H+, dan NH4+ terbentuk apabila pasangan elektron bebas nitrogen dalam NH3 menderma kepada H+. Jawapan: A",
+        "en": "A dative bond forms when the shared electron pair comes from one atom only. H3O+ forms when the lone pair on oxygen in H2O donates to H+, and NH4+ forms when the lone pair on nitrogen in NH3 donates to H+. Answer: A",
+        "zh": "Ikatan datif（配位键）由单一原子提供共用电子对而形成。H3O+ 是 H2O 中氧的孤对电子授予 H+ 而成；NH4+ 是 NH3 中氮的孤对电子授予 H+ 而成。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 9,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-10",
+      "questionNo": 10,
+      "questionText": "Rajah 4 menunjukkan satu tindak balas yang berlaku ke atas garam J.\nRajah 4: Garam J → Panaskan → Pepejal kuning ketika panas, putih ketika sejuk\nRajah 4: Gas tak berwarna menukarkan kertas litmus biru lembap kepada merah dan tidak menyalakan kayu uji berbara\nAntara yang berikut, persamaan kimia manakah yang betul bagi mewakili kesan haba ke atas garam J?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ZnSO4 → ZnO + SO3"
+        },
+        {
+          "label": "B",
+          "text": "PbCO3 → PbO + CO2"
+        },
+        {
+          "label": "C",
+          "text": "NH4Cl → NH3 + HCl"
+        },
+        {
+          "label": "D",
+          "text": "CuCO3 → CuO + CO2"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Garam yang menghasilkan pepejal kuning ketika panas dan putih ketika sejuk ialah garam yang mengandungi ion Zn2+, iaitu sulfat. Gas yang menukarkan litmus biru lembap kepada merah dan tidak menyalakan kayu uji berbara ialah SO3 (bukan oksigen). Jadi persamaan yang betul ialah ZnSO4 → ZnO + SO3. Jawapan: A",
+      "explanations": {
+        "ms": "Garam yang menghasilkan pepejal kuning ketika panas dan putih ketika sejuk ialah garam yang mengandungi ion Zn2+, iaitu sulfat. Gas yang menukarkan litmus biru lembap kepada merah dan tidak menyalakan kayu uji berbara ialah SO3 (bukan oksigen). Jadi persamaan yang betul ialah ZnSO4 → ZnO + SO3. Jawapan: A",
+        "en": "The salt that is yellow when hot and white when cold is a zinc salt, i.e. the sulphate. The gas that turns moist blue litmus red and does not relight a glowing splinter is SO3, not oxygen. So the correct equation is ZnSO4 → ZnO + SO3. Answer: A",
+        "zh": "受热呈黄色、冷却变白的盐含 Zn2+，即 sulfat（硫酸锌）。能使湿润蓝色石蕊变红、且不能使余烬木条复燃的气体是 SO3，不是氧气。故正确式为 ZnSO4 → ZnO + SO3。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 10,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-11",
+      "questionNo": 11,
+      "questionText": "Rajah 5 menunjukkan susunan radas bagi suatu eksperimen yang telah dijalankan oleh Ahmad.\nRajah 5: Larutan plumbum(II) nitrat ditambah kepada larutan natrium klorida\nApakah perubahan yang paling sesuai yang boleh diukur oleh Ahmad untuk menentukan kadar tindak balas dalam eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penambahan isi padu larutan natrium nitrat"
+        },
+        {
+          "label": "B",
+          "text": "Pembentukan plumbum(II) klorida"
+        },
+        {
+          "label": "C",
+          "text": "Perubahan warna pada campuran"
+        },
+        {
+          "label": "D",
+          "text": "Pengurangan kepekatan larutan natrium klorida"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pb(NO3)2 + 2NaCl → PbCl2 + 2NaNO3. Plumbum(II) klorida terbentuk sebagai mendakan putih, jadi kadar tindak balas diukur dengan jisim mendakan yang terbentuk (atau masa untuk mendakan tertentu terhasil). Warna kedua-dua larutan tidak berubah dan isi padu tidak berubah. Jawapan: B",
+      "explanations": {
+        "ms": "Pb(NO3)2 + 2NaCl → PbCl2 + 2NaNO3. Plumbum(II) klorida terbentuk sebagai mendakan putih, jadi kadar tindak balas diukur dengan jisim mendakan yang terbentuk (atau masa untuk mendakan tertentu terhasil). Warna kedua-dua larutan tidak berubah dan isi padu tidak berubah. Jawapan: B",
+        "en": "Pb(NO3)2 + 2NaCl → PbCl2 + 2NaNO3. Lead(II) chloride appears as a white precipitate, so the rate is measured by the mass of precipitate formed (or the time taken to collect a fixed amount). Neither solution changes colour and the volume stays the same. Answer: B",
+        "zh": "Pb(NO3)2 + 2NaCl → PbCl2 + 2NaNO3。Plumbum(II) klorida 以白色 mendakan 析出，因此可用生成 mendakan 的质量（或收集定量 mendakan 所需时间）来衡量 kadar tindak balas。两支溶液颜色不变、体积不变。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 11,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-12",
+      "questionNo": 12,
+      "questionText": "Maklumat berikut adalah mengenai kegunaan bahan L.\n• Cakera pemotong\n• Cakera brake\n• Cincin tungsten karbida\nAntara yang berikut, ciri manakah yang menjadikan L sesuai digunakan?\nI  Kekuatan mampatan yang rendah\nII  Kekonduksian elektrik yang rendah\nIII  Lelasan lebih tinggi\nIV  Lengai secara kimia",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cakera pemotong, cakera brake dan cincin tungsten karbida ialah seramik termaju. Ciri yang sesuai ialah rintangan lelasan yang tinggi (III) dan lengai secara kimia (IV), supaya tahan haba dan tidak bertindak balas dengan bahan lain. Kekuatan mampatan rendah dan kekonduksian rendah bukan ciri seramik termaju. Jawapan: D",
+      "explanations": {
+        "ms": "Cakera pemotong, cakera brake dan cincin tungsten karbida ialah seramik termaju. Ciri yang sesuai ialah rintangan lelasan yang tinggi (III) dan lengai secara kimia (IV), supaya tahan haba dan tidak bertindak balas dengan bahan lain. Kekuatan mampatan rendah dan kekonduksian rendah bukan ciri seramik termaju. Jawapan: D",
+        "en": "Cutting discs, brake discs and tungsten carbide rings are advanced ceramics. The suitable properties are high abrasion resistance (III) and being chemically inert (IV) so they withstand heat and do not react with other substances. Low compression strength and low conductivity are not their selling points. Answer: D",
+        "zh": "Cakera pemotong、cakera brake 与 tungsten karbida 环属 seramik termaju（先进陶瓷）。其适用特性是抗磨性高（III）与 lengai secara kimia（化学惰性，IV），能耐高温且不与其它物质反应。抗压强度低与导电性低不是它的优点。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 12,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-13",
+      "questionNo": 13,
+      "questionText": "Persamaan berikut mewakili satu tindak balas redoks.\n2NH3 + 3CuO → N2 + 3Cu + 3H2O\nAntara yang berikut, pasangan bahan tindak balas manakah yang sepadan dengan tindak balasnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NH3: Mengalami pengoksidaan | CuO: Mengalami penurunan"
+        },
+        {
+          "label": "B",
+          "text": "NH3: Bertindak sebagai agen pengoksidaan | CuO: Bertindak sebagai agen penurunan"
+        },
+        {
+          "label": "C",
+          "text": "NH3: Mengalami penurunan | CuO: Bertindak sebagai agen pengoksidaan"
+        },
+        {
+          "label": "D",
+          "text": "NH3: Bertindak sebagai agen penurunan | CuO: Mengalami pengoksidaan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam 2NH3 + 3CuO → N2 + 3Cu + 3H2O, ammonia kehilangan hidrogen dan bergabung dengan oksigen, jadi NH3 mengalami pengoksidaan. Kuprum(II) oksida kehilangan oksigen, jadi CuO mengalami penurunan. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam 2NH3 + 3CuO → N2 + 3Cu + 3H2O, ammonia kehilangan hidrogen dan bergabung dengan oksigen, jadi NH3 mengalami pengoksidaan. Kuprum(II) oksida kehilangan oksigen, jadi CuO mengalami penurunan. Jawapan: A",
+        "en": "In 2NH3 + 3CuO → N2 + 3Cu + 3H2O, ammonia loses hydrogen and gains oxygen, so NH3 is oxidised. Copper(II) oxide loses oxygen, so CuO is reduced. Answer: A",
+        "zh": "在 2NH3 + 3CuO → N2 + 3Cu + 3H2O 中，ammonia 失去氢并得到氧，故 NH3 mengalami pengoksidaan（被氧化）；kuprum(II) oksida 失去氧，故 CuO mengalami penurunan（被还原）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 13,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-14",
+      "questionNo": 14,
+      "questionText": "Rajah 6 menunjukkan susunan radas bagi satu eksperimen yang dijalankan oleh sekumpulan murid untuk mengkaji satu proses secara elektrolisis.\nRajah 6: Logam X | Kunci besi | X nitrat\nSelepas 10 minit, didapati tiada perubahan yang berlaku.\nApakah langkah yang perlu diambil untuk mengatasi masalah itu?\nDiberi sebahagian daripada Siri Keupayaan Elektrod Piawai:\nFe2+ + 2e- → Fe (–0.44 V) | 2H+ + 2e- → H2 (0.00 V) | X2+ + 2e- → X (+0.34 V) | O2 + 2H2O + 4e- → 4OH- (+0.40 V)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan air ke dalam X nitrat"
+        },
+        {
+          "label": "B",
+          "text": "Menggosok kunci besi dengan kertas pasir"
+        },
+        {
+          "label": "C",
+          "text": "Menukarkan kunci besi sebagai katod manakala logam X sebagai anod"
+        },
+        {
+          "label": "D",
+          "text": "Menggantikan logam X dengan logam yang mempunyai nilai E° yang lebih negatif"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Penyaduan berlaku apabila objek yang disadur dijadikan katod dan logam penyadur dijadikan anod. Sebelum ini kunci besi disambung sebagai anod dan logam X sebagai katod, jadi tiada penyaduan berlaku. Langkah yang betul ialah menukar kedudukan: kunci besi sebagai katod dan logam X sebagai anod. Jawapan: C",
+      "explanations": {
+        "ms": "Penyaduan berlaku apabila objek yang disadur dijadikan katod dan logam penyadur dijadikan anod. Sebelum ini kunci besi disambung sebagai anod dan logam X sebagai katod, jadi tiada penyaduan berlaku. Langkah yang betul ialah menukar kedudukan: kunci besi sebagai katod dan logam X sebagai anod. Jawapan: C",
+        "en": "Electroplating works when the object to be plated is the cathode and the plating metal is the anode. Here the iron key was the anode and metal X the cathode, so no plating occurred. The correct step is to swap them: iron key as cathode, metal X as anode. Answer: C",
+        "zh": "电镀要求被镀物作 katod（阴极）、镀层金属作 anod（阳极）。原装置中 kunci besi 接 anod、logam X 接 katod，所以没有镀上。正确做法是对调：kunci besi 作 katod，logam X 作 anod。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 14,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-15",
+      "questionNo": 15,
+      "questionText": "Rajah 7 menunjukkan perbualan antara guru dan muridnya.\nCikgu Nisha: Hari ini kita akan menjalankan dua eksperimen untuk mengkaji proses elektrolisis bagi dua larutan M yang mempunyai kepekatan yang berbeza.\nMurid: Baik, cikgu.\nApakah larutan M jika hasil tindak balas yang berbeza terbentuk di anod apabila eksperimen itu dijalankan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Asid sulfurik"
+        },
+        {
+          "label": "B",
+          "text": "Asid hidroklorik"
+        },
+        {
+          "label": "C",
+          "text": "Asid karbonik"
+        },
+        {
+          "label": "D",
+          "text": "Asid nitrik"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Asid hidroklorik pekat menghasilkan gas klorin di anod kerana ion klorida lebih mudah dinyahcas daripada air, manakala asid hidroklorik cair menghasilkan gas oksigen di anod kerana air yang dinyahcas. Asid sulfurik, karbonik dan nitrik sentiasa menghasilkan oksigen di anod tanpa mengira kepekatan. Jawapan: B",
+      "explanations": {
+        "ms": "Asid hidroklorik pekat menghasilkan gas klorin di anod kerana ion klorida lebih mudah dinyahcas daripada air, manakala asid hidroklorik cair menghasilkan gas oksigen di anod kerana air yang dinyahcas. Asid sulfurik, karbonik dan nitrik sentiasa menghasilkan oksigen di anod tanpa mengira kepekatan. Jawapan: B",
+        "en": "Concentrated hydrochloric acid gives chlorine gas at the anode because chloride ions discharge more readily than water, while dilute hydrochloric acid gives oxygen gas at the anode because water discharges. Sulphuric, carbonic and nitric acids always give oxygen at the anode regardless of concentration. Answer: B",
+        "zh": "浓 asid hidroklorik 在 anod 生成 klorin 气，因为 klorida 离子比水更容易放电；稀 asid hidroklorik 在 anod 生成氧气，因为放电的是水。Asid sulfurik、karbonik、nitrik 不论浓度都在 anod 生成氧气。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 15,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-16",
+      "questionNo": 16,
+      "questionText": "Jadual 2 menunjukkan dua set susunan radas bagi suatu eksperimen untuk menyadur dua jenis bahan.\nJadual 2 — Set P: Kepingan kuprum | Sudu besi | Larutan X\nJadual 2 — Set Q: Kepingan argentum | Kunci besi | Larutan Y\nAntara yang berikut, padanan manakah yang betul bagi jenis larutan yang digunakan dan pemerhatian di katod dalam setiap set?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Larutan X: Argentum nitrat | Larutan Y: Kuprum(II) sulfat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap"
+        },
+        {
+          "label": "B",
+          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap"
+        },
+        {
+          "label": "C",
+          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Ferum(II) nitrat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap"
+        },
+        {
+          "label": "D",
+          "text": "Larutan X: Ferum(II) nitrat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Set P menggunakan kepingan kuprum sebagai katod dengan larutan kuprum(II) sulfat, jadi kuprum terenap sebagai pepejal perang dan kepingan menjadi lebih tebal. Set Q menggunakan kepingan argentum dengan larutan argentum nitrat, jadi argentum terenap sebagai pepejal kelabu. Jawapan: B",
+      "explanations": {
+        "ms": "Set P menggunakan kepingan kuprum sebagai katod dengan larutan kuprum(II) sulfat, jadi kuprum terenap sebagai pepejal perang dan kepingan menjadi lebih tebal. Set Q menggunakan kepingan argentum dengan larutan argentum nitrat, jadi argentum terenap sebagai pepejal kelabu. Jawapan: B",
+        "en": "Set P uses a copper plate as cathode with copper(II) sulphate solution, so copper is deposited as a brown solid and the plate thickens. Set Q uses a silver plate with silver nitrate solution, so silver is deposited as a grey solid. Answer: B",
+        "zh": "Set P 以 kepingan kuprum 作 katod、larutan kuprum(II) sulfat 作电解液，故 kuprum 以 pepejal perang（棕色固体）沉积在极片上使其变厚。Set Q 以 kepingan argentum 配 argentum nitrat，故 argentum 以 pepejal kelabu（灰色固体）沉积。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 16,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-17",
+      "questionNo": 17,
+      "questionText": "Rajah 8 menunjukkan formula struktur bagi sebatian X.\nRajah 8: CH3–CH2–CH2–COOH\nApakah hasil yang terbentuk apabila X bertindak balas dengan alkohol yang mempunyai 3 atom karbon setiap molekul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propanol"
+        },
+        {
+          "label": "B",
+          "text": "Asid butanoik"
+        },
+        {
+          "label": "C",
+          "text": "Propil butanoat"
+        },
+        {
+          "label": "D",
+          "text": "Butil propanoat"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sebatian X ialah asid butanoik, CH3CH2CH2COOH (4 atom karbon). Alkohol dengan 3 atom karbon setiap molekul ialah propanol. Tindak balas peneutralan antara asid butanoik dan propanol menghasilkan ester propil butanoat dan air. Jawapan: C",
+      "explanations": {
+        "ms": "Sebatian X ialah asid butanoik, CH3CH2CH2COOH (4 atom karbon). Alkohol dengan 3 atom karbon setiap molekul ialah propanol. Tindak balas peneutralan antara asid butanoik dan propanol menghasilkan ester propil butanoat dan air. Jawapan: C",
+        "en": "Compound X is butanoic acid, CH3CH2CH2COOH (4 carbons). The alcohol with 3 carbon atoms per molecule is propanol. Esterification between butanoic acid and propanol gives propyl butanoate and water. Answer: C",
+        "zh": "Sebatian X 是 asid butanoik（丁酸，CH3CH2CH2COOH，4 个碳）。每分子含 3 个碳的 alkohol 是 propanol。两者酯化生成 propil butanoat（丁酸丙酯）与水。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-18",
+      "questionNo": 18,
+      "questionText": "Rajah 9 menunjukkan formula struktur bagi satu hidrokarbon Q.\nRajah 9: HC≡C–CH(CH3)–CH3\nApakah nama Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-metilbut-3-una"
+        },
+        {
+          "label": "B",
+          "text": "3-metilbut-1-una"
+        },
+        {
+          "label": "C",
+          "text": "1,1-dimetilprop-2-una"
+        },
+        {
+          "label": "D",
+          "text": "3,3-dimetilprop-1-una"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rantai terpanjang yang mengandungi ikatan ganda tiga mempunyai 4 atom karbon, jadi induknya but-1-una dengan ikatan ganda tiga pada karbon 1. Kumpulan metil terletak pada karbon 3, maka nama Q ialah 3-metilbut-1-una. Jawapan: B",
+      "explanations": {
+        "ms": "Rantai terpanjang yang mengandungi ikatan ganda tiga mempunyai 4 atom karbon, jadi induknya but-1-una dengan ikatan ganda tiga pada karbon 1. Kumpulan metil terletak pada karbon 3, maka nama Q ialah 3-metilbut-1-una. Jawapan: B",
+        "en": "The longest chain containing the triple bond has 4 carbons, so the parent is but-1-yne with the triple bond at carbon 1. A methyl group sits on carbon 3, so Q is 3-methylbut-1-yne. Answer: B",
+        "zh": "含三键的最长链为 4 个碳，母体是 but-1-una，三键在第 1 个碳上；甲基在第 3 个碳上，故 Q 名为 3-metilbut-1-una。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 18,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-20",
+      "questionNo": 20,
+      "questionText": "Antara yang berikut, pasangan manakah yang betul bagi formula molekul dan jenis ikatan bagi alkuna?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C3H6: Ikatan ganda dua"
+        },
+        {
+          "label": "B",
+          "text": "C4H6: Ikatan ganda dua"
+        },
+        {
+          "label": "C",
+          "text": "C5H8: Ikatan ganda tiga"
+        },
+        {
+          "label": "D",
+          "text": "C6H12: Ikatan ganda tiga"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Alkuna mempunyai ikatan ganda tiga dan formula am CnH2n-2. Antara pilihan, hanya C5H8 sepadan dengan CnH2n-2 (n = 5) dengan ikatan ganda tiga; C3H6 dan C4H6 ialah alkena (ganda dua) dan C6H12 juga alkena. Jawapan: C",
+      "explanations": {
+        "ms": "Alkuna mempunyai ikatan ganda tiga dan formula am CnH2n-2. Antara pilihan, hanya C5H8 sepadan dengan CnH2n-2 (n = 5) dengan ikatan ganda tiga; C3H6 dan C4H6 ialah alkena (ganda dua) dan C6H12 juga alkena. Jawapan: C",
+        "en": "Alkynes have a triple bond and the general formula CnH2n-2. Among the options only C5H8 fits CnH2n-2 (n = 5) with a triple bond; C3H6 and C4H6 are alkenes (double bond) and C6H12 is also an alkene. Answer: C",
+        "zh": "Alkuna（炔烃）含三键，通式 CnH2n-2。选项中只有 C5H8 符合 CnH2n-2（n = 5）且为三键；C3H6、C4H6 是 alkena（双键），C6H12 也是 alkena。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 20,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-21",
+      "questionNo": 21,
+      "questionText": "Antara yang berikut, keadaan manakah yang digunakan dalam proses penghidratan etena?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mangkin: Asid sulfurik pekat | Suhu: 27 °C"
+        },
+        {
+          "label": "B",
+          "text": "Mangkin: Asid fosforik | Suhu: 300 °C"
+        },
+        {
+          "label": "C",
+          "text": "Mangkin: Nikel | Suhu: 180 °C"
+        },
+        {
+          "label": "D",
+          "text": "Mangkin: Ferum | Suhu: 450 °C"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Penghidratan etena ialah penambahan stim kepada etena pada suhu 300 °C, tekanan 60 atm dengan asid fosforik, H3PO4 sebagai mangkin, menghasilkan etanol. Nikel dan ferum ialah mangkin bagi penghidrogenan, bukan penghidratan. Jawapan: B",
+      "explanations": {
+        "ms": "Penghidratan etena ialah penambahan stim kepada etena pada suhu 300 °C, tekanan 60 atm dengan asid fosforik, H3PO4 sebagai mangkin, menghasilkan etanol. Nikel dan ferum ialah mangkin bagi penghidrogenan, bukan penghidratan. Jawapan: B",
+        "en": "Hydration of ethene is the addition of steam at 300 °C and 60 atm with phosphoric acid, H3PO4, as catalyst, producing ethanol. Nickel and iron are hydrogenation catalysts, not hydration catalysts. Answer: B",
+        "zh": "Penghidratan etena（乙烯水合）是在 300 °C、60 atm 下以 asid fosforik（H3PO4）作 mangkin 加入 stim，生成 etanol。Nikel 与 ferum 是加氢反应的 mangkin，不用于水合。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 21,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-22",
+      "questionNo": 22,
+      "questionText": "Rajah 10 menunjukkan gambar rajah aras tenaga bagi satu tindak balas kimia.\nRajah 10: X2 + Y2 → 2XY, ΔH = +z kJ mol-1 (aras tenaga 2XY lebih tinggi daripada X2 + Y2)\nAntara yang berikut, pernyataan manakah yang menerangkan tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tindak balas antara X2 dan Y2 membentuk XY adalah tindak balas eksotermik"
+        },
+        {
+          "label": "B",
+          "text": "Apabila 1 mol X2 dan 1 mol Y2 bertindak balas membentuk 2 mol XY, sebanyak z kJ tenaga haba dibebaskan"
+        },
+        {
+          "label": "C",
+          "text": "Jumlah kandungan tenaga bagi X2 dan Y2 lebih tinggi daripada jumlah kandungan tenaga bagi XY"
+        },
+        {
+          "label": "D",
+          "text": "Semasa X2 dan Y2 bertindak balas, suhu campuran menurun"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pada Rajah 10, aras tenaga hasil (2XY) lebih tinggi daripada bahan tindak balas (X2 + Y2) dan ΔH = +z kJ mol-1, jadi tindak balas ini endotermik: tenaga haba diserap dari sekeliling dan suhu campuran menurun. Pilihan A, B dan C menerangkan tindak balas eksotermik. Jawapan: D",
+      "explanations": {
+        "ms": "Pada Rajah 10, aras tenaga hasil (2XY) lebih tinggi daripada bahan tindak balas (X2 + Y2) dan ΔH = +z kJ mol-1, jadi tindak balas ini endotermik: tenaga haba diserap dari sekeliling dan suhu campuran menurun. Pilihan A, B dan C menerangkan tindak balas eksotermik. Jawapan: D",
+        "en": "In Diagram 10 the energy level of the products (2XY) is higher than that of the reactants (X2 + Y2) and ΔH = +z kJ mol-1, so the reaction is endothermic: heat is absorbed from the surroundings and the temperature of the mixture falls. Options A, B and C describe an exothermic reaction. Answer: D",
+        "zh": "Rajah 10 中产物 2XY 的能级高于反应物 X2 + Y2，且 ΔH = +z kJ mol-1，故为 endotermik（吸热）反应：从环境吸热，混合体系 suhu 下降。A、B、C 描述的都是 eksotermik 反应。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 22,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-23",
+      "questionNo": 23,
+      "questionText": "Rajah 11 menunjukkan susunan radas bagi dua eksperimen yang telah dijalankan oleh Ali.\nRajah 11 — Set I: Logam M + Larutan XSO4 → Enapan perang terenap\nRajah 11 — Set II: Logam N + Larutan XSO4 → Enapan perang terenap\nAntara yang berikut, pernyataan manakah yang betul tentang kedua-dua eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "M lebih elektropositif daripada N"
+        },
+        {
+          "label": "B",
+          "text": "N paling elektropositif"
+        },
+        {
+          "label": "C",
+          "text": "X lebih elektropositif daripada M dan N"
+        },
+        {
+          "label": "D",
+          "text": "X lebih elektropositif daripada N tetapi kurang elektropositif daripada M"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kedua-dua set menunjukkan enapan perang terhasil, iaitu X terenap daripada larutan XSO4. Ini bermakna kedua-dua M dan N lebih elektropositif daripada X, jadi pilihan C dan D salah. Perbandingan antara M dan N tidak dapat ditentukan daripada rajah, jadi hanya pilihan yang menyatakan N paling elektropositif boleh diterima. Jawapan: B",
+      "explanations": {
+        "ms": "Kedua-dua set menunjukkan enapan perang terhasil, iaitu X terenap daripada larutan XSO4. Ini bermakna kedua-dua M dan N lebih elektropositif daripada X, jadi pilihan C dan D salah. Perbandingan antara M dan N tidak dapat ditentukan daripada rajah, jadi hanya pilihan yang menyatakan N paling elektropositif boleh diterima. Jawapan: B",
+        "en": "Both sets show a brown deposit, i.e. X is displaced from XSO4 solution. That means both M and N are more electropositive than X, so C and D are wrong. The diagram cannot rank M against N, so only the option stating that N is the most electropositive survives. Answer: B",
+        "zh": "两组实验都出现 enapan perang（棕色沉积），说明 X 被从 XSO4 溶液中置换出来，即 M 与 N 都比 X 更 elektropositif，故 C、D 错。图无法判断 M 与 N 谁更强，只能接受“N 最 elektropositif”这一项。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 23,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-24",
+      "questionNo": 24,
+      "questionText": "Tindak balas antara asid X dan larutan natrium hidroksida membebaskan haba sebanyak 114 kJ manakala tindak balas antara asid Z dan larutan natrium hidroksida membebaskan haba sebanyak 57 kJ.\nAntara yang berikut, padanan manakah yang betul tentang asid itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Asid X: Asid hidroklorik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik"
+        },
+        {
+          "label": "B",
+          "text": "Asid X: Asid etanoik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik"
+        },
+        {
+          "label": "C",
+          "text": "Asid X: Asid sulfurik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik"
+        },
+        {
+          "label": "D",
+          "text": "Asid X: Asid etanoik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Haba peneutralan bergantung pada bilangan mol air yang terbentuk. Asid sulfurik ialah asid diprotik: 2 mol H+ menghasilkan 2 mol air, jadi haba yang dibebaskan dua kali ganda (114 kJ). Asid hidroklorik ialah asid monoprotik: 1 mol H+ menghasilkan 1 mol air (57 kJ). Jawapan: C",
+      "explanations": {
+        "ms": "Haba peneutralan bergantung pada bilangan mol air yang terbentuk. Asid sulfurik ialah asid diprotik: 2 mol H+ menghasilkan 2 mol air, jadi haba yang dibebaskan dua kali ganda (114 kJ). Asid hidroklorik ialah asid monoprotik: 1 mol H+ menghasilkan 1 mol air (57 kJ). Jawapan: C",
+        "en": "The heat of neutralisation depends on the number of moles of water formed. Sulphuric acid is diprotic: 2 moles of H+ give 2 moles of water, so twice the heat is released (114 kJ). Hydrochloric acid is monoprotic: 1 mole of H+ gives 1 mole of water (57 kJ). Answer: C",
+        "zh": "Haba peneutralan 取决于生成水的摩尔数。Asid sulfurik 是二元酸：2 mol H+ 生成 2 mol 水，放热为两倍（114 kJ）；asid hidroklorik 是一元酸：1 mol H+ 生成 1 mol 水（57 kJ）。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 24,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-26",
+      "questionNo": 26,
+      "questionText": "Rajah 13 menunjukkan perbualan antara Cef Karim dan Cef Osman.\nCef Karim: Makanan ini kekurangan rasa.\nCef Osman: Mungkin saya terlupa memasukkan sesuatu bahan tadi.\nAntara yang berikut, bahan manakah yang dimaksudkan oleh Cef Osman?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aspartam"
+        },
+        {
+          "label": "B",
+          "text": "Pektin"
+        },
+        {
+          "label": "C",
+          "text": "Lesitin"
+        },
+        {
+          "label": "D",
+          "text": "Asid benzoik"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rasa makanan yang kurang sedap dibetulkan dengan penambah perisa, dan aspartam ialah pemanis buatan yang berfungsi sebagai penambah perisa. Pektin dan lesitin ialah pemekat/pengemulsi, manakala asid benzoik ialah pengawet. Jawapan: A",
+      "explanations": {
+        "ms": "Rasa makanan yang kurang sedap dibetulkan dengan penambah perisa, dan aspartam ialah pemanis buatan yang berfungsi sebagai penambah perisa. Pektin dan lesitin ialah pemekat/pengemulsi, manakala asid benzoik ialah pengawet. Jawapan: A",
+        "en": "A food that lacks taste is fixed with a flavour enhancer, and aspartame is an artificial sweetener that acts as a flavour enhancer. Pectin and lecithin are thickener/emulsifier while benzoic acid is a preservative. Answer: A",
+        "zh": "食物“不够味”要加 penambah perisa（增味剂），aspartam 是人工甜味剂，起增味作用。Pektin、lesitin 是 pemekat/pengemulsi，asid benzoik 是 pengawet。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 26,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-27",
+      "questionNo": 27,
+      "questionText": "Rajah 14 menunjukkan situasi yang diperhatikan oleh Suraya apabila hirisan sejenis buah dibiarkan di atas meja semalaman.\nRajah 14: Timun | Warna hijau muda → Berwarna keperangan\nJika Suraya bercadang untuk menghasilkan produk kosmetik menggunakan buah tersebut, apakah jenis bahan asas lain yang perlu ditambah oleh Suraya untuk mengatasi masalah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengemulsi"
+        },
+        {
+          "label": "B",
+          "text": "Pemekat"
+        },
+        {
+          "label": "C",
+          "text": "Pengawet"
+        },
+        {
+          "label": "D",
+          "text": "Pelembap"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Hirisan timun menjadi keperangan dan kering selepas dibiarkan semalaman kerana airnya hilang. Dalam produk kosmetik, pelembap ditambah untuk mengekalkan kelembapan produk supaya rupa dan teksturnya kekal. Pengemulsi, pemekat dan pengawet tidak mengatasi masalah kehilangan air ini. Jawapan: D",
+      "explanations": {
+        "ms": "Hirisan timun menjadi keperangan dan kering selepas dibiarkan semalaman kerana airnya hilang. Dalam produk kosmetik, pelembap ditambah untuk mengekalkan kelembapan produk supaya rupa dan teksturnya kekal. Pengemulsi, pemekat dan pengawet tidak mengatasi masalah kehilangan air ini. Jawapan: D",
+        "en": "The sliced cucumber turns brownish and dries out overnight because it loses water. In a cosmetic product a moisturiser is added to retain the moisture so that the appearance and texture stay good. Emulsifier, thickener and preservative do not solve this water-loss problem. Answer: D",
+        "zh": "Timun 切片放一夜后变褐、变干，是因为失水。制成化妆品时加入 pelembap（保湿剂）以保住水分、维持外观与质地；pengemulsi、pemekat、pengawet 都不能解决失水问题。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-29",
+      "questionNo": 29,
+      "questionText": "Maklumat berikut adalah mengenai bahan Q.\n• Mempunyai rintangan elektrik yang sangat rendah.\n• Terbakar pada suhu yang lebih rendah.\n• Merupakan alotrop karbon paling reaktif.\nApakah Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Berlian"
+        },
+        {
+          "label": "B",
+          "text": "Grafen"
+        },
+        {
+          "label": "C",
+          "text": "Grafit"
+        },
+        {
+          "label": "D",
+          "text": "Karbon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Grafen mempunyai rintangan elektrik yang sangat rendah (konduktor yang baik), kepingannya terbakar pada suhu lebih rendah daripada grafit, dan ia alotrop karbon paling reaktif. Berlian dan grafit tidak mempunyai rintangan elektrik paling rendah, manakala 'karbon' ialah nama umum, bukan alotrop tertentu. Jawapan: B",
+      "explanations": {
+        "ms": "Grafen mempunyai rintangan elektrik yang sangat rendah (konduktor yang baik), kepingannya terbakar pada suhu lebih rendah daripada grafit, dan ia alotrop karbon paling reaktif. Berlian dan grafit tidak mempunyai rintangan elektrik paling rendah, manakala 'karbon' ialah nama umum, bukan alotrop tertentu. Jawapan: B",
+        "en": "Graphene has very low electrical resistance (a good conductor), its sheets burn at a lower temperature than graphite, and it is the most reactive carbon allotrope. Diamond and graphite do not have the lowest electrical resistance, and 'carbon' is a generic name, not an allotrope. Answer: B",
+        "zh": "Grafen（石墨烯）电阻率极低（良导体），其薄片燃烧温度低于 grafit，并且是最活泼的碳同素异形体。Berlian 与 grafit 的电阻率都不是最低；“Karbon”是统称，不是特定同素异形体。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 29,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-30",
+      "questionNo": 30,
+      "questionText": "Berapakah bilangan ion magnesium yang terdapat dalam 8.88 g magnesium nitrat?\n[Jisim atom relatif: N = 14, O = 16, Mg = 24; Pemalar Avogadro = 6.02 x 10^23 mol-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.90 x 10^22"
+        },
+        {
+          "label": "B",
+          "text": "6.22 x 10^22"
+        },
+        {
+          "label": "C",
+          "text": "4.05 x 10^22"
+        },
+        {
+          "label": "D",
+          "text": "3.61 x 10^22"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jisim molar Mg(NO3)2 = 24 + 2(14 + 48) = 148 g mol-1. Bilangan mol = 8.88 ÷ 148 = 0.06 mol. Setiap unit Mg(NO3)2 menghasilkan satu ion Mg2+, jadi bilangan ion = 0.06 × 6.02 × 10^23 = 3.61 × 10^22. Jawapan: D",
+      "explanations": {
+        "ms": "Jisim molar Mg(NO3)2 = 24 + 2(14 + 48) = 148 g mol-1. Bilangan mol = 8.88 ÷ 148 = 0.06 mol. Setiap unit Mg(NO3)2 menghasilkan satu ion Mg2+, jadi bilangan ion = 0.06 × 6.02 × 10^23 = 3.61 × 10^22. Jawapan: D",
+        "en": "Molar mass of Mg(NO3)2 = 24 + 2(14 + 48) = 148 g mol-1. Moles = 8.88 ÷ 148 = 0.06 mol. Each formula unit gives one Mg2+ ion, so the number of ions = 0.06 × 6.02 × 10^23 = 3.61 × 10^22. Answer: D",
+        "zh": "Mg(NO3)2 的摩尔质量 = 24 + 2(14 + 48) = 148 g mol-1；摩尔数 = 8.88 ÷ 148 = 0.06 mol。每个 Mg(NO3)2 单位给出 1 个 Mg2+，故离子数 = 0.06 × 6.02 × 10^23 = 3.61 × 10^22。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 30,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-31",
+      "questionNo": 31,
+      "questionText": "Apabila 1.50 g unsur X terbakar dengan lengkap, 3.2 g oksida X terbentuk.\nApakah formula empirik bagi oksida logam tersebut?\n[Jisim atom relatif: X = 31, O = 16]",
+      "options": [
+        {
+          "label": "A",
+          "text": "XO2"
+        },
+        {
+          "label": "B",
+          "text": "X2O"
+        },
+        {
+          "label": "C",
+          "text": "XO4"
+        },
+        {
+          "label": "D",
+          "text": "X4O2"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Mol X = 1.50 ÷ 31 = 0.05 mol. Jisim oksigen = 3.2 − 1.5 = 1.7 g, mol O = 1.7 ÷ 16 = 0.1 mol. Nisbah X : O = 0.05 : 0.1 = 1 : 2, jadi formula empirik ialah XO2. Jawapan: A",
+      "explanations": {
+        "ms": "Mol X = 1.50 ÷ 31 = 0.05 mol. Jisim oksigen = 3.2 − 1.5 = 1.7 g, mol O = 1.7 ÷ 16 = 0.1 mol. Nisbah X : O = 0.05 : 0.1 = 1 : 2, jadi formula empirik ialah XO2. Jawapan: A",
+        "en": "Moles of X = 1.50 ÷ 31 = 0.05 mol. Mass of oxygen = 3.2 − 1.5 = 1.7 g, moles of O = 1.7 ÷ 16 = 0.1 mol. Ratio X : O = 0.05 : 0.1 = 1 : 2, so the empirical formula is XO2. Answer: A",
+        "zh": "X 的摩尔数 = 1.50 ÷ 31 = 0.05 mol；氧的质量 = 3.2 − 1.5 = 1.7 g，O 的摩尔数 = 1.7 ÷ 16 = 0.1 mol。X : O = 0.05 : 0.1 = 1 : 2，故 formula empirik 为 XO2。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 31,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-32",
+      "questionNo": 32,
+      "questionText": "Rajah 16 menunjukkan carta pai bagi peratusan komposisi jisim untuk baja R.\nRajah 16 (carta pai): N 26.17 % | H 7.48 % | X 66.35 %\nBaja R dihasilkan daripada tindak balas antara asid HX dan gas ammonia.\nBerapakah jisim gas ammonia yang diperlukan untuk menghasilkan 17.665 g baja R?\n[Jisim atom relatif: H = 1, N = 14, X = 35.5]",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.51 g"
+        },
+        {
+          "label": "B",
+          "text": "1.60 g"
+        },
+        {
+          "label": "C",
+          "text": "5.61 g"
+        },
+        {
+          "label": "D",
+          "text": "5.96 g"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Baja R ialah NH4X dengan X = 35.5 (klorin), jadi jisim molar = 14 + 4 + 35.5 = 53.5 g mol-1. Mol baja = 17.665 ÷ 53.5 = 0.33 mol. Persamaan HX + NH3 → NH4X menunjukkan 1 mol NH3 bagi 1 mol baja, jadi jisim NH3 = 0.33 × 17 = 5.61 g. Jawapan: C",
+      "explanations": {
+        "ms": "Baja R ialah NH4X dengan X = 35.5 (klorin), jadi jisim molar = 14 + 4 + 35.5 = 53.5 g mol-1. Mol baja = 17.665 ÷ 53.5 = 0.33 mol. Persamaan HX + NH3 → NH4X menunjukkan 1 mol NH3 bagi 1 mol baja, jadi jisim NH3 = 0.33 × 17 = 5.61 g. Jawapan: C",
+        "en": "Fertiliser R is NH4X with X = 35.5 (chlorine), so molar mass = 14 + 4 + 35.5 = 53.5 g mol-1. Moles of fertiliser = 17.665 ÷ 53.5 = 0.33 mol. HX + NH3 → NH4X needs 1 mole of NH3 per mole of fertiliser, so mass of NH3 = 0.33 × 17 = 5.61 g. Answer: C",
+        "zh": "Baja R 为 NH4X，X = 35.5（氯），摩尔质量 = 14 + 4 + 35.5 = 53.5 g mol-1；摩尔数 = 17.665 ÷ 53.5 = 0.33 mol。由 HX + NH3 → NH4X，每 1 mol 产物需 1 mol NH3，故 NH3 质量 = 0.33 × 17 = 5.61 g。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 32,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-33",
+      "questionNo": 33,
+      "questionText": "Rajah 17 menunjukkan suatu larutan piawai di dalam kelalang volumetrik 100 cm3.\nRajah 17: Asid nitrik 0.1 mol dm-3\nBerapakah nilai pH larutan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Asid nitrik ialah asid kuat yang mengion lengkap, jadi [H+] = 0.1 mol dm-3. pH = −log(0.1) = 1. Nilai pH 12 dan 13 ialah larutan beralkali, bukan larutan asid. Jawapan: A",
+      "explanations": {
+        "ms": "Asid nitrik ialah asid kuat yang mengion lengkap, jadi [H+] = 0.1 mol dm-3. pH = −log(0.1) = 1. Nilai pH 12 dan 13 ialah larutan beralkali, bukan larutan asid. Jawapan: A",
+        "en": "Nitric acid is a strong acid that ionises completely, so [H+] = 0.1 mol dm-3 and pH = −log(0.1) = 1. pH 12 and 13 belong to alkaline solutions, not an acid. Answer: A",
+        "zh": "Asid nitrik 是强酸，完全电离，故 [H+] = 0.1 mol dm-3，pH = −log(0.1) = 1。pH 12 与 13 属碱性溶液，不是酸。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 33,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-34",
+      "questionNo": 34,
+      "questionText": "Rajah 18 menunjukkan dua tindak balas berbeza bagi suatu logam.\nRajah 18 — Tindak balas I: Litium + Oksigen → 3.75 g pepejal Z\nRajah 18 — Tindak balas II: Litium + Klorin → Pepejal Y\nBerapakah jisim pepejal Y yang terbentuk apabila jisim litium yang sama digunakan?\n[Jisim atom relatif: Li = 7, O = 16, Cl = 35.5]",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.312 g"
+        },
+        {
+          "label": "B",
+          "text": "10.625 g"
+        },
+        {
+          "label": "C",
+          "text": "21.250 g"
+        },
+        {
+          "label": "D",
+          "text": "47.600 g"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tindak balas I: 4Li + O2 → 2Li2O, jisim molar Li2O = 30 g mol-1, mol Li2O = 3.75 ÷ 30 = 0.125, jadi mol Li = 0.25. Tindak balas II: 2Li + Cl2 → 2LiCl, mol LiCl = 0.25, jisim molar LiCl = 7 + 35.5 = 42.5 g mol-1, jisim Y = 0.25 × 42.5 = 10.625 g. Jawapan: B",
+      "explanations": {
+        "ms": "Tindak balas I: 4Li + O2 → 2Li2O, jisim molar Li2O = 30 g mol-1, mol Li2O = 3.75 ÷ 30 = 0.125, jadi mol Li = 0.25. Tindak balas II: 2Li + Cl2 → 2LiCl, mol LiCl = 0.25, jisim molar LiCl = 7 + 35.5 = 42.5 g mol-1, jisim Y = 0.25 × 42.5 = 10.625 g. Jawapan: B",
+        "en": "Reaction I: 4Li + O2 → 2Li2O, molar mass Li2O = 30 g mol-1, moles Li2O = 3.75 ÷ 30 = 0.125, so moles Li = 0.25. Reaction II: 2Li + Cl2 → 2LiCl, moles LiCl = 0.25, molar mass LiCl = 7 + 35.5 = 42.5 g mol-1, mass of Y = 0.25 × 42.5 = 10.625 g. Answer: B",
+        "zh": "反应 I：4Li + O2 → 2Li2O，Li2O 摩尔质量 30 g mol-1，摩尔数 = 3.75 ÷ 30 = 0.125，故 Li 为 0.25 mol。反应 II：2Li + Cl2 → 2LiCl，LiCl 为 0.25 mol，摩尔质量 7 + 35.5 = 42.5 g mol-1，Y 质量 = 0.25 × 42.5 = 10.625 g。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 34,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-35",
+      "questionNo": 35,
+      "questionText": "Persamaan ion berikut mewakili suatu tindak balas redoks.\n2XO4- + 16H+ + 10Br- → 2X2+ + 8H2O + 5Br2\nApakah perubahan nombor pengoksidaan bagi X dalam tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+7 kepada +4"
+        },
+        {
+          "label": "B",
+          "text": "+7 kepada +2"
+        },
+        {
+          "label": "C",
+          "text": "+6 kepada +4"
+        },
+        {
+          "label": "D",
+          "text": "+6 kepada +2"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam XO4-, nombor pengoksidaan X: x + 4(−2) = −1, jadi x = +7. Dalam X2+, nombor pengoksidaan X ialah +2. Jadi perubahan ialah +7 kepada +2. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam XO4-, nombor pengoksidaan X: x + 4(−2) = −1, jadi x = +7. Dalam X2+, nombor pengoksidaan X ialah +2. Jadi perubahan ialah +7 kepada +2. Jawapan: B",
+        "en": "In XO4-, the oxidation number of X satisfies x + 4(−2) = −1, so x = +7. In X2+, the oxidation number of X is +2. The change is therefore +7 to +2. Answer: B",
+        "zh": "XO4- 中 X 的氧化数满足 x + 4(−2) = −1，得 x = +7；X2+ 中 X 为 +2，故变化是由 +7 变为 +2。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 35,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-37",
+      "questionNo": 37,
+      "questionText": "Apakah nilai bahan api bagi butan-1-ol?\n[Diberi haba pembakaran butan-1-ol = -2675 kJ mol-1;\nJisim atom relatif: H = 1, C = 12, O = 16]",
+      "options": [
+        {
+          "label": "A",
+          "text": "55.73 kJ g-1"
+        },
+        {
+          "label": "B",
+          "text": "46.93 kJ g-1"
+        },
+        {
+          "label": "C",
+          "text": "41.15 kJ g-1"
+        },
+        {
+          "label": "D",
+          "text": "36.15 kJ g-1"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jisim molar butan-1-ol, C4H9OH = 4(12) + 10(1) + 16 = 74 g mol-1. Nilai bahan api = haba pembakaran ÷ jisim molar = 2675 ÷ 74 = 36.15 kJ g-1. Jawapan: D",
+      "explanations": {
+        "ms": "Jisim molar butan-1-ol, C4H9OH = 4(12) + 10(1) + 16 = 74 g mol-1. Nilai bahan api = haba pembakaran ÷ jisim molar = 2675 ÷ 74 = 36.15 kJ g-1. Jawapan: D",
+        "en": "Molar mass of butan-1-ol, C4H9OH = 4(12) + 10(1) + 16 = 74 g mol-1. Fuel value = heat of combustion ÷ molar mass = 2675 ÷ 74 = 36.15 kJ g-1. Answer: D",
+        "zh": "Butan-1-ol（C4H9OH）摩尔质量 = 4(12) + 10(1) + 16 = 74 g mol-1；nilai bahan api（燃料值）= 燃烧热 ÷ 摩尔质量 = 2675 ÷ 74 = 36.15 kJ g-1。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 37,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-38",
+      "questionNo": 38,
+      "questionText": "Persamaan berikut mewakili tindak balas pembentukan sejenis garam.\nBa(NO3)2 + Na2SO4 → BaSO4 + 2NaNO3   ΔH = -42 kJ mol-1\nBerapakah jisim mendakan yang terbentuk apabila 100 cm3 bagi setiap larutan dicampurkan dan suhu campuran tindak balas meningkat sebanyak 3 °C?\n[Muatan haba tentu larutan, C = 4.2 J g-1 °C-1; Ketumpatan larutan = 1 g cm-3; Jisim atom relatif: Ba = 137, S = 32, Na = 23, O = 16, N = 14]",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.55 g"
+        },
+        {
+          "label": "B",
+          "text": "6.99 g"
+        },
+        {
+          "label": "C",
+          "text": "10.20 g"
+        },
+        {
+          "label": "D",
+          "text": "13.98 g"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Haba yang dibebaskan, q = mcθ = (100 + 100) × 4.2 × 3 = 2520 J. Mol garam = q ÷ ΔH = 2520 ÷ 42000 = 0.06 mol. Jisim molar BaSO4 = 137 + 32 + 64 = 233 g mol-1, jadi jisim mendakan = 0.06 × 233 = 13.98 g. Jawapan: D",
+      "explanations": {
+        "ms": "Haba yang dibebaskan, q = mcθ = (100 + 100) × 4.2 × 3 = 2520 J. Mol garam = q ÷ ΔH = 2520 ÷ 42000 = 0.06 mol. Jisim molar BaSO4 = 137 + 32 + 64 = 233 g mol-1, jadi jisim mendakan = 0.06 × 233 = 13.98 g. Jawapan: D",
+        "en": "Heat released, q = mcθ = (100 + 100) × 4.2 × 3 = 2520 J. Moles of salt = q ÷ ΔH = 2520 ÷ 42000 = 0.06 mol. Molar mass of BaSO4 = 137 + 32 + 64 = 233 g mol-1, so mass of precipitate = 0.06 × 233 = 13.98 g. Answer: D",
+        "zh": "放热 q = mcθ = (100 + 100) × 4.2 × 3 = 2520 J；盐的摩尔数 = q ÷ ΔH = 2520 ÷ 42000 = 0.06 mol。BaSO4 摩尔质量 = 137 + 32 + 64 = 233 g mol-1，故 mendakan 质量 = 0.06 × 233 = 13.98 g。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 38,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-40",
+      "questionNo": 40,
+      "questionText": "Rajah 21 menunjukkan dua set eksperimen yang telah dijalankan ke atas dua jenis garam.\nRajah 21 — Set 1: Pepejal putih sebatian XCl2 + Air + Panaskan → Larutan tidak berwarna → Selepas 5 minit: Pepejal putih\nRajah 21 — Set 2: Pepejal putih sebatian XI2 + Air + Panaskan → Larutan tidak berwarna → Selepas 5 minit: Pepejal kuning\nApakah X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Barium"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium"
+        },
+        {
+          "label": "C",
+          "text": "Plumbum"
+        },
+        {
+          "label": "D",
+          "text": "Zink"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Set 1 menghasilkan pepejal putih yang larut semula apabila dipanaskan dan menjadi putih selepas disejukkan — ini ciri plumbum(II) klorida, PbCl2. Set 2 menghasilkan pepejal kuning, iaitu plumbum(II) iodida, PbI2. Kedua-dua sebatian ini hanya terbentuk dengan ion Pb2+, jadi X ialah plumbum. Barium klorida dan barium iodida kedua-duanya larut dalam air, manakala magnesium dan zink tidak memberikan mendakan kuning dengan iodida. Jawapan: C",
+      "explanations": {
+        "ms": "Set 1 menghasilkan pepejal putih yang larut semula apabila dipanaskan dan menjadi putih selepas disejukkan — ini ciri plumbum(II) klorida, PbCl2. Set 2 menghasilkan pepejal kuning, iaitu plumbum(II) iodida, PbI2. Kedua-dua sebatian ini hanya terbentuk dengan ion Pb2+, jadi X ialah plumbum. Barium klorida dan barium iodida kedua-duanya larut dalam air, manakala magnesium dan zink tidak memberikan mendakan kuning dengan iodida. Jawapan: C",
+        "en": "Set 1 gives a white solid that dissolves again when heated and turns white after cooling — the behaviour of lead(II) chloride, PbCl2. Set 2 gives a yellow solid, lead(II) iodide, PbI2. Both compounds need Pb2+ ions, so X is lead. Barium chloride and iodide are both soluble, while magnesium and zinc do not give a yellow iodide precipitate. Answer: C",
+        "zh": "Set 1 生成受热溶解、冷却后又变白的白色固体，这是 plumbum(II) klorida（PbCl2）的特征；Set 2 生成黄色固体，即 plumbum(II) iodida（PbI2）。两者都需 Pb2+，故 X 是 plumbum（铅）。Barium 的氯化物与碘化物都溶于水，magnesium 与 zink 的碘化物不是黄色 mendakan。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 40,
+        "file": "2022 SPM Kimia.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.23.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    1,
+    8,
+    19,
+    25,
+    28,
+    36,
+    39
+  ],
+  "omittedNote": "Soalan 1, 8, 19, 25, 28, 36 dan 39 dikecualikan kerana jawapannya hanya boleh ditentukan dengan membaca lukisan/foto/graf asal: Q1 lengkung perubahan keadaan jirim, Q8 empat ilustrasi ikatan hidrogen, Q19 empat formula struktur sebagai pilihan, Q25 tiada label bahan pada rajah kekenyalan, Q28 foto produk tanpa label, Q36 gambar rajah pemutusan/pembentukan ikatan dengan takuk Z, Q39 foto radas + lakaran graf sebagai pilihan.",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2021-2022 Kimia Jawapan (Jwp compilation) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
