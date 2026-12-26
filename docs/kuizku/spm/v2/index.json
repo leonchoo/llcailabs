@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.21.0",
+  "packVersion": "2.22.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "subjects": [
     {
       "subjectCode": "sejarah",
@@ -21,7 +21,7 @@
               "file": "sejarah/k1/2015.json",
               "questionCount": 40,
               "bytes": 119594,
-              "sha256": "bcd86d05ce4e43371ef12202c521067f6e03bc5f74e0a3a35bd97757e1aa655a",
+              "sha256": "3e738a6b170bed8b9873e17a53251fdde5416174cf38a85a7d03d37fa3f8cd79",
               "languages": [
                 "ms",
                 "en",
@@ -33,7 +33,7 @@
               "file": "sejarah/k1/2018.json",
               "questionCount": 39,
               "bytes": 93579,
-              "sha256": "4e11b5404479d56eb2bc4d190f14b57d2e6c734efdb77d0c4cef39ba84af8f44",
+              "sha256": "7c5c9e3377660d16afb0a3fd14d4a767d03f9594e34c3fa58cca6145d468b773",
               "languages": [
                 "ms",
                 "en",
@@ -45,7 +45,7 @@
               "file": "sejarah/k1/2021.json",
               "questionCount": 40,
               "bytes": 95202,
-              "sha256": "8d13b44b08233a35d4e899e358c06344d491253dd836019a66751a81bd89ea4b",
+              "sha256": "eb2403b2a9efbea0d3c9459711c5548a5c92f94cd4b32958d3e6244f7747f754",
               "languages": [
                 "ms",
                 "en",
@@ -57,7 +57,7 @@
               "file": "sejarah/k1/2022.json",
               "questionCount": 40,
               "bytes": 90287,
-              "sha256": "fc9f7cbba8acd221e238a073b619b65a3221324a3457d2c685a89ff4a4c0b0b6",
+              "sha256": "bc673e4394a339c7a7175681223cd2fdc9ec13e257c9c8c99ab9875530bc679e",
               "languages": [
                 "ms",
                 "en",
@@ -69,7 +69,7 @@
               "file": "sejarah/k1/2023.json",
               "questionCount": 40,
               "bytes": 95542,
-              "sha256": "1b51e8fd9b198be2ddde43adb4e388360dff834e18b699d9ec6d2d386d119f2b",
+              "sha256": "c1be11d32a87b798ec50f120c4043498a4cce1178edf75bb5db7470c5e3dcbae",
               "languages": [
                 "ms",
                 "en",
@@ -81,7 +81,7 @@
               "file": "sejarah/k1/2024.json",
               "questionCount": 40,
               "bytes": 112327,
-              "sha256": "d3cdf6101da90275360b350296ff0d60da1d1a6cb16a1d6eaa8f61af74d582b9",
+              "sha256": "1d06c79f101007a5d32a013d00c04bc33b82a3052a36f5fa5a35a3f6fa061d40",
               "languages": [
                 "ms",
                 "en",
@@ -101,7 +101,7 @@
               "file": "sejarah/k1u/2016.json",
               "questionCount": 40,
               "bytes": 91252,
-              "sha256": "c67d2f55e6e51e55b091d374f395b2b8c0f73649783ddfa9a71f7f55a42aee0c",
+              "sha256": "bfda6f96b74f6511dc9eeb3d888a0db3480cb00c80c3b05fd89ebe274797d604",
               "languages": [
                 "ms",
                 "en",
@@ -113,7 +113,7 @@
               "file": "sejarah/k1u/2017.json",
               "questionCount": 39,
               "bytes": 90868,
-              "sha256": "8243470eaf070bd44f4d37e3f002bef0097c16527a76719c68829e437a8b8148",
+              "sha256": "3a4a59e9b56b7c1716256d01c79f0b2d6a3dfd7b2e860510539d9d67970fb29e",
               "languages": [
                 "ms",
                 "en",
@@ -125,7 +125,7 @@
               "file": "sejarah/k1u/2018.json",
               "questionCount": 40,
               "bytes": 90715,
-              "sha256": "7c123b48d6ac2ca5ed08320cde1a460043c0d0beb2b3785e54ae1697365f3365",
+              "sha256": "e32a4040004d16f637e9575bf35b1255f8b846692c2b7db91786b88bf925d7b3",
               "languages": [
                 "ms",
                 "en",
@@ -137,7 +137,7 @@
               "file": "sejarah/k1u/2019.json",
               "questionCount": 40,
               "bytes": 87491,
-              "sha256": "3f45a0b51fee3edbac3c326e27bfffd6462c5eaf0440193974720a5b7dcaee8a",
+              "sha256": "1bfc98a7d6d7e0397ad820919529ab0091d8d66b9f360378a40a7434b29794b0",
               "languages": [
                 "ms",
                 "en",
@@ -149,7 +149,7 @@
               "file": "sejarah/k1u/2020.json",
               "questionCount": 40,
               "bytes": 85320,
-              "sha256": "08b7668ddbfbff3c77146ea58f11dd6df2aec5dfb4de5ff45666885016f1447b",
+              "sha256": "6232bcbf05bb4e031a84fd3951c5e9f09759a42a6032859ed0c79dd163585fba",
               "languages": [
                 "ms",
                 "en",
@@ -161,7 +161,7 @@
               "file": "sejarah/k1u/2022.json",
               "questionCount": 40,
               "bytes": 94165,
-              "sha256": "9fab3246c132b23643cf481224c533d8107e5229f3eb502e067dd01d158e6ccb",
+              "sha256": "c37447cbae6150c2392a1b91ac8926c7dc28ac5931f40b10f5be937fec92d8d5",
               "languages": [
                 "ms",
                 "en",
@@ -173,7 +173,7 @@
               "file": "sejarah/k1u/2024.json",
               "questionCount": 40,
               "bytes": 96669,
-              "sha256": "5bb61e47ed0fcf347dedd7a53ae5a019d545f82a1f60bddf5da9822060a97a68",
+              "sha256": "a6385689415bc65bdb494e382679c414c5c37657efe1b05fc6ffd6128367097f",
               "languages": [
                 "ms",
                 "en",
@@ -185,7 +185,7 @@
               "file": "sejarah/k1u/2025.json",
               "questionCount": 40,
               "bytes": 92192,
-              "sha256": "b339b7fc4b641778b16254ef89073432d6c45520b30b1d523de60f3d50e3fda6",
+              "sha256": "87cf5156a2b6758ac01d931e500d267796477b8b2b02185d0b3e43bf2a67b9fe",
               "languages": [
                 "ms",
                 "en",
@@ -213,7 +213,7 @@
               "file": "prinsip-perakaunan/k1/2015.json",
               "questionCount": 40,
               "bytes": 99123,
-              "sha256": "0bf9f097d0184e4ba846c832f4bcc1acd90d5b108a140e437fa164141887ad63",
+              "sha256": "6e224e50caad8deda029ee42c12d7eb042ad04274311f0cd0fa0b8e1d9fb5fc1",
               "languages": [
                 "ms",
                 "en",
@@ -225,7 +225,7 @@
               "file": "prinsip-perakaunan/k1/2016.json",
               "questionCount": 40,
               "bytes": 94013,
-              "sha256": "bda1e6896b78e27c448ce99d4dcd55e367037dbb95cfc1de2c5f51651482eeeb",
+              "sha256": "8db5b1ee6393c57d92eb5a05e8da51c3f06804fdedad91c8f3b99a358e5caac2",
               "languages": [
                 "ms",
                 "en",
@@ -237,7 +237,7 @@
               "file": "prinsip-perakaunan/k1/2017.json",
               "questionCount": 40,
               "bytes": 103138,
-              "sha256": "5c8506d70fd157adbb49b5a2ecebf355ea4ce9addd1536310b64ace17844eb4d",
+              "sha256": "c6a9aac019375d2f9956bf671d1c0e150ba174bff4d221a5e107a95428648186",
               "languages": [
                 "ms",
                 "en",
@@ -249,7 +249,7 @@
               "file": "prinsip-perakaunan/k1/2018.json",
               "questionCount": 40,
               "bytes": 105605,
-              "sha256": "bccb5a2aa9ed81819e2eb10accbd0be730394cf9bee698e29d6714b488a3934f",
+              "sha256": "36fa9010c8114f3c7b4c025903b18aa0b6b295d87053ae7782a71571fad74650",
               "languages": [
                 "ms",
                 "en",
@@ -261,7 +261,7 @@
               "file": "prinsip-perakaunan/k1/2019.json",
               "questionCount": 40,
               "bytes": 92139,
-              "sha256": "a9abc93d442865ebc97d2eabea24b2a882761f765579c221cae67c526e1e39fa",
+              "sha256": "ac824310b7813e5486e718860768dc9c0fdb32e66bbaf97ffbf9c142a91fb91a",
               "languages": [
                 "ms",
                 "en",
@@ -273,7 +273,7 @@
               "file": "prinsip-perakaunan/k1/2020.json",
               "questionCount": 40,
               "bytes": 106307,
-              "sha256": "ef63eaee26804ba6105d9e53a608d3066573176f19de6311076fcceb64ae65ba",
+              "sha256": "911380be4fc029303053a613d8ee3edef9dfbf82ccd18426d3c89ae08ff46f4f",
               "languages": [
                 "ms",
                 "en",
@@ -285,7 +285,7 @@
               "file": "prinsip-perakaunan/k1/2021.json",
               "questionCount": 40,
               "bytes": 116096,
-              "sha256": "bbf6111e1aa5640c6e3973c2c78c62640cd21dcc060f4ee85ba04127745d9ca0",
+              "sha256": "f627efb86ed999dfdd9f2dc7d1215580983f7d5565ec50f5e34b3ad84629c764",
               "languages": [
                 "ms",
                 "en",
@@ -297,7 +297,7 @@
               "file": "prinsip-perakaunan/k1/2022.json",
               "questionCount": 40,
               "bytes": 115573,
-              "sha256": "e68ddc67bbdce42e1a398cfe21bbcb1f6f820ce65e5b903782a0f3f133febca4",
+              "sha256": "d5c5a82450fe7129338d45e194c0812a5acdf241cb93ee97e42bb4277c067d73",
               "languages": [
                 "ms",
                 "en",
@@ -309,7 +309,7 @@
               "file": "prinsip-perakaunan/k1/2023.json",
               "questionCount": 40,
               "bytes": 95640,
-              "sha256": "f458820a6f22f6609bede5d3c43f6f00904a613b9cd031f6a675fa5719019897",
+              "sha256": "a79ec1b3b9343bfb53b2a9f4fc5ef8df08f5e58db680064e27c7ce599c98bf4d",
               "languages": [
                 "ms",
                 "en",
@@ -321,7 +321,7 @@
               "file": "prinsip-perakaunan/k1/2024.json",
               "questionCount": 40,
               "bytes": 102938,
-              "sha256": "7d52b1146acf9df959cba82e5dda7b5fef51f336e37e21efc1ba40e59f81e0ce",
+              "sha256": "76ded9ae398dda87995e26746bf5700afcb03130e413e73afc08c3ea798aff03",
               "languages": [
                 "ms",
                 "en",
@@ -349,7 +349,7 @@
               "file": "geografi/k1/2021.json",
               "questionCount": 30,
               "bytes": 73121,
-              "sha256": "12a4eee9c1710332b8064bb61dacb8dcc614360ab03d5ee85a3601ccb15fb904",
+              "sha256": "4a4307ea5d2f60d5754385e636bf8dae83ad14c823f329698c7cc3fd8aecc494",
               "languages": [
                 "ms",
                 "en",
@@ -377,7 +377,7 @@
               "file": "perniagaan/k1/2018.json",
               "questionCount": 38,
               "bytes": 107042,
-              "sha256": "57057509147b249dc658691a01a26e6d0c0d8fa8749e3f43e31cd36cf646c77f",
+              "sha256": "b5a781193e866c9fd8982e99a7f05ba438e0669086a281864f200ce2ef0ef8a8",
               "languages": [
                 "ms",
                 "en",
@@ -405,7 +405,35 @@
               "file": "biologi/k1/2021.json",
               "questionCount": 20,
               "bytes": 61711,
-              "sha256": "a846aeb74799aafd4dcfdeb9c1af057f81f7417407f36771f5c672a9f9a7c723",
+              "sha256": "2198d33cc6aa056bc822778e78e5e52c077a0f33ee5e7d65f93044acd14d9a76",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "kimia",
+      "nameMs": "Kimia",
+      "nameEn": "Chemistry",
+      "nameZh": "化学",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2021,
+              "file": "kimia/k1/2021.json",
+              "questionCount": 29,
+              "bytes": 79617,
+              "sha256": "29fa32d5619915cf17d462594bc099e104826a99899ee9fe84680c203847e52d",
               "languages": [
                 "ms",
                 "en",

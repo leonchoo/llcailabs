@@ -1,0 +1,1573 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "kimia",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 29,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-03",
+      "questionNo": 3,
+      "questionText": "Seorang penduduk di Kampung Sentosa membuat aduan kepada Jabatan Air bahawa bil air rumahnya melonjak naik secara drastik. Pegawai jabatan itu mendapati terdapat kebocoran paip air bawah tanah di kawasan rumahnya dengan menggunakan sebuah alat pengesan.\n\nApakah bahan dalam alat pengesan yang digunakan oleh pegawai itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karbon-14"
+        },
+        {
+          "label": "B",
+          "text": "Kobalt-60"
+        },
+        {
+          "label": "C",
+          "text": "Fosforus-32"
+        },
+        {
+          "label": "D",
+          "text": "Natrium-24"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Natrium-24 ialah isotop radioaktif yang digunakan sebagai pengesan kebocoran. Sinaran yang dipancarkan dapat dikesan oleh alat pengesan, jadi lokasi kebocoran paip air bawah tanah dapat ditentukan. Karbon-14 digunakan untuk penentu tarikh, Kobalt-60 untuk radioterapi dan Fosforus-32 untuk kajian penyerapan baja oleh tumbuhan. Jawapan: D",
+      "explanations": {
+        "ms": "Natrium-24 ialah isotop radioaktif yang digunakan sebagai pengesan kebocoran. Sinaran yang dipancarkan dapat dikesan oleh alat pengesan, jadi lokasi kebocoran paip air bawah tanah dapat ditentukan. Karbon-14 digunakan untuk penentu tarikh, Kobalt-60 untuk radioterapi dan Fosforus-32 untuk kajian penyerapan baja oleh tumbuhan. Jawapan: D",
+        "en": "Natrium-24 (sodium-24) is the radioactive isotope used as a leakage tracer. The radiation it emits can be picked up by a detector, so the position of the underground water pipe leak can be located. Karbon-14 is used for dating, Kobalt-60 for radiotherapy and Fosforus-32 for studying fertiliser uptake by plants. Answer: D",
+        "zh": "Natrium-24（钠-24）是可作为泄漏示踪的放射性同位素，它放出的射线能被探测仪测到，因此可定位地下水管漏水的位置。Karbon-14（碳-14）用于定年，Kobalt-60（钴-60）用于放射治疗，Fosforus-32（磷-32）用于研究植物吸收 baja（肥料）。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 3,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-04",
+      "questionNo": 4,
+      "questionText": "Antara yang berikut, bahan manakah yang bersamaan dengan 1 mol?\n\n[Pemalar Avogadro, NA = 6.02 × 1023 mol-1]\n\n[Jisim atom relatif: Na = 23, Cl = 35.5]\n\n[Isi padu molar gas pada keadaan bilik = 24 dm3 mol–1]\n\nI Zink klorida mengandungi 6.02 × 1024 formula unit\n\nII Natrium klorida mempunyai jisim 58.5 g\n\nIII Isi padu gas karbon dioksida pada keadaan bilik adalah 2400 cm3\n\nIV Ferum mengandungi 6.02 × 1023 atom",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "III dan IV"
+        },
+        {
+          "label": "D",
+          "text": "II dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jisim molar natrium klorida, NaCl = 23 + 35.5 = 58.5 g mol–1, jadi 58.5 g natrium klorida ialah 1 mol. Ferum yang mengandungi 6.02 × 1023 atom juga bersamaan 1 mol kerana 6.02 × 1023 ialah pemalar Avogadro. Zink klorida dengan 6.02 × 1024 formula unit ialah 10 mol, manakala 2400 cm3 gas karbon dioksida (2.4 dm3) pada keadaan bilik hanya 0.1 mol. Jawapan: D",
+      "explanations": {
+        "ms": "Jisim molar natrium klorida, NaCl = 23 + 35.5 = 58.5 g mol–1, jadi 58.5 g natrium klorida ialah 1 mol. Ferum yang mengandungi 6.02 × 1023 atom juga bersamaan 1 mol kerana 6.02 × 1023 ialah pemalar Avogadro. Zink klorida dengan 6.02 × 1024 formula unit ialah 10 mol, manakala 2400 cm3 gas karbon dioksida (2.4 dm3) pada keadaan bilik hanya 0.1 mol. Jawapan: D",
+        "en": "Molar mass of natrium klorida, NaCl = 23 + 35.5 = 58.5 g mol–1, so 58.5 g of sodium chloride is 1 mol. Ferum containing 6.02 × 1023 atoms is also 1 mol because 6.02 × 1023 is the Avogadro constant. Zink klorida with 6.02 × 1024 formula units is 10 mol, while 2400 cm3 of carbon dioxide gas (2.4 dm3) at room conditions is only 0.1 mol. Answer: D",
+        "zh": "Natrium klorida（NaCl）的 jisim molar = 23 + 35.5 = 58.5 g mol⁻¹，所以 58.5 g 就是 1 mol。含有 6.02 × 10²³ 个 atom 的 Ferum（铁）也是 1 mol，因为 6.02 × 10²³ 就是 pemalar Avogadro（阿伏加德罗常数）。含 6.02 × 10²⁴ formula unit 的 Zink klorida 是 10 mol；而 2400 cm³（2.4 dm³）karbon dioksida 在 bilik 条件下只有 0.1 mol。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 4,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-05",
+      "questionNo": 5,
+      "questionText": "Rajah 2 menunjukkan susunan radas untuk menentukan formula empirik bagi suatu logam oksida.\n\nRajah 2: Magnesium + Panaskan\n\nAntara yang berikut, logam manakah yang menggunakan kaedah yang sama untuk menentukan formula empiriknya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stanum"
+        },
+        {
+          "label": "B",
+          "text": "Ferum"
+        },
+        {
+          "label": "C",
+          "text": "Zink"
+        },
+        {
+          "label": "D",
+          "text": "Kuprum"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rajah 2 menunjukkan magnesium dipanaskan dalam udara, iaitu kaedah pembakaran logam reaktif untuk membentuk oksida logam. Logam reaktif seperti Magnesium (Mg), Aluminium (Al) dan Zink (Zn) boleh menggunakan kaedah ini kerana dapat bertindak balas terus dengan oksigen. Ferum dan Kuprum kurang reaktif, jadi formula empirik oksidanya ditentukan dengan menurunkan oksida logam menggunakan gas hidrogen. Jawapan: C",
+      "explanations": {
+        "ms": "Rajah 2 menunjukkan magnesium dipanaskan dalam udara, iaitu kaedah pembakaran logam reaktif untuk membentuk oksida logam. Logam reaktif seperti Magnesium (Mg), Aluminium (Al) dan Zink (Zn) boleh menggunakan kaedah ini kerana dapat bertindak balas terus dengan oksigen. Ferum dan Kuprum kurang reaktif, jadi formula empirik oksidanya ditentukan dengan menurunkan oksida logam menggunakan gas hidrogen. Jawapan: C",
+        "en": "Rajah 2 shows magnesium being heated in air, which is the combustion method used for reactive metals to form a metal oxide. Reactive metals such as Magnesium (Mg), Aluminium (Al) and Zink (Zn) can use this method because they react directly with oxygen. Ferum and Kuprum are less reactive, so the empirical formula of their oxides is found by reducing the metal oxide with hydrogen gas. Answer: C",
+        "zh": "Rajah 2 是 magnesium 在空气中加热，属于用 pembakaran（燃烧）让 logam reaktif （活泼金属）生成 oksida logam 的方法。像 Magnesium（Mg）、Aluminium（Al）、Zink（Zn）这类活跃金属可直接与 oksigen 反应，可用同一方法。Ferum 与 Kuprum 较不活泼，其 oksida 的 formula empirik 要用 hidrogen 还原 oksida logam 来求。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 5,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-06",
+      "questionNo": 6,
+      "questionText": "Jadual 1 menunjukkan nombor proton bagi dua unsur dalam Kumpulan 18 dalam Jadual Berkala Unsur.\n\nUnsur: X | Nombor proton: 2\n\nUnsur: Y | Nombor proton: 18\n\nAntara yang berikut, pernyataan manakah yang betul tentang X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Saiz atom Y lebih kecil daripada X"
+        },
+        {
+          "label": "B",
+          "text": "Takat lebur Y lebih tinggi daripada X"
+        },
+        {
+          "label": "C",
+          "text": "Daya tarikan antara atom X lebih kuat daripada Y"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan petala berisi elektron bagi atom X lebih banyak daripada Y"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "X dengan nombor proton 2 ialah Helium (susunan elektron 2) dan Y dengan nombor proton 18 ialah Argon (susunan elektron 2.8.8). Kedua-duanya gas noble dalam Kumpulan 18. Menuruni kumpulan, saiz atom bertambah dan daya tarikan antara atom menjadi lebih kuat kerana bilangan elektron dan petala berisi elektron bertambah. Oleh itu takat lebur Y (Argon) lebih tinggi daripada X (Helium). Jawapan: B",
+      "explanations": {
+        "ms": "X dengan nombor proton 2 ialah Helium (susunan elektron 2) dan Y dengan nombor proton 18 ialah Argon (susunan elektron 2.8.8). Kedua-duanya gas noble dalam Kumpulan 18. Menuruni kumpulan, saiz atom bertambah dan daya tarikan antara atom menjadi lebih kuat kerana bilangan elektron dan petala berisi elektron bertambah. Oleh itu takat lebur Y (Argon) lebih tinggi daripada X (Helium). Jawapan: B",
+        "en": "X with proton number 2 is Helium (electron arrangement 2) and Y with proton number 18 is Argon (electron arrangement 2.8.8); both are noble gases in Kumpulan 18. Going down the group the atomic size increases and the forces between atoms become stronger because the number of electrons and filled electron shells increases. Hence the takat lebur of Y (Argon) is higher than X (Helium). Answer: B",
+        "zh": "proton number 为 2 的 X 是 Helium（susunan elektron 2），proton number 为 18 的 Y 是 Argon（2.8.8），两者都是 Kumpulan 18 的 gas noble（惰性气体）。沿该族向下，原子变大，分子间（原子间）作用力因 elektron 与 petala berisi elektron 增多而变强，所以 Y（Argon）的 takat lebur 高于 X（Helium）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 6,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Rajah 3 menunjukkan formula dua ion bagi unsur Y.\n\nRajah 3: [Y(CN)6]3– dan [Y(CN)6]4–\n\nAntara yang berikut, logam manakah ialah unsur Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ferum"
+        },
+        {
+          "label": "B",
+          "text": "Zink"
+        },
+        {
+          "label": "C",
+          "text": "Kalsium"
+        },
+        {
+          "label": "D",
+          "text": "Aluminium"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Unsur Y membentuk dua ion dengan nombor pengoksidaan yang berbeza, iaitu +3 dalam [Y(CN)6]3– dan +4 dalam [Y(CN)6]4–. Unsur peralihan ialah satu-satunya kumpulan unsur yang mempunyai lebih daripada satu nombor pengoksidaan. Antara pilihan, Ferum ialah unsur peralihan, manakala Zink, Kalsium dan Aluminium mempunyai satu nombor pengoksidaan sahaja. Jawapan: A",
+      "explanations": {
+        "ms": "Unsur Y membentuk dua ion dengan nombor pengoksidaan yang berbeza, iaitu +3 dalam [Y(CN)6]3– dan +4 dalam [Y(CN)6]4–. Unsur peralihan ialah satu-satunya kumpulan unsur yang mempunyai lebih daripada satu nombor pengoksidaan. Antara pilihan, Ferum ialah unsur peralihan, manakala Zink, Kalsium dan Aluminium mempunyai satu nombor pengoksidaan sahaja. Jawapan: A",
+        "en": "Element Y forms two ions with different oxidation numbers, +3 in [Y(CN)6]3– and +4 in [Y(CN)6]4–. Unsur peralihan are the only group of elements with more than one oxidation number. Among the options, Ferum is a transition element, while Zink, Kalsium and Aluminium have only one oxidation number. Answer: A",
+        "zh": "Unsur Y 形成两个 nombor pengoksidaan 不同的离子：[Y(CN)₆]³⁻ 中为 +3，[Y(CN)₆]⁴⁻ 中为 +4。只有 unsur peralihan（过渡元素）具有超过一个 nombor pengoksidaan。选项中 Ferum 是过渡元素，而 Zink、Kalsium、Aluminium 只有一个 nombor pengoksidaan。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 7,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Rajah 4 menunjukkan satu ilustrasi perbualan antara atom P dan atom Q.\n\nAtom P: Saya berada dalam kumpulan 14 dalam Jadual Berkala Unsur\n\nAtom Q: Saya berada dalam kumpulan 17 dalam Jadual Berkala Unsur\n\nApakah jenis ikatan kimia yang akan terbentuk antara atom P dan atom Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ion"
+        },
+        {
+          "label": "B",
+          "text": "Logam"
+        },
+        {
+          "label": "C",
+          "text": "Datif"
+        },
+        {
+          "label": "D",
+          "text": "Kovalen"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Atom P berada dalam Kumpulan 14, jadi mempunyai 4 elektron valens. Atom Q berada dalam Kumpulan 17, jadi mempunyai 7 elektron valens. Kedua-duanya atom bukan logam, jadi elektron dikongsi bersama untuk mencapai susunan elektron oktett yang stabil, membentuk ikatan kovalen. Ikatan ion hanya berlaku antara atom logam dan atom bukan logam. Jawapan: D",
+      "explanations": {
+        "ms": "Atom P berada dalam Kumpulan 14, jadi mempunyai 4 elektron valens. Atom Q berada dalam Kumpulan 17, jadi mempunyai 7 elektron valens. Kedua-duanya atom bukan logam, jadi elektron dikongsi bersama untuk mencapai susunan elektron oktett yang stabil, membentuk ikatan kovalen. Ikatan ion hanya berlaku antara atom logam dan atom bukan logam. Jawapan: D",
+        "en": "Atom P is in Kumpulan 14, so it has 4 valence electrons. Atom Q is in Kumpulan 17, so it has 7 valence electrons. Both are non-metal atoms, so electrons are shared to reach a stable octet electron arrangement, forming an ikatan kovalen. An ikatan ion only forms between a metal atom and a non-metal atom. Answer: D",
+        "zh": "Atom P 属 Kumpulan 14，有 4 个 elektron valens；atom Q 属 Kumpulan 17，有 7 个 elektron valens。两者都是 bukan logam，通过共用 elektron 达到稳定的 oktet 结构，形成 ikatan kovalen（共价键）。ikatan ion（离子键）只发生在 logam 与 bukan logam 之间。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 8,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-09",
+      "questionNo": 9,
+      "questionText": "Rajah 5 menunjukkan perbualan antara dua orang murid.\n\nMurid 1: Magnesium oksida tidak boleh mengalirkan arus elektrik dalam keadaan pepejal, tetapi boleh mengalirkan arus elektrik dalam keadaan leburan.\n\nMurid 2: Magnesium mengalirkan arus elektrik dalam keadaan pepejal dan leburan.\n\nAntara yang berikut, penerangan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnesium: Terdiri daripada atom-atom | Magnesium oksida: Terdiri daripada ion-ion"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium: Mengandungi elektron yang dinyah setempat dalam keadaan pepejal | Magnesium oksida: Mengandungi ion yang bebas bergerak dalam keadaan leburan"
+        },
+        {
+          "label": "C",
+          "text": "Magnesium: Atom-atom diikat oleh ikatan logam yang kuat | Magnesium oksida: Ion-ion dipegang oleh daya elektrostatik yang kuat"
+        },
+        {
+          "label": "D",
+          "text": "Magnesium: Mempunyai struktur kekisi yang kuat | Magnesium oksida: Mempunyai struktur kekisi yang lemah"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Magnesium ialah logam. Elektron valensnya boleh dinyah setempatkan walaupun dalam keadaan pepejal, membentuk lautan elektron, jadi magnesium mengalirkan arus elektrik dalam keadaan pepejal dan leburan. Magnesium oksida ialah sebatian ionik: dalam keadaan pepejal ion-ion terikat oleh daya elektrostatik yang kuat dan tidak bergerak, tetapi dalam keadaan leburan ion-ion bebas bergerak. Jawapan: B",
+      "explanations": {
+        "ms": "Magnesium ialah logam. Elektron valensnya boleh dinyah setempatkan walaupun dalam keadaan pepejal, membentuk lautan elektron, jadi magnesium mengalirkan arus elektrik dalam keadaan pepejal dan leburan. Magnesium oksida ialah sebatian ionik: dalam keadaan pepejal ion-ion terikat oleh daya elektrostatik yang kuat dan tidak bergerak, tetapi dalam keadaan leburan ion-ion bebas bergerak. Jawapan: B",
+        "en": "Magnesium is a metal. Its valence electrons are delocalised even in the solid state, forming a sea of electrons, so magnesium conducts electricity in both solid and molten states. Magnesium oksida is an ionic compound: in the solid state the ions are held by strong electrostatic forces and cannot move, but in the molten state the ions move freely. Answer: B",
+        "zh": "Magnesium 是 logam，即使在 pepejal 状态下 elektron valens 也能 dinyah setempat 形成 lautan elektron，因此 pepejal 与 leburan 状态都能导电。Magnesium oksida 是 sebatian ionik（离子化合物）：pepejal 时 ion 被强的 daya elektrostatik 固定不能移动，leburan 时 ion 才自由移动。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 9,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-12",
+      "questionNo": 12,
+      "questionText": "Rajah 8 menunjukkan pemerhatian bagi suatu eksperimen apabila bahan X ditambah ke dalam dua larutan.\n\nSet I: Bahan X + asid nitrik → larutan tidak berwarna\n\nSet II: Bahan X + larutan natrium hidroksida → Bahan X tidak larut, masih pepejal\n\nApakah bahan X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MgO"
+        },
+        {
+          "label": "B",
+          "text": "Al2O3"
+        },
+        {
+          "label": "C",
+          "text": "Cl2O7"
+        },
+        {
+          "label": "D",
+          "text": "P4O10"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Set I: bahan X bertindak balas dengan asid nitrik (asid) menghasilkan larutan tidak berwarna, jadi X ialah oksida bes. Set II: bahan X tidak bertindak balas dengan larutan natrium hidroksida (alkali), jadi X bukan oksida amfoterik. MgO ialah oksida bes logam Kumpulan 2; Al2O3 amfoterik (bertindak balas dengan asid dan alkali), manakala Cl2O7 dan P4O10 ialah oksida asid. Jawapan: A",
+      "explanations": {
+        "ms": "Set I: bahan X bertindak balas dengan asid nitrik (asid) menghasilkan larutan tidak berwarna, jadi X ialah oksida bes. Set II: bahan X tidak bertindak balas dengan larutan natrium hidroksida (alkali), jadi X bukan oksida amfoterik. MgO ialah oksida bes logam Kumpulan 2; Al2O3 amfoterik (bertindak balas dengan asid dan alkali), manakala Cl2O7 dan P4O10 ialah oksida asid. Jawapan: A",
+        "en": "Set I: substance X reacts with asid nitrik (an acid) to give a colourless solution, so X is an oksida bes. Set II: substance X does not react with larutan natrium hidroksida (an alkali), so X is not amphoteric. MgO is a basic metal oxide of a Kumpulan 2 element; Al2O3 is amphoteric (reacts with both acid and alkali), while Cl2O7 and P4O10 are acidic oxides. Answer: A",
+        "zh": "Set I：bahan X 与 asid nitrik（酸）反应得到 tidak berwarna 的溶液，说明 X 是 oksida bes（碱性氧化物）。Set II：X 不与 larutan natrium hidroksida（碱）反应，说明它不是 amfoterik。MgO 是 Kumpulan 2 金属的 oksida bes；Al2O3 是 amfoterik（既与酸又与碱反应），Cl2O7 与 P4O10 则是 oksida asid。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 12,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-13",
+      "questionNo": 13,
+      "questionText": "Rajah 9 menunjukkan suatu eksperimen untuk menghasilkan garam R.\n\nRajah 9: Larutan Pb(NO3)2 + Larutan ZnSO4 → Garam R (mendakan)\n\nApakah larutan garam yang boleh digunakan untuk menggantikan larutan Pb(NO3)2 untuk menghasilkan garam yang mempunyai keterlarutan yang sama seperti garam R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cu(NO3)2"
+        },
+        {
+          "label": "B",
+          "text": "Ca(NO3)2"
+        },
+        {
+          "label": "C",
+          "text": "Fe(NO3)2"
+        },
+        {
+          "label": "D",
+          "text": "Mg(NO3)2"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam Rajah 9, Pb(NO3)2 bertindak balas dengan ZnSO4 menghasilkan garam R yang merupakan mendakan, iaitu PbSO4. PbSO4 ialah garam sulfat yang tidak larut dalam air. Untuk mendapat garam sulfat lain yang juga tidak larut, larutan nitrat logam yang sulfatnya tidak larut perlu digunakan. CaSO4 juga tidak larut, jadi Ca(NO3)2 boleh menggantikan Pb(NO3)2. CuSO4, FeSO4 dan MgSO4 pula larut dalam air. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam Rajah 9, Pb(NO3)2 bertindak balas dengan ZnSO4 menghasilkan garam R yang merupakan mendakan, iaitu PbSO4. PbSO4 ialah garam sulfat yang tidak larut dalam air. Untuk mendapat garam sulfat lain yang juga tidak larut, larutan nitrat logam yang sulfatnya tidak larut perlu digunakan. CaSO4 juga tidak larut, jadi Ca(NO3)2 boleh menggantikan Pb(NO3)2. CuSO4, FeSO4 dan MgSO4 pula larut dalam air. Jawapan: B",
+        "en": "In Rajah 9, Pb(NO3)2 reacts with ZnSO4 to give salt R, which is a mendakan (precipitate), namely PbSO4. PbSO4 is a sulphate salt that is insoluble in water. To obtain another insoluble sulphate salt, a metal nitrate solution whose sulphate is also insoluble must be used. CaSO4 is also insoluble, so Ca(NO3)2 can replace Pb(NO3)2, whereas CuSO4, FeSO4 and MgSO4 are soluble. Answer: B",
+        "zh": "Rajah 9 中 Pb(NO₃)₂ 与 ZnSO₄ 反应生成 garam R，即 mendakan（沉淀）PbSO₄。PbSO₄ 是不溶于水的 garam sulfat。要得到另一种同样不溶的 sulfat 盐，需换用其 sulfat 也不溶的 logam nitrat 溶液。CaSO₄ 也不溶，所以 Ca(NO3)2 可取代 Pb(NO3)2；而 CuSO4、FeSO4、MgSO4 都溶于水。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 13,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-16",
+      "questionNo": 16,
+      "questionText": "Piuter ialah campuran antara R, kuprum dan antimoni.\n\nApakah R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Plumbum"
+        },
+        {
+          "label": "B",
+          "text": "Stanum"
+        },
+        {
+          "label": "C",
+          "text": "Argentum"
+        },
+        {
+          "label": "D",
+          "text": "Karbon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Piuter ialah aloi yang mengandungi stanum (95%), kuprum (1.5%) dan antimoni (3.5%). Jadi R ialah Stanum. Plumbum, Argentum dan Karbon bukan komponen piuter. Jawapan: B",
+      "explanations": {
+        "ms": "Piuter ialah aloi yang mengandungi stanum (95%), kuprum (1.5%) dan antimoni (3.5%). Jadi R ialah Stanum. Plumbum, Argentum dan Karbon bukan komponen piuter. Jawapan: B",
+        "en": "Pewter (piuter) is an alloy containing tin (95%), copper (1.5%) and antimony (3.5%). Therefore R is Stanum (tin). Plumbum, Argentum and Karbon are not components of pewter. Answer: B",
+        "zh": "Piuter（白镴）是含 stanum（锡）95%、kuprum（铜）1.5%、antimoni（锑）3.5% 的 aloi（合金），所以 R 是 Stanum。Plumbum、Argentum、Karbon 都不是其成分。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 16,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Logam M bertindak balas dengan asid hidroklorik untuk menghasilkan garam dan gas hidrogen.\n\nApakah tindak balas yang berlaku pada logam M?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penurunan"
+        },
+        {
+          "label": "B",
+          "text": "Pengoksidaan"
+        },
+        {
+          "label": "C",
+          "text": "Pemendakan"
+        },
+        {
+          "label": "D",
+          "text": "Peneutralan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Persamaan tindak balas: M + 2H+ → M2+ + H2. Nombor pengoksidaan M bertambah daripada 0 kepada +2, jadi M mengalami pengoksidaan. Ion hidrogen, H+ pula menerima elektron dan mengalami penurunan. Tindak balas logam dengan asid bukan pemendakan atau peneutralan. Jawapan: B",
+      "explanations": {
+        "ms": "Persamaan tindak balas: M + 2H+ → M2+ + H2. Nombor pengoksidaan M bertambah daripada 0 kepada +2, jadi M mengalami pengoksidaan. Ion hidrogen, H+ pula menerima elektron dan mengalami penurunan. Tindak balas logam dengan asid bukan pemendakan atau peneutralan. Jawapan: B",
+        "en": "Reaction equation: M + 2H+ → M2+ + H2. The oxidation number of M increases from 0 to +2, so M undergoes pengoksidaan (oxidation). Hydrogen ions, H+ gain electrons and are reduced. A metal reacting with an acid is neither pemendakan nor peneutralan. Answer: B",
+        "zh": "反应式：M + 2H⁺ → M²⁺ + H₂。M 的 nombor pengoksidaan 由 0 升到 +2，发生 pengoksidaan（氧化）。H⁺ 得到 elektron 而被还原。金属与酸反应不属于 pemendakan 或 peneutralan。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 19,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-20",
+      "questionNo": 20,
+      "questionText": "Campuran metana dan klorin bertindak balas apabila terdedah kepada cahaya matahari. Persamaan berikut mewakili tindak balas tersebut.\n\nCH4 + Cl2 → CH3Cl + HCl\n\nBahan manakah yang diturunkan dalam tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH4"
+        },
+        {
+          "label": "B",
+          "text": "Cl2"
+        },
+        {
+          "label": "C",
+          "text": "CH3Cl"
+        },
+        {
+          "label": "D",
+          "text": "HCl"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam CH4 + Cl2 → CH3Cl + HCl, nombor pengoksidaan klorin berubah daripada 0 (dalam Cl2) kepada –1 (dalam CH3Cl dan HCl), iaitu berkurang. Pengurangan nombor pengoksidaan bermaksud penurunan, jadi Cl2 diturunkan. Karbon pula teroksida. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam CH4 + Cl2 → CH3Cl + HCl, nombor pengoksidaan klorin berubah daripada 0 (dalam Cl2) kepada –1 (dalam CH3Cl dan HCl), iaitu berkurang. Pengurangan nombor pengoksidaan bermaksud penurunan, jadi Cl2 diturunkan. Karbon pula teroksida. Jawapan: B",
+        "en": "In CH4 + Cl2 → CH3Cl + HCl the oxidation number of chlorine changes from 0 (in Cl2) to –1 (in CH3Cl and HCl), that is it decreases. A decrease in oxidation number means reduction, so Cl2 is reduced. Carbon is oxidised. Answer: B",
+        "zh": "在 CH₄ + Cl₂ → CH₃Cl + HCl 中，klorin 的 nombor pengoksidaan 由 Cl₂ 中的 0 变为 CH₃Cl 与 HCl 中的 –1，数值下降。nombor pengoksidaan 下降即为 penurunan（还原），所以 Cl2 被还原；karbon 则被氧化。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 20,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-21",
+      "questionNo": 21,
+      "questionText": "Antara yang berikut, yang manakah isomer bagi C4H9OH?\n\nI Propan-2-ol\n\nII Butan-1-ol\n\nIII 2-metilpropan-2-ol\n\nIV 2-metilbutan-2-ol",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Isomer ialah molekul yang mempunyai formula molekul sama tetapi formula struktur berbeza. C4H9OH mempunyai formula molekul C4H10O. Butan-1-ol (II) dan 2-metilpropan-2-ol (III) kedua-duanya mempunyai formula molekul C4H10O, jadi kedua-duanya isomer bagi C4H9OH. Propan-2-ol (I) ialah C3H8O dan 2-metilbutan-2-ol (IV) ialah C5H12O. Jawapan: C",
+      "explanations": {
+        "ms": "Isomer ialah molekul yang mempunyai formula molekul sama tetapi formula struktur berbeza. C4H9OH mempunyai formula molekul C4H10O. Butan-1-ol (II) dan 2-metilpropan-2-ol (III) kedua-duanya mempunyai formula molekul C4H10O, jadi kedua-duanya isomer bagi C4H9OH. Propan-2-ol (I) ialah C3H8O dan 2-metilbutan-2-ol (IV) ialah C5H12O. Jawapan: C",
+        "en": "Isomer are molecules with the same molecular formula but different structural formulae. C4H9OH has the molecular formula C4H10O. Butan-1-ol (II) and 2-metilpropan-2-ol (III) both have the molecular formula C4H10O, so both are isomers of C4H9OH. Propan-2-ol (I) is C3H8O and 2-metilbutan-2-ol (IV) is C5H12O. Answer: C",
+        "zh": "Isomer（同分异构体）是 formula molekul 相同、formula struktur 不同的分子。C4H9OH 的 formula molekul 是 C4H10O。Butan-1-ol（II）与 2-metilpropan-2-ol（III）都是 C4H10O，所以都是它的 isomer。Propan-2-ol（I）是 C3H8O，2-metilbutan-2-ol（IV）是 C5H12O。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 21,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Persamaan berikut mewakili tindak balas penghidratan etena untuk menghasilkan etanol secara industri.\n\nPersamaan: CH2 = CH2 + H2O →(Mangkin X, suhu Y°C, 60 atm) C2H5OH\n\nApakah X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Nikel | Y: 180"
+        },
+        {
+          "label": "B",
+          "text": "X: Ferum | Y: 450"
+        },
+        {
+          "label": "C",
+          "text": "X: Asid fosforik | Y: 300"
+        },
+        {
+          "label": "D",
+          "text": "X: Asid sulfurik pekat | Y: 180"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Penghidratan etena secara industri menggunakan mangkin asid fosforik pada suhu kira-kira 300 °C dan tekanan 60 atm: CH2 = CH2 + H2O → C2H5OH. Nikel ialah mangkin bagi penghidrogenan, Ferum bagi proses Haber dan asid sulfurik pekat digunakan sebagai mangkin pengesteran. Jawapan: C",
+      "explanations": {
+        "ms": "Penghidratan etena secara industri menggunakan mangkin asid fosforik pada suhu kira-kira 300 °C dan tekanan 60 atm: CH2 = CH2 + H2O → C2H5OH. Nikel ialah mangkin bagi penghidrogenan, Ferum bagi proses Haber dan asid sulfurik pekat digunakan sebagai mangkin pengesteran. Jawapan: C",
+        "en": "Industrial hydration of ethene uses asid fosforik (phosphoric acid) as the catalyst at about 300 °C and 60 atm: CH2 = CH2 + H2O → C2H5OH. Nikel is the catalyst for hydrogenation, Ferum for the Haber process, and concentrated sulphuric acid for esterification. Answer: C",
+        "zh": "工业上 etena 的水合（penghidratan）用 asid fosforik（磷酸）作 mangkin（催化剂），温度约 300 °C、压力 60 atm：CH₂ = CH₂ + H₂O → C₂H₅OH。Nikel 是加氢的 mangkin，Ferum 用于 Haber 法，asid sulfurik pekat 用于 pengesteran。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 22,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Sebatian Q mempunyai sifat-sifat berikut.\n\n• Tidak mengkonduksi elektrik\n\n• Tidak larut dalam air\n\n• Menyahwarna kalium manganat (VII) berasid\n\nApakah sebatian Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Asid etanoik"
+        },
+        {
+          "label": "B",
+          "text": "Etanol"
+        },
+        {
+          "label": "C",
+          "text": "Etena"
+        },
+        {
+          "label": "D",
+          "text": "Etana"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sebatian Q tidak mengkonduksi elektrik dan tidak larut dalam air — ciri sebatian kovalen. Ia juga menyahwarna kalium manganat (VII) berasid, iaitu ciri hidrokarbon tak tepu (ikatan ganda dua). Etena ialah hidrokarbon tak tepu yang memenuhi ketiga-tiga sifat ini. Etana tepu dan tidak menyahwarna kalium manganat (VII) berasid, manakala etanol dan asid etanoik larut dalam air. Jawapan: C",
+      "explanations": {
+        "ms": "Sebatian Q tidak mengkonduksi elektrik dan tidak larut dalam air — ciri sebatian kovalen. Ia juga menyahwarna kalium manganat (VII) berasid, iaitu ciri hidrokarbon tak tepu (ikatan ganda dua). Etena ialah hidrokarbon tak tepu yang memenuhi ketiga-tiga sifat ini. Etana tepu dan tidak menyahwarna kalium manganat (VII) berasid, manakala etanol dan asid etanoik larut dalam air. Jawapan: C",
+        "en": "Compound Q does not conduct electricity and is insoluble in water — properties of a covalent compound. It also decolourises acidified potassium manganate (VII), which is the test for an unsaturated hydrocarbon (double bond). Etena is the unsaturated hydrocarbon that satisfies all three properties. Etana is saturated and does not decolourise acidified potassium manganate (VII), while etanol and asid etanoik dissolve in water. Answer: C",
+        "zh": "Sebatian Q 不导电、不溶于水，是 sebatian kovalen 的特征；它又能 menyahwarna kalium manganat (VII) berasid，这是 hidrokarbon tak tepu（含双键）的检验。Etena 是同时符合这三点的 hidrokarbon tak tepu。Etana 饱和，不会 menyahwarna kalium manganat (VII) berasid；Etanol 与 asid etanoik 则溶于水。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 23,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-24",
+      "questionNo": 24,
+      "questionText": "Formula molekul berikut mewakili satu sebatian karbon yang terbentuk daripada tindak balas antara sebatian X dan sebatian Y.\n\nC2H5COOC3H7\n\nApakah sebatian X dan sebatian Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2OH"
+        },
+        {
+          "label": "B",
+          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2CH2OH"
+        },
+        {
+          "label": "C",
+          "text": "Sebatian X: CH3CH2CH2COOH | Sebatian Y: CH3CH2OH"
+        },
+        {
+          "label": "D",
+          "text": "Sebatian X: CH3CH2CH2CH2COOH | Sebatian Y: CH3CH2CH2OH"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "C2H5COOC3H7 ialah propil propanoat, iaitu ester yang terbentuk daripada tindak balas pengesteran antara asid karboksilik dan alkohol dengan asid sulfurik pekat sebagai mangkin. Bahagian asid ialah rangkaian 3 karbon, CH3CH2COOH (asid propanoik), dan bahagian alkohol ialah rangkaian 3 karbon, CH3CH2CH2OH (propan-1-ol). Jawapan: B",
+      "explanations": {
+        "ms": "C2H5COOC3H7 ialah propil propanoat, iaitu ester yang terbentuk daripada tindak balas pengesteran antara asid karboksilik dan alkohol dengan asid sulfurik pekat sebagai mangkin. Bahagian asid ialah rangkaian 3 karbon, CH3CH2COOH (asid propanoik), dan bahagian alkohol ialah rangkaian 3 karbon, CH3CH2CH2OH (propan-1-ol). Jawapan: B",
+        "en": "C2H5COOC3H7 is propyl propanoate, the ester formed by esterification between a carboxylic acid and an alcohol with concentrated sulphuric acid as catalyst. The acid part has a 3-carbon chain, CH3CH2COOH (asid propanoik), and the alcohol part has a 3-carbon chain, CH3CH2CH2OH (propan-1-ol). Answer: B",
+        "zh": "C2H5COOC3H7 是 propil propanoat，即 asid karboksilik 与 alkohol 在 asid sulfurik pekat 催化下经 pengesteran 生成的 ester。酸部分是 3 个碳的 CH3CH2COOH（asid propanoik），醇部分是 3 个碳的 CH3CH2CH2OH（propan-1-ol）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 24,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-26",
+      "questionNo": 26,
+      "questionText": "Persamaan kimia yang manakah mewakili tindak balas yang menghasilkan haba paling tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HCl + NaOH → NaCl + H2O"
+        },
+        {
+          "label": "B",
+          "text": "HCl + NH4OH → NH4Cl + H2O"
+        },
+        {
+          "label": "C",
+          "text": "H2SO4 + 2NaOH → Na2SO4 + 2H2O"
+        },
+        {
+          "label": "D",
+          "text": "H2SO4 + 2NH4OH → (NH4)2SO4 + 2H2O"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Haba yang dibebaskan bergantung kepada bilangan mol air yang terbentuk dan kekuatan asid serta alkali. H2SO4 ialah asid kuat diprotik yang mengion kepada 2 mol ion H+, dan NaOH ialah alkali kuat. H2SO4 + 2NaOH menghasilkan 2 mol air, membebaskan lebih kurang 114 kJ mol–1, iaitu paling tinggi. NH4OH ialah alkali lemah, jadi haba yang dibebaskan lebih kecil. Jawapan: C",
+      "explanations": {
+        "ms": "Haba yang dibebaskan bergantung kepada bilangan mol air yang terbentuk dan kekuatan asid serta alkali. H2SO4 ialah asid kuat diprotik yang mengion kepada 2 mol ion H+, dan NaOH ialah alkali kuat. H2SO4 + 2NaOH menghasilkan 2 mol air, membebaskan lebih kurang 114 kJ mol–1, iaitu paling tinggi. NH4OH ialah alkali lemah, jadi haba yang dibebaskan lebih kecil. Jawapan: C",
+        "en": "The heat released depends on the number of moles of water formed and the strength of the acid and alkali. H2SO4 is a strong diprotic acid that ionises to 2 mol of H+ ions, and NaOH is a strong alkali. H2SO4 + 2NaOH produces 2 mol of water and releases about 114 kJ mol–1, the highest. NH4OH is a weak alkali, so less heat is released. Answer: C",
+        "zh": "放出的 haba 取决于生成的 air 的 mol 数，以及酸与碱的强弱。H2SO4 是强的二元酸，可电离出 2 mol H⁺；NaOH 是强碱。H2SO4 + 2NaOH 生成 2 mol air，放热约 114 kJ mol⁻¹，为最高。NH4OH 是弱碱，放热较少。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 26,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Rajah 14 menunjukkan formula struktur suatu monomer.\n\nRajah 14: H2C = CHCl\n\nAntara yang berikut, yang manakah persamaan antara monomer tersebut dengan polimernya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Formula molekul ialah C2H3Cl"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai ikatan ganda dua antara atom-atom karbon"
+        },
+        {
+          "label": "C",
+          "text": "Mempunyai atom karbon, atom hidrogen dan atom klorin"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan atom karbon dalam molekul"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Monomer dalam Rajah 14 ialah kloroetena, CH2 = CHCl, dan polimernya ialah PVC. Kedua-duanya mengandungi atom karbon, atom hidrogen dan atom klorin, jadi ini persamaan antara monomer dan polimernya. Ikatan ganda dua hilang semasa pempolimeran, dan bilangan atom karbon dalam polimer jauh lebih banyak daripada monomer. Jawapan: C",
+      "explanations": {
+        "ms": "Monomer dalam Rajah 14 ialah kloroetena, CH2 = CHCl, dan polimernya ialah PVC. Kedua-duanya mengandungi atom karbon, atom hidrogen dan atom klorin, jadi ini persamaan antara monomer dan polimernya. Ikatan ganda dua hilang semasa pempolimeran, dan bilangan atom karbon dalam polimer jauh lebih banyak daripada monomer. Jawapan: C",
+        "en": "The monomer in Rajah 14 is chloroethene, CH2 = CHCl, and its polymer is PVC. Both contain carbon atoms, hydrogen atoms and chlorine atoms, and that is the similarity between the monomer and its polymer. The double bond disappears during polymerisation, and the polymer has far more carbon atoms than the monomer. Answer: C",
+        "zh": "Rajah 14 的 monomer 是 kloroetena，CH₂ = CHCl，其 polimer 是 PVC。两者都含 atom karbon、atom hidrogen 与 atom klorin，这就是 monomer 与其 polimer 的相同点。双键在 pempolimeran 中消失，polimer 的 karbon 原子数远多于 monomer。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-28",
+      "questionNo": 28,
+      "questionText": "Bahan manakah mempercepatkan penggumpalan lateks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air"
+        },
+        {
+          "label": "B",
+          "text": "Metanol"
+        },
+        {
+          "label": "C",
+          "text": "Larutan ammonia"
+        },
+        {
+          "label": "D",
+          "text": "Asid metanoik"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Membran protein zarah getah bercas negatif, jadi zarah getah saling menolak. Asid metanoik membebaskan ion hidrogen, H+ yang meneutralkan cas negatif pada membran protein. Zarah getah kemudian berlanggar, membran pecah dan polimer getah bergabung sehingga lateks menggumpal. Larutan ammonia pula menghalang penggumpalan kerana bersifat alkali. Jawapan: D",
+      "explanations": {
+        "ms": "Membran protein zarah getah bercas negatif, jadi zarah getah saling menolak. Asid metanoik membebaskan ion hidrogen, H+ yang meneutralkan cas negatif pada membran protein. Zarah getah kemudian berlanggar, membran pecah dan polimer getah bergabung sehingga lateks menggumpal. Larutan ammonia pula menghalang penggumpalan kerana bersifat alkali. Jawapan: D",
+        "en": "The protein membrane of rubber particles is negatively charged, so the particles repel each other. Asid metanoik (methanoic acid) releases hydrogen ions, H+, which neutralise the negative charge on the protein membrane. The rubber particles then collide, the membrane breaks and the rubber polymers combine so that the lateks coagulates. Larutan ammonia prevents coagulation because it is alkaline. Answer: D",
+        "zh": "Zarah getah 的 membran protein 带负电，彼此相斥。Asid metanoik（甲酸）释放 H⁺，中和 membran protein 上的负电荷；zarah getah 相撞、membran 破裂，polimer getah 结合而使 lateks 凝固。Larutan ammonia 因呈碱性而抑制凝固。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 28,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-29",
+      "questionNo": 29,
+      "questionText": "Bahan tambah makanan manakah dipadankan dengan betul dengan contohnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahan tambah makanan: Pengantioksida | Contoh: Asid askorbik"
+        },
+        {
+          "label": "B",
+          "text": "Bahan tambah makanan: Pewarna | Contoh: Aspartam"
+        },
+        {
+          "label": "C",
+          "text": "Bahan tambah makanan: Pengawet | Contoh: Mononatrium glutamat"
+        },
+        {
+          "label": "D",
+          "text": "Bahan tambah makanan: Pemekat | Contoh: Sebatian azo"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pengantioksida menghalang pengoksidaan makanan oleh oksigen, dan asid askorbik (vitamin C) ialah contoh pengantioksida yang betul. Aspartam sebenarnya pemanis, mononatrium glutamat ialah penambah perisa dan sebatian azo ialah pewarna, bukan pemekat. Jawapan: A",
+      "explanations": {
+        "ms": "Pengantioksida menghalang pengoksidaan makanan oleh oksigen, dan asid askorbik (vitamin C) ialah contoh pengantioksida yang betul. Aspartam sebenarnya pemanis, mononatrium glutamat ialah penambah perisa dan sebatian azo ialah pewarna, bukan pemekat. Jawapan: A",
+        "en": "An pengantioksida (antioxidant) prevents food from being oxidised by oxygen, and asid askorbik (vitamin C) is a correct example of an antioxidant. Aspartam is actually a sweetener, monosodium glutamate is a flavour enhancer and azo compounds are colourings, not thickeners. Answer: A",
+        "zh": "Pengantioksida（抗氧化剂）防止食物被 oksigen 氧化，asid askorbik（维生素 C）是正确的例子。Aspartam 其实是 pemanis（甜味剂），mononatrium glutamat 是增味剂，sebatian azo 是 pewarna（色素）而非 pemekat。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 29,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-30",
+      "questionNo": 30,
+      "questionText": "Rajah 15 menunjukkan satu proses dalam penyediaan suatu detergen.\n\nRajah 15:\n\n• Alkohol rantai panjang CH3(CH2)nCH2OH\n\n• --(X, H2SO4)--> CH3(CH2)nCH2–O–S(=O)2–OH (alkil hidrogen sulfat)\n\n• --(Y, NaOH)--> CH3(CH2)nCH2–O–S(=O)2–ONa\n\nApakah tindak balas X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Pendehidratan | Y: Pensulfatan"
+        },
+        {
+          "label": "B",
+          "text": "X: Pensulfatan | Y: Peneutralan"
+        },
+        {
+          "label": "C",
+          "text": "X: Peneutralan | Y: Saponifikasi"
+        },
+        {
+          "label": "D",
+          "text": "X: Saponifikasi | Y: Pendehidratan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Langkah X: alkohol rantai panjang bertindak balas dengan H2SO4 pekat menghasilkan alkil hidrogen sulfat — tindak balas ini dipanggil pensulfatan. Langkah Y: alkil hidrogen sulfat dititrasi dengan NaOH untuk menukar kumpulan –OH kepada garam natrium — tindak balas asid dengan alkali ini ialah peneutralan. Pendehidratan dan saponifikasi tidak berlaku di sini. Jawapan: B",
+      "explanations": {
+        "ms": "Langkah X: alkohol rantai panjang bertindak balas dengan H2SO4 pekat menghasilkan alkil hidrogen sulfat — tindak balas ini dipanggil pensulfatan. Langkah Y: alkil hidrogen sulfat dititrasi dengan NaOH untuk menukar kumpulan –OH kepada garam natrium — tindak balas asid dengan alkali ini ialah peneutralan. Pendehidratan dan saponifikasi tidak berlaku di sini. Jawapan: B",
+        "en": "Step X: the long chain alcohol reacts with concentrated H2SO4 to give alkyl hydrogen sulphate — this reaction is called pensulfatan (sulphation). Step Y: the alkyl hydrogen sulphate is treated with NaOH to change the –OH group into the sodium salt — this acid-alkali reaction is peneutralan. Pendehidratan and saponifikasi do not occur here. Answer: B",
+        "zh": "X 步：长链 alkohol 与 pekat H2SO4 反应生成 alkil hidrogen sulfat，此反应称为 pensulfatan（磺化）。Y 步：用 NaOH 把 –OH 变成钠盐，这是酸与碱的 peneutralan（中和）。Pendehidratan 与 saponifikasi 在此不发生。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 30,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-31",
+      "questionNo": 31,
+      "questionText": "Rajah 16 menunjukkan empat jenis baja yang dijual di sebuah kedai.\n\nRajah 16: Urea, CO(NH2)2 | Ammonium nitrat, NH4NO3 | Ammonium sulfat, (NH4)2SO4 | Ammonium fosfat, (NH4)3PO4\n\nAhmad telah dinasihati supaya membeli baja yang sesuai untuk tumbesaran pokok rambutan yang lebih baik.\n\n[Jisim atom relatif: H = 1; N = 14; O = 16; P = 31; S = 32; C = 12]\n\nAntara yang berikut, baja yang manakah menjadi pilihan Ahmad?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Urea, CO(NH2)2"
+        },
+        {
+          "label": "B",
+          "text": "Ammonium nitrat, NH4NO3"
+        },
+        {
+          "label": "C",
+          "text": "Ammonium sulfat, (NH4)2SO4"
+        },
+        {
+          "label": "D",
+          "text": "Ammonium fosfat, (NH4)3PO4"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pokok rambutan memerlukan nitrogen untuk tumbesaran daun dan batang yang lebih baik, jadi baja yang paling tinggi peratus nitrogen dipilih. % N urea, CO(NH2)2 = (2 × 14) / 60 × 100% ≈ 47%; ammonium nitrat ≈ 35%; ammonium sulfat ≈ 21%; ammonium fosfat ≈ 28%. Peratus nitrogen urea paling tinggi, jadi urea ialah pilihan Ahmad. Jawapan: A",
+      "explanations": {
+        "ms": "Pokok rambutan memerlukan nitrogen untuk tumbesaran daun dan batang yang lebih baik, jadi baja yang paling tinggi peratus nitrogen dipilih. % N urea, CO(NH2)2 = (2 × 14) / 60 × 100% ≈ 47%; ammonium nitrat ≈ 35%; ammonium sulfat ≈ 21%; ammonium fosfat ≈ 28%. Peratus nitrogen urea paling tinggi, jadi urea ialah pilihan Ahmad. Jawapan: A",
+        "en": "A rambutan tree needs nitrogen for better growth of leaves and stems, so the fertiliser with the highest percentage of nitrogen is chosen. % N for urea, CO(NH2)2 = (2 × 14) / 60 × 100% ≈ 47%; ammonium nitrate ≈ 35%; ammonium sulphate ≈ 21%; ammonium phosphate ≈ 28%. Urea has the highest percentage of nitrogen, so urea is Ahmad's choice. Answer: A",
+        "zh": "Pokok rambutan 的生长需要 nitrogen 促进叶与茎，故选氮含量百分比最高的 baja。Urea（CO(NH2)2）的 % N = (2 × 14) / 60 × 100% ≈ 47%；ammonium nitrat ≈ 35%；ammonium sulfat ≈ 21%；ammonium fosfat ≈ 28%。Urea 的氮比例最高，故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 31,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-32",
+      "questionNo": 32,
+      "questionText": "Rajah 17 menunjukkan perbualan antara dua murid.\n\nMurid 1: Saya ingin menambahkan 50 cm3 air suling ke dalam kelalang volumetrik\n\nMurid 2: Kelalang volumetrik ini berisi 200 cm3 asid hidroklorik 0.5 mol dm-3\n\nApakah nilai pH akhir?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.20"
+        },
+        {
+          "label": "B",
+          "text": "0.30"
+        },
+        {
+          "label": "C",
+          "text": "0.40"
+        },
+        {
+          "label": "D",
+          "text": "0.50"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pencairan menggunakan M1V1 = M2V2: M2 = (0.5 × 200) / 250 = 0.4 mol dm–3. HCl ialah asid kuat, jadi kepekatan ion hidrogen sama dengan kepekatan asid, [H+] = 0.4 mol dm–3. Nilai pH = –log [H+] = –log 0.4 = 0.40. Jawapan: C",
+      "explanations": {
+        "ms": "Pencairan menggunakan M1V1 = M2V2: M2 = (0.5 × 200) / 250 = 0.4 mol dm–3. HCl ialah asid kuat, jadi kepekatan ion hidrogen sama dengan kepekatan asid, [H+] = 0.4 mol dm–3. Nilai pH = –log [H+] = –log 0.4 = 0.40. Jawapan: C",
+        "en": "Use the dilution formula M1V1 = M2V2: M2 = (0.5 × 200) / 250 = 0.4 mol dm–3. HCl is a strong acid, so the hydrogen ion concentration equals the acid concentration, [H+] = 0.4 mol dm–3. pH = –log [H+] = –log 0.4 = 0.40. Answer: C",
+        "zh": "稀释用 M1V1 = M2V2：M2 = (0.5 × 200) / 250 = 0.4 mol dm⁻³。HCl 是强酸，ion hidrogen 浓度等于酸浓度，[H⁺] = 0.4 mol dm⁻³。pH = –log [H⁺] = –log 0.4 = 0.40。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 32,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-34",
+      "questionNo": 34,
+      "questionText": "Rajah 19 menunjukkan tangki elektrolisis yang digunakan untuk mengestrak aluminium daripada bijihnya, aluminium oksida.\n\nRajah 19: elektrod Karbon | 1 tan (1000 kg) aluminium oksida | Leburan aluminium\n\nPersamaan berikut mewakili tindak balas dalam tangki tersebut.\n\n2Al2O3 → 4Al + 3O2\n\n[Jisim atom relatif: O = 16, Al = 27]\n\nApakah jisim aluminium yang diekstrak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1058 kg"
+        },
+        {
+          "label": "B",
+          "text": "529 kg"
+        },
+        {
+          "label": "C",
+          "text": "264 kg"
+        },
+        {
+          "label": "D",
+          "text": "235 kg"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bilangan mol Al2O3 = 1000 kg / 102 g mol–1 ≈ 9 803.9 mol (jisim molar Al2O3 = 2 × 27 + 3 × 16 = 102 g mol–1). Nisbah 2 mol Al2O3 : 4 mol Al, jadi bilangan mol aluminium = 2 × 9 803.9 ≈ 19 607.8 mol. Jisim aluminium = 19 607.8 × 27 ≈ 529 411 g ≈ 529 kg. Jawapan: B",
+      "explanations": {
+        "ms": "Bilangan mol Al2O3 = 1000 kg / 102 g mol–1 ≈ 9 803.9 mol (jisim molar Al2O3 = 2 × 27 + 3 × 16 = 102 g mol–1). Nisbah 2 mol Al2O3 : 4 mol Al, jadi bilangan mol aluminium = 2 × 9 803.9 ≈ 19 607.8 mol. Jisim aluminium = 19 607.8 × 27 ≈ 529 411 g ≈ 529 kg. Jawapan: B",
+        "en": "Moles of Al2O3 = 1000 kg / 102 g mol–1 ≈ 9 803.9 mol (molar mass Al2O3 = 2 × 27 + 3 × 16 = 102 g mol–1). The ratio is 2 mol Al2O3 : 4 mol Al, so moles of aluminium = 2 × 9 803.9 ≈ 19 607.8 mol. Mass of aluminium = 19 607.8 × 27 ≈ 529 411 g ≈ 529 kg. Answer: B",
+        "zh": "Al2O3 的 mol 数 = 1000 kg / 102 g mol⁻¹ ≈ 9 803.9 mol（jisim molar 为 2 × 27 + 3 × 16 = 102）。比例 2 mol Al2O3 : 4 mol Al，故 aluminium 的 mol 数 ≈ 19 607.8 mol，质量 = 19 607.8 × 27 ≈ 529 411 g ≈ 529 kg。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 34,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-35",
+      "questionNo": 35,
+      "questionText": "Persamaan berikut mewakili penurunan ferum (III) oksida oleh magnesium.\n\n3Mg + Fe2O3 → 3MgO + 2Fe\n\n[Jisim atom relatif: Fe = 56, Mg = 24, O = 16]\n\nBerapakah jisim magnesium yang diperlukan untuk menurunkan 16.0 g ferum (III) oksida?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.4 g"
+        },
+        {
+          "label": "B",
+          "text": "5.6 g"
+        },
+        {
+          "label": "C",
+          "text": "7.2 g"
+        },
+        {
+          "label": "D",
+          "text": "16.0 g"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bilangan mol Fe2O3 = 16.0 g / 160 g mol–1 = 0.1 mol. Nisbah 3 mol Mg : 1 mol Fe2O3, jadi bilangan mol Mg = 3 × 0.1 = 0.3 mol. Jisim magnesium = 0.3 × 24 = 7.2 g. Jawapan: C",
+      "explanations": {
+        "ms": "Bilangan mol Fe2O3 = 16.0 g / 160 g mol–1 = 0.1 mol. Nisbah 3 mol Mg : 1 mol Fe2O3, jadi bilangan mol Mg = 3 × 0.1 = 0.3 mol. Jisim magnesium = 0.3 × 24 = 7.2 g. Jawapan: C",
+        "en": "Moles of Fe2O3 = 16.0 g / 160 g mol–1 = 0.1 mol. The ratio is 3 mol Mg : 1 mol Fe2O3, so moles of Mg = 3 × 0.1 = 0.3 mol. Mass of magnesium = 0.3 × 24 = 7.2 g. Answer: C",
+        "zh": "Fe2O3 的 mol 数 = 16.0 g / 160 g mol⁻¹ = 0.1 mol。比例 3 mol Mg : 1 mol Fe2O3，故 Mg 的 mol 数 = 0.3 mol，质量 = 0.3 × 24 = 7.2 g。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 35,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-36",
+      "questionNo": 36,
+      "questionText": "Formula empirik bagi suatu hidrokarbon ialah CH2.\n\n[Jisim atom relatif: C = 12, H = 1; Jisim molar hidrokarbon = 56 g mol-1]\n\nApakah formula molekul bagi hidrokarbon itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C4H8"
+        },
+        {
+          "label": "B",
+          "text": "C4H10"
+        },
+        {
+          "label": "C",
+          "text": "C2H4"
+        },
+        {
+          "label": "D",
+          "text": "C2H6"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Formula empirik CH2 mempunyai jisim formula relatif 12 + 2 = 14. (CH2)n = 56, jadi 14n = 56 dan n = 4. Formula molekul = (CH2)4 = C4H8. C4H10, C2H4 dan C2H6 tidak mempunyai jisim molar 56 g mol–1. Jawapan: A",
+      "explanations": {
+        "ms": "Formula empirik CH2 mempunyai jisim formula relatif 12 + 2 = 14. (CH2)n = 56, jadi 14n = 56 dan n = 4. Formula molekul = (CH2)4 = C4H8. C4H10, C2H4 dan C2H6 tidak mempunyai jisim molar 56 g mol–1. Jawapan: A",
+        "en": "The empirical formula CH2 has a relative formula mass of 12 + 2 = 14. (CH2)n = 56, so 14n = 56 and n = 4. The molecular formula is (CH2)4 = C4H8. C4H10, C2H4 and C2H6 do not have a molar mass of 56 g mol–1. Answer: A",
+        "zh": "Formula empirik CH2 的 jisim formula relatif 为 12 + 2 = 14。(CH2)n = 56，故 14n = 56、n = 4，formula molekul 为 (CH2)4 = C4H8。C4H10、C2H4、C2H6 的 jisim molar 都不是 56 g mol⁻¹。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 36,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-37",
+      "questionNo": 37,
+      "questionText": "Maklumat berikut menunjukkan keputusan bagi suatu eksperimen untuk menentukan haba pembakaran bahan api X.\n\nJisim bahan api X yang terbakar = 18.0 g\n\nIsi padu air dalam bekas kuprum = 250.0 cm3\n\nPeningkatan suhu = 16.0 °C\n\n[Jisim molar bahan api X = 180 g mol-1; Muatan haba tentu air = 4.2 Jg-1 °C-1; ketumpatan air = 1.0 g cm-3]\n\nBerapakah haba pembakaran bahan api X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-1.68 kJmol-1"
+        },
+        {
+          "label": "B",
+          "text": "-18.00 kJmol-1"
+        },
+        {
+          "label": "C",
+          "text": "-168.00 kJmol-1"
+        },
+        {
+          "label": "D",
+          "text": "-180.00 kJmol-1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Haba yang dibebaskan = mcθ = 250 × 4.2 × 16 = 16 800 J. Bilangan mol bahan api X = 18.0 g / 180 g mol–1 = 0.1 mol. Haba pembakaran = 16 800 J / 0.1 mol = 168 000 J mol–1 = 168.00 kJ mol–1. Pembakaran membebaskan haba, jadi ΔH bernilai negatif, iaitu –168.00 kJ mol–1. Jawapan: C",
+      "explanations": {
+        "ms": "Haba yang dibebaskan = mcθ = 250 × 4.2 × 16 = 16 800 J. Bilangan mol bahan api X = 18.0 g / 180 g mol–1 = 0.1 mol. Haba pembakaran = 16 800 J / 0.1 mol = 168 000 J mol–1 = 168.00 kJ mol–1. Pembakaran membebaskan haba, jadi ΔH bernilai negatif, iaitu –168.00 kJ mol–1. Jawapan: C",
+        "en": "Heat released = mcθ = 250 × 4.2 × 16 = 16 800 J. Moles of fuel X = 18.0 g / 180 g mol–1 = 0.1 mol. Heat of combustion = 16 800 J / 0.1 mol = 168 000 J mol–1 = 168.00 kJ mol–1. Combustion releases heat, so ΔH is negative, –168.00 kJ mol–1. Answer: C",
+        "zh": "放出的 haba = mcθ = 250 × 4.2 × 16 = 16 800 J。bahan api X 的 mol 数 = 18.0 g / 180 g mol⁻¹ = 0.1 mol。haba pembakaran = 16 800 J / 0.1 mol = 168 000 J mol⁻¹ = 168.00 kJ mol⁻¹。燃烧放热，故 ΔH 为负值，即 –168.00 kJ mol⁻¹。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 37,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-38",
+      "questionNo": 38,
+      "questionText": "Persamaan berikut mewakili tindak balas penguraian zink nitrat.\n\n2 Zn(NO3)2 → 2 ZnO + 4 NO2 + O2\n\n[Jisim formula relatif: Zn(NO3)2 = 189 g mol-1 ; Isi padu molar gas pada STP = 22.4 dm3 mol-1]\n\nBerapakah isi padu maksimum gas nitrogen dioksida yang terbebas pada suhu dan tekanan piawai (STP) apabila 18.9 g zink nitrat dipanaskan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.12 dm3"
+        },
+        {
+          "label": "B",
+          "text": "2.24 dm3"
+        },
+        {
+          "label": "C",
+          "text": "3.36 dm3"
+        },
+        {
+          "label": "D",
+          "text": "4.48 dm3"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bilangan mol Zn(NO3)2 = 18.9 g / 189 g mol–1 = 0.1 mol. Nisbah 2 mol Zn(NO3)2 : 4 mol NO2, jadi bilangan mol NO2 = 2 × 0.1 = 0.2 mol. Isi padu NO2 pada STP = 0.2 × 22.4 = 4.48 dm3. Jawapan: D",
+      "explanations": {
+        "ms": "Bilangan mol Zn(NO3)2 = 18.9 g / 189 g mol–1 = 0.1 mol. Nisbah 2 mol Zn(NO3)2 : 4 mol NO2, jadi bilangan mol NO2 = 2 × 0.1 = 0.2 mol. Isi padu NO2 pada STP = 0.2 × 22.4 = 4.48 dm3. Jawapan: D",
+        "en": "Moles of Zn(NO3)2 = 18.9 g / 189 g mol–1 = 0.1 mol. The ratio is 2 mol Zn(NO3)2 : 4 mol NO2, so moles of NO2 = 2 × 0.1 = 0.2 mol. Volume of NO2 at STP = 0.2 × 22.4 = 4.48 dm3. Answer: D",
+        "zh": "Zn(NO3)2 的 mol 数 = 18.9 g / 189 g mol⁻¹ = 0.1 mol。比例 2 mol Zn(NO3)2 : 4 mol NO2，故 NO2 的 mol 数 = 0.2 mol，STP 下体积 = 0.2 × 22.4 = 4.48 dm³。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 38,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-40",
+      "questionNo": 40,
+      "questionText": "Rajah 21 menunjukkan proses bagi mengesahkan kehadiran kation dalam larutan garam R.\n\nRajah 21:\n\n• Garam R + sedikit larutan natrium hidroksida → mendakan putih terbentuk; + larutan natrium hidroksida berlebihan → mendakan putih larut\n\n• Garam R + sedikit larutan ammonia → mendakan putih terbentuk; + larutan ammonia berlebihan → mendakan putih tidak larut\n\nAntara yang berikut, kation manakah yang hadir dalam larutan garam R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al3+"
+        },
+        {
+          "label": "B",
+          "text": "Ca2+"
+        },
+        {
+          "label": "C",
+          "text": "Mg2+"
+        },
+        {
+          "label": "D",
+          "text": "Zn2+"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Apabila garam R ditambah larutan natrium hidroksida berlebihan, mendakan putih larut — ini menunjukkan ion amfoterik seperti Al3+ atau Zn2+. Apabila garam R ditambah larutan ammonia berlebihan, mendakan putih tidak larut — Al(OH)3 tidak larut dalam ammonia berlebihan, manakala Zn(OH)2 larut. Jadi kation yang hadir ialah Al3+. Mg2+ dan Ca2+ tidak larut dalam kedua-dua lebihan. Jawapan: A",
+      "explanations": {
+        "ms": "Apabila garam R ditambah larutan natrium hidroksida berlebihan, mendakan putih larut — ini menunjukkan ion amfoterik seperti Al3+ atau Zn2+. Apabila garam R ditambah larutan ammonia berlebihan, mendakan putih tidak larut — Al(OH)3 tidak larut dalam ammonia berlebihan, manakala Zn(OH)2 larut. Jadi kation yang hadir ialah Al3+. Mg2+ dan Ca2+ tidak larut dalam kedua-dua lebihan. Jawapan: A",
+        "en": "When salt R is added to excess larutan natrium hidroksida the white precipitate dissolves — this points to an amphoteric ion such as Al3+ or Zn2+. When salt R is added to excess ammonia the white precipitate does not dissolve — Al(OH)3 is insoluble in excess ammonia, whereas Zn(OH)2 dissolves. So the cation present is Al3+. Mg2+ and Ca2+ stay insoluble in both excess reagents. Answer: A",
+        "zh": "Garam R 加 lebihan larutan natrium hidroksida 时 mendakan putih 溶解，说明含 amfoterik 离子如 Al³⁺ 或 Zn²⁺；加 lebihan ammonia 时 mendakan putih 不溶解，因为 Al(OH)₃ 在过量 ammonia 中不溶，而 Zn(OH)₂ 会溶，所以 kation 是 Al³⁺。Mg²⁺ 与 Ca²⁺ 在两种过量试剂中都不溶。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 40,
+        "file": "01_KSsSPM_KIMIA2021.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.22.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    1,
+    2,
+    10,
+    11,
+    14,
+    15,
+    17,
+    18,
+    25,
+    33,
+    39
+  ],
+  "omittedNote": "Q1 (four unlabelled atomic-structure pictures), Q2 (four Rutherford model pictures), Q10 Rajah 6 (needs the dative-bond arrow direction), Q11 Rajah 7 (needs the NH3/NH4+ particle species in water), Q14 Rajah 10 (needs the solid size in the balloon sets), Q15 Rajah 11 (needs the shape of graphs M and N), Q17 Rajah 12 (needs the dent diameters), Q18 Rajah 13 (needs the cell polarity), Q25 (four energy-level diagrams as the options), Q33 Rajah 18 (needs the curve reading: (5.0 g, 0 s) to (1.5 g, 50 s)), Q39 Rajah 20 (needs which activation-energy peak is higher).",
+  "answerKeyNote": "publisher_key printed D (Etana); its own ulasan describes Etena (option C) and ethane cannot decolourise acidified KMnO4 — C used",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2021-2022 Kimia Jawapan (Jwp compilation) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
