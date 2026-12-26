@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.1.0",
+  "packVersion": "2.2.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
   "generatedAt": "2026-12-26",
   "subjects": [
@@ -21,7 +21,7 @@
               "file": "sejarah/k1/2018.json",
               "questionCount": 39,
               "bytes": 93578,
-              "sha256": "55877088baba869a1031146d9df88473596145427e20f69e5746bc0844aa5cf8",
+              "sha256": "8327e4fd22ceb1177811a99ba676f36414af9854025a1ea2a31585ee01fdc8ec",
               "languages": [
                 "ms",
                 "en",
@@ -33,7 +33,7 @@
               "file": "sejarah/k1/2021.json",
               "questionCount": 40,
               "bytes": 95201,
-              "sha256": "4eed57dfb69553179016f3296fa15a230f582b333bbf792b3e176f393a0384d5",
+              "sha256": "50d0c0fcf744b9b099c11defef4b5dce5b78900e6154dfece48504e9887686d5",
               "languages": [
                 "ms",
                 "en",
@@ -45,7 +45,39 @@
               "file": "sejarah/k1/2023.json",
               "questionCount": 40,
               "bytes": 95541,
-              "sha256": "d2387817d799549e401fd73c10fb622644acdd07e6837e6ac902d93cafe82eb0",
+              "sha256": "f226523c995af568d3ce92923cdf56d842c8a030192dbca09be2064e24cdeef7",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ]
+            }
+          ]
+        },
+        {
+          "paperCode": "k1u",
+          "nameMs": "Kertas 1 (SPM Ulangan)",
+          "nameEn": "Paper 1 (SPM Ulangan / repeat sitting)",
+          "nameZh": "试卷一（SPM 重考卷）",
+          "years": [
+            {
+              "year": 2019,
+              "file": "sejarah/k1u/2019.json",
+              "questionCount": 40,
+              "bytes": 86008,
+              "sha256": "38c2c22c5b3706312ad654da2c300e896dbacd0ba33afebeed37513ce565b1ea",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ]
+            },
+            {
+              "year": 2020,
+              "file": "sejarah/k1u/2020.json",
+              "questionCount": 40,
+              "bytes": 83837,
+              "sha256": "90ca8bbbdfca58da1714a669ea001033b54dbf4dcfe0f856dcf9ffdeab2badfb",
               "languages": [
                 "ms",
                 "en",
