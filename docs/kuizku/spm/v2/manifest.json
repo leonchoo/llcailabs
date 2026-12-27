@@ -1,192 +1,198 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.24.0",
+  "packVersion": "2.25.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v2/",
   "files": [
     {
       "path": "sejarah/k1/2018.json",
       "bytes": 93579,
-      "sha256": "74220ff2bae0953682fcb9f8f0128e5099e25670a8f86fb756eddbeddfb3099c",
+      "sha256": "9c32b80718b642c9065c375fe6ff3ababa82a5d052768937b86a3990499f92b0",
       "questionCount": 39
     },
     {
       "path": "sejarah/k1/2021.json",
       "bytes": 95202,
-      "sha256": "29775df919942251800155d5c1971f534525b7ad05ed4319d7d3f7ed71368fce",
+      "sha256": "997b36e600563bab3d45058de259c7666736a2c68744bca3d1c070ac4d79a6d1",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2023.json",
       "bytes": 95542,
-      "sha256": "25b7f67a45933ba0b0e47e118929370ffe4355deb985b1b4f7d40200a0278b3f",
+      "sha256": "5a3e773524b871e7f5d2ddb536005b496cbce648195c9d1a90ceb7fae76f8390",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2016.json",
       "bytes": 91252,
-      "sha256": "d14050fe32924e839c0a30311491160b0c4daef9b825202a6c32af3674c97907",
+      "sha256": "63a461fd894567b683b44dacea91af2212195e4b6db48daf87bdcdd43b6ef9fd",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2017.json",
       "bytes": 90868,
-      "sha256": "0d3c9b14512dae4067315d7ac05c0da86fae16c5beab25a9e1dcd347a5ce3180",
+      "sha256": "d84f9c3e832ef12b77cc062bff0b883fb6d2c3b578afdc816262571707a8bcb5",
       "questionCount": 39
     },
     {
       "path": "sejarah/k1u/2018.json",
       "bytes": 90715,
-      "sha256": "1f222a34fa40b44f04dcd696050b118024891cc6c1557a9d84b3c31fab02677a",
+      "sha256": "32af8c29ccd7e8fc54a262c85e501d57f0c064261f03c51d7aed68b61da61434",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2019.json",
       "bytes": 87491,
-      "sha256": "d30cd0cb44287ba276842f816c0b7b14e29db6c0f7a1ffc9e9463082a3a608d7",
+      "sha256": "55f934196a2b47be6d281a5f6d87761460b16b0bd6683be11297b1b25e4b6e7e",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2020.json",
       "bytes": 85320,
-      "sha256": "d1af990489953905a5a5b3b7e1debf5c5675eb58ceb9f212ea63378edb28ce0d",
+      "sha256": "9414c2c04779c24fc0e880460ca7be7994dc54d5d1ba2a592adbfad327d0884e",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2022.json",
       "bytes": 94165,
-      "sha256": "488bb7539694084a291bb5465667d8a2af460d4b3a78220616ae0104ba74a459",
+      "sha256": "219b3ea00757b616e1181a8d9c63c6cbac00a7a086fe8a7213a5671a595eae58",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2024.json",
       "bytes": 96669,
-      "sha256": "0197a27f830ef83b3e58c31fdbdab75dab29cc9df6138b5cd6ea68de923f429f",
+      "sha256": "fdbadcafd9a596f9b95f055ded13bcba3b648a1a1c4d72b968660b05520cd19e",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1u/2025.json",
       "bytes": 92192,
-      "sha256": "921c3e37d819de816d30da05c29731bf53861978aa123e97b88fb0e5be297c43",
+      "sha256": "2b8ca35a7e311dd4b9e22becac78791add89f6eba71317486b8898c22cfb9265",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2015.json",
       "bytes": 119594,
-      "sha256": "67323a7687850fb5e0e7f2c18fc8497eddef499c680c58447cc96995f505b1ec",
+      "sha256": "e5c4862cd34fde8d6dd037c1428772b92f7b4a22db9a70e67ecdd134012d72c2",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2022.json",
       "bytes": 90287,
-      "sha256": "8b8d1f11a19a358a05c8e4b88d31979c4990bfd424963e6c4d4b502c89a0f0fe",
+      "sha256": "d68d475d65e302f24c561fa8c38d68f2ca508ffaafbf143ed2b03dbf13d36c44",
       "questionCount": 40
     },
     {
       "path": "sejarah/k1/2024.json",
       "bytes": 112327,
-      "sha256": "2bc2b88f500b0c887fe396fc68f8fa73a319a8af5fdd0cb7ca6aebfb1000349d",
+      "sha256": "a9d4e44d69543d43195d06bd6e1970bc096065d1cf7fb5fb2fe46025f8a7da16",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2015.json",
       "bytes": 99123,
-      "sha256": "2b2e89abf05ceded973a37d0001103cdabcbcc3f00131a98625f81509984a0ab",
+      "sha256": "ffff99574472803b821364e1669a1423986a85ffe08b2c9d5f3718f8055ddd43",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2016.json",
       "bytes": 94013,
-      "sha256": "f60e8e40468792b7a7b2bc37a8f10cf62bd86e342c2ef84a25d49362f3c54820",
+      "sha256": "61483eb1e1fe57b999ca74f401df6c8caea7d34fe50c0da71d1d3cc2b4ccaa8e",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2017.json",
       "bytes": 103138,
-      "sha256": "d6cd5dc38d4f7857943292934760dcc44347b4316e1a9747ccc6a60db4920e04",
+      "sha256": "a5bca805a0c332d45e6585ee473779062703de5b0c5d72069ba5db77ba0fe8c6",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2018.json",
       "bytes": 105605,
-      "sha256": "1b5925d94045ece8ac82b12670e26aa0dbdbbee0f16ec9f9d9e4ad70f5c6ad29",
+      "sha256": "bb4c08c34308a111331e035d47cde7de06f287687708d2b63590fb77d6b3c6c6",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2019.json",
       "bytes": 92139,
-      "sha256": "e9f6f33e55598fd3a5c980c8bf74a5efaddaea978a900fc7bc69412381243fd8",
+      "sha256": "5fbf769be22761e47545b2061a5891665e0c87de7089687ecbc27974a484c635",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2020.json",
       "bytes": 106307,
-      "sha256": "4cbb83ed3d311958411b4696e448b2016b06a007ebe808a5ec2b0f9f7a51e6a1",
+      "sha256": "8b1634007c4d7479b56da11e0a2ab5fd316550ca97691c5c93bb483f9c1377de",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2021.json",
       "bytes": 116096,
-      "sha256": "67cfed9b9e2045eb957772f235b4fe4997f3be8388659b609f79ce3284e28f7a",
+      "sha256": "a4c580b219559a8385a6c1d931f00bc700a6fd6ec2cf3a63a8adf94b0facf357",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2022.json",
       "bytes": 115573,
-      "sha256": "3e89ce186b8d10828d5b32ec70caf6e05c3ca012df81e5c0c984970c42a25d51",
+      "sha256": "c9f9d94735cba13f03a2ecbd347eb1f23d0aa65d69ce2873e9dbbdbec20bfb50",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2023.json",
       "bytes": 95640,
-      "sha256": "89be369696caa11004db702274cbf3d3d94886701687c60caa9f71126de02ad4",
+      "sha256": "8de9ea5df87b04400a3515b5d23c5fa04a1b4af82dd6e8fa1f5fc4b17fcba0c6",
       "questionCount": 40
     },
     {
       "path": "prinsip-perakaunan/k1/2024.json",
       "bytes": 102938,
-      "sha256": "1a184f5a443179ee3e60b320bf659943cc7bb34243aa56c67cbcb78fd86f583f",
+      "sha256": "c02fbc56c4b7d44a2e2c7752fb0c6c2153b8bbee236b6a01eed419a4b6627290",
       "questionCount": 40
     },
     {
       "path": "geografi/k1/2021.json",
       "bytes": 73121,
-      "sha256": "6d1db40e202a85f99b8de684190b411162f947a0f080f99612075d400f3ec467",
+      "sha256": "ce7bab9598164402deeaa32b2b4bb71ec86354d250fb3181e79439884e43e48b",
       "questionCount": 30
     },
     {
       "path": "perniagaan/k1/2018.json",
       "bytes": 107042,
-      "sha256": "66885b7a277683704bac72ae9aaea98899bf62b34ebb44b07e9d1a0f54264a62",
+      "sha256": "f112e7bece5aaa5c7139a7c86eb17764891ed5540ee250af43121775761cf14e",
       "questionCount": 38
     },
     {
       "path": "biologi/k1/2021.json",
       "bytes": 61711,
-      "sha256": "e657da46121666eaec669f91cd97c67f5476728db2040c7b18f1d80f05b1c363",
+      "sha256": "a9de73e5a5c93c833efb1077ac2f96b6b8a20dd70524f76b6f0792997902ae6c",
       "questionCount": 20
     },
     {
       "path": "kimia/k1/2021.json",
       "bytes": 79617,
-      "sha256": "ac5015853949cd5837225764d4e4e8ef2c68710e5cda7eb75b3150fd7556e4c8",
+      "sha256": "bb4294bd40f8f70fc77008794461c48d0af324b3ff833dd6c06075989d59a751",
       "questionCount": 29
     },
     {
       "path": "kimia/k1/2022.json",
       "bytes": 83635,
-      "sha256": "9c40cefaa7db35078fa5c185d789c01f6a5a72a0223b84918800e8cf7fcd3223",
+      "sha256": "501bc9531ff56477bdf43bc6420732968d7ca7b6e9f2cbd5cb9097def1aaed28",
       "questionCount": 33
     },
     {
       "path": "kimia/k1/2024.json",
       "bytes": 77167,
-      "sha256": "0aef5a19d97946febf9febcd1ce99c8ba98554ba668030941511c352ebca8c3d",
+      "sha256": "1d3b1c5ca3fa4a45f9f2c8f01f31adb26bcc96fc150d31086f0f2420300d5356",
       "questionCount": 29
+    },
+    {
+      "path": "fizik/k1/2024.json",
+      "bytes": 75370,
+      "sha256": "87e356d632994f4acaf973a97483eb88a2bc17736eea553381c0850d40c21779",
+      "questionCount": 30
     }
   ],
   "index": {
     "path": "index.json",
-    "bytes": 13893,
-    "sha256": "b9ac1f484a87759183dc0d40ca0f8a34cdddbf2c1900340b945f05d2ca55fe3e"
+    "bytes": 14623,
+    "sha256": "07d72e41641fea0f1bd6a8e334d55bacbf7038387ac6607027706c1a2f817827"
   }
 }

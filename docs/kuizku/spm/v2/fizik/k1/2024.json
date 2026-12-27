@@ -1,0 +1,1625 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2024,
+  "questionCount": 30,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-01",
+      "questionNo": 1,
+      "questionText": "Seorang atlet lompat jauh berjisim 60 kg membuat lompatan dalam suatu pertandingan lompat jauh. Dia menghentam pasir dengan laju 10 m s-1 dan berhenti selepas 0.6 s.\nAntara yang berikut, kuantiti manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuantiti asas: Jisim, Laju | Kuantiti terbitan: Masa"
+        },
+        {
+          "label": "B",
+          "text": "Kuantiti asas: Jisim | Kuantiti terbitan: Laju, Masa"
+        },
+        {
+          "label": "C",
+          "text": "Kuantiti asas: Jisim, Masa | Kuantiti terbitan: Laju"
+        },
+        {
+          "label": "D",
+          "text": "Kuantiti asas: Laju | Kuantiti terbitan: Jisim, Masa"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jisim dan masa ialah kuantiti asas, bersama panjang, suhu termodinamik, arus elektrik, keamatan berluminositi dan kuantiti bahan. Laju ialah kuantiti terbitan kerana laju = jarak ÷ masa, ia dibentuk daripada panjang dan masa. Jadi pasangan yang betul ialah kuantiti asas Jisim, Masa dan kuantiti terbitan Laju. Jawapan: C",
+      "explanations": {
+        "ms": "Jisim dan masa ialah kuantiti asas, bersama panjang, suhu termodinamik, arus elektrik, keamatan berluminositi dan kuantiti bahan. Laju ialah kuantiti terbitan kerana laju = jarak ÷ masa, ia dibentuk daripada panjang dan masa. Jadi pasangan yang betul ialah kuantiti asas Jisim, Masa dan kuantiti terbitan Laju. Jawapan: C",
+        "en": "Mass and time are base quantities, together with length, thermodynamic temperature, electric current, luminous intensity and amount of substance. Speed is a derived quantity because speed = distance ÷ time, built from length and time. So the correct pair is base quantities mass and time, derived quantity speed. Answer: C",
+        "zh": "Jisim（质量）和 masa（时间）属于 kuantiti asas（基本量），和 panjang、suhu termodinamik、arus elektrik、keamatan berluminositi 同一类。Laju（速度）是 kuantiti terbitan（导出量），因为 laju = jarak ÷ masa，由 panjang 和 masa 组合而成。所以基本量是 Jisim、Masa，导出量是 Laju。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-02",
+      "questionNo": 2,
+      "questionText": "Antara yang berikut, situasi manakah yang melibatkan daya impuls?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penumpang terhumban ke belakang apabila bas yang pegun bergerak ke hadapan secara tiba-tiba"
+        },
+        {
+          "label": "B",
+          "text": "Pemandu menghentam beg udara yang mengembang ketika perlanggaran"
+        },
+        {
+          "label": "C",
+          "text": "Titisan air hujan jatuh daripada payung apabila payung yang basah diputarkan dan diberhentikan dengan serta-merta"
+        },
+        {
+          "label": "D",
+          "text": "Sebiji kelapa sedang gugur dari pokok kelapa"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Daya impuls ialah kadar perubahan momentum dalam hentaman yang berlaku dalam masa yang sangat singkat. Semasa perlanggaran, pemandu menghentam beg udara yang mengembang, jadi hentaman berlaku dalam masa singkat dan melibatkan daya impuls yang besar. A dan C melibatkan inersia, manakala D hanya tindakan daya graviti. Jawapan: B",
+      "explanations": {
+        "ms": "Daya impuls ialah kadar perubahan momentum dalam hentaman yang berlaku dalam masa yang sangat singkat. Semasa perlanggaran, pemandu menghentam beg udara yang mengembang, jadi hentaman berlaku dalam masa singkat dan melibatkan daya impuls yang besar. A dan C melibatkan inersia, manakala D hanya tindakan daya graviti. Jawapan: B",
+        "en": "Impulsive force is the rate of change of momentum in an impact that happens in a very short time. During a collision the driver hits the inflated airbag, so the impact takes place in a short time and involves a large impulsive force. A and C involve inertia, while D involves only the gravitational force. Answer: B",
+        "zh": "Daya impuls（冲力）是动量在极短时间内改变的变化率。碰撞时驾驶员撞上膨胀的 beg udara（安全气囊），撞击时间很短，所以产生很大的 daya impuls。A 和 C 是 inersia（惯性）现象，D 只是 daya graviti（重力）作用。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-05",
+      "questionNo": 5,
+      "questionText": "Rajah 2.1 menunjukkan sebiji bola menghentam sebuah tin. Rajah 2.2 menunjukkan keadaan selepas perlanggaran di mana bola dan tin bergerak berasingan.\nRajah 2.1: Sebelum perlanggaran — bola bergerak ke arah tin | Rajah 2.2: Selepas perlanggaran — bola dan tin bergerak berasingan\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jumlah daya sebelum perlanggaran = Jumlah daya selepas perlanggaran"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah halaju sebelum perlanggaran = Jumlah halaju selepas perlanggaran"
+        },
+        {
+          "label": "C",
+          "text": "Jumlah pecutan sebelum perlanggaran = Jumlah pecutan selepas perlanggaran"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah momentum sebelum perlanggaran = Jumlah momentum selepas perlanggaran"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam perlanggaran kenyal ini tiada daya luar bertindak, jadi Prinsip Keabadian Momentum terpakai: jumlah momentum sebelum perlanggaran sama dengan jumlah momentum selepas perlanggaran. Daya, halaju dan pecutan tidak diabadikan dalam perlanggaran. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam perlanggaran kenyal ini tiada daya luar bertindak, jadi Prinsip Keabadian Momentum terpakai: jumlah momentum sebelum perlanggaran sama dengan jumlah momentum selepas perlanggaran. Daya, halaju dan pecutan tidak diabadikan dalam perlanggaran. Jawapan: D",
+        "en": "In this elastic collision no external force acts, so the Principle of Conservation of Momentum applies: total momentum before the collision equals total momentum after it. Force, velocity and acceleration are not conserved in a collision. Answer: D",
+        "zh": "这是弹性碰撞，没有外力作用，所以适用 Prinsip Keabadian Momentum（动量守恒）：碰撞前的 jumlah momentum 等于碰撞后的 jumlah momentum。Daya、halaju、pecutan 在碰撞中都不守恒。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-06",
+      "questionNo": 6,
+      "questionText": "Rajah 3 menunjukkan seorang atlet dalam acara angkat berat.\nRajah 3: Atlet mengangkat barbel di atas kepala\nAntara yang berikut, faktor manakah yang menyebabkan barbel sukar diangkat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daya angkat"
+        },
+        {
+          "label": "B",
+          "text": "Daya apungan"
+        },
+        {
+          "label": "C",
+          "text": "Daya graviti"
+        },
+        {
+          "label": "D",
+          "text": "Daya impuls"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Barbel sukar diangkat kerana beratnya, iaitu daya graviti yang bertindak ke arah pusat Bumi. Daya angkat dan daya apungan tidak terlibat dalam acara angkat berat, manakala daya impuls hanya muncul semasa hentaman singkat. Jawapan: C",
+      "explanations": {
+        "ms": "Barbel sukar diangkat kerana beratnya, iaitu daya graviti yang bertindak ke arah pusat Bumi. Daya angkat dan daya apungan tidak terlibat dalam acara angkat berat, manakala daya impuls hanya muncul semasa hentaman singkat. Jawapan: C",
+        "en": "The barbell is hard to lift because of its weight, that is the gravitational force acting towards the centre of the Earth. Lift force and buoyant force play no part in weightlifting, while impulsive force appears only during a short impact. Answer: C",
+        "zh": "杠铃难举起来是因为它的重量，也就是指向地心的 daya graviti（重力）。angkat berat 项目里没有 daya angkat（升力）和 daya apungan（浮力），daya impuls 只在短暂撞击时出现。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-07",
+      "questionNo": 7,
+      "questionText": "Antara yang berikut, pernyataan manakah yang betul tentang gerakan jatuh bebas?\nI  Halaju objek jatuh bebas adalah seragam\nII  Objek jatuh bebas tidak mengalami tindakan daya selain daya graviti\nIII  Objek yang berlainan jisim akan jatuh dengan pecutan berbeza dalam vakum\nIV  Objek yang jatuh bebas mengalami pecutan graviti",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Objek jatuh bebas hanya dipengaruhi daya graviti, tanpa rintangan udara atau geseran, dan ia mengalami pecutan graviti g. Oleh itu pernyataan II dan IV betul. Pernyataan I salah kerana halaju bertambah, dan III salah kerana dalam vakum semua jisim jatuh dengan pecutan yang sama. Jawapan: C",
+      "explanations": {
+        "ms": "Objek jatuh bebas hanya dipengaruhi daya graviti, tanpa rintangan udara atau geseran, dan ia mengalami pecutan graviti g. Oleh itu pernyataan II dan IV betul. Pernyataan I salah kerana halaju bertambah, dan III salah kerana dalam vakum semua jisim jatuh dengan pecutan yang sama. Jawapan: C",
+        "en": "A free-falling object is affected only by the gravitational force, with no air resistance or friction, and it experiences gravitational acceleration g. So statements II and IV are correct. Statement I is wrong because the velocity increases, and III is wrong because in a vacuum all masses fall with the same acceleration. Answer: C",
+        "zh": "Jatuh bebas 的物体只受 daya graviti 作用，没有 rintangan udara 或 geseran，并且具有 pecutan graviti g，所以 II 和 IV 正确。I 错在 halaju 会越来越大，III 错在真空里不同质量落下时 pecutan 相同。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-09",
+      "questionNo": 9,
+      "questionText": "Apakah yang terjadi kepada satelit apabila laju linear satelit menjadi kurang daripada laju linear yang sepatutnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jatuh dan terhempas ke Bumi"
+        },
+        {
+          "label": "B",
+          "text": "Jatuh ke orbit yang lebih rendah dan memusar jatuh ke Bumi"
+        },
+        {
+          "label": "C",
+          "text": "Jatuh ke orbit yang lebih rendah dan terus mengorbit Bumi"
+        },
+        {
+          "label": "D",
+          "text": "Bergerak dalam garis lurus di angkasa lepas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Laju linear satelit mesti cukup besar untuk membekalkan daya memusat daripada daya graviti. Jika laju linear menjadi kurang daripada laju yang sepatutnya, satelit jatuh ke orbit yang lebih rendah dan terus memusar mendekati Bumi sehingga memasuki atmosfera. Jawapan: B",
+      "explanations": {
+        "ms": "Laju linear satelit mesti cukup besar untuk membekalkan daya memusat daripada daya graviti. Jika laju linear menjadi kurang daripada laju yang sepatutnya, satelit jatuh ke orbit yang lebih rendah dan terus memusar mendekati Bumi sehingga memasuki atmosfera. Jawapan: B",
+        "en": "A satellite needs a sufficient linear speed so that the gravitational force supplies the centripetal force. If the linear speed drops below the required value, the satellite falls into a lower orbit and keeps spiralling towards the Earth until it enters the atmosphere. Answer: B",
+        "zh": "卫星的 laju linear 要足够大，让 daya graviti 提供 memusat 所需的力。一旦 laju linear 小于应有值，卫星会掉到更低的 orbit，并继续螺旋靠近地球，直到进入大气层。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-10",
+      "questionNo": 10,
+      "questionText": "Air yang mendidih dituangkan ke dalam cawan besi.\nAntara yang berikut, pernyataan manakah yang betul apabila keseimbangan terma tercapai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suhu air berkurang"
+        },
+        {
+          "label": "B",
+          "text": "Suhu cawan besi berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Suhu cawan besi dan suhu air adalah sama"
+        },
+        {
+          "label": "D",
+          "text": "Tiada pengaliran haba antara cawan dan air"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Apabila dua objek bersentuhan secara terma, objek panas menjadi sejuk dan objek sejuk menjadi panas sehingga suhu kedua-duanya sama; pemindahan haba bersih menjadi sifar. Keadaan ini dipanggil keseimbangan terma, jadi suhu cawan besi dan suhu air adalah sama. Jawapan: C",
+      "explanations": {
+        "ms": "Apabila dua objek bersentuhan secara terma, objek panas menjadi sejuk dan objek sejuk menjadi panas sehingga suhu kedua-duanya sama; pemindahan haba bersih menjadi sifar. Keadaan ini dipanggil keseimbangan terma, jadi suhu cawan besi dan suhu air adalah sama. Jawapan: C",
+        "en": "When two objects are in thermal contact, the hot object cools and the cold object warms until both reach the same temperature; net heat transfer then becomes zero. This state is thermal equilibrium, so the iron cup and the water end at the same temperature. Answer: C",
+        "zh": "两个物体接触传热时，热的会变冷、冷的会变热，直到温度相同，净热传递变成零，这个状态叫 keseimbangan terma（热平衡）。所以 cawan besi 和水最后 suhu 相同。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-11",
+      "questionNo": 11,
+      "questionText": "Rajah 5 menunjukkan sebuah alat pemanas air yang digunakan dalam bilik air.\nRajah 5: Alat pemanas air — Elemen pemanas\nSuhu air akan berubah dengan cepat apabila pelaras suhu dilaraskan.\nAntara yang berikut, pasangan logam dan muatan haba tentu manakah yang paling sesuai untuk digunakan sebagai elemen pemanas dalam alat pemanas air tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Logam: Kuprum | Muatan haba tentu: 390 J kg-1 C-1"
+        },
+        {
+          "label": "B",
+          "text": "Logam: Besi | Muatan haba tentu: 450 J kg-1 C-1"
+        },
+        {
+          "label": "C",
+          "text": "Logam: Nikrom | Muatan haba tentu: 480 J kg-1 C-1"
+        },
+        {
+          "label": "D",
+          "text": "Logam: Aluminium | Muatan haba tentu: 900 J kg-1 C-1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Elemen pemanas lazimnya diperbuat daripada nikrom kerana rintangan elektriknya tinggi (cepat menghasilkan haba), dapat menahan suhu tinggi dan kadar pengoksidaannya rendah. Aluminium mempunyai muatan haba tentu paling tinggi (900 J kg-1 C-1) dan kuprum rintangannya rendah, jadi kedua-duanya kurang sesuai. Jawapan: C",
+      "explanations": {
+        "ms": "Elemen pemanas lazimnya diperbuat daripada nikrom kerana rintangan elektriknya tinggi (cepat menghasilkan haba), dapat menahan suhu tinggi dan kadar pengoksidaannya rendah. Aluminium mempunyai muatan haba tentu paling tinggi (900 J kg-1 C-1) dan kuprum rintangannya rendah, jadi kedua-duanya kurang sesuai. Jawapan: C",
+        "en": "Heating elements are usually made of nichrome because of its high electrical resistance (it heats up quickly), its ability to withstand high temperature and its low oxidation rate. Aluminium has the highest specific heat capacity here (900 J kg-1 C-1) and copper has low resistance, so both are less suitable. Answer: C",
+        "zh": "发热元件一般用 nikrom：rintangan elektrik 高（快热）、耐高温、氧化率低。这里 aluminium 的 muatan haba tentu（比热容）最高（900 J kg-1 C-1），kuprum 的 rintangan 又低，都不适合。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-12",
+      "questionNo": 12,
+      "questionText": "Rajah 6 menunjukkan alat pelembab udara, 36 V 290 W, yang menukarkan cecair pewangi kepada kabus.\nRajah 6: Alat pelembab udara — Cecair pewangi, Kabus\nKabus dihasilkan setelah 3 minit apabila pelembab udara yang mengandungi 200 g cecair pewangi digunakan.\nApakah nilai haba pendam tentu bagi cecair pewangi itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "124 J g-1"
+        },
+        {
+          "label": "B",
+          "text": "163 J g-1"
+        },
+        {
+          "label": "C",
+          "text": "261 J g-1"
+        },
+        {
+          "label": "D",
+          "text": "322 J g-1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kuasa alat 290 W digunakan selama 3 minit: Pt = mℓ. Maka 290 × 3 × 60 = 200 × ℓ, jadi ℓ = 261 J g-1. Ini ialah haba pendam tentu bagi cecair pewangi yang bertukar kepada kabus. Jawapan: C",
+      "explanations": {
+        "ms": "Kuasa alat 290 W digunakan selama 3 minit: Pt = mℓ. Maka 290 × 3 × 60 = 200 × ℓ, jadi ℓ = 261 J g-1. Ini ialah haba pendam tentu bagi cecair pewangi yang bertukar kepada kabus. Jawapan: C",
+        "en": "The 290 W device runs for 3 minutes: Pt = mℓ. So 290 × 3 × 60 = 200 × ℓ, giving ℓ = 261 J g-1, the specific latent heat of the fragrance liquid as it turns into mist. Answer: C",
+        "zh": "290 W 的装置工作 3 分钟：Pt = mℓ，即 290 × 3 × 60 = 200 × ℓ，得 ℓ = 261 J g-1，这就是 cecair pewangi 变成 kabus 时的 haba pendam tentu（比潜热）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-13",
+      "questionNo": 13,
+      "questionText": "Rajah 7 menunjukkan dua belon yang mempunyai jisim gas yang sama berada di dua tempat yang berbeza.\nRajah 7: Belon di dalam bilik — besar | Belon di kawasan bersalji — kecil\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semakin bertambah suhu, semakin bertambah isi padu gas"
+        },
+        {
+          "label": "B",
+          "text": "Semakin bertambah suhu, semakin berkurang isi padu gas"
+        },
+        {
+          "label": "C",
+          "text": "Semakin bertambah tekanan, semakin bertambah isi padu gas"
+        },
+        {
+          "label": "D",
+          "text": "Semakin bertambah tekanan, isi padu gas tidak berubah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hukum Charles menyatakan isi padu gas berjisim tetap berkadar terus dengan suhu mutlak pada tekanan malar. Belon di dalam bilik lebih hangat dan lebih besar, belon di kawasan bersalji lebih sejuk dan lebih kecil, jadi semakin bertambah suhu, semakin bertambah isi padu gas. Jawapan: A",
+      "explanations": {
+        "ms": "Hukum Charles menyatakan isi padu gas berjisim tetap berkadar terus dengan suhu mutlak pada tekanan malar. Belon di dalam bilik lebih hangat dan lebih besar, belon di kawasan bersalji lebih sejuk dan lebih kecil, jadi semakin bertambah suhu, semakin bertambah isi padu gas. Jawapan: A",
+        "en": "Charles' Law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure. The balloon indoors is warmer and bigger, the one in the snow is colder and smaller, so as temperature increases the gas volume increases. Answer: A",
+        "zh": "Hukum Charles：固定质量的 gas，在 tekanan 不变时，isi padu 与 suhu mutlak 成正比。房内的 belon 较暖较大，雪地的 belon 较冷较小，所以 suhu 增加，isi padu gas 也增加。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-14",
+      "questionNo": 14,
+      "questionText": "Maklumat berikut menunjukkan suatu fenomena.\nMaklumat: Pada tahun 1940, Jambatan Gantung Tacoma Narrows di Washington, Amerika Syarikat runtuh disebabkan tiupan angin kuat yang menyebabkan jambatan itu berayun pada amplitud yang maksimum.\nFenomena manakah yang berkaitan dengan maklumat tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pelembapan"
+        },
+        {
+          "label": "B",
+          "text": "Resonans"
+        },
+        {
+          "label": "C",
+          "text": "Pembelauan"
+        },
+        {
+          "label": "D",
+          "text": "Interferens"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Angin kuat memberi daya luar secara berkala kepada jambatan. Apabila frekuensi daya itu hampir sama dengan frekuensi asli jambatan, jambatan berayun dengan amplitud maksimum. Fenomena ini ialah resonans, dan ia yang meruntuhkan Jambatan Tacoma Narrows. Jawapan: B",
+      "explanations": {
+        "ms": "Angin kuat memberi daya luar secara berkala kepada jambatan. Apabila frekuensi daya itu hampir sama dengan frekuensi asli jambatan, jambatan berayun dengan amplitud maksimum. Fenomena ini ialah resonans, dan ia yang meruntuhkan Jambatan Tacoma Narrows. Jawapan: B",
+        "en": "Strong wind supplies a periodic external force to the bridge. When that force's frequency nearly matches the bridge's natural frequency, the bridge oscillates with maximum amplitude. This phenomenon is resonance, and it destroyed the Tacoma Narrows bridge. Answer: B",
+        "zh": "强风给桥一个周期性的外力。当外力频率接近桥的 frekuensi asli（固有频率）时，桥以最大 amplitud 摆动，这就是 resonans（共振），也是 Tacoma Narrows 桥倒塌的原因。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-15",
+      "questionNo": 15,
+      "questionText": "Rajah 8 menunjukkan dua gelombang yang sama melalui dua celah suatu penghadang yang berbeza saiz.\nRajah 8: Dua celah berbeza saiz pada suatu penghadang\nAntara yang berikut, hubungan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semakin berkurang saiz celah, semakin berkurang tenaga"
+        },
+        {
+          "label": "B",
+          "text": "Semakin bertambah saiz celah, semakin bertambah amplitud"
+        },
+        {
+          "label": "C",
+          "text": "Semakin berkurang saiz celah, semakin berkurang halaju gelombang"
+        },
+        {
+          "label": "D",
+          "text": "Semakin bertambah saiz celah, semakin bertambah panjang gelombang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pembelauan ialah penyebaran gelombang apabila gelombang merambat melalui celah atau tepi penghadang. Semakin kecil celah, semakin ketara penyebaran, amplitud gelombang berkurang dan tenaga yang dibawa juga berkurang. Saiz celah tidak mengubah halaju mahupun panjang gelombang. Jawapan: A",
+      "explanations": {
+        "ms": "Pembelauan ialah penyebaran gelombang apabila gelombang merambat melalui celah atau tepi penghadang. Semakin kecil celah, semakin ketara penyebaran, amplitud gelombang berkurang dan tenaga yang dibawa juga berkurang. Saiz celah tidak mengubah halaju mahupun panjang gelombang. Jawapan: A",
+        "en": "Diffraction is the spreading of waves when they pass through a slit or around the edge of a barrier. The smaller the slit, the more pronounced the spreading, so the amplitude drops and the energy carried by the wave drops. Slit size changes neither the wave speed nor the wavelength. Answer: A",
+        "zh": "Pembelauan（衍射）是波经过狭缝或屏障边缘时散开的现象。celah 越小，散开越明显，amplitud 变小，波携带的 tenaga 也变小。celah 大小不改变 halaju，也不改变 panjang gelombang。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-16",
+      "questionNo": 16,
+      "questionText": "Rajah 9.1 dan Rajah 9.2 menunjukkan corak interferens bagi gelombang air apabila dua sumber koheren, S1 dan S2, diletakkan pada suatu jarak, a. Pinggir cerah dan gelap terbentuk di skrin secara berselang seli. Jarak antara dua pinggir cerah berturutan diukur sebagai X.\nRajah 9.1 / 9.2: Corak interferens dua sumber koheren S1 dan S2 pada jarak a; pinggir cerah berturutan berjarak X\nBerdasarkan pemerhatian pada rajah, pasangan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a: Bertambah | X: Berkurang"
+        },
+        {
+          "label": "B",
+          "text": "a: Bertambah | X: Bertambah"
+        },
+        {
+          "label": "C",
+          "text": "a: Berkurang | X: Berkurang"
+        },
+        {
+          "label": "D",
+          "text": "a: Berkurang | X: Tidak berubah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daripada persamaan interferens λ = ax/D, jarak antara dua sumber koheren a berkadar songsang dengan jarak pinggir cerah berturutan X. Jadi apabila a bertambah, X berkurang, dan corak pinggir menjadi lebih rapat. Jawapan: A",
+      "explanations": {
+        "ms": "Daripada persamaan interferens λ = ax/D, jarak antara dua sumber koheren a berkadar songsang dengan jarak pinggir cerah berturutan X. Jadi apabila a bertambah, X berkurang, dan corak pinggir menjadi lebih rapat. Jawapan: A",
+        "en": "From the interference equation λ = ax/D, the separation of the two coherent sources a is inversely proportional to the fringe spacing X. Hence when a increases, X decreases and the fringes become closer together. Answer: A",
+        "zh": "由干涉公式 λ = ax/D 可知：两个 koheren 光源的间距 a 与相邻亮纹间距 X 成反比。所以 a 变大时 X 变小，条纹更密。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-17",
+      "questionNo": 17,
+      "questionText": "Antara yang berikut, aplikasi manakah yang berkaitan dengan sinaran inframerah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pensterilan"
+        },
+        {
+          "label": "B",
+          "text": "Alat kawalan jauh televisyen"
+        },
+        {
+          "label": "C",
+          "text": "Alat pengesan wang kertas palsu"
+        },
+        {
+          "label": "D",
+          "text": "Penghasilan vitamin D dalam badan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sinar inframerah digunakan dalam alat kawalan jauh televisyen, pengesan panas dan kamera penglihatan malam. Pensterilan menggunakan sinar ultraviolet, pengesan wang kertas palsu menggunakan ultraviolet, dan vitamin D dibentuk oleh ultraviolet. Jawapan: B",
+      "explanations": {
+        "ms": "Sinar inframerah digunakan dalam alat kawalan jauh televisyen, pengesan panas dan kamera penglihatan malam. Pensterilan menggunakan sinar ultraviolet, pengesan wang kertas palsu menggunakan ultraviolet, dan vitamin D dibentuk oleh ultraviolet. Jawapan: B",
+        "en": "Infrared is used in television remote controls, heat detectors and night-vision cameras. Sterilisation uses ultraviolet, fake banknote detectors use ultraviolet, and vitamin D is produced by ultraviolet. Answer: B",
+        "zh": "Inframerah（红外线）用在电视遥控器、热探测器和夜视相机。Pensterilan 用 ultraviolet，验钞机用 ultraviolet，维生素 D 也由 ultraviolet 生成。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-18",
+      "questionNo": 18,
+      "questionText": "Rajah 10 menunjukkan imej sekeping syiling dalam sebuah gelas berisi air.\nRajah 10: Gelas berisi air — mata pemerhati, udara, air, imej, duit syiling\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Indeks biasan udara lebih tinggi daripada indeks biasan air"
+        },
+        {
+          "label": "B",
+          "text": "Laju cahaya dalam udara lebih tinggi daripada laju cahaya dalam air"
+        },
+        {
+          "label": "C",
+          "text": "Ketumpatan optik udara lebih tinggi daripada ketumpatan optik air"
+        },
+        {
+          "label": "D",
+          "text": "Panjang gelombang cahaya dalam air lebih tinggi daripada panjang gelombang dalam udara"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cahaya merambat dari air (ketumpatan optik tinggi) ke udara (ketumpatan optik rendah), jadi cahaya dibiaskan menjauhi normal dan imej syiling kelihatan lebih tinggi. Laju cahaya dalam udara lebih tinggi daripada dalam air, manakala indeks biasan dan ketumpatan optik air lebih tinggi. Jawapan: B",
+      "explanations": {
+        "ms": "Cahaya merambat dari air (ketumpatan optik tinggi) ke udara (ketumpatan optik rendah), jadi cahaya dibiaskan menjauhi normal dan imej syiling kelihatan lebih tinggi. Laju cahaya dalam udara lebih tinggi daripada dalam air, manakala indeks biasan dan ketumpatan optik air lebih tinggi. Jawapan: B",
+        "en": "Light travels from water (high optical density) to air (low optical density), so it is refracted away from the normal and the coin image appears higher. The speed of light is higher in air than in water, while water has the higher refractive index and optical density. Answer: B",
+        "zh": "光从水（ketumpatan optik 高）射向空气（ketumpatan optik 低），折射后偏离法线，所以硬币的 imej 看起来更高。空气中 laju cahaya 比水中快；空气的 indeks biasan 和 ketumpatan optik 则比水低。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-20",
+      "questionNo": 20,
+      "questionText": "Rajah 12 menunjukkan gambar rajah sinar yang tidak lengkap bagi suatu objek di hadapan sebuah kanta cembung.\n[Panjang fokus kanta, f = 12 cm]\nRajah 12: Objek 16 cm di hadapan kanta cembung, f = 12 cm\nApakah jarak imej?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 cm"
+        },
+        {
+          "label": "B",
+          "text": "16 cm"
+        },
+        {
+          "label": "C",
+          "text": "28 cm"
+        },
+        {
+          "label": "D",
+          "text": "48 cm"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Gunakan formula kanta nipis 1/f = 1/u + 1/v dengan f = 12 cm dan u = 16 cm. 1/v = 1/12 − 1/16 = 1/48, jadi v = 48 cm. Imej itu nyata dan terletak 48 cm di sebelah bertentangan kanta. Jawapan: D",
+      "explanations": {
+        "ms": "Gunakan formula kanta nipis 1/f = 1/u + 1/v dengan f = 12 cm dan u = 16 cm. 1/v = 1/12 − 1/16 = 1/48, jadi v = 48 cm. Imej itu nyata dan terletak 48 cm di sebelah bertentangan kanta. Jawapan: D",
+        "en": "Use the thin-lens formula 1/f = 1/u + 1/v with f = 12 cm and u = 16 cm. 1/v = 1/12 − 1/16 = 1/48, so v = 48 cm: a real image 48 cm on the other side of the lens. Answer: D",
+        "zh": "用薄透镜公式 1/f = 1/u + 1/v，f = 12 cm、u = 16 cm：1/v = 1/12 − 1/16 = 1/48，所以 v = 48 cm，在透镜另一侧形成实像。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-21",
+      "questionNo": 21,
+      "questionText": "Rajah 13 menunjukkan sebuah beg pakaian yang pegun di atas laluan bergerak.\nRajah 13: Beg pakaian pegun di atas satah condong 30° — W = 50 N, F = 57 N\nApakah daya geseran, Ff, yang dikenakan oleh beg pakaian itu di atas satah condong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "23 N"
+        },
+        {
+          "label": "B",
+          "text": "25 N"
+        },
+        {
+          "label": "C",
+          "text": "29 N"
+        },
+        {
+          "label": "D",
+          "text": "43 N"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Beg pakaian pegun, jadi semua daya seimbang. Komponen berat selari satah condong Wx = W sin θ = 50 sin 30° = 25 N. Daya geseran mesti menyeimbangkan komponen itu, jadi Ff = 25 N. Jawapan: B",
+      "explanations": {
+        "ms": "Beg pakaian pegun, jadi semua daya seimbang. Komponen berat selari satah condong Wx = W sin θ = 50 sin 30° = 25 N. Daya geseran mesti menyeimbangkan komponen itu, jadi Ff = 25 N. Jawapan: B",
+        "en": "The luggage is stationary, so all forces balance. The component of weight along the inclined plane is Wx = W sin θ = 50 sin 30° = 25 N. Friction must balance that component, so Ff = 25 N. Answer: B",
+        "zh": "行李箱静止，所有力平衡。重力沿斜面方向的分量 Wx = W sin θ = 50 sin 30° = 25 N，geseran 必须抵消这个分量，所以 Ff = 25 N。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-23",
+      "questionNo": 23,
+      "questionText": "Antara yang berikut, ciri manakah yang akan meningkatkan kesan negatif oleh inersia di dalam kereta?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggunakan tali pinggang untuk penumpang"
+        },
+        {
+          "label": "B",
+          "text": "Pemasangan beg udara automatik"
+        },
+        {
+          "label": "C",
+          "text": "Papan pemuka diperbuat daripada bahan yang keras"
+        },
+        {
+          "label": "D",
+          "text": "Kerusi pemandu dan penumpang dilengkapi penyandar kepala"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Semasa perlanggaran hadapan, pemandu terhumban ke hadapan kerana inersia. Papan pemuka yang keras menyebabkan hentaman berlaku dalam masa singkat, jadi daya impuls yang dihasilkan tinggi dan kecederaan menjadi lebih teruk. Tali pinggang, beg udara dan penyandar kepala mengurangkan kesan negatif inersia. Jawapan: C",
+      "explanations": {
+        "ms": "Semasa perlanggaran hadapan, pemandu terhumban ke hadapan kerana inersia. Papan pemuka yang keras menyebabkan hentaman berlaku dalam masa singkat, jadi daya impuls yang dihasilkan tinggi dan kecederaan menjadi lebih teruk. Tali pinggang, beg udara dan penyandar kepala mengurangkan kesan negatif inersia. Jawapan: C",
+        "en": "In a head-on collision the driver is thrown forward by inertia. A hard dashboard makes the impact last a very short time, so the impulsive force is large and injuries are worse. Seat belts, airbags and headrests all reduce the negative effects of inertia. Answer: C",
+        "zh": "正面碰撞时驾驶员因 inersia 向前冲。硬的 papan pemuka（仪表板）让撞击时间极短，产生很大的 daya impuls，伤害更重。tali pinggang（安全带）、beg udara、penyandar kepala（头枕）都在减轻 inersia 的负面影响。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-25",
+      "questionNo": 25,
+      "questionText": "Rajah 15 menunjukkan sebiji bola ping pong tertarik ke arah aliran air yang keluar laju dari corong turas.\nRajah 15: Tiub silikon, corong turas, bola ping pong, aliran air\nAntara yang berikut, prinsip manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip Pascal"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Archimedes"
+        },
+        {
+          "label": "C",
+          "text": "Prinsip Bernoulli"
+        },
+        {
+          "label": "D",
+          "text": "Prinsip Keabadian Momentum"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Udara yang mengalir laju di bahagian atas bola ping pong menghasilkan kawasan bertekanan rendah, manakala udara lebih perlahan di bawah menghasilkan tekanan lebih tinggi. Perbezaan tekanan ini menghasilkan daya paduan ke atas. Ini ialah Prinsip Bernoulli. Jawapan: C",
+      "explanations": {
+        "ms": "Udara yang mengalir laju di bahagian atas bola ping pong menghasilkan kawasan bertekanan rendah, manakala udara lebih perlahan di bawah menghasilkan tekanan lebih tinggi. Perbezaan tekanan ini menghasilkan daya paduan ke atas. Ini ialah Prinsip Bernoulli. Jawapan: C",
+        "en": "Air flowing fast above the ping pong ball creates a low-pressure region, while the slower air below gives a higher pressure. The pressure difference produces an upward resultant force, which is Bernoulli's principle. Answer: C",
+        "zh": "乒乓球上方空气流得快，形成低压区；下方空气较慢，压力较高。压力差产生向上的合力，这就是 Prinsip Bernoulli（伯努利原理）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-28",
+      "questionNo": 28,
+      "questionText": "Rajah 18 menunjukkan suatu litar elektrik.\nRajah 18: Litar elektrik — ε = 4.5 V, perintang 8 Ω, ammeter 0.5 A\nApakah rintangan dalam bagi bateri pada litar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.56 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.89 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1.00 Ω"
+        },
+        {
+          "label": "D",
+          "text": "1.80 Ω"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gunakan ε = IR + Ir dengan ε = 4.5 V, I = 0.5 A dan R = 8 Ω. Maka 4.5 = 0.5(8) + 0.5(r), iaitu 4.5 = 4 + 0.5r, jadi r = 1.0 Ω. Rintangan dalam ini menyebabkan kehilangan tenaga dalam bateri. Jawapan: C",
+      "explanations": {
+        "ms": "Gunakan ε = IR + Ir dengan ε = 4.5 V, I = 0.5 A dan R = 8 Ω. Maka 4.5 = 0.5(8) + 0.5(r), iaitu 4.5 = 4 + 0.5r, jadi r = 1.0 Ω. Rintangan dalam ini menyebabkan kehilangan tenaga dalam bateri. Jawapan: C",
+        "en": "Use ε = IR + Ir with ε = 4.5 V, I = 0.5 A and R = 8 Ω. Then 4.5 = 0.5(8) + 0.5(r), that is 4.5 = 4 + 0.5r, so r = 1.0 Ω. This internal resistance causes energy loss inside the battery. Answer: C",
+        "zh": "用 ε = IR + Ir，ε = 4.5 V、I = 0.5 A、R = 8 Ω：4.5 = 0.5(8) + 0.5(r)，即 4.5 = 4 + 0.5r，得 r = 1.0 Ω。rintangan dalam（内阻）造成电池内部能量损耗。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-29",
+      "questionNo": 29,
+      "questionText": "Kereta elektrik (E.V.) menggunakan voltan bateri yang lebih tinggi antara 300 – 800 V berbanding kereta hibrid.\nAntara yang berikut, pernyataan manakah yang betul tentang pengunaan voltan bateri yang tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dapat meningkatkan rintangan dalam bateri"
+        },
+        {
+          "label": "B",
+          "text": "Masa untuk bateri dicas menjadi lebih lama"
+        },
+        {
+          "label": "C",
+          "text": "Arus yang besar perlu digunakan semasa mengecas bateri"
+        },
+        {
+          "label": "D",
+          "text": "Dapat meningkatkan kuasa elektrik untuk menggerakkan kereta"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kuasa elektrik P = VI. Dengan menaikkan voltan, kuasa boleh ditingkatkan tanpa arus yang terlalu besar, jadi kehilangan tenaga melalui rintangan kabel (P = I2R) berkurang. Voltan tinggi membolehkan lebih banyak kuasa dihantar dengan cekap untuk menggerakkan kereta. Jawapan: D",
+      "explanations": {
+        "ms": "Kuasa elektrik P = VI. Dengan menaikkan voltan, kuasa boleh ditingkatkan tanpa arus yang terlalu besar, jadi kehilangan tenaga melalui rintangan kabel (P = I2R) berkurang. Voltan tinggi membolehkan lebih banyak kuasa dihantar dengan cekap untuk menggerakkan kereta. Jawapan: D",
+        "en": "Electric power is P = VI. Raising the voltage raises the power without needing an excessively large current, so energy loss in the cable resistance (P = I2R) is reduced. High voltage lets more power be delivered efficiently to move the car. Answer: D",
+        "zh": "电功率 P = VI。提高 voltan 就能提高 kuasa，不必用过大的 arus，因此电缆 rintangan 造成的 能量损失（P = I2R）减少。高电压可以更有效率地输送更大 kuasa 来驱动汽车。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-30",
+      "questionNo": 30,
+      "questionText": "Rajah 19 menunjukkan sebuah motor arus ulang-alik.\nRajah 19: Motor arus ulang-alik — magnet, gegelung, daya putaran F\nAntara yang berikut, pernyataan manakah yang dapat menambahkan daya putaran, F?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengurangkan bilangan lilitan gegelung"
+        },
+        {
+          "label": "B",
+          "text": "Merendahkan magnitud arus elektrik"
+        },
+        {
+          "label": "C",
+          "text": "Mengurangkan rintangan gegelung"
+        },
+        {
+          "label": "D",
+          "text": "Mengurangkan kekuatan medan magnet"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Daya putaran motor bertambah apabila arus dalam gegelung bertambah, medan magnet bertambah kuat dan bilangan lilitan gegelung bertambah. Mengurangkan rintangan gegelung menaikkan arus, jadi daya putaran F bertambah. Jawapan: C",
+      "explanations": {
+        "ms": "Daya putaran motor bertambah apabila arus dalam gegelung bertambah, medan magnet bertambah kuat dan bilangan lilitan gegelung bertambah. Mengurangkan rintangan gegelung menaikkan arus, jadi daya putaran F bertambah. Jawapan: C",
+        "en": "The turning force of a motor increases when the current in the coil increases, the magnetic field gets stronger and the coil has more turns. Reducing the coil resistance raises the current, so the turning force F increases. Answer: C",
+        "zh": "马达的 daya putaran 会随线圈中的 arus 增大、medan magnet 增强、lilitan 增多而变大。减少 gegelung 的 rintangan 会让 arus 变大，所以 daya putaran F 增加。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-31",
+      "questionNo": 31,
+      "questionText": "Rajah 20 menunjukkan suatu litar elektrik.\nRajah 20: Litar elektrik — 12 V, perintang 2 Ω, perintang 4 Ω, perintang 6 Ω, suis, ammeter\nApakah bacaan ammeter apabila suis dihidupkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.0 A"
+        },
+        {
+          "label": "B",
+          "text": "1.2 A"
+        },
+        {
+          "label": "C",
+          "text": "1.5 A"
+        },
+        {
+          "label": "D",
+          "text": "2.0 A"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila suis dihidupkan, arus melalui suis yang tiada rintangan dan memintas perintang 2 Ω dan 4 Ω. Litar yang tinggal hanya perintang 6 Ω, jadi I = V/R = 12/6 = 2.0 A. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila suis dihidupkan, arus melalui suis yang tiada rintangan dan memintas perintang 2 Ω dan 4 Ω. Litar yang tinggal hanya perintang 6 Ω, jadi I = V/R = 12/6 = 2.0 A. Jawapan: D",
+        "en": "When the switch is closed, current goes through the resistance-free switch and bypasses the 2 Ω and 4 Ω resistors. The remaining circuit is just the 6 Ω resistor, so I = V/R = 12/6 = 2.0 A. Answer: D",
+        "zh": "开关闭合后，arus 走没有电阻的 suis，把 2 Ω 和 4 Ω 两个 perintang 短路。剩下的只有 6 Ω，所以 I = V/R = 12/6 = 2.0 A。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-32",
+      "questionNo": 32,
+      "questionText": "Apakah konsep yang digunakan oleh sebuah penjana elektrik yang berfungsi untuk menghasilkan tenaga elektrik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Elektromagnet"
+        },
+        {
+          "label": "B",
+          "text": "Daya gerak elektrik"
+        },
+        {
+          "label": "C",
+          "text": "Aruhan elektromagnet"
+        },
+        {
+          "label": "D",
+          "text": "Daya ke atas konduktor pembawa arus dalam suatu medan magnet"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Penjana elektrik menukar tenaga kinetik kepada tenaga elektrik melalui aruhan elektromagnet: apabila gegelung memotong garisan medan magnet, daya gerak elektrik teraruh terhasil. Konsep asasnya ialah aruhan elektromagnet. Jawapan: C",
+      "explanations": {
+        "ms": "Penjana elektrik menukar tenaga kinetik kepada tenaga elektrik melalui aruhan elektromagnet: apabila gegelung memotong garisan medan magnet, daya gerak elektrik teraruh terhasil. Konsep asasnya ialah aruhan elektromagnet. Jawapan: C",
+        "en": "A generator converts kinetic energy into electrical energy through electromagnetic induction: when a coil cuts magnetic field lines, an induced electromotive force appears. The underlying concept is electromagnetic induction. Answer: C",
+        "zh": "发电机通过 aruhan elektromagnet（电磁感应）把动能变成电能：线圈切割磁力线时产生感应 daya gerak elektrik。核心概念就是 aruhan elektromagnet。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-33",
+      "questionNo": 33,
+      "questionText": "Antara yang berikut, yang manakah digunakan untuk menentukan arah pesongan sinar katod oleh medan magnet dalam tiub palang Maltese?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Petua tangan kiri Fleming"
+        },
+        {
+          "label": "B",
+          "text": "Petua tangan kanan Fleming"
+        },
+        {
+          "label": "C",
+          "text": "Petua genggaman tangan kanan"
+        },
+        {
+          "label": "D",
+          "text": "Hukum Lenz"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam tiub palang Maltese, sinar katod ialah aliran elektron yang bergerak dalam medan magnet. Arah pesongannya ditentukan dengan Petua tangan kiri Fleming: ibu jari menunjukkan gerakan, jari telunjuk medan magnet dan jari tengah arus. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam tiub palang Maltese, sinar katod ialah aliran elektron yang bergerak dalam medan magnet. Arah pesongannya ditentukan dengan Petua tangan kiri Fleming: ibu jari menunjukkan gerakan, jari telunjuk medan magnet dan jari tengah arus. Jawapan: A",
+        "en": "In the Maltese cross tube the cathode rays are a beam of moving electrons inside a magnetic field. Their deflection direction is found with Fleming's left-hand rule: thumb for motion, index finger for the magnetic field and middle finger for current. Answer: A",
+        "zh": "在 Maltese 十字管里，sinar katod 是电子流，处在 medan magnet 中。偏转方向用 Petua tangan kiri Fleming（左手定则）：拇指指运动、食指指 medan magnet、中指指 arus。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-35",
+      "questionNo": 35,
+      "questionText": "Rajah 22 menunjukkan suatu litar bertransistor. Mentol L menyala dengan terang apabila suis dihidupkan.\nRajah 22: Litar transistor — RB, IB, VBE, IC, IE, mentol L, bekalan 6 V\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Voltan tapak, VBE melebihi voltan minimum untuk menghidupkan transistor"
+        },
+        {
+          "label": "B",
+          "text": "Arus pengumpul, IC dikawal oleh arus pengeluar, IE"
+        },
+        {
+          "label": "C",
+          "text": "Rintangan tapak, RB adalah kecil untuk menghadkan arus tapak, IB"
+        },
+        {
+          "label": "D",
+          "text": "Arus pengumpul, IC adalah rendah berbanding arus tapak, IB"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Transistor dihidupkan apabila voltan tapak VBE mencapai nilai minimum, iaitu VBE melebihi voltan minimum untuk menghidupkan transistor; arus tapak IB yang kecil mengawal arus pengumpul IC yang jauh lebih besar. Jadi pernyataan A betul. Jawapan: A",
+      "explanations": {
+        "ms": "Transistor dihidupkan apabila voltan tapak VBE mencapai nilai minimum, iaitu VBE melebihi voltan minimum untuk menghidupkan transistor; arus tapak IB yang kecil mengawal arus pengumpul IC yang jauh lebih besar. Jadi pernyataan A betul. Jawapan: A",
+        "en": "The transistor turns on when the base voltage VBE reaches a minimum value, that is VBE exceeds the minimum turn-on voltage; a small base current IB controls a much larger collector current IC. Hence statement A is correct. Answer: A",
+        "zh": "晶体管在 tapak 电压 VBE 达到最低值时导通，也就是 VBE 超过导通所需的最小电压；很小的 arus tapak IB 控制大得多的 arus pengumpul IC。所以 A 正确。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-37",
+      "questionNo": 37,
+      "questionText": "Maklumat berikut adalah tentang tindak balas nuklear.\nMaklumat: Suatu tindak balas nuklear berlaku dalam suatu reaktor nuklear. Tindak balas ini perlu dikawal.\nAntara yang berikut, pernyataan manakah yang menerangkan maklumat tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tindak balas pembelahan nukleus menghasilkan dua nukleus yang lebih ringan dan jumlah tenaga yang banyak"
+        },
+        {
+          "label": "B",
+          "text": "Tindak balas pelakuran nukleus menghasilkan nukleus yang lebih berat dan jumlah tenaga yang banyak"
+        },
+        {
+          "label": "C",
+          "text": "Tindak balas pelakuran nukleus berlaku secara berterusan dan menghasilkan jumlah tenaga yang banyak"
+        },
+        {
+          "label": "D",
+          "text": "Tindak balas pembelahan nukleus berlaku secara berterusan dan menghasilkan jumlah tenaga yang banyak"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Reaktor nuklear menggunakan tindak balas pembelahan nukleus uranium-235. Setiap pembelahan menghasilkan dua nukleus anak dan neutron pantas yang membedil nukleus lain, menghasilkan tindak balas berantai yang perlu dikawal dan membebaskan tenaga yang banyak. Jawapan: D",
+      "explanations": {
+        "ms": "Reaktor nuklear menggunakan tindak balas pembelahan nukleus uranium-235. Setiap pembelahan menghasilkan dua nukleus anak dan neutron pantas yang membedil nukleus lain, menghasilkan tindak balas berantai yang perlu dikawal dan membebaskan tenaga yang banyak. Jawapan: D",
+        "en": "A nuclear reactor uses the fission of uranium-235. Each fission produces two daughter nuclei and fast neutrons that bombard further nuclei, giving a chain reaction that must be controlled and releases a large amount of energy. Answer: D",
+        "zh": "核反应堆用的是 uranium-235 的 pembelahan nukleus（核裂变）。每次裂变产生两个子核和快 neutron，这些 neutron 再撞击其他核，形成需要控制的 tindak balas berantai（链式反应），并释放大量能量。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-38",
+      "questionNo": 38,
+      "questionText": "Apakah fungsi teras grafit dalam reaktor nuklear?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengeluarkan haba dari tindak balas"
+        },
+        {
+          "label": "B",
+          "text": "Memperlahankan gerakan neutron"
+        },
+        {
+          "label": "C",
+          "text": "Menyerap sebahagian neutron sekunder"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan kadar tindak balas pelakuran"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Teras grafit bertindak sebagai moderator. Ia memperlahankan neutron pantas yang terhasil daripada pembelahan supaya neutron dapat membedil nukleus uranium-235 dengan berkesan dan pembelahan seterusnya berlaku. Haba dikeluarkan oleh sistem penyejuk. Jawapan: B",
+      "explanations": {
+        "ms": "Teras grafit bertindak sebagai moderator. Ia memperlahankan neutron pantas yang terhasil daripada pembelahan supaya neutron dapat membedil nukleus uranium-235 dengan berkesan dan pembelahan seterusnya berlaku. Haba dikeluarkan oleh sistem penyejuk. Jawapan: B",
+        "en": "The graphite core acts as a moderator. It slows the fast neutrons released by fission so that they can effectively bombard uranium-235 nuclei and keep the fission going. Heat is removed by the cooling system, not the graphite. Answer: B",
+        "zh": "Teras grafit（石墨芯）是 moderator：把裂变产生的快 neutron 减速，使它们能有效撞击 uranium-235 并继续裂变。散热由冷却系统负责，不是 grafit。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-39",
+      "questionNo": 39,
+      "questionText": "Antara yang berikut, cahaya manakah yang menunjukkan tenaga foton disusun secara menaik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Biru, Hijau, Merah"
+        },
+        {
+          "label": "B",
+          "text": "Biru, Merah, Hijau"
+        },
+        {
+          "label": "C",
+          "text": "Merah, Hijau, Biru"
+        },
+        {
+          "label": "D",
+          "text": "Merah, Biru, Hijau"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tenaga foton E = hf berkadar terus dengan frekuensi cahaya. Cahaya merah mempunyai frekuensi paling rendah, diikuti hijau, dan biru paling tinggi. Jadi susunan menaik tenaga foton ialah Merah, Hijau, Biru. Jawapan: C",
+      "explanations": {
+        "ms": "Tenaga foton E = hf berkadar terus dengan frekuensi cahaya. Cahaya merah mempunyai frekuensi paling rendah, diikuti hijau, dan biru paling tinggi. Jadi susunan menaik tenaga foton ialah Merah, Hijau, Biru. Jawapan: C",
+        "en": "Photon energy E = hf is directly proportional to the light frequency. Red has the lowest frequency, then green, and blue the highest. So photon energy in ascending order is red, green, blue. Answer: C",
+        "zh": "Tenaga foton E = hf 与光的 frekuensi 成正比。 merah 频率最低，其次是 hijau，biru 最高，所以 tenaga foton 由小到大的排列是 Merah、Hijau、Biru。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-40",
+      "questionNo": 40,
+      "questionText": "Antara yang berikut, pernyataan manakah yang menerangkan teori kuantum dengan betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keamatan sinaran adalah tinggi bagi gelombang frekuensi tinggi"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga foton adalah berkadar terus dengan frekuensi gelombang cahaya"
+        },
+        {
+          "label": "C",
+          "text": "Sifat kedualan gelombang-zarah adalah sama bagi semua zarah subatom"
+        },
+        {
+          "label": "D",
+          "text": "Gelombang elektromagnet yang dipancarkan oleh jasad hitam adalah dalam bentuk selanjar"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Teori kuantum menyatakan cahaya dipancarkan dan diserap dalam bentuk kuantum (foton) dengan tenaga E = hf, iaitu tenaga foton berkadar terus dengan frekuensi gelombang cahaya. Keamatan sinaran bergantung pada bilangan foton, bukan frekuensi. Jawapan: B",
+      "explanations": {
+        "ms": "Teori kuantum menyatakan cahaya dipancarkan dan diserap dalam bentuk kuantum (foton) dengan tenaga E = hf, iaitu tenaga foton berkadar terus dengan frekuensi gelombang cahaya. Keamatan sinaran bergantung pada bilangan foton, bukan frekuensi. Jawapan: B",
+        "en": "Quantum theory says light is emitted and absorbed in quanta (photons) of energy E = hf, so photon energy is directly proportional to the frequency of the light wave. The intensity of radiation depends on the number of photons, not on frequency. Answer: B",
+        "zh": "Teori kuantum 认为光以 quantum（光子）形式发射和吸收，能量 E = hf，即 tenaga foton 与光的 frekuensi 成正比。Keamatan sinaran（辐射强度）取决于光子数量，不是频率。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "2024 SPM Fizik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.25.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    3,
+    4,
+    8,
+    19,
+    22,
+    24,
+    26,
+    27,
+    34,
+    36
+  ],
+  "omittedNote": "10 soalan tidak dimasukkan kerana jawapannya hanya boleh ditentukan dengan melihat grafik/gambar, atau pilihan jawapan itu sendiri berupa gambar, atau helaian jawapan bercanggah dengan fizik (Q4: 1.0 cm ÷ 0.02 s = 50 cm s-1, bukan 150 cm s-1). Questions 3, 19, 22, 34 offer pictures/graphs/waveforms as the options; 24 and 36 are answered by reading the drawing; 8, 26 and 27 print only three options (A, B, C) while this app requires four; Q4 is left out because the publisher key contradicts the tape. / 10 questions are omitted: the answer depends on reading a graph or drawing, or the options themselves are pictures, or the publisher key contradicts the physics. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, 2024 SPM Fizik K1+K2 Jawapan (J41–J45) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
