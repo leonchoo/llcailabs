@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2025,
+  "questionCount": 31,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-01",
+      "questionNo": 1,
+      "questionText": "Antara kuantiti berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Isi padu — Asas"
+        },
+        {
+          "label": "B",
+          "text": "Kuantiti bahan — Terbitan"
+        },
+        {
+          "label": "C",
+          "text": "Arus elektrik — Terbitan"
+        },
+        {
+          "label": "D",
+          "text": "Keamatan berluminositi — Asas"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jadual menandakan setiap kuantiti sebagai Asas atau Terbitan. Isi padu sebenarnya kuantiti terbitan tetapi ditanda Asas; kuantiti bahan dan arus elektrik sebenarnya kuantiti asas tetapi ditanda Terbitan. Hanya keamatan berluminositi betul, iaitu kuantiti asas dengan unit kandela. Jawapan: D",
+      "explanations": {
+        "ms": "Jadual menandakan setiap kuantiti sebagai Asas atau Terbitan. Isi padu sebenarnya kuantiti terbitan tetapi ditanda Asas; kuantiti bahan dan arus elektrik sebenarnya kuantiti asas tetapi ditanda Terbitan. Hanya keamatan berluminositi betul, iaitu kuantiti asas dengan unit kandela. Jawapan: D",
+        "en": "The table marks each quantity as Asas or Terbitan. Volume is really a derived quantity but is ticked as base; amount of substance and electric current are base quantities but are ticked as derived. Only luminous intensity is correct — a base quantity with the unit candela. Answer: D",
+        "zh": "表格把每个 kuantiti 分成 Asas 与 Terbitan 两栏。Isi padu（体积）其实是 kuantiti terbitan，却被勾在 Asas；kuantiti bahan 与 arus elektrik 是 kuantiti asas，却被勾在 Terbitan。只有 keamatan berluminositi 勾对了，它是 asas，单位 kandela。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan seekor anjing menyingkirkan air dari bulunya.\nRajah 1: Anjing menggoyangkan badannya dan air tersembur keluar dari bulunya\nAntara yang berikut, hukum Fizik manakah yang betul bagi menerangkan situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hukum Gerakan Newton Pertama"
+        },
+        {
+          "label": "B",
+          "text": "Hukum Gerakan Newton Kedua"
+        },
+        {
+          "label": "C",
+          "text": "Hukum Gerakan Newton Ketiga"
+        },
+        {
+          "label": "D",
+          "text": "Hukum Kegravitian Semesta Newton"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Apabila anjing berhenti menggoyangkan badan, air pada bulunya masih bergerak dan terus tersembur ke hadapan kerana inersia. Sifat ini dinyatakan oleh Hukum Gerakan Newton Pertama: objek kekal dalam keadaan gerakannya melainkan ada daya luar bertindak. Jawapan: A",
+      "explanations": {
+        "ms": "Apabila anjing berhenti menggoyangkan badan, air pada bulunya masih bergerak dan terus tersembur ke hadapan kerana inersia. Sifat ini dinyatakan oleh Hukum Gerakan Newton Pertama: objek kekal dalam keadaan gerakannya melainkan ada daya luar bertindak. Jawapan: A",
+        "en": "When the dog stops shaking, the water on its fur keeps moving and shoots forward because of inertia. This is Newton's First Law of Motion: an object stays in its state of motion unless an external force acts on it. Answer: A",
+        "zh": "狗一停，身上的水还继续往前飞，这是 inersia（惯性）造成的：物体保持原有运动状态，直到有外力作用为止，正好是 Hukum Gerakan Newton Pertama。Newton Kedua 谈 a 与 F 的关系，Ketiga 谈作用与反作用，Kegravitian 谈引力。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-03",
+      "questionNo": 3,
+      "questionText": "Rajah 2 menunjukkan sebiji gelas yang terlepas daripada tangan.\nRajah 2: Gelas jatuh menegak ke bawah dari tangan\nAntara yang berikut, pernyataan manakah yang betul mengenai jenis gerakan gelas tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pecutan seragam"
+        },
+        {
+          "label": "B",
+          "text": "Halaju seragam"
+        },
+        {
+          "label": "C",
+          "text": "Pecutan meningkat"
+        },
+        {
+          "label": "D",
+          "text": "Halaju berkurang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Selepas terlepas daripada tangan, satu-satunya daya pada gelas ialah beratnya, jadi gelas jatuh bebas dengan pecutan seragam a = g = 9.81 ms-2. Halaju bertambah tetapi pecutan kekal malar. Jawapan: A",
+      "explanations": {
+        "ms": "Selepas terlepas daripada tangan, satu-satunya daya pada gelas ialah beratnya, jadi gelas jatuh bebas dengan pecutan seragam a = g = 9.81 ms-2. Halaju bertambah tetapi pecutan kekal malar. Jawapan: A",
+        "en": "Once it leaves the hand, the only force on the glass is its weight, so the glass falls freely with uniform acceleration a = g = 9.81 m s-2. The velocity grows but the acceleration stays constant. Answer: A",
+        "zh": "杯子离手后只剩 berat 一个力，所以是自由落体，pecutan 是 seragam 的 a = g = 9.81 ms-2。halaju 越来越大但 pecutan 不变，因此不是 Halaju seragam，也不会有 pecutan meningkat。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-04",
+      "questionNo": 4,
+      "questionText": "Rajah 3 menunjukkan peluru paintball yang berjisim 3.6 g ditembak dengan halaju 90 ms-1 daripada senapang yang berjisim 2.24 kg.\nRajah 3: Senapang menembak peluru ke arah kanan; peluru 3.6 g, senapang 2.24 kg\nApakah halaju sentakan senapang itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-2.38 ms-1"
+        },
+        {
+          "label": "B",
+          "text": "-1.45 ms-1"
+        },
+        {
+          "label": "C",
+          "text": "-0.24 ms-1"
+        },
+        {
+          "label": "D",
+          "text": "-0.14 ms-1"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jumlah momentum sebelum tembakan ialah sifar, jadi selepas tembakan jumlahnya masih sifar: 0 = (3.6 × 10-3 kg)(90 ms-1) + (2.24 kg)v. Maka v = -0.324/2.24 = -0.145 ms-1 ≈ -0.14 ms-1; tanda negatif bermaksud sentakan berlawanan arah dengan peluru. Jawapan: D",
+      "explanations": {
+        "ms": "Jumlah momentum sebelum tembakan ialah sifar, jadi selepas tembakan jumlahnya masih sifar: 0 = (3.6 × 10-3 kg)(90 ms-1) + (2.24 kg)v. Maka v = -0.324/2.24 = -0.145 ms-1 ≈ -0.14 ms-1; tanda negatif bermaksud sentakan berlawanan arah dengan peluru. Jawapan: D",
+        "en": "Total momentum before the shot is zero, so it stays zero afterwards: 0 = (3.6 × 10-3 kg)(90 m s-1) + (2.24 kg)v. Hence v = -0.324/2.24 = -0.145 m s-1 ≈ -0.14 m s-1; the minus sign means the recoil is opposite to the bullet. Answer: D",
+        "zh": "开枪前总 momentum 是 0，开枪后仍是 0：0 = (3.6 × 10-3 kg)(90 ms-1) + (2.24 kg)v，所以 v = -0.324/2.24 = -0.145 ms-1，约 -0.14 ms-1。负号表示 senapang 的 sentakan 方向与 peluru 相反。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-05",
+      "questionNo": 5,
+      "questionText": "Penghuni rumah teres kluster menerima kesan panas yang lebih tinggi berbanding rumah teres biasa.\nApakah pengubahsuaian yang sesuai digunakan untuk mengurangkan suhu panas dalam rumah teres kluster?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gunakan bahan binaan yang mempunyai muatan haba tentu yang rendah"
+        },
+        {
+          "label": "B",
+          "text": "Gunakan bahan binaan yang mempunyai muatan haba tentu yang tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Gunakan bahan binaan yang mempunyai haba pendam tentu yang rendah"
+        },
+        {
+          "label": "D",
+          "text": "Gunakan bahan binaan yang mempunyai haba pendam tentu yang tinggi"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bahan binaan dengan muatan haba tentu yang tinggi menyerap banyak haba dengan kenaikan suhu yang kecil, jadi suhu dalam rumah naik lebih perlahan dan terasa lebih sejuk. Haba pendam tentu tidak berkaitan kerana tiada perubahan fasa. Jawapan: B",
+      "explanations": {
+        "ms": "Bahan binaan dengan muatan haba tentu yang tinggi menyerap banyak haba dengan kenaikan suhu yang kecil, jadi suhu dalam rumah naik lebih perlahan dan terasa lebih sejuk. Haba pendam tentu tidak berkaitan kerana tiada perubahan fasa. Jawapan: B",
+        "en": "Building materials with a high specific heat capacity absorb a lot of heat for a small temperature rise, so the house warms up more slowly and feels cooler. Specific latent heat is irrelevant because there is no change of phase. Answer: B",
+        "zh": "muatan haba tentu 高（例如砖、混凝土）吸热多但升温少，屋子白天升温慢，室内就比较凉，所以要选 muatan haba tentu yang tinggi。haba pendam tentu 只在 change of phase 时才用得上，这里不相关。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-06",
+      "questionNo": 6,
+      "questionText": "Rajah 4 menunjukkan sebuah jek hidraulik.\nRajah 4: Jek hidraulik di bawah kereta — omboh kecil dipam, omboh besar mengangkat kereta, bendalir hidraulik dalam takungan bendalir\nApakah pengubahsuaian yang perlu dilakukan terhadap jek hidraulik untuk mengangkat kereta berjisim lebih besar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan luas permukaan omboh besar"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan isi padu takungan bendalir"
+        },
+        {
+          "label": "C",
+          "text": "Menggunakan daya input yang lebih kecil"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan bendalir berketumpatan rendah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jek hidraulik menggunakan Prinsip Pascal: tekanan yang dipindahkan sama pada kedua-dua omboh, F1/A1 = F2/A2. Menambahkan luas permukaan omboh besar menambah daya angkat F2 tanpa perlu menambah daya input. Jawapan: A",
+      "explanations": {
+        "ms": "Jek hidraulik menggunakan Prinsip Pascal: tekanan yang dipindahkan sama pada kedua-dua omboh, F1/A1 = F2/A2. Menambahkan luas permukaan omboh besar menambah daya angkat F2 tanpa perlu menambah daya input. Jawapan: A",
+        "en": "The hydraulic jack uses Pascal's Principle: the transmitted pressure is the same on both pistons, F1/A1 = F2/A2. Increasing the area of the big piston raises the lifting force F2 without any extra input force. Answer: A",
+        "zh": "液压千斤顶靠 Prinsip Pascal：两边 omboh 的 tekanan 相同，F1/A1 = F2/A2。把 omboh besar 的面积加大，F2 就会变大，不必加大 daya input。加大 bendalir 量或换低密度液体都不改变压力传递。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-08",
+      "questionNo": 8,
+      "questionText": "Rajah 6 menunjukkan satu planet X mengorbit matahari pada tiga kedudukan yang berbeza, MN, OP dan QR.\nRajah 6: Orbit elips planet X mengelilingi Matahari dengan tiga sektor berlorek — A1 (MN), A2 (OP) dan A3 (QR)\nSelang masa untuk planet itu bergerak pada ketiga-tiga kedudukan adalah sama. Antara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laju linear pada MN = OP = QR"
+        },
+        {
+          "label": "B",
+          "text": "Laju linear pada OP < QR < MN"
+        },
+        {
+          "label": "C",
+          "text": "Luas A1 = A2 = A3"
+        },
+        {
+          "label": "D",
+          "text": "Luas A2 > A3 > A1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Selang masa pada ketiga-tiga kedudukan adalah sama, jadi menurut Hukum Kedua Kepler planet menyapu luas yang sama dalam masa yang sama. Luas A1, A2 dan A3 mesti sama walaupun laju linear berbeza pada setiap kedudukan. Jawapan: C",
+      "explanations": {
+        "ms": "Selang masa pada ketiga-tiga kedudukan adalah sama, jadi menurut Hukum Kedua Kepler planet menyapu luas yang sama dalam masa yang sama. Luas A1, A2 dan A3 mesti sama walaupun laju linear berbeza pada setiap kedudukan. Jawapan: C",
+        "en": "The time interval at the three positions is the same, so by Kepler's Second Law the planet sweeps equal areas in equal times. A1, A2 and A3 must be equal even though the linear speed differs at each position. Answer: C",
+        "zh": "三段的时间相同，按 Hukum Kedua Kepler，planet 在相等时间内扫过相等面积，所以 A1 = A2 = A3。laju linear 会在近太阳处较大，因此 A、B 都不对，D 的大小关系也错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-09",
+      "questionNo": 9,
+      "questionText": "Kaji pernyataan berikut.\nSatu objek mengambil masa yang lebih panjang untuk menyejuk\nAntara yang berikut, yang manakah betul menerangkan pernyataan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Haba pendam objek rendah"
+        },
+        {
+          "label": "B",
+          "text": "Haba pendam objek tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Muatan haba objek rendah"
+        },
+        {
+          "label": "D",
+          "text": "Muatan haba objek tinggi"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Objek dengan muatan haba yang tinggi menyimpan lebih banyak haba bagi setiap darjah kenaikan suhu, jadi ia melepaskan haba lebih perlahan dan mengambil masa lebih panjang untuk menyejuk. Haba pendam hanya terlibat semasa perubahan fasa. Jawapan: D",
+      "explanations": {
+        "ms": "Objek dengan muatan haba yang tinggi menyimpan lebih banyak haba bagi setiap darjah kenaikan suhu, jadi ia melepaskan haba lebih perlahan dan mengambil masa lebih panjang untuk menyejuk. Haba pendam hanya terlibat semasa perubahan fasa. Jawapan: D",
+        "en": "An object with a high heat capacity stores more heat per degree, so it releases heat more slowly and takes longer to cool. Latent heat only matters during a change of phase. Answer: D",
+        "zh": "muatan haba 大代表每降一度要放出的热量多，所以降温慢、menyejuk 要更久。haba pendam 只在熔化或汽化那类 change of phase 才涉及，跟慢慢冷却无关。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-10",
+      "questionNo": 10,
+      "questionText": "Sebuah logam mempunyai jisim 0.5 kg dipanaskan sehingga suhu mencapai 300°C. Jika haba yang dibekalkan ialah 42 kJ, berapakah suhu awal logam tersebut?\n[Muatan haba tentu logam = 300 J kg-1°C-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.6°C"
+        },
+        {
+          "label": "B",
+          "text": "20.0°C"
+        },
+        {
+          "label": "C",
+          "text": "150.0°C"
+        },
+        {
+          "label": "D",
+          "text": "280.0°C"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gunakan Q = mcθ. Perubahan suhu θ = 42 000 J / (0.5 kg × 300 J kg-1°C-1) = 280°C. Oleh itu suhu awal = 300°C - 280°C = 20.0°C. Jawapan: B",
+      "explanations": {
+        "ms": "Gunakan Q = mcθ. Perubahan suhu θ = 42 000 J / (0.5 kg × 300 J kg-1°C-1) = 280°C. Oleh itu suhu awal = 300°C - 280°C = 20.0°C. Jawapan: B",
+        "en": "Use Q = mcθ. The temperature change θ = 42 000 J / (0.5 kg × 300 J kg-1 °C-1) = 280 °C, so the initial temperature = 300 °C - 280 °C = 20.0 °C. Answer: B",
+        "zh": "用 Q = mcθ 先求升温：42 000 J ÷ (0.5 kg × 300 J kg-1°C-1) = 280°C，说明从初温升了280°C 才到 300°C，所以初温 = 300 - 280 = 20.0°C。280.0°C 是把升温当成初温的错解。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-12",
+      "questionNo": 12,
+      "questionText": "Rajah 8 menunjukkan satu uji kaji untuk menunjukkan bahawa penyejatan menyebabkan kesan penyejukan.\nRajah 8: Cawan kaca berisi etanol ditiup melalui penyedut; titisan air kelihatan pada permukaan luar cawan\nApakah yang berlaku kepada etanol semasa udara ditiup ke dalamnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Molekul etanol membebaskan haba pendam tentu pelakuran untuk membentuk ikatan antara molekul."
+        },
+        {
+          "label": "B",
+          "text": "Molekul etanol menyerap haba pendam tentu pelakuran untuk memutuskan ikatan antara molekul."
+        },
+        {
+          "label": "C",
+          "text": "Molekul etanol membebaskan haba pendam tentu pengewapan untuk membentuk ikatan antara molekul."
+        },
+        {
+          "label": "D",
+          "text": "Molekul etanol menyerap haba pendam tentu pengewapan untuk memutuskan ikatan antara molekul."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Udara yang ditiup mempercepat penyejatan etanol. Semasa menyejat, molekul etanol menyerap haba pendam tentu pengewapan daripada cawan dan persekitaran untuk memutuskan ikatan antara molekul, jadi suhu turun dan terasa sejuk. Jawapan: D",
+      "explanations": {
+        "ms": "Udara yang ditiup mempercepat penyejatan etanol. Semasa menyejat, molekul etanol menyerap haba pendam tentu pengewapan daripada cawan dan persekitaran untuk memutuskan ikatan antara molekul, jadi suhu turun dan terasa sejuk. Jawapan: D",
+        "en": "Blown air speeds up the evaporation of the ethanol. While evaporating, ethanol molecules absorb the specific latent heat of vaporisation from the cup and the surroundings to break the bonds between molecules, so the temperature falls and it feels cold. Answer: D",
+        "zh": "吹气加快 etanol 蒸发；蒸发时分子要从杯子和周围吸收 haba pendam tentu pengewapan，用来打断分子间的 ikatan，所以温度下降、杯外出现 titisan air。pelakuran 是凝固/熔化的潜热，方向不对。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-13",
+      "questionNo": 13,
+      "questionText": "Rajah 9 menunjukkan spektrum elektromagnet.\nRajah 9: Tiga kotak bersebelahan — Sinar gama | Sinar-X | Sinaran Ultra Ungu; anak panah panjang gelombang menghala dari P ke Q, anak panah frekuensi gelombang menghala dari R ke S\nAntara yang berikut, padanan manakah yang betul antara panjang gelombang dan frekuensi gelombang?\nJadual: Dari P ke Q | Dari R ke S",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bertambah | Bertambah"
+        },
+        {
+          "label": "B",
+          "text": "Berkurang | Berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Bertambah | Tiada perubahan"
+        },
+        {
+          "label": "D",
+          "text": "Tiada perubahan | Berkurang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dari sinar gama ke sinar-X dan seterusnya ultra ungu, panjang gelombang bertambah, jadi dari P ke Q panjang gelombang bertambah. Frekuensi berkadar songsang dengan panjang gelombang: dari ultra ungu (R) menuju sinar gama (S) frekuensi bertambah. Kedua-duanya bertambah. Jawapan: A",
+      "explanations": {
+        "ms": "Dari sinar gama ke sinar-X dan seterusnya ultra ungu, panjang gelombang bertambah, jadi dari P ke Q panjang gelombang bertambah. Frekuensi berkadar songsang dengan panjang gelombang: dari ultra ungu (R) menuju sinar gama (S) frekuensi bertambah. Kedua-duanya bertambah. Jawapan: A",
+        "en": "From gamma rays through X-rays to ultraviolet the wavelength grows, so from P to Q the wavelength increases. Frequency is inversely proportional to wavelength: from ultraviolet (R) towards gamma (S) the frequency increases. Both increase. Answer: A",
+        "zh": "从 sinar gama 到 sinar-X 再到 ultra ungu，panjang gelombang 是变大的，所以 P→Q 为「bertambah」。而 frekuensi 与 panjang gelombang 成反比，从 ultra ungu（R）往 sinar gama（S）方向是变大的。两边都 bertambah。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-14",
+      "questionNo": 14,
+      "questionText": "Rajah 10 menunjukkan spring dengan beban yang mengalami kehilangan tenaga apabila beban berayun ke atas dan ke bawah dalam air.\nRajah 10: Spring dengan beban tergantung di dalam bekas berisi air\nAntara yang berikut, yang manakah menunjukkan situasi tersebut berlaku?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Resonans"
+        },
+        {
+          "label": "B",
+          "text": "Pelembapan"
+        },
+        {
+          "label": "C",
+          "text": "Keabadian tenaga"
+        },
+        {
+          "label": "D",
+          "text": "Keabadian Momentum"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Beban yang berayun di dalam air kehilangan tenaga kerana geseran dengan bendalir, jadi amplitud ayunan mengecil sedikit demi sedikit sehingga berhenti. Kehilangan tenaga secara beransur-ansur ini dipanggil pelembapan. Jawapan: B",
+      "explanations": {
+        "ms": "Beban yang berayun di dalam air kehilangan tenaga kerana geseran dengan bendalir, jadi amplitud ayunan mengecil sedikit demi sedikit sehingga berhenti. Kehilangan tenaga secara beransur-ansur ini dipanggil pelembapan. Jawapan: B",
+        "en": "The load oscillating in water loses energy through fluid friction, so the amplitude shrinks little by little until it stops. This gradual loss of energy is called damping. Answer: B",
+        "zh": "在水里摆动的 beban 会因水的阻力不断失能，amplitud 一次次变小，最后停下来，这种逐步失能就叫 pelembapan（阻尼）。resonans 是受迫振动的共振，不是失能。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-16",
+      "questionNo": 16,
+      "questionText": "Rajah 12 menunjukkan gelombang air merambat melalui satu celah kecil.\nRajah 12: Gelombang satah merambat menuju celah kecil pada penghadang, kemudian membengkok dan menyebar selepas melalui celah itu\nAntara yang berikut, ciri gelombang manakah yang betul selepas melalui celah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Frekuensi berkurang"
+        },
+        {
+          "label": "B",
+          "text": "Panjang gelombang berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Kelajuan gelombang berkurang"
+        },
+        {
+          "label": "D",
+          "text": "Amplitud berkurang"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Gelombang satah yang melalui celah kecil mengalami pembelauan: gelombang membengkok dan menyebar ke kawasan bayangan. Dalam pembelauan, frekuensi, panjang gelombang dan kelajuan tidak berubah, tetapi amplitud berkurang kerana tenaga tersebar ke kawasan yang lebih luas. Jawapan: D",
+      "explanations": {
+        "ms": "Gelombang satah yang melalui celah kecil mengalami pembelauan: gelombang membengkok dan menyebar ke kawasan bayangan. Dalam pembelauan, frekuensi, panjang gelombang dan kelajuan tidak berubah, tetapi amplitud berkurang kerana tenaga tersebar ke kawasan yang lebih luas. Jawapan: D",
+        "en": "Plane waves passing a small gap undergo diffraction: they bend and spread into the shadow region. In diffraction the frequency, wavelength and speed stay the same, but the amplitude drops because the energy spreads over a wider area. Answer: D",
+        "zh": "平面波过小缝时发生 pembelauan，波会弯进阴影区并散开。pembelauan 不改 frekuensi、panjang gelombang 和 kelajuan，只是能量散到更大范围，所以 amplitud berkurang。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-17",
+      "questionNo": 17,
+      "questionText": "Rajah 13 menunjukkan seorang budak lelaki berjalan sepanjang satah RS di hadapan dua pembesar suara yang disambungkan kepada sebuah penjana frekuensi radio. Budak lelaki itu akan mendengar bunyi kuat dan perlahan secara berselang seli. Jarak di antara dua bunyi kuat yang berturutan ialah 2.0 cm.\nRajah 13: Dua pembesar suara terpisah a = 150 cm; budak lelaki berjalan pada satah RS pada jarak D = 3.0 m di hadapan pembesar suara, arah gerakan dari R ke S\nApakah panjang gelombang bagi gelombang bunyi dihasilkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.01 m"
+        },
+        {
+          "label": "B",
+          "text": "0.04 m"
+        },
+        {
+          "label": "C",
+          "text": "1.00 m"
+        },
+        {
+          "label": "D",
+          "text": "2.25 m"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jarak antara dua bunyi kuat yang berturutan sama dengan satu panjang gelombang, jadi x = 2.0 cm = 0.02 m. Dengan a = 150 cm = 1.50 m dan D = 3.0 m, λ = ax/D = (0.02 × 1.50)/3.0 = 0.01 m. Jawapan: A",
+      "explanations": {
+        "ms": "Jarak antara dua bunyi kuat yang berturutan sama dengan satu panjang gelombang, jadi x = 2.0 cm = 0.02 m. Dengan a = 150 cm = 1.50 m dan D = 3.0 m, λ = ax/D = (0.02 × 1.50)/3.0 = 0.01 m. Jawapan: A",
+        "en": "The distance between two consecutive loud sounds equals one wavelength, so x = 2.0 cm = 0.02 m. With a = 150 cm = 1.50 m and D = 3.0 m, λ = ax/D = (0.02 × 1.50)/3.0 = 0.01 m. Answer: A",
+        "zh": "两个连续 bunyi kuat 之间的距离就是一个 panjang gelombang，x = 2.0 cm = 0.02 m。代入 λ = ax/D = (0.02 × 1.50) ÷ 3.0 = 0.01 m。若把 x 当成半波长会算出 0.04 m 的错值。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-18",
+      "questionNo": 18,
+      "questionText": "Rajah 14 menunjukkan sinar cahaya dibiaskan apabila memasuki cecair X.\nRajah 14: Sinar merambat dari udara ke cecair X; sudut tuju dalam udara 49°, sudut biasan dalam cecair X 30°\nApakah indeks biasan bagi cecair X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.51"
+        },
+        {
+          "label": "B",
+          "text": "0.60"
+        },
+        {
+          "label": "C",
+          "text": "1.51"
+        },
+        {
+          "label": "D",
+          "text": "1.64"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sinar bergerak dari udara (n = 1) ke cecair yang lebih tumpat, jadi n = sin i / sin r = sin 49° / sin 30° = 0.7547 / 0.5000 = 1.51. Nilai kurang daripada 1 bermakna sinar membengkok menjauhi garis normal, arah yang salah. Jawapan: C",
+      "explanations": {
+        "ms": "Sinar bergerak dari udara (n = 1) ke cecair yang lebih tumpat, jadi n = sin i / sin r = sin 49° / sin 30° = 0.7547 / 0.5000 = 1.51. Nilai kurang daripada 1 bermakna sinar membengkok menjauhi garis normal, arah yang salah. Jawapan: C",
+        "en": "The ray travels from air (n = 1) into a denser liquid, so n = sin i / sin r = sin 49° / sin 30° = 0.7547 / 0.5000 = 1.51. A value below 1 would mean the ray bends away from the normal, which is the wrong direction. Answer: C",
+        "zh": "光线从 udara（n = 1）进入较密的 cecair，用 n = sin i / sin r = sin 49° ÷ sin 30° = 0.7547 ÷ 0.5000 = 1.51。小于 1 的值代表光远离法线偏折，方向不对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-22",
+      "questionNo": 22,
+      "questionText": "Rajah 17(a) dan Rajah 17(b) menunjukkan dua biji belon berlainan saiz yang berisi gas helium dilepaskan ke udara. Kedua-dua belon tersebut pegun di udara.\nRajah 17(a): Belon helium kecil pegun di udara, dipegang oleh seorang budak lelaki; Rajah 17(b): Belon helium besar pegun di udara, dipegang oleh seorang wanita\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Berat belon bertambah, daya apungan bertambah"
+        },
+        {
+          "label": "B",
+          "text": "Isi padu udara tersesar berkurang, daya apungan berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Berat belon bertambah, berat udara tersesar bertambah"
+        },
+        {
+          "label": "D",
+          "text": "Isi padu udara tersesar berkurang, berat udara tersesar bertambah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kedua-dua belon pegun, jadi berat sama dengan daya apungan. Belon yang lebih besar menyesar lebih banyak udara, jadi berat belon bersama gas bertambah dan daya apungan (F = ρudara V g) juga bertambah dengan kadar yang sama. Jawapan: A",
+      "explanations": {
+        "ms": "Kedua-dua belon pegun, jadi berat sama dengan daya apungan. Belon yang lebih besar menyesar lebih banyak udara, jadi berat belon bersama gas bertambah dan daya apungan (F = ρudara V g) juga bertambah dengan kadar yang sama. Jawapan: A",
+        "en": "Both balloons are stationary, so weight equals buoyant force. The larger balloon displaces more air, so the weight of the balloon plus gas rises and the buoyant force (F = ρair V g) rises by the same proportion. Answer: A",
+        "zh": "两个气球都 pegun，说明 berat = daya apungan。气球变大后排开的 udara 更多，berat belon（含气体）变大，daya apungan（F = ρudara V g）也按同样比例变大，所以两项都 bertambah。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-23",
+      "questionNo": 23,
+      "questionText": "Antara yang berikut, situasi manakah yang menunjukkan daya berada dalam keseimbangan?\nI  Sebuah jam tergantung di dinding\nII  Sebiji belon udara panas di udara memecut ke atas\nIII Sebuah basikal menuruni bukit dengan halaju seragam\nIV  Sebuah kapal terbang memecut di udara",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Keseimbangan bermaksud daya paduan sifar, sama ada objek pegun atau bergerak dengan halaju seragam. Jam tergantung di dinding (I) pegun dan basikal menuruni bukit dengan halaju seragam (III) memenuhi syarat itu; belon dan kapal terbang yang memecut tidak. Jawapan: B",
+      "explanations": {
+        "ms": "Keseimbangan bermaksud daya paduan sifar, sama ada objek pegun atau bergerak dengan halaju seragam. Jam tergantung di dinding (I) pegun dan basikal menuruni bukit dengan halaju seragam (III) memenuhi syarat itu; belon dan kapal terbang yang memecut tidak. Jawapan: B",
+        "en": "Equilibrium means zero resultant force, either at rest or moving with uniform velocity. A clock hanging on a wall (I) is at rest and a bicycle going downhill at uniform velocity (III) meets the condition; an accelerating balloon or aeroplane does not. Answer: B",
+        "zh": "keseimbangan 指合力为零：要么静止，要么 halaju seragam。I 挂钟静止、III 脚车匀速下坡都符合；II 热气球往上加速、IV 飞机加速都有 net force。所以是 I dan III。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-24",
+      "questionNo": 24,
+      "questionText": "Rajah 18(a) menunjukkan lengkung penyejukan dan Rajah 18(b) menunjukkan lengkung pemanasan bagi suatu bahan.\nRajah 18(a): Lengkung penyejukan — suhu menurun dari nilai awal, mendatar Q hingga R pada takat didih, kemudian menurun dan mendatar semula pada takat beku; Rajah 18(b): Lengkung pemanasan — suhu menaik dari nilai awal, mendatar Q hingga R pada takat lebur, kemudian menaik dan mendatar semula pada takat didih\nAntara pernyataan berikut, yang manakah betul menerangkan fasa QR?\nJadual: Rajah 18(a) | Rajah 18(b)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Haba dibebaskan untuk meningkatkan tenaga kinetik molekul | Haba diserap untuk meningkatkan tenaga kinetik molekul"
+        },
+        {
+          "label": "B",
+          "text": "Haba dibebaskan untuk mengurangkan tenaga kinetik molekul | Haba diserap untuk mengurangkan tenaga kinetik molekul"
+        },
+        {
+          "label": "C",
+          "text": "Haba dibebaskan tetapi tenaga kinetik molekul tidak berubah | Haba diserap tetapi tenaga kinetik molekul tidak berubah"
+        },
+        {
+          "label": "D",
+          "text": "Haba dibebaskan untuk melemahkan ikatan antara molekul | Haba diserap untuk menguatkan ikatan antara molekul"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Fasa QR ialah bahagian grafik yang mendatar, iaitu perubahan fasa pada takat didih (lengkung penyejukan) atau takat lebur (lengkung pemanasan). Semasa perubahan fasa haba tetap dibebaskan atau diserap, tetapi suhu kekal, jadi tenaga kinetik molekul tidak berubah; hanya tenaga potensi antara molekul berubah. Jawapan: C",
+      "explanations": {
+        "ms": "Fasa QR ialah bahagian grafik yang mendatar, iaitu perubahan fasa pada takat didih (lengkung penyejukan) atau takat lebur (lengkung pemanasan). Semasa perubahan fasa haba tetap dibebaskan atau diserap, tetapi suhu kekal, jadi tenaga kinetik molekul tidak berubah; hanya tenaga potensi antara molekul berubah. Jawapan: C",
+        "en": "Phase QR is the flat part of the graph, a change of phase at the boiling point (cooling curve) or melting point (heating curve). During a change of phase heat is still released or absorbed but the temperature stays fixed, so the kinetic energy of the molecules does not change; only the potential energy between molecules changes. Answer: C",
+        "zh": "QR 是图上的水平段，也就是在 takat didih（降温曲线）或 takat lebur（升温曲线）上发生的 perubahan fasa。这个过程里还在放热或吸热，但 suhu 不变，所以分子 tenaga kinetik 不变，变的只是分子间的 tenaga potensi。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-26",
+      "questionNo": 26,
+      "questionText": "Rajah 20 menunjukkan suatu litar transistor yang disambungkan kepada perintang peka cahaya, PPC. Apabila PPC mengesan cahaya, beza keupayaan PPC ialah 1.2 V.\nRajah 20: Litar transistor n-p-n dengan bekalan 6 V; perintang R = 10 kΩ dari rel atas ke titik tapak, PPC dari titik tapak ke rel bawah, perintang 1 kΩ dari titik tapak ke tapak B; mentol pada pemungut C dan pengeluar E di bawah\nApakah nilai rintangan PPC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.25 kΩ"
+        },
+        {
+          "label": "B",
+          "text": "0.83 kΩ"
+        },
+        {
+          "label": "C",
+          "text": "2.50 kΩ"
+        },
+        {
+          "label": "D",
+          "text": "6.50 kΩ"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perintang R = 10 kΩ dan PPC membentuk pembahagi keupayaan pada bekalan 6 V. Keupayaan merentasi R = 6 - 1.2 = 4.8 V, jadi arus = 4.8 V / 10 kΩ = 0.48 mA. Rintangan PPC = 1.2 V / 0.48 mA = 2.50 kΩ. Jawapan: C",
+      "explanations": {
+        "ms": "Perintang R = 10 kΩ dan PPC membentuk pembahagi keupayaan pada bekalan 6 V. Keupayaan merentasi R = 6 - 1.2 = 4.8 V, jadi arus = 4.8 V / 10 kΩ = 0.48 mA. Rintangan PPC = 1.2 V / 0.48 mA = 2.50 kΩ. Jawapan: C",
+        "en": "Resistor R = 10 kΩ and the LDR form a potential divider across the 6 V supply. The potential across R = 6 - 1.2 = 4.8 V, so the current = 4.8 V / 10 kΩ = 0.48 mA. The LDR resistance = 1.2 V / 0.48 mA = 2.50 kΩ. Answer: C",
+        "zh": "R = 10 kΩ 与 PPC 组成分压电路，总电压 6 V。R 上的电压 = 6 - 1.2 = 4.8 V，电流 = 4.8 V ÷ 10 kΩ = 0.48 mA，再由 1.2 V ÷ 0.48 mA 得 PPC 的 rintangan = 2.50 kΩ。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-27",
+      "questionNo": 27,
+      "questionText": "Rajah 21 menunjukkan sebuah trak yang menggunakan sistem hidraulik untuk menurunkan pasir dari pelonggok di kawasan pembinaan.\nRajah 21: Trak pelonggok dengan sistem hidraulik mengangkat pelonggok; pasir tumpah ke bawah\nApakah prinsip Fizik yang terlibat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip Keabadian Momentum"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Archimedes"
+        },
+        {
+          "label": "C",
+          "text": "Prinsip Bernoulli"
+        },
+        {
+          "label": "D",
+          "text": "Prinsip Pascal"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sistem hidraulik trak memindahkan tekanan melalui bendalir: tekanan yang dikenakan pada bendalir tertutup dipindahkan sama besar ke seluruh bahagian bendalir, jadi omboh besar boleh mengangkat beban berat. Ini Prinsip Pascal. Jawapan: D",
+      "explanations": {
+        "ms": "Sistem hidraulik trak memindahkan tekanan melalui bendalir: tekanan yang dikenakan pada bendalir tertutup dipindahkan sama besar ke seluruh bahagian bendalir, jadi omboh besar boleh mengangkat beban berat. Ini Prinsip Pascal. Jawapan: D",
+        "en": "The truck's hydraulic system transmits pressure through a fluid: pressure applied to an enclosed fluid is passed on undiminished throughout the fluid, so the large piston can lift a heavy load. This is Pascal's Principle. Answer: D",
+        "zh": "卡车的液压系统把 tekanan 通过 bendalir 传出去：加在密闭液体上的压强会大小不变地传到各处，所以小 omboh 的力能顶起大 omboh 的重载，这就是 Prinsip Pascal。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-28",
+      "questionNo": 28,
+      "questionText": "Rajah 22(a) dan Rajah 22(b) menunjukkan satu gegelung kuprum yang disambungkan kepada sebuah galvanometer. Gegelung itu berputar di antara dua magnet yang bertentangan kutub.\nRajah 22(a): Gegelung berputar 40 putaran/s di antara kutub U dan kutub S; Rajah 22(b): Gegelung berputar 80 putaran/s di antara kutub U dan kutub S\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kelajuan putaran bertambah, magnitud d.g.e aruhan bertambah"
+        },
+        {
+          "label": "B",
+          "text": "Jarak antara magnet bertambah, magnitud d.g.e aruhan bertambah"
+        },
+        {
+          "label": "C",
+          "text": "Kekuatan medan magnet bertambah, magnitud d.g.e aruhan berkurang"
+        },
+        {
+          "label": "D",
+          "text": "Magnitud arus aruhan berkurang, magnitud d.g.e aruhan bertambah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Gegelung yang berputar 80 putaran/s memotong fluks magnet lebih cepat daripada 40 putaran/s, jadi kadar perubahan fluks bertambah dan magnitud d.g.e aruhan bertambah mengikut Hukum Faraday. Jarak magnet dan kekuatan medan tidak diubah dalam perbandingan ini. Jawapan: A",
+      "explanations": {
+        "ms": "Gegelung yang berputar 80 putaran/s memotong fluks magnet lebih cepat daripada 40 putaran/s, jadi kadar perubahan fluks bertambah dan magnitud d.g.e aruhan bertambah mengikut Hukum Faraday. Jarak magnet dan kekuatan medan tidak diubah dalam perbandingan ini. Jawapan: A",
+        "en": "A coil turning at 80 rotations/s cuts the magnetic flux faster than at 40 rotations/s, so the rate of change of flux rises and the magnitude of the induced e.m.f. rises, as Faraday's Law states. Magnet distance and field strength are unchanged in this comparison. Answer: A",
+        "zh": "转速从 40 putaran/s 提高到 80 putaran/s，切割磁通量的速度变快，按 Hukum Faraday，d.g.e aruhan 的 magnitud 就 bertambah。这里没有改磁铁距离或磁场强度，所以 B、C 都不成立。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-29",
+      "questionNo": 29,
+      "questionText": "Rajah 23(a) dan Rajah 23(b) menunjukkan sebiji bola polistirena bersalut logam berayun antara dua plat logam dengan halaju, v yang berbeza. Jarak antara dua plat logam adalah sama.\nRajah 23(a): Dua plat logam dengan bekalan 2 kV voltan lampau tinggi (V.L.T.), bola berayun dengan v = 2 ms-1; Rajah 23(b): Dua plat logam dengan bekalan 3 kV voltan lampau tinggi (V.L.T.), bola berayun dengan v = 5 ms-1\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bekalan voltan lampau tinggi (V.L.T) bertambah, bilangan cas pada voltan plat logam berkurang"
+        },
+        {
+          "label": "B",
+          "text": "Bilangan cas pada plat logam bertambah, halaju ayunan berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Halaju ayunan bertambah, kekuatan medan elektrik antara dua plat logam berkurang"
+        },
+        {
+          "label": "D",
+          "text": "Kekuatan medan elektrik antara dua plat logam bertambah, bilangan cas pada plat logam bertambah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bekalan 3 kV berbanding 2 kV pada jarak plat yang sama menghasilkan medan elektrik yang lebih kuat kerana E = V/d. Medan yang lebih kuat menambah cas pada plat (Q = CV), dan bola berayun dengan halaju lebih besar, 5 ms-1 berbanding 2 ms-1. Jawapan: D",
+      "explanations": {
+        "ms": "Bekalan 3 kV berbanding 2 kV pada jarak plat yang sama menghasilkan medan elektrik yang lebih kuat kerana E = V/d. Medan yang lebih kuat menambah cas pada plat (Q = CV), dan bola berayun dengan halaju lebih besar, 5 ms-1 berbanding 2 ms-1. Jawapan: D",
+        "en": "A 3 kV supply instead of 2 kV over the same plate separation gives a stronger electric field, since E = V/d. The stronger field puts more charge on the plates (Q = CV), and the ball oscillates faster, 5 m s-1 against 2 m s-1. Answer: D",
+        "zh": "板距不变，电压从 2 kV 升到 3 kV，由 E = V/d 可知 medan elektrik 更强；场更强则板上 cas 更多（Q = CV），球的速度也从 2 ms-1 升到 5 ms-1。所以场强与电荷都bertambah。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-30",
+      "questionNo": 30,
+      "questionText": "Rajah 24 menunjukkan satu litar elektrik.\nRajah 24: Sel dengan d.g.e, ε = 3.0 V dan rintangan dalam r; perintang R = 4.0 Ω dan ammeter membaca I = 0.7 A, semuanya bersiri\nBerapakah rintangan dalam bagi litar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.29 Ω"
+        },
+        {
+          "label": "B",
+          "text": "1.33 Ω"
+        },
+        {
+          "label": "C",
+          "text": "4.00 Ω"
+        },
+        {
+          "label": "D",
+          "text": "4.28 Ω"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam litar bersiri, d.g.e = I(R + r). Maka r = ε/I - R = 3.0/0.7 - 4.0 = 4.286 - 4.0 = 0.29 Ω, iaitu rintangan dalam sel. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam litar bersiri, d.g.e = I(R + r). Maka r = ε/I - R = 3.0/0.7 - 4.0 = 4.286 - 4.0 = 0.29 Ω, iaitu rintangan dalam sel. Jawapan: A",
+        "en": "In a series circuit the e.m.f. is ε = I(R + r). Hence r = ε/I - R = 3.0/0.7 - 4.0 = 4.286 - 4.0 = 0.29 Ω, the internal resistance of the cell. Answer: A",
+        "zh": "串联电路里 ε = I(R + r)，所以 r = ε/I - R = 3.0 ÷ 0.7 - 4.0 = 4.286 - 4.0 = 0.29 Ω，这就是电池的 rintangan dalam。1.33 Ω 是把 3.0/0.7 直接减错方向的结果。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-31",
+      "questionNo": 31,
+      "questionText": "Rajah 25 menunjukkan label spesifikasi pada sebuah mesin basuh.\nRajah 25: Label mesin basuh, model F124W1 — VOLTAN 240V 50HZ, KUASA 600W, KAPASITI 8 KG, dimensi 600 (L) x 560 (D) x 850 (T), BUATAN MALAYSIA\nBerapakah tenaga elektrik yang digunakan oleh mesin basuh tersebut dalam masa 0.5 jam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.20 kWh"
+        },
+        {
+          "label": "B",
+          "text": "0.48 kWh"
+        },
+        {
+          "label": "C",
+          "text": "0.30 kWh"
+        },
+        {
+          "label": "D",
+          "text": "0.12 kWh"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Label menunjukkan kuasa 600 W = 0.60 kW dan masa guna 0.5 jam, jadi tenaga elektrik E = Pt = 0.60 kW × 0.5 h = 0.30 kWh. Voltan 240 V dan kapasiti 8 kg tidak diperlukan untuk pengiraan ini. Jawapan: C",
+      "explanations": {
+        "ms": "Label menunjukkan kuasa 600 W = 0.60 kW dan masa guna 0.5 jam, jadi tenaga elektrik E = Pt = 0.60 kW × 0.5 h = 0.30 kWh. Voltan 240 V dan kapasiti 8 kg tidak diperlukan untuk pengiraan ini. Jawapan: C",
+        "en": "The label gives a power of 600 W = 0.60 kW over 0.5 hour, so the electrical energy is E = Pt = 0.60 kW × 0.5 h = 0.30 kWh. The 240 V voltage and 8 kg capacity are not needed for this calculation. Answer: C",
+        "zh": "标签上 KUASA = 600 W = 0.60 kW，用了 0.5 jam，所以 tenaga = Pt = 0.60 × 0.5 = 0.30 kWh。240 V 与 8 KG 在这题用不上；1.20 kWh 是把 0.5 小时当成 2 小时的错算。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-32",
+      "questionNo": 32,
+      "questionText": "Rajah 26 menunjukkan medan lastik yang terbentuk apabila suatu konduktor pembawa arus berada dalam suatu medan magnet.\nRajah 26: Kutub utara U di sebelah kiri dan kutub selatan S di sebelah kanan; garis medan magnet menghala dari U ke S; konduktor pembawa arus di tengah dengan daya F menghala ke atas\nAntara yang berikut, faktor manakah yang meningkatkan magnitud daya, F?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan magnitud arus"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan jarak antara dua magnet"
+        },
+        {
+          "label": "C",
+          "text": "Mengurangkan diameter konduktor pembawa arus"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan konduktor pembawa arus yang lebih panjang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya pada konduktor pembawa arus dalam medan magnet ialah F = BIL sin θ. Daya bertambah apabila arus I bertambah, medan B lebih kuat atau panjang konduktor di dalam medan bertambah. Menjauhkan magnet melemahkan medan, jadi daya berkurang. Jawapan: A",
+      "explanations": {
+        "ms": "Daya pada konduktor pembawa arus dalam medan magnet ialah F = BIL sin θ. Daya bertambah apabila arus I bertambah, medan B lebih kuat atau panjang konduktor di dalam medan bertambah. Menjauhkan magnet melemahkan medan, jadi daya berkurang. Jawapan: A",
+        "en": "The force on a current-carrying conductor in a magnetic field is F = BIL sin θ. The force grows when the current I rises, the field B is stronger or the length of conductor inside the field grows. Moving the magnets apart weakens the field, so the force falls. Answer: A",
+        "zh": "载流导体在磁场里受力 F = BIL sin θ，所以加大 arus、加强磁场、加长处于场中的导体都能提高 daya F。把两块磁铁拉开反而削弱磁场；缩小导体直径、单纯加长导体都不在公式里起作用。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-33",
+      "questionNo": 33,
+      "questionText": "Antara yang berikut, yang manakah menunjukkan persamaan antara prinsip kerja penjana arus terus dan penjana arus ulang-alik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gelang-gelang gelincir sentiasa bersentuhan dengan berus karbon yang sama"
+        },
+        {
+          "label": "B",
+          "text": "Hujung gegelung disambung kepada dua gelang gelincir"
+        },
+        {
+          "label": "C",
+          "text": "Gegelung diputarkan oleh daya luar"
+        },
+        {
+          "label": "D",
+          "text": "Output ialah arus ulang-alik"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kedua-dua penjana menukar tenaga kinetik kepada tenaga elektrik dengan memutarkan gegelung di dalam medan magnet menggunakan daya luar. Perbezaannya hanya pada penyambung hujung gegelung: gelang gelincir berbelah untuk arus terus, dua gelang gelincir penuh untuk arus ulang-alik. Jawapan: C",
+      "explanations": {
+        "ms": "Kedua-dua penjana menukar tenaga kinetik kepada tenaga elektrik dengan memutarkan gegelung di dalam medan magnet menggunakan daya luar. Perbezaannya hanya pada penyambung hujung gegelung: gelang gelincir berbelah untuk arus terus, dua gelang gelincir penuh untuk arus ulang-alik. Jawapan: C",
+        "en": "Both generators turn kinetic energy into electrical energy by rotating a coil inside a magnetic field with an external force. They differ only at the coil terminals: a split-ring commutator for direct current, two full slip rings for alternating current. Answer: C",
+        "zh": "两种 penjana 都是靠外力转动线圈切割磁力线，把动能变电能，原理相同；差别只在接口：arus terus 用 belah 的 gelang gelincir（换向器），arus ulang-alik 用两个完整的 gelang gelincir。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-34",
+      "questionNo": 34,
+      "questionText": "Antara ciri berikut, manakah yang meningkatkan kecekapan sebuah transformer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggunakan gegelung dawai nikrom yang panjang"
+        },
+        {
+          "label": "B",
+          "text": "Menggunakan gegelung dawai nikrom nipis"
+        },
+        {
+          "label": "C",
+          "text": "Menggunakan teras besi lembut berlamina"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan teras besi lembut yang padu"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Teras besi lembut berlamina mengurangkan arus pusar di dalam teras kerana lapisan nipis itu menambah rintangan pada laluan arus pusar. Kurang arus pusar bermaksud kurang tenaga hilang sebagai haba, jadi kecekapan transformer bertambah. Dawai nikrom berintangan tinggi dan tidak sesuai untuk gegelung. Jawapan: C",
+      "explanations": {
+        "ms": "Teras besi lembut berlamina mengurangkan arus pusar di dalam teras kerana lapisan nipis itu menambah rintangan pada laluan arus pusar. Kurang arus pusar bermaksud kurang tenaga hilang sebagai haba, jadi kecekapan transformer bertambah. Dawai nikrom berintangan tinggi dan tidak sesuai untuk gegelung. Jawapan: C",
+        "en": "A laminated soft iron core cuts eddy currents inside the core because the thin sheets raise the resistance along the eddy path. Fewer eddy currents mean less energy lost as heat, so the transformer is more efficient. Nichrome wire has high resistance and is unsuitable for coils. Answer: C",
+        "zh": "berlamina 的软铁芯把整块铁分成薄片，堵住 arus pusar 的回路，涡流损耗变小、发热减少，kecekapan 就提高。nikrom 电阻大，不适合做线圈；padu 的铁芯涡流更大。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-37",
+      "questionNo": 37,
+      "questionText": "Rajah 29 menunjukkan graf yang diperoleh daripada suatu eksperimen.\nRajah 29: Graf garis lurus Ic/mA melawan Ib/mA yang melalui titik asalan, dengan kecerunan malar\nAntara yang berikut, yang manakah mewakili faktor penggandaan, β?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nisbah Ib kepada Ic"
+        },
+        {
+          "label": "B",
+          "text": "Luas bawah graf"
+        },
+        {
+          "label": "C",
+          "text": "Kecerunan graf"
+        },
+        {
+          "label": "D",
+          "text": "Nilai Ic"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Faktor penggandaan β ialah nisbah arus pemungut kepada arus tapak, β = Ic/Ib. Pada graf Ic melawan Ib yang merupakan garis lurus melalui titik asalan, nisbah ini sama dengan kecerunan graf. Jawapan: C",
+      "explanations": {
+        "ms": "Faktor penggandaan β ialah nisbah arus pemungut kepada arus tapak, β = Ic/Ib. Pada graf Ic melawan Ib yang merupakan garis lurus melalui titik asalan, nisbah ini sama dengan kecerunan graf. Jawapan: C",
+        "en": "The amplification factor β is the ratio of collector current to base current, β = Ic/Ib. On the straight-line graph of Ic against Ib through the origin that ratio is exactly the gradient of the graph. Answer: C",
+        "zh": "faktor penggandaan β = Ic/Ib。图里 Ic 对 Ib 是一条过原点的直线，纵坐标除以横坐标就是这条线的 kecerunan，所以 β 等于图的斜率。nisbah Ib 对 Ic 是它的倒数。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-38",
+      "questionNo": 38,
+      "questionText": "Persamaan berikut menunjukkan reputan bagi unsur X.\nX (nombor jisim A, nombor proton Z) → X (nombor jisim A, nombor proton Z) + γ\nAntara yang berikut, yang manakah ciri bagi sinar yang terhasil daripada proses reputan tersebut?\nI  Bersifat neutral\nII  Mempunyai jisim yang besar\nIII Elektron yang bergerak pantas\nIV  Sinaran elektromagnet yang berfrekuensi tinggi",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "II dan III"
+        },
+        {
+          "label": "C",
+          "text": "III dan IV"
+        },
+        {
+          "label": "D",
+          "text": "I dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Persamaan itu menunjukkan reputan gama: nombor jisim A dan nombor proton Z tidak berubah, hanya sinar gama dipancarkan. Sinar gama ialah sinaran elektromagnet berfrekuensi tinggi dan tidak bercas, jadi bersifat neutral; ia tiada jisim dan bukan elektron bergerak pantas. Jawapan: D",
+      "explanations": {
+        "ms": "Persamaan itu menunjukkan reputan gama: nombor jisim A dan nombor proton Z tidak berubah, hanya sinar gama dipancarkan. Sinar gama ialah sinaran elektromagnet berfrekuensi tinggi dan tidak bercas, jadi bersifat neutral; ia tiada jisim dan bukan elektron bergerak pantas. Jawapan: D",
+        "en": "The equation shows gamma decay: the mass number A and proton number Z do not change, only a gamma ray is emitted. A gamma ray is high-frequency electromagnetic radiation with no charge, so it is neutral; it has no mass and is not a fast-moving electron. Answer: D",
+        "zh": "方程式里 A 与 Z 都没变，只放出一个 γ，属 reputan gama。sinar gama 是不带电的高频电磁辐射，所以 bersifat neutral；它没有 jisim，也不是 bergerak pantas 的 elektron。因此是 I dan IV。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-39",
+      "questionNo": 39,
+      "questionText": "Rajah 30 menunjukkan graf lengkung pereputan satu bahan radioaktif.\nRajah 30: Keaktifan (bilangan per saat) melawan Masa (minit) — lengkung menurun; keaktifan 120 bilangan per saat pada minit ke-20 dan 60 bilangan per saat pada minit ke-80\nBerdasarkan graf, berapakah separuh hayat bahan radioaktif tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 minit"
+        },
+        {
+          "label": "B",
+          "text": "50 minit"
+        },
+        {
+          "label": "C",
+          "text": "60 minit"
+        },
+        {
+          "label": "D",
+          "text": "80 minit"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Keaktifan turun daripada 120 kepada 60 bilangan per saat antara minit ke-20 dan minit ke-80, iaitu selang 80 - 20 = 60 minit. Dalam 60 minit itu keaktifan menjadi separuh, jadi separuh hayat bahan ialah 60 minit. Jawapan: C",
+      "explanations": {
+        "ms": "Keaktifan turun daripada 120 kepada 60 bilangan per saat antara minit ke-20 dan minit ke-80, iaitu selang 80 - 20 = 60 minit. Dalam 60 minit itu keaktifan menjadi separuh, jadi separuh hayat bahan ialah 60 minit. Jawapan: C",
+        "en": "The activity falls from 120 to 60 counts per second between minute 20 and minute 80, an interval of 80 - 20 = 60 minutes. In those 60 minutes the activity halves, so the half-life is 60 minutes. Answer: C",
+        "zh": "图中显示 keaktifan 在第 20 分钟是 120，到第 80 分钟降为 60，正好减半；时间间隔80 - 20 = 60 分钟，所以 separuh hayat 是 60 minit。20 和 80 都是时间坐标，不是半衰期。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2025-40",
+      "questionNo": 40,
+      "questionText": "Rajah 31 menunjukkan dua litar penghasilan arus fotoelektrik bagi sel foto yang diselaputi oleh cesium dan litium.\nRajah 31: Dua sel foto — Cesium: fungsi kerja W = 2.14 eV, frekuensi ambang f0 = 5.16 × 10^14 Hz, panjang gelombang maksimum λ = 579 nm; Litium: fungsi kerja W = 2.50 eV, frekuensi ambang f0 = 6.03 × 10^14 Hz, panjang gelombang maksimum λ = 496 nm\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semakin bertambah fungsi kerja, semakin bertambah panjang gelombang maksimum"
+        },
+        {
+          "label": "B",
+          "text": "Semakin bertambah frekuensi ambang, semakin bertambah fungsi kerja"
+        },
+        {
+          "label": "C",
+          "text": "Semakin bertambah panjang gelombang maksimum, semakin bertambah frekuensi ambang"
+        },
+        {
+          "label": "D",
+          "text": "Semakin bertambah keamatan cahaya, semakin berkurang arus fotoelektrik"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fungsi kerja W = hf0, jadi fungsi kerja bertambah apabila frekuensi ambang bertambah. Data menunjukkan litium (2.50 eV, f0 = 6.03 × 10^14 Hz) lebih besar daripada cesium (2.14 eV, 5.16 × 10^14 Hz), manakala panjang gelombang maksimum berkurang, 496 nm berbanding 579 nm. Jawapan: B",
+      "explanations": {
+        "ms": "Fungsi kerja W = hf0, jadi fungsi kerja bertambah apabila frekuensi ambang bertambah. Data menunjukkan litium (2.50 eV, f0 = 6.03 × 10^14 Hz) lebih besar daripada cesium (2.14 eV, 5.16 × 10^14 Hz), manakala panjang gelombang maksimum berkurang, 496 nm berbanding 579 nm. Jawapan: B",
+        "en": "The work function is W = hf0, so the work function rises as the threshold frequency rises. The data show lithium (2.50 eV, f0 = 6.03 × 10^14 Hz) larger than caesium (2.14 eV, 5.16 × 10^14 Hz), while the maximum wavelength falls, 496 nm against 579 nm. Answer: B",
+        "zh": "fungsi kerja W = hf0，所以 frekuensi ambang 越大，fungsi kerja 也越大。数据里 litium（2.50 eV、6.03 × 10^14 Hz）都大于 cesium（2.14 eV、5.16 × 10^14 Hz），而 panjang gelombang maksimum 反而变小（496 nm 对 579 nm）。keamatan cahaya 加大只会增加 arus fotoelektrik。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2025
+      },
+      "contentYear": 2025,
+      "sourceRef": {
+        "paper": "SPM 2025 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "2025 SPM Fizik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.40.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    7,
+    11,
+    15,
+    19,
+    20,
+    21,
+    25,
+    35,
+    36
+  ],
+  "omittedNote": "9 soalan tidak dimasukkan: Q11, Q20 dan Q25 hanya mencetak tiga pilihan jawapan (A, B, C) manakala aplikasi ini memerlukan empat; Q7, Q19, Q35 dan Q36 menggunakan gambar sebagai pilihan jawapan; Q15 memerlukan bacaan paras merkuri dalam Rajah 11; Q21 memerlukan bacaan gambar rajah sinar mikroskop majmuk dalam Rajah 16. / 9 questions are omitted: 11, 20 and 25 print only three options (A, B, C) while this app requires four; 7, 19, 35 and 36 offer pictures as the options; 15 depends on reading the mercury levels in Diagram 11; 21 depends on reading the compound-microscope ray diagram in Diagram 16. 题干照抄原卷，不补画、不改写成文字；卷面为学生手写扫描件，转录前已作去色处理。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Fizik (soalan+jawapan), section SPM 2025 Kertas 1 (p054-p059) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
