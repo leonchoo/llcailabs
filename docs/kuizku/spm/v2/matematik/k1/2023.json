@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2023,
+  "questionCount": 22,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-01",
+      "questionNo": 1,
+      "questionText": "Antara berikut, yang manakah merupakan suatu jujukan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−0.32, −0.16, −0.8, −0.4, ..."
+        },
+        {
+          "label": "B",
+          "text": "21, 63, 126, 387, ..."
+        },
+        {
+          "label": "C",
+          "text": "92, 88, 84, 79, ..."
+        },
+        {
+          "label": "D",
+          "text": "100, 116, 132, 148, ..."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jujukan ialah senarai nombor yang disusun mengikut suatu pola yang tetap. Bagi D, setiap sebutan ditambah 16: 100 + 16 = 116, 116 + 16 = 132, 132 + 16 = 148, jadi pola itu konsisten sepanjang senarai. A gagal kerana −0.16 ÷ 2 = −0.08, B gagal kerana 63 × 3 = 189, C gagal kerana 84 − 4 = 80. Jawapan: D",
+      "explanations": {
+        "ms": "Jujukan ialah senarai nombor yang disusun mengikut suatu pola yang tetap. Bagi D, setiap sebutan ditambah 16: 100 + 16 = 116, 116 + 16 = 132, 132 + 16 = 148, jadi pola itu konsisten sepanjang senarai. A gagal kerana −0.16 ÷ 2 = −0.08, B gagal kerana 63 × 3 = 189, C gagal kerana 84 − 4 = 80. Jawapan: D",
+        "en": "A sequence is a list of numbers arranged by a fixed pattern. In D each term is increased by 16: 100 + 16 = 116, 116 + 16 = 132, 132 + 16 = 148, so the pattern holds all the way. A breaks at −0.16 ÷ 2 = −0.08, B breaks at 63 × 3 = 189, and C breaks at 84 − 4 = 80. Answer: D",
+        "zh": "数列必须按同一条固定规律一路延续。D 中每一项都加 16：100 + 16 = 116、116 + 16 = 132、132 + 16 = 148，整段一致，符合 jujukan 的定义。A 在 −0.16 ÷ 2 = −0.08 处断掉，B 在 63 × 3 = 189 处断掉，C 在 84 − 4 = 80 处断掉，都不是数列。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-02",
+      "questionNo": 2,
+      "questionText": "Harga sebiji kek keju dan sebotol jus oren masing-masing ialah RM40 dan RM15. Azwan mempunyai RM120 dan dia membeli 3 botol jus oren. Baki duit itu digunakan untuk membeli kek keju.\n\nBerapakah jumlah maksimum kek keju yang boleh dibeli jika setiap kek itu diberi diskaun sebanyak 25%?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Harga kek keju selepas diskaun 25% ialah 75/100 × RM40 = RM30. Baki duit Azwan ialah RM120 − 3 × RM15 = RM120 − RM45 = RM75. Bilangan kek yang boleh dibeli ialah 75 ÷ 30 = 2.5, jadi hanya 2 biji kek penuh boleh dibeli, bukan 3. Jawapan: B",
+      "explanations": {
+        "ms": "Harga kek keju selepas diskaun 25% ialah 75/100 × RM40 = RM30. Baki duit Azwan ialah RM120 − 3 × RM15 = RM120 − RM45 = RM75. Bilangan kek yang boleh dibeli ialah 75 ÷ 30 = 2.5, jadi hanya 2 biji kek penuh boleh dibeli, bukan 3. Jawapan: B",
+        "en": "After the 25% discount each cheesecake costs 75/100 × RM40 = RM30. Azwan's balance is RM120 − 3 × RM15 = RM120 − RM45 = RM75. So 75 ÷ 30 = 2.5, which means only 2 whole cheesecakes can be bought, not 3. Answer: B",
+        "zh": "先算折扣后单价：打 25% 折即付 75%，75/100 × RM40 = RM30。再算余款：RM120 − 3 × RM15 = RM120 − RM45 = RM75。75 ÷ 30 = 2.5，只能买足 2 个完整的蛋糕，第 3 个钱不够，所以答案是 2。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-03",
+      "questionNo": 3,
+      "questionText": "Seorang pekerja menggunakan 16 keping jubin untuk menampal lantai sebuah bilik yang berbentuk segi empat tepat. Panjang dan lebar setiap keping jubin segi empat tepat itu masing-masing ialah 80 cm dan 65 cm.\n\nHitung luas, dalam cm², lantai yang ditampal oleh jubin itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.25 × 10²"
+        },
+        {
+          "label": "B",
+          "text": "2.32 × 10³"
+        },
+        {
+          "label": "C",
+          "text": "4.60 × 10³"
+        },
+        {
+          "label": "D",
+          "text": "8.32 × 10⁴"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Luas lantai = bilangan jubin × luas satu jubin = 16 × 80 cm × 65 cm = 16 × 5 200 cm² = 83 200 cm². Dalam bentuk piawai, 83 200 = 8.32 × 10⁴ cm². Jawapan: D",
+      "explanations": {
+        "ms": "Luas lantai = bilangan jubin × luas satu jubin = 16 × 80 cm × 65 cm = 16 × 5 200 cm² = 83 200 cm². Dalam bentuk piawai, 83 200 = 8.32 × 10⁴ cm². Jawapan: D",
+        "en": "Floor area = number of tiles × area of one tile = 16 × 80 cm × 65 cm = 16 × 5 200 cm² = 83 200 cm². In standard form, 83 200 = 8.32 × 10⁴ cm². Answer: D",
+        "zh": "地板总面积 = 瓷砖数 × 单块面积 = 16 × 80 cm × 65 cm = 16 × 5 200 cm² = 83 200 cm²。化成标准形式：83 200 = 8.32 × 10⁴ cm²，所以选含 8.32 × 10⁴ 的那一项。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-04",
+      "questionNo": 4,
+      "questionText": "Encik Salleh telah membuat pinjaman peribadi sebanyak RM100 000 daripada sebuah bank dengan kadar faedah 4.18% setahun. Tempoh bayaran balik adalah selama 8 tahun.\n\nBerapakah ansuran bulanan yang akan dibayar oleh Encik Salleh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM1 077"
+        },
+        {
+          "label": "B",
+          "text": "RM1 085"
+        },
+        {
+          "label": "C",
+          "text": "RM1 390"
+        },
+        {
+          "label": "D",
+          "text": "RM1 564"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jumlah bayaran balik (faedah tunggal) = P + Prt = 100 000 + 100 000 × 4.18/100 × 8 = 100 000 + 33 440 = RM133 440. Ansuran bulanan = 133 440 ÷ (8 × 12) = 133 440 ÷ 96 = RM1 390. Jawapan: C",
+      "explanations": {
+        "ms": "Jumlah bayaran balik (faedah tunggal) = P + Prt = 100 000 + 100 000 × 4.18/100 × 8 = 100 000 + 33 440 = RM133 440. Ansuran bulanan = 133 440 ÷ (8 × 12) = 133 440 ÷ 96 = RM1 390. Jawapan: C",
+        "en": "Total repayment with simple interest = P + Prt = 100 000 + 100 000 × 4.18/100 × 8 = 100 000 + 33 440 = RM133 440. Monthly instalment = 133 440 ÷ (8 × 12) = 133 440 ÷ 96 = RM1 390. Answer: C",
+        "zh": "先用单利公式算还款总额：P + Prt = 100 000 + 100 000 × 4.18/100 × 8 = 100 000 + 33 440 = RM133 440。再按月摊还：133 440 ÷ (8 × 12) = 133 440 ÷ 96 = RM1 390，所以月供是 RM1 390。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-05",
+      "questionNo": 5,
+      "questionText": "Ungkapkan 1 × 5⁵ + 4 × 5³ + 2 × 5¹ sebagai suatu nombor dalam asas lima.",
+      "options": [
+        {
+          "label": "A",
+          "text": "142₅"
+        },
+        {
+          "label": "B",
+          "text": "1042₅"
+        },
+        {
+          "label": "C",
+          "text": "10402₅"
+        },
+        {
+          "label": "D",
+          "text": "104020₅"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kuasa bagi 5 yang hadir ialah 5⁵ (pekali 1), 5³ (pekali 4) dan 5¹ (pekali 2), manakala 5⁴, 5² dan 5⁰ pekalinya 0. Jadi digit dari 5⁵ hingga 5⁰ ialah 1, 0, 4, 0, 2, 0, iaitu 104020₅. Jawapan: D",
+      "explanations": {
+        "ms": "Kuasa bagi 5 yang hadir ialah 5⁵ (pekali 1), 5³ (pekali 4) dan 5¹ (pekali 2), manakala 5⁴, 5² dan 5⁰ pekalinya 0. Jadi digit dari 5⁵ hingga 5⁰ ialah 1, 0, 4, 0, 2, 0, iaitu 104020₅. Jawapan: D",
+        "en": "The powers of 5 present are 5⁵ (coefficient 1), 5³ (coefficient 4) and 5¹ (coefficient 2), while 5⁴, 5² and 5⁰ have coefficient 0. Reading the digits from 5⁵ down to 5⁰ gives 1, 0, 4, 0, 2, 0, that is 104020₅. Answer: D",
+        "zh": "按 5 的幂次从高到低排位：5⁵ 系数 1、5⁴ 系数 0、5³ 系数 4、5² 系数 0、5¹ 系数 2、5⁰ 系数 0，合起来写就是 104020₅。注意中间的 0 不能省略，位数要与幂次对齐。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-06",
+      "questionNo": 6,
+      "questionText": "Bilangan murid yang menyertai suatu pertandingan ialah seramai 220002₃.\n\nBerapakah bilangan hadiah dalam asas 4 jika bilangan hadiah yang disediakan hanya 6% daripada jumlah keseluruhan penyertaan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "122₄"
+        },
+        {
+          "label": "B",
+          "text": "213₄"
+        },
+        {
+          "label": "C",
+          "text": "221₄"
+        },
+        {
+          "label": "D",
+          "text": "312₄"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "220002₃ = 2 × 3⁵ + 2 × 3⁴ + 0 × 3³ + 0 × 3² + 0 × 3¹ + 2 × 3⁰ = 486 + 162 + 0 + 0 + 0 + 2 = 650 peserta. Bilangan hadiah = 6% × 650 = 39. Tukar 39 ke asas 4: 39 ÷ 4 = 9 baki 3, 9 ÷ 4 = 2 baki 1, 2 ÷ 4 = 0 baki 2, jadi 39 = 213₄. Jawapan: B",
+      "explanations": {
+        "ms": "220002₃ = 2 × 3⁵ + 2 × 3⁴ + 0 × 3³ + 0 × 3² + 0 × 3¹ + 2 × 3⁰ = 486 + 162 + 0 + 0 + 0 + 2 = 650 peserta. Bilangan hadiah = 6% × 650 = 39. Tukar 39 ke asas 4: 39 ÷ 4 = 9 baki 3, 9 ÷ 4 = 2 baki 1, 2 ÷ 4 = 0 baki 2, jadi 39 = 213₄. Jawapan: B",
+        "en": "220002₃ = 2 × 3⁵ + 2 × 3⁴ + 2 × 3⁰ = 486 + 162 + 2 = 650 participants. Prizes = 6% × 650 = 39. Converting 39 to base 4: 39 ÷ 4 = 9 remainder 3, 9 ÷ 4 = 2 remainder 1, 2 ÷ 4 = 0 remainder 2, so 39 = 213₄. Answer: B",
+        "zh": "先把 220002₃ 化成十进制：2 × 3⁵ + 2 × 3⁴ + 2 × 3⁰ = 486 + 162 + 2 = 650 人。奖品数 = 6% × 650 = 39。再把 39 换成四进制：39 ÷ 4 = 9 余 3，9 ÷ 4 = 2 余 1，2 ÷ 4 = 0 余 2，倒序读出 213₄。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-07",
+      "questionNo": 7,
+      "questionText": "Encik Danish merupakan seorang akauntan yang mempunyai pendapatan tahunan sebanyak RM180 000. Dia memiliki sebuah kereta dan sebuah banglo.\n\nAntara cukai berikut, yang manakah tidak dikenakan setiap tahun kepada Encik Danish?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cukai jalan"
+        },
+        {
+          "label": "B",
+          "text": "Cukai pendapatan"
+        },
+        {
+          "label": "C",
+          "text": "Cukai pintu"
+        },
+        {
+          "label": "D",
+          "text": "Cukai jualan dan perkhidmatan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cukai jalan dikenakan setiap tahun ke atas kereta dan cukai pintu ke atas banglo, manakala cukai pendapatan dikenakan setiap tahun ke atas pendapatan tahunan RM180 000. Cukai jualan dan perkhidmatan pula dikenakan semasa urus niaga barangan atau perkhidmatan, bukan setiap tahun ke atas individu. Jawapan: D",
+      "explanations": {
+        "ms": "Cukai jalan dikenakan setiap tahun ke atas kereta dan cukai pintu ke atas banglo, manakala cukai pendapatan dikenakan setiap tahun ke atas pendapatan tahunan RM180 000. Cukai jualan dan perkhidmatan pula dikenakan semasa urus niaga barangan atau perkhidmatan, bukan setiap tahun ke atas individu. Jawapan: D",
+        "en": "Road tax is charged yearly on the car and property assessment tax yearly on the bungalow, while income tax is charged yearly on the annual income of RM180 000. Sales and service tax is charged when goods or services are transacted, not annually on a person. Answer: D",
+        "zh": "逐项判断：cukai jalan 每年按车辆征收、cukai pintu 每年按洋房征收、cukai pendapatan 每年按RM180 000 年收入征收；而 cukai jualan dan perkhidmatan 是在买卖货品或服务时征收的交易税，不会每年向个人征收。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-08",
+      "questionNo": 8,
+      "questionText": "Suraya memiliki sebuah rumah kediaman di Bandar Q yang mempunyai nilai tahunan RM5 880. Diberi bahawa kadar cukai pintu yang dikenakan oleh Majlis Perbandaran ialah 5%.\n\nBerapakah cukai pintu yang perlu dibayar oleh Suraya untuk setiap enam bulan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM294"
+        },
+        {
+          "label": "B",
+          "text": "RM196"
+        },
+        {
+          "label": "C",
+          "text": "RM147"
+        },
+        {
+          "label": "D",
+          "text": "RM49"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Cukai pintu setahun = kadar × nilai tahunan = 5/100 × RM5 880 = RM294. Bayaran setiap enam bulan ialah separuh daripada cukai setahun: RM294 ÷ 2 = RM147. Jawapan: C",
+      "explanations": {
+        "ms": "Cukai pintu setahun = kadar × nilai tahunan = 5/100 × RM5 880 = RM294. Bayaran setiap enam bulan ialah separuh daripada cukai setahun: RM294 ÷ 2 = RM147. Jawapan: C",
+        "en": "Yearly property assessment tax = rate × annual value = 5/100 × RM5 880 = RM294. Each six-month payment is half of the yearly tax: RM294 ÷ 2 = RM147. Answer: C",
+        "zh": "全年房产税 = 税率 × 年值 = 5/100 × RM5 880 = RM294。题目问的是每六个月缴一次，所以取全年的一半：RM294 ÷ 2 = RM147。选项 RM294 是全年数，容易误选。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 8,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-09",
+      "questionNo": 9,
+      "questionText": "Rajah 1 menunjukkan maklumat kenderaan Encik Teoh yang ingin diinsuranskan di Kota Kinabalu. Jadual 1 menunjukkan kadar yang dikenakan bagi RM1 000 yang pertama daripada jumlah yang diinsuranskan bagi polisi komprehensif.\n\nRajah 1: Jumlah yang ingin diinsuranskan = RM120 000; kapasiti enjin = 1997 cc; NCD = 45%.\n\nJadual 1: kapasiti enjin tidak melebihi 1650 cc = RM220.00; kapasiti enjin tidak melebihi 2200 cc = RM243.90 (Sabah dan Sarawak).\n\nRumus mengira premium asas polisi komprehensif bagi Sabah dan Sarawak ialah kadar bagi RM1 000 yang pertama + RM20.30 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai yang melebihi RM1 000 yang pertama.\n\nBerapakah premium kasar bagi kereta Encik Teoh untuk polisi komprehensif?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM1 462.78"
+        },
+        {
+          "label": "B",
+          "text": "RM1 449.64"
+        },
+        {
+          "label": "C",
+          "text": "RM1 196.82"
+        },
+        {
+          "label": "D",
+          "text": "RM1 186.07"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Premium asas = RM243.90 + RM20.30 × (120 000 − 1 000)/1 000 = RM243.90 + RM20.30 × 119 = RM243.90 + RM2 415.70 = RM2 659.60. Dengan NCD 45%, premium kasar = 55/100 × RM2 659.60 = RM1 462.78. Jawapan: A",
+      "explanations": {
+        "ms": "Premium asas = RM243.90 + RM20.30 × (120 000 − 1 000)/1 000 = RM243.90 + RM20.30 × 119 = RM243.90 + RM2 415.70 = RM2 659.60. Dengan NCD 45%, premium kasar = 55/100 × RM2 659.60 = RM1 462.78. Jawapan: A",
+        "en": "Basic premium = RM243.90 + RM20.30 × (120 000 − 1 000)/1 000 = RM243.90 + RM20.30 × 119 = RM243.90 + RM2 415.70 = RM2 659.60. With 45% NCD the gross premium = 55/100 × RM2 659.60 = RM1 462.78. Answer: A",
+        "zh": "先算基本保费：首 RM1 000 按 2200 cc 档取 RM243.90，超出部分 RM119 000 每 RM1 000 加 RM20.30，共 119 个单位，RM243.90 + RM20.30 × 119 = RM2 659.60。再扣 45% NCD，只付 55%：RM2 659.60 × 55/100 = RM1 462.78。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-10",
+      "questionNo": 10,
+      "questionText": "Antara ketaksamaan berikut, yang manakah memuaskan ketaksamaan linear serentak, 3 − 2x ≤ 1 dan 4x − 3 ≤ 37?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2 ≤ x ≤ 8.5"
+        },
+        {
+          "label": "B",
+          "text": "1 ≤ x ≤ 8.5"
+        },
+        {
+          "label": "C",
+          "text": "1 ≤ x ≤ 10"
+        },
+        {
+          "label": "D",
+          "text": "2 ≤ x ≤ 10"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bagi 3 − 2x ≤ 1: −2x ≤ −2, jadi x ≥ 1 (arah ketaksamaan bertukar apabila dibahagi nombor negatif). Bagi 4x − 3 ≤ 37: 4x ≤ 40, jadi x ≤ 10. Gabungan kedua-duanya ialah 1 ≤ x ≤ 10. Jawapan: C",
+      "explanations": {
+        "ms": "Bagi 3 − 2x ≤ 1: −2x ≤ −2, jadi x ≥ 1 (arah ketaksamaan bertukar apabila dibahagi nombor negatif). Bagi 4x − 3 ≤ 37: 4x ≤ 40, jadi x ≤ 10. Gabungan kedua-duanya ialah 1 ≤ x ≤ 10. Jawapan: C",
+        "en": "From 3 − 2x ≤ 1: −2x ≤ −2, so x ≥ 1 (the sign flips when dividing by a negative number). From 4x − 3 ≤ 37: 4x ≤ 40, so x ≤ 10. Combining both gives 1 ≤ x ≤ 10. Answer: C",
+        "zh": "分别解两条不等式。3 − 2x ≤ 1 得 −2x ≤ −2，除以负数要变号，所以 x ≥ 1；4x − 3 ≤ 37 得 4x ≤ 40，即 x ≤ 10。两条同时满足就是 1 ≤ x ≤ 10。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-11",
+      "questionNo": 11,
+      "questionText": "Diberi bahawa rumus untuk menukar Fahrenheit, °F kepada Celcius, °C ialah F = 9/5 C + 32. Takat lebur Bromin ialah 19.04 °F.\n\nTentukan takat lebur Bromin dalam Celcius.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−22.3"
+        },
+        {
+          "label": "B",
+          "text": "−7.2"
+        },
+        {
+          "label": "C",
+          "text": "28.4"
+        },
+        {
+          "label": "D",
+          "text": "42.6"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gantikan F = 19.04 ke dalam F = 9/5 C + 32: 19.04 = 9/5 C + 32, maka 9/5 C = 19.04 − 32 = −12.96. Jadi C = −12.96 × 5/9 = −7.2 °C. Jawapan: B",
+      "explanations": {
+        "ms": "Gantikan F = 19.04 ke dalam F = 9/5 C + 32: 19.04 = 9/5 C + 32, maka 9/5 C = 19.04 − 32 = −12.96. Jadi C = −12.96 × 5/9 = −7.2 °C. Jawapan: B",
+        "en": "Substitute F = 19.04 into F = 9/5 C + 32: 19.04 = 9/5 C + 32, so 9/5 C = 19.04 − 32 = −12.96. Hence C = −12.96 × 5/9 = −7.2 °C. Answer: B",
+        "zh": "把 19.04 代入换算公式：19.04 = 9/5 C + 32，移项得 9/5 C = 19.04 − 32 = −12.96，两边乘 5/9 得 C = −12.96 × 5/9 = −7.2 °C。注意结果是负值，正数选项是干扰项。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-12",
+      "questionNo": 12,
+      "questionText": "Ayden memandu kereta dari Kluang ke Bangi dengan laju purata 96 km/j selama 2 jam 45 minit. Dalam perjalanan pulang, dia perlu tiba di Kluang dalam tempoh 2 jam 15 minit.\n\nBerapakah laju purata, dalam km/j, keretanya supaya dia dapat tiba tepat pada masanya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "104.53"
+        },
+        {
+          "label": "B",
+          "text": "109.40"
+        },
+        {
+          "label": "C",
+          "text": "117.33"
+        },
+        {
+          "label": "D",
+          "text": "122.79"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jarak Kluang–Bangi = 96 km/j × 2.75 jam = 264 km. Masa pulang = 2 jam 15 minit = 2.25 jam. Laju purata pulang = 264 ÷ 2.25 = 117.33 km/j. Jawapan: C",
+      "explanations": {
+        "ms": "Jarak Kluang–Bangi = 96 km/j × 2.75 jam = 264 km. Masa pulang = 2 jam 15 minit = 2.25 jam. Laju purata pulang = 264 ÷ 2.25 = 117.33 km/j. Jawapan: C",
+        "en": "Distance Kluang–Bangi = 96 km/h × 2.75 h = 264 km. The return trip must take 2 h 15 min = 2.25 h. Required average speed = 264 ÷ 2.25 = 117.33 km/h. Answer: C",
+        "zh": "先求总路程：96 km/j × 2.75 小时（2 小时 45 分）= 264 km。回程限时 2 小时 15 分 = 2.25 小时，所需平均速度 = 264 ÷ 2.25 = 117.33 km/j，比去程更快才赶得及。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 12,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-14",
+      "questionNo": 14,
+      "questionText": "Kelab Pelancongan SMK Indera menganjurkan satu lawatan sambil belajar ke Kuala Lumpur. Bilangan murid yang boleh menyertai lawatan ini selebihnya-lebihnya 36 orang dan bilangan murid lelaki ialah sekurang-kurangnya 3 kali bilangan murid perempuan.\n\nTentukan bilangan minimum dan maksimum murid lelaki jika bilangan murid perempuan yang menyertai lawatan itu ialah 6 orang.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Minimum 18, maksimum 29"
+        },
+        {
+          "label": "B",
+          "text": "Minimum 18, maksimum 30"
+        },
+        {
+          "label": "C",
+          "text": "Minimum 19, maksimum 29"
+        },
+        {
+          "label": "D",
+          "text": "Minimum 19, maksimum 30"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Katakan x murid lelaki dan y murid perempuan: x + y ≤ 36 dan x ≥ 3y. Dengan y = 6, x ≥ 3(6) = 18, jadi minimum ialah 18. Bagi maksimum, x + 6 ≤ 36 memberi x ≤ 30. Maka minimum 18 dan maksimum 30. Jawapan: B",
+      "explanations": {
+        "ms": "Katakan x murid lelaki dan y murid perempuan: x + y ≤ 36 dan x ≥ 3y. Dengan y = 6, x ≥ 3(6) = 18, jadi minimum ialah 18. Bagi maksimum, x + 6 ≤ 36 memberi x ≤ 30. Maka minimum 18 dan maksimum 30. Jawapan: B",
+        "en": "Let x be boys and y be girls: x + y ≤ 36 and x ≥ 3y. With y = 6, x ≥ 3(6) = 18, so the minimum is 18. For the maximum, x + 6 ≤ 36 gives x ≤ 30. Hence minimum 18 and maximum 30. Answer: B",
+        "zh": "设男生 x 人、女生 y 人：总人数 x + y ≤ 36，且 x ≥ 3y。取 y = 6 时 x ≥ 18，最小值 18；再由 x + 6 ≤ 36 得 x ≤ 30，最大值 30。选项中只有「18 与 30」这一组两项都符合。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 14,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-18",
+      "questionNo": 18,
+      "questionText": "Jadual 2 menunjukkan beberapa nilai bagi dua pemboleh ubah, L dan M.\n\nJadual 2: L = 2 → M = 6; L = 3 → M = 4.\n\nTentukan ubahan dalam bentuk persamaan yang melibatkan M dan L.",
+      "options": [
+        {
+          "label": "A",
+          "text": "M = 12/L"
+        },
+        {
+          "label": "B",
+          "text": "M = 4/(3L)"
+        },
+        {
+          "label": "C",
+          "text": "M = 3L"
+        },
+        {
+          "label": "D",
+          "text": "M = (4/3)L"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "M bertambah apabila L berkurang, jadi M berubah secara songsang dengan L: M = k/L. Guna L = 2, M = 6: 6 = k/2, jadi k = 12. Semak dengan L = 3: M = 12/3 = 4, betul. Persamaannya ialah M = 12/L. Jawapan: A",
+      "explanations": {
+        "ms": "M bertambah apabila L berkurang, jadi M berubah secara songsang dengan L: M = k/L. Guna L = 2, M = 6: 6 = k/2, jadi k = 12. Semak dengan L = 3: M = 12/3 = 4, betul. Persamaannya ialah M = 12/L. Jawapan: A",
+        "en": "M increases when L decreases, so M varies inversely as L: M = k/L. Using L = 2, M = 6 gives 6 = k/2, so k = 12. Checking with L = 3: M = 12/3 = 4, correct. The equation is M = 12/L. Answer: A",
+        "zh": "表中 L 由 2 增到 3 时 M 由 6 降到 4，所以 M 与 L 成反比：M = k/L。代入 L = 2、M = 6 得 k = 12，再用 L = 3 检验 M = 12/3 = 4 成立。因此方程式是 M = 12/L。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-19",
+      "questionNo": 19,
+      "questionText": "P berubah secara langsung dengan kuasa dua Q dan secara songsang dengan R. Diberi bahawa P = 18 apabila Q = 3 dan R = 2.\n\nCari nilai R apabila P = 10 dan Q = 4.",
+      "options": [
+        {
+          "label": "A",
+          "text": "32/5"
+        },
+        {
+          "label": "B",
+          "text": "24/5"
+        },
+        {
+          "label": "C",
+          "text": "5/6"
+        },
+        {
+          "label": "D",
+          "text": "5/8"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "P ∝ Q²/R, jadi P = kQ²/R. Dengan P = 18, Q = 3, R = 2: 18 = k(9)/2, maka k = 4. Apabila P = 10 dan Q = 4: 10 = 4(16)/R, jadi R = 64/10 = 32/5. Jawapan: A",
+      "explanations": {
+        "ms": "P ∝ Q²/R, jadi P = kQ²/R. Dengan P = 18, Q = 3, R = 2: 18 = k(9)/2, maka k = 4. Apabila P = 10 dan Q = 4: 10 = 4(16)/R, jadi R = 64/10 = 32/5. Jawapan: A",
+        "en": "P ∝ Q²/R, so P = kQ²/R. With P = 18, Q = 3, R = 2: 18 = k(9)/2, giving k = 4. When P = 10 and Q = 4: 10 = 4(16)/R, so R = 64/10 = 32/5. Answer: A",
+        "zh": "由「P 与 Q² 成正比、与 R 成反比」得 P = kQ²/R。代入 P = 18、Q = 3、R = 2，18 = 9k/2，得 k = 4。再代 P = 10、Q = 4：10 = 4 × 16/R，得 R = 64/10 = 32/5。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-20",
+      "questionNo": 20,
+      "questionText": "Diberi bahawa matriks P = [2 −3 4 ; −1 0 6 ; 3 7 2 ; 6 3 11].\n\nAntara maklumat berikut, yang manakah benar tentang matriks P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peringkat matriks 4 × 3, unsur P₂₃ = 7"
+        },
+        {
+          "label": "B",
+          "text": "Peringkat matriks 4 × 3, unsur P₂₃ = 6"
+        },
+        {
+          "label": "C",
+          "text": "Peringkat matriks 3 × 4, unsur P₂₃ = 7"
+        },
+        {
+          "label": "D",
+          "text": "Peringkat matriks 3 × 4, unsur P₂₃ = 6"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Matriks P mempunyai 4 baris dan 3 lajur, jadi peringkatnya 4 × 3. Unsur P₂₃ ialah unsur pada baris ke-2 dan lajur ke-3, iaitu 6. Maka peringkat 4 × 3 dan P₂₃ = 6. Jawapan: B",
+      "explanations": {
+        "ms": "Matriks P mempunyai 4 baris dan 3 lajur, jadi peringkatnya 4 × 3. Unsur P₂₃ ialah unsur pada baris ke-2 dan lajur ke-3, iaitu 6. Maka peringkat 4 × 3 dan P₂₃ = 6. Jawapan: B",
+        "en": "Matrix P has 4 rows and 3 columns, so its order is 4 × 3. The element P₂₃ sits in row 2, column 3, which is 6. Hence order 4 × 3 and P₂₃ = 6. Answer: B",
+        "zh": "矩阵 P 有 4 行 3 列，peringkat 应写 4 × 3（行数在前）。Unsur P₂₃ 指第 2 行第 3 列，该位置的值是 6，不是 7（7 在第 3 行第 2 列）。所以 4 × 3 与 6 的组合才对。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-29",
+      "questionNo": 29,
+      "questionText": "Antara pernyataan majmuk berikut, yang manakah Palsu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 + 2 = 6 atau 3 × 2 = 6"
+        },
+        {
+          "label": "B",
+          "text": "3² = 9 atau 3³ = 9"
+        },
+        {
+          "label": "C",
+          "text": "4 − 1 = 3 dan 4 ÷ 1 = 3"
+        },
+        {
+          "label": "D",
+          "text": "−7 < −3 dan 7 > 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pernyataan majmuk dengan 'dan' hanya benar jika kedua-dua pernyataan benar. Bagi C: 4 − 1 = 3 benar, tetapi 4 ÷ 1 = 3 palsu (4 ÷ 1 = 4), jadi gabungan 'benar dan palsu' ialah palsu. A, B dan D semuanya menghasilkan nilai benar. Jawapan: C",
+      "explanations": {
+        "ms": "Pernyataan majmuk dengan 'dan' hanya benar jika kedua-dua pernyataan benar. Bagi C: 4 − 1 = 3 benar, tetapi 4 ÷ 1 = 3 palsu (4 ÷ 1 = 4), jadi gabungan 'benar dan palsu' ialah palsu. A, B dan D semuanya menghasilkan nilai benar. Jawapan: C",
+        "en": "A compound statement with 'and' is true only when both parts are true. In C, 4 − 1 = 3 is true but 4 ÷ 1 = 3 is false (4 ÷ 1 = 4), so 'true and false' is false. A, B and D each evaluate to true. Answer: C",
+        "zh": "含「dan（且）」的复合命题要两部分都真才为真。C 中 4 − 1 = 3 为真，但 4 ÷ 1 = 3 为假（4 ÷ 1 = 4），真且假 = 假，正是要找的 Palsu。A、B、D 含「atau（或）」且至少一部分为真，整体都为真。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-30",
+      "questionNo": 30,
+      "questionText": "Tentukan kontrapositif bagi implikasi yang diberikan.\n\nJika k = 7, maka 2k − 11 = 3",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jika 2k − 11 = 3, maka k = 7"
+        },
+        {
+          "label": "B",
+          "text": "Jika k ≠ 7, maka 2k − 11 ≠ 3"
+        },
+        {
+          "label": "C",
+          "text": "Jika 2k − 11 ≠ 3, maka k ≠ 7"
+        },
+        {
+          "label": "D",
+          "text": "Jika 2k − 11 = 3, maka k ≠ 7"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Implikasi asal ialah 'jika p, maka q' dengan p: k = 7 dan q: 2k − 11 = 3. Kontrapositifnya ialah 'jika ~q, maka ~p', iaitu jika 2k − 11 ≠ 3, maka k ≠ 7. Pilihan B ialah songsangan dan D ialah penafian implikasi, bukan kontrapositif. Jawapan: C",
+      "explanations": {
+        "ms": "Implikasi asal ialah 'jika p, maka q' dengan p: k = 7 dan q: 2k − 11 = 3. Kontrapositifnya ialah 'jika ~q, maka ~p', iaitu jika 2k − 11 ≠ 3, maka k ≠ 7. Pilihan B ialah songsangan dan D ialah penafian implikasi, bukan kontrapositif. Jawapan: C",
+        "en": "The original implication is 'if p, then q' with p: k = 7 and q: 2k − 11 = 3. Its contrapositive is 'if ~q, then ~p', that is if 2k − 11 ≠ 3, then k ≠ 7. Option B is the inverse and D the negation, not the contrapositive. Answer: C",
+        "zh": "原命题是「若 p 则 q」，p 为 k = 7，q 为 2k − 11 = 3。contrapositif（逆否命题）要把前后件都否定并互换：若 2k − 11 ≠ 3，则 k ≠ 7。B 只否定前件属逆命题，D 只否定后件属否命题，都不是逆否。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-35",
+      "questionNo": 35,
+      "questionText": "Jadual 4 menunjukkan taburan kekerapan skor sekumpulan murid dalam satu kuiz.\n\nJadual 4: skor 1 = 10; skor 2 = x; skor 3 = 11; skor 4 = 5; skor 5 = 4.\n\nDiberi bahawa skor median ialah 2.5, cari nilai x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "9"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jumlah kekerapan = 10 + x + 11 + 5 + 4 = 30 + x. Median 2.5 bermaksud data ke-(30 + x)/2 dan seterusnya terletak pada skor 2 dan 3, jadi (30 + x)/2 = 10 + x, iaitu 30 + x = 20 + 2x, maka x = 10. Semak: jumlah 40, separuh 20, kekerapan longgokan skor 2 ialah 20. Jawapan: C",
+      "explanations": {
+        "ms": "Jumlah kekerapan = 10 + x + 11 + 5 + 4 = 30 + x. Median 2.5 bermaksud data ke-(30 + x)/2 dan seterusnya terletak pada skor 2 dan 3, jadi (30 + x)/2 = 10 + x, iaitu 30 + x = 20 + 2x, maka x = 10. Semak: jumlah 40, separuh 20, kekerapan longgokan skor 2 ialah 20. Jawapan: C",
+        "en": "Total frequency = 10 + x + 11 + 5 + 4 = 30 + x. A median of 2.5 means the middle values fall between score 2 and score 3, so (30 + x)/2 = 10 + x, giving 30 + x = 20 + 2x and x = 10. Check: total 40, half is 20, and the cumulative frequency at score 2 is 20. Answer: C",
+        "zh": "总频数 = 10 + x + 11 + 5 + 4 = 30 + x。中位数 2.5 表示正中间的两个数据落在分数 2 与 3 之间，故累计到分数 2 的频数正好是一半：(30 + x)/2 = 10 + x，解得 30 + x = 20 + 2x，x = 10。验算：总数 40、一半 20，分数 2 的累计频数正是 20。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-37",
+      "questionNo": 37,
+      "questionText": "Jadual 5 menunjukkan bilangan ahli pasukan badminton SMK Maju.\n\nJadual 5: bawah 15 tahun — perempuan x, lelaki 7; bawah 18 tahun — perempuan 8, lelaki 15.\n\nDua orang ahli dipilih secara rawak seorang demi seorang dari ahli perempuan dan kebarangkalian kedua-dua ahli bawah 15 tahun dipilih ialah 5/17.\n\nHitung jumlah ahli pasukan badminton sekolah itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "25"
+        },
+        {
+          "label": "B",
+          "text": "30"
+        },
+        {
+          "label": "C",
+          "text": "35"
+        },
+        {
+          "label": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kebarangkalian kedua-dua ahli perempuan bawah 15 tahun: x/(x + 8) × (x − 1)/(x + 7) = 5/17. Darab silang: 17x(x − 1) = 5(x + 8)(x + 7) → 17x² − 17x = 5x² + 75x + 280 → 12x² − 92x − 280 = 0 → 3x² − 23x − 70 = 0 → (x − 10)(3x + 7) = 0, jadi x = 10 (x = −7/3 ditolak). Jumlah ahli = 10 + 8 + 7 + 15 = 40. Jawapan: D",
+      "explanations": {
+        "ms": "Kebarangkalian kedua-dua ahli perempuan bawah 15 tahun: x/(x + 8) × (x − 1)/(x + 7) = 5/17. Darab silang: 17x(x − 1) = 5(x + 8)(x + 7) → 17x² − 17x = 5x² + 75x + 280 → 12x² − 92x − 280 = 0 → 3x² − 23x − 70 = 0 → (x − 10)(3x + 7) = 0, jadi x = 10 (x = −7/3 ditolak). Jumlah ahli = 10 + 8 + 7 + 15 = 40. Jawapan: D",
+        "en": "Probability that both selected girls are under 15: x/(x + 8) × (x − 1)/(x + 7) = 5/17. Cross-multiplying gives 17x(x − 1) = 5(x + 8)(x + 7), so 17x² − 17x = 5x² + 75x + 280, 12x² − 92x − 280 = 0, 3x² − 23x − 70 = 0, (x − 10)(3x + 7) = 0, hence x = 10 (x = −7/3 rejected). Total members = 10 + 8 + 7 + 15 = 40. Answer: D",
+        "zh": "两名都抽到 15 岁以下女生的概率：x/(x+8) × (x−1)/(x+7) = 5/17。交叉相乘得 17x(x−1) = 5(x+8)(x+7)，展开为 17x² − 17x = 5x² + 75x + 280，整理成 12x² − 92x − 280 = 0，约简 3x² − 23x − 70 = 0，因式分解 (x−10)(3x+7) = 0，取正根 x = 10。总人数 = 10 + 8 + 7 + 15 = 40。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-38",
+      "questionNo": 38,
+      "questionText": "Terdapat 10 orang murid lelaki, L dan 14 orang murid perempuan, P dalam Kelas 5 Proaktif. Dua orang murid dipilih secara rawak untuk menyertai jawatankuasa kebajikan kelas. Rajah 16 ialah gambar rajah pokok yang menunjukkan cara pemilihan dua orang murid tersebut.\n\nRajah 16: pilihan pertama P(L) = 10/24 dan P(P) = 14/24; daripada L, P(L) = 9/23 dan P(P) = 14/23; daripada P, P(L) = 10/23 dan P(P) = 13/23.\n\nHitung kebarangkalian bahawa dua orang murid yang dipilih itu adalah jantina yang sama.",
+      "options": [
+        {
+          "label": "A",
+          "text": "15/92"
+        },
+        {
+          "label": "B",
+          "text": "17/36"
+        },
+        {
+          "label": "C",
+          "text": "34/69"
+        },
+        {
+          "label": "D",
+          "text": "37/72"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dua-dua lelaki atau dua-dua perempuan: P(L, L) + P(P, P) = 10/24 × 9/23 + 14/24 × 13/23 = 90/552 + 182/552 = 272/552 = 34/69. Pilihan C ialah jawapan yang betul selepas dipermudahkan. Jawapan: C",
+      "explanations": {
+        "ms": "Dua-dua lelaki atau dua-dua perempuan: P(L, L) + P(P, P) = 10/24 × 9/23 + 14/24 × 13/23 = 90/552 + 182/552 = 272/552 = 34/69. Pilihan C ialah jawapan yang betul selepas dipermudahkan. Jawapan: C",
+        "en": "Both boys or both girls: P(L, L) + P(P, P) = 10/24 × 9/23 + 14/24 × 13/23 = 90/552 + 182/552 = 272/552 = 34/69. Option C is this value in simplest form. Answer: C",
+        "zh": "同性别即「两男」或「两女」：10/24 × 9/23 + 14/24 × 13/23 = 90/552 + 182/552 = 272/552，约分后为 34/69。注意第二次是在剩下 23 人中抽，分子分母都要减 1。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2023-39",
+      "questionNo": 39,
+      "questionText": "Jadual 6 ialah jadual kekerapan yang menunjukkan jisim buah mangga, dalam kg, yang diperoleh dari sebuah kebun.\n\nJadual 6: 0.4–0.6 kg — kekerapan 12, titik tengah 0.5; 0.7–0.9 kg — kekerapan 25, titik tengah 0.8; 1.0–1.2 kg — kekerapan 46, titik tengah 1.1; 1.3–1.5 kg — kekerapan 17, titik tengah 1.4; jumlah kekerapan 100, Σfx = 100.4, Σfx² = 107.98.\n\nAntara berikut, yang manakah pengiraan varians yang betul bagi data tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "107.98/100.4 − (107.98/100)²"
+        },
+        {
+          "label": "B",
+          "text": "107.98/100.4 − (100.4/100)²"
+        },
+        {
+          "label": "C",
+          "text": "107.98/100 − (107.98/100)²"
+        },
+        {
+          "label": "D",
+          "text": "107.98/100 − (100.4/100)²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Varians = Σfx²/Σf − (Σfx/Σf)² = 107.98/100 − (100.4/100)². Pilihan A dan B salah kerana membahagi sebutan pertama dengan 100.4 (itu Σfx, bukan Σf), manakala C salah kerana tanda kurung kedua masih menggunakan 107.98. Jawapan: D",
+      "explanations": {
+        "ms": "Varians = Σfx²/Σf − (Σfx/Σf)² = 107.98/100 − (100.4/100)². Pilihan A dan B salah kerana membahagi sebutan pertama dengan 100.4 (itu Σfx, bukan Σf), manakala C salah kerana tanda kurung kedua masih menggunakan 107.98. Jawapan: D",
+        "en": "Variance = Σfx²/Σf − (Σfx/Σf)² = 107.98/100 − (100.4/100)². Options A and B are wrong because the first term is divided by 100.4 (that is Σfx, not Σf), while C is wrong because the second bracket still uses 107.98. Answer: D",
+        "zh": "Varians 的公式是 Σfx²/Σf − (Σfx/Σf)²，代入即 107.98/100 − (100.4/100)²。A、B 错在把第一项除以 100.4（那是 Σfx 不是 Σf）；C 错在第二个括号里仍用 107.98，应该是平均数 100.4/100。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Matematik Kertas 1 (1449/1)",
+        "questionNo": 39,
+        "file": "2023 SPM Matematik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.44.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    13,
+    15,
+    16,
+    17,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    31,
+    32,
+    33,
+    34,
+    36,
+    40
+  ],
+  "omittedNote": "18 soalan tidak dimasukkan ke dalam pek ini kerana jawapannya hanya boleh ditentukan daripada rajah bercetak atau bacaan graf yang tidak dapat dipaparkan dalam format teks. / 18 items are left out of this pack because their answer can only be decided from a printed figure or a graph reading that the text-only pack format cannot carry: (1) the four answer options are themselves drawings (Q13 empat graf fungsi kuadratik; Q28 empat graf y = kos 3/2 x); (2) the answer has to be read off the figure data (Q15 kawasan berlorek sistem ketaksamaan; Q16 graf laju-masa; Q17 graf jarak-masa; Q25 pusat pembesaran pada grid; Q34 carta bar jualan susu; Q36 plot kotak; Q40 ogif persentil ke-30); (3) the answer depends on where a point or an angle sits inside the figure (Q22 segi empat tepat PQRT; Q23 heksagon sekata PQ RSTU dengan sudut dalam rajah; Q24 bulatan dengan dua tangen; Q26 dua pentagon pada grid dengan pilihan jadual transformasi; Q27 dua segi tiga bersudut tegak pada satu garis lurus; Q31 dan Q32 rantau berlorek serta nombor dalam gambar rajah Venn; Q33 bilangan tepi dan jumlah darjah graf); (4) the printed matrix equation could not be transcribed verbatim without distortion (Q21 matriks dengan pecahan bertindan). / (1) 四个选项本身就是图（Q13 四条二次函数曲线、Q28 四条 y = kos 3/2 x 曲线）；(2) 答案必须读图上的数据（Q15 不等式组的阴影区、Q16 速度-时间图、Q17 距离-时间图、Q25 方格纸上的放大中心、Q34 柱状图销量、Q36 箱线图、Q40 累积频率曲线第 30 百分位）；(3) 答案取决于点或角在图中的位置（Q22 矩形 PQRT、Q23 正六边形内角、Q24 两切线圆、Q26 方格纸上两个五边形配变换表选项、Q27 同一直线上两个直角三角形、Q31 与 Q32 文氏图阴影区与区格数字、Q33 图的边数与度数之和）；(4) 原卷矩阵等式含堆叠分数，逐字转录会失真（Q21）。",
+  "answerKeyNote": "Jawapan Kertas 1 diambil daripada bahagian 'SIJIL PELAJARAN MALAYSIA 2023 KERTAS 1' dalam buku jawapan penerbit (Pustaka Yakin Pelajar), dibaca terus daripada lapisan teks dan disemak dengan pengiraan sendiri bagi setiap soalan; semua 40 item sepadan, tiada percanggahan ditemui, jadi tiada item yang dikeluarkan atas sebab percanggahan jawapan. Jawapan ini ialah kunci penerbit, bukan skema rasmi Lembaga Peperiksaan. / The K1 answer letters come from the publisher's 2023 Kertas 1 section, read straight from the text layer and cross-checked against an independent worked solution for every item; all 40 items agree, no contradiction was found, so no item was dropped for an answer-key conflict. This is a publisher key, not the official Lembaga Peperiksaan scheme. / 本卷答案取自出版社答案册（Pustaka Yakin Pelajar）的 2023 Kertas 1 章节，直接读取文本层，并逐题独立演算对照，40 项全部一致、未发现冲突，因此没有因答案册矛盾而剔除的题；此答案属出版社答案，不是考试局官方答案。",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "SPM 2018-2024 Matematik (soalan+jawapan).pdf — pages 51-61, the 'SIJIL PELAJARAN MALAYSIA 2023 KERTAS 1' section of a publisher answer book (Pustaka Yakin Pelajar) with worked solutions; answer letters read from the text layer, publisher key, not the official Lembaga Peperiksaan answer sheet"
+}
