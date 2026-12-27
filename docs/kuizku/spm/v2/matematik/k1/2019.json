@@ -1,0 +1,1781 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2019,
+  "questionCount": 33,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-01",
+      "questionNo": 1,
+      "questionText": "Nyatakan nilai digit 4 dalam nombor 2413₅, dalam asas sepuluh.",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "125"
+        },
+        {
+          "label": "C",
+          "text": "358"
+        },
+        {
+          "label": "D",
+          "text": "500"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Digit 4 berada di tempat 5² dalam nombor asas lima, jadi nilainya ialah 4 × 5² = 4 × 25 = 100. Pilihan 500 memerlukan 4 × 5³, manakala 125 hanya 5³. Jawapan: A",
+      "explanations": {
+        "ms": "Digit 4 berada di tempat 5² dalam nombor asas lima, jadi nilainya ialah 4 × 5² = 4 × 25 = 100. Pilihan 500 memerlukan 4 × 5³, manakala 125 hanya 5³. Jawapan: A",
+        "en": "The digit 4 sits in the 5² place of the base-five numeral, so its value is 4 × 5² = 4 × 25 = 100. The choice 500 would need 4 × 5³, and 125 is just 5³. Answer: A",
+        "zh": "在 lima 进制里，数字 4 位于 5² 这一位，所以 nilai = 4 × 5² = 4 × 25 = 100。500 需要 4 × 5³，125 只是 5³，两者都不对。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1: garis lurus PQ pada suatu satah Cartes dengan P(−6, h) dan Q(2, −1). Kecerunan PQ ialah −3/2. Cari nilai h.",
+      "options": [
+        {
+          "label": "A",
+          "text": "11"
+        },
+        {
+          "label": "B",
+          "text": "13"
+        },
+        {
+          "label": "C",
+          "text": "13/3"
+        },
+        {
+          "label": "D",
+          "text": "19/3"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kecerunan PQ = (−1 − h)/(2 − (−6)) = (−1 − h)/8. Diberi kecerunan ialah −3/2, maka −1 − h = −12, iaitu h = 11. Jawapan: A",
+      "explanations": {
+        "ms": "Kecerunan PQ = (−1 − h)/(2 − (−6)) = (−1 − h)/8. Diberi kecerunan ialah −3/2, maka −1 − h = −12, iaitu h = 11. Jawapan: A",
+        "en": "Gradient PQ = (−1 − h)/(2 − (−6)) = (−1 − h)/8. Setting it equal to −3/2 gives −1 − h = −12, hence h = 11. Answer: A",
+        "zh": "kecerunan PQ = (−1 − h)/(2 − (−6)) = (−1 − h)/8。令它等于 −3/2，得 −1 − h = −12，即 h = 11。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-03",
+      "questionNo": 3,
+      "questionText": "Satu rim kertas mempunyai 450 helai. Jika sehelai kertas tebalnya ialah 6.3 × 10⁻³ cm, hitung jumlah tebal, dalam cm, 80 rim kertas.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.268 × 10²"
+        },
+        {
+          "label": "B",
+          "text": "5.300 × 10²"
+        },
+        {
+          "label": "C",
+          "text": "2.268 × 10³"
+        },
+        {
+          "label": "D",
+          "text": "5.300 × 10³"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bilangan helai = 450 × 80 = 36 000 helai. Jumlah tebal = 36 000 × 6.3 × 10⁻³ = 226.8 cm = 2.268 × 10² cm. Jawapan: A",
+      "explanations": {
+        "ms": "Bilangan helai = 450 × 80 = 36 000 helai. Jumlah tebal = 36 000 × 6.3 × 10⁻³ = 226.8 cm = 2.268 × 10² cm. Jawapan: A",
+        "en": "Number of sheets = 450 × 80 = 36 000. Total thickness = 36 000 × 6.3 × 10⁻³ = 226.8 cm = 2.268 × 10² cm. Answer: A",
+        "zh": "总张数 = 450 × 80 = 36 000 张，jumlah tebal = 36 000 × 6.3 × 10⁻³ = 226.8 cm = 2.268 × 10² cm。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-04",
+      "questionNo": 4,
+      "questionText": "Diberi p = mn²/3, ungkapkan n dalam sebutan p dan m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "n = (3√p)/m"
+        },
+        {
+          "label": "B",
+          "text": "n = 3√(p/m)"
+        },
+        {
+          "label": "C",
+          "text": "n = √(3p/m)"
+        },
+        {
+          "label": "D",
+          "text": "n = √(3p)/m"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Darab silang: 3p = mn², maka n² = 3p/m dan n = √(3p/m). Pilihan A meletakkan 3 di luar punca dan m di penyebut, manakala D hanya menidakkkan 3p. Jawapan: C",
+      "explanations": {
+        "ms": "Darab silang: 3p = mn², maka n² = 3p/m dan n = √(3p/m). Pilihan A meletakkan 3 di luar punca dan m di penyebut, manakala D hanya menidakkkan 3p. Jawapan: C",
+        "en": "Cross-multiply: 3p = mn², so n² = 3p/m and n = √(3p/m). Choice A keeps 3 outside the root and m in the denominator, while D roots only 3p. Answer: C",
+        "zh": "交叉相乘：3p = mn²，所以 n² = 3p/m，n = √(3p/m)。A 把 3 留在根号外且 m 在分母，D 只把 3p 开根，都错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-05",
+      "questionNo": 5,
+      "questionText": "Rajah 2: PQRST ialah sebuah pentagon sekata dan TSUV ialah sebuah sisi empat; RSU ialah garis lurus; ∠PTV = 125° dan ∠TVU = 86°. Cari nilai x, iaitu ∠VUS.",
+      "options": [
+        {
+          "label": "A",
+          "text": "53°"
+        },
+        {
+          "label": "B",
+          "text": "55°"
+        },
+        {
+          "label": "C",
+          "text": "75°"
+        },
+        {
+          "label": "D",
+          "text": "94°"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sudut dalaman pentagon sekata = 108°, jadi ∠PTS = 108° dan ∠STV = 360° − 108° − 125° = 127°. Pada S, ∠TSU = 180° − 108° = 72°. Hasil tambah sudut sisi empat TSUV ialah 360°, maka x = 360° − 72° − 86° − 127° = 75°. Jawapan: C",
+      "explanations": {
+        "ms": "Sudut dalaman pentagon sekata = 108°, jadi ∠PTS = 108° dan ∠STV = 360° − 108° − 125° = 127°. Pada S, ∠TSU = 180° − 108° = 72°. Hasil tambah sudut sisi empat TSUV ialah 360°, maka x = 360° − 72° − 86° − 127° = 75°. Jawapan: C",
+        "en": "Each interior angle of a regular pentagon is 108°, so ∠PTS = 108° and ∠STV = 360° − 108° − 125° = 127°. At S, ∠TSU = 180° − 108° = 72°. The angles of quadrilateral TSUV sum to 360°, so x = 360° − 72° − 86° − 127° = 75°. Answer: C",
+        "zh": "pentagon sekata 的内角为 108°，所以 ∠PTS = 108°，∠STV = 360° − 108° − 125° = 127°。在 S 处 ∠TSU = 180° − 108° = 72°。sisi empat TSUV 内角和 360°，故 x = 360° − 72° − 86° − 127° = 75°。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-06",
+      "questionNo": 6,
+      "questionText": "Diberi bahawa set R = {1, 2, 3, 5, 6, 7, 9, 12, 13, 14, 15}. Satu nombor dipilih secara rawak daripada set R. Cari kebarangkalian bahawa nombor yang dipilih bukan gandaan 3.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/11"
+        },
+        {
+          "label": "B",
+          "text": "4/11"
+        },
+        {
+          "label": "C",
+          "text": "5/11"
+        },
+        {
+          "label": "D",
+          "text": "6/11"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Set R mempunyai 11 nombor. Gandaan 3 di dalamnya ialah 3, 6, 9, 12, 15 (5 nombor), jadi bukan gandaan 3 ada 11 − 5 = 6. Kebarangkalian = 6/11. Jawapan: D",
+      "explanations": {
+        "ms": "Set R mempunyai 11 nombor. Gandaan 3 di dalamnya ialah 3, 6, 9, 12, 15 (5 nombor), jadi bukan gandaan 3 ada 11 − 5 = 6. Kebarangkalian = 6/11. Jawapan: D",
+        "en": "Set R holds 11 numbers. The multiples of 3 are 3, 6, 9, 12 and 15 (5 numbers), so 11 − 5 = 6 numbers are not multiples of 3. Probability = 6/11. Answer: D",
+        "zh": "set R 共 11 个数，其中 gandaan 3 为 3、6、9、12、15 共 5 个，所以 bukan gandaan 3 有 11 − 5 = 6 个，kebarangkalian = 6/11。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-07",
+      "questionNo": 7,
+      "questionText": "Selesaikan ketaksamaan linear serentak 2p < 4p − 1 dan p ≤ 6 − ½p.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−½ < p ≤ 2"
+        },
+        {
+          "label": "B",
+          "text": "−½ < p ≤ 4"
+        },
+        {
+          "label": "C",
+          "text": "½ < p ≤ 2"
+        },
+        {
+          "label": "D",
+          "text": "½ < p ≤ 4"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "2p < 4p − 1 memberi 1 < 2p, iaitu p > ½. p ≤ 6 − ½p memberi 1.5p ≤ 6, iaitu p ≤ 4. Gabungannya ½ < p ≤ 4. Jawapan: D",
+      "explanations": {
+        "ms": "2p < 4p − 1 memberi 1 < 2p, iaitu p > ½. p ≤ 6 − ½p memberi 1.5p ≤ 6, iaitu p ≤ 4. Gabungannya ½ < p ≤ 4. Jawapan: D",
+        "en": "2p < 4p − 1 gives 1 < 2p, i.e. p > ½. p ≤ 6 − ½p gives 1.5p ≤ 6, i.e. p ≤ 4. Combining them: ½ < p ≤ 4. Answer: D",
+        "zh": "2p < 4p − 1 得 1 < 2p，即 p > ½；p ≤ 6 − ½p 得 1.5p ≤ 6，即 p ≤ 4。合并为 ½ < p ≤ 4。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-08",
+      "questionNo": 8,
+      "questionText": "Masa yang diperlukan untuk menyiapkan sesuatu tugasan adalah berubah secara langsung dengan bilangan tugasan dan berubah secara songsang dengan bilangan pekerja. Diberi bahawa 3 jam diperlukan untuk menyiapkan 12 tugasan dengan 3 orang pekerja. Hitung masa, dalam jam, yang diperlukan untuk menyiapkan 48 tugasan dengan 6 orang pekerja.",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "18"
+        },
+        {
+          "label": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Masa T = k × (bilangan tugasan)/(bilangan pekerja). Daripada 3 = k × 12/3, k = 0.75. Untuk 48 tugasan dan 6 pekerja: T = 0.75 × 48/6 = 6 jam. Jawapan: A",
+      "explanations": {
+        "ms": "Masa T = k × (bilangan tugasan)/(bilangan pekerja). Daripada 3 = k × 12/3, k = 0.75. Untuk 48 tugasan dan 6 pekerja: T = 0.75 × 48/6 = 6 jam. Jawapan: A",
+        "en": "Time T = k × (number of tasks)/(number of workers). From 3 = k × 12/3 we get k = 0.75. For 48 tasks with 6 workers: T = 0.75 × 48/6 = 6 hours. Answer: A",
+        "zh": "masa T = k × (bilangan tugasan)/(bilangan pekerja)。由 3 = k × 12/3 得 k = 0.75。48 个 tugasan、6 位 pekerja：T = 0.75 × 48/6 = 6 jam。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 8,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-09",
+      "questionNo": 9,
+      "questionText": "Sebuah beg mengandungi 15 guli biru, 30 guli merah dan 45 guli hijau. Sebiji guli dipilih secara rawak daripada beg itu. Apakah kebarangkalian bahawa guli biru dipilih?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/15"
+        },
+        {
+          "label": "B",
+          "text": "1/6"
+        },
+        {
+          "label": "C",
+          "text": "1/5"
+        },
+        {
+          "label": "D",
+          "text": "1/3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jumlah guli = 15 + 30 + 45 = 90. Guli biru 15 biji, jadi kebarangkalian = 15/90 = 1/6. Jawapan: B",
+      "explanations": {
+        "ms": "Jumlah guli = 15 + 30 + 45 = 90. Guli biru 15 biji, jadi kebarangkalian = 15/90 = 1/6. Jawapan: B",
+        "en": "Total marbles = 15 + 30 + 45 = 90. There are 15 blue marbles, so the probability is 15/90 = 1/6. Answer: B",
+        "zh": "guli 总数 = 15 + 30 + 45 = 90，biru 有 15 颗，所以 kebarangkalian = 15/90 = 1/6。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-10",
+      "questionNo": 10,
+      "questionText": "Rajah 3: seorang pemain besbol di P dan dua tiang tegak di L dan K, dengan ∠KLP = 90° dan ∠KPL = 32°. Bearing tiang L dari tiang K ialah 320°. Cari bearing pemain dari tiang K.",
+      "options": [
+        {
+          "label": "A",
+          "text": "050°"
+        },
+        {
+          "label": "B",
+          "text": "082°"
+        },
+        {
+          "label": "C",
+          "text": "230°"
+        },
+        {
+          "label": "D",
+          "text": "262°"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bearing L dari K ialah 320°. Sudut pada K dalam segi tiga KLP = 180° − 90° − 32° = 58°. Oleh sebab P berada di sebelah kiri K, bearing P dari K = 320° − 58° = 262°. Jawapan: D",
+      "explanations": {
+        "ms": "Bearing L dari K ialah 320°. Sudut pada K dalam segi tiga KLP = 180° − 90° − 32° = 58°. Oleh sebab P berada di sebelah kiri K, bearing P dari K = 320° − 58° = 262°. Jawapan: D",
+        "en": "The bearing of L from K is 320°. The angle at K in triangle KLP is 180° − 90° − 32° = 58°. Since the player P lies to the left of K, the bearing of P from K is 320° − 58° = 262°. Answer: D",
+        "zh": "bearing L dari K = 320°；segi tiga KLP 在 K 处的角 = 180° − 90° − 32° = 58°。因为 pemain P 在 K 的左侧，bearing P dari K = 320° − 58° = 262°。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-11",
+      "questionNo": 11,
+      "questionText": "(x + y)(x − 2y) + (2y − x)² =",
+      "options": [
+        {
+          "label": "A",
+          "text": "−y(x − 2y)"
+        },
+        {
+          "label": "B",
+          "text": "3y(x − 2y)"
+        },
+        {
+          "label": "C",
+          "text": "(2x − y)(x − 2y)"
+        },
+        {
+          "label": "D",
+          "text": "(2x + 3y)(x − 2y)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "(2y − x)² = (x − 2y)², jadi ungkapan menjadi (x − 2y)[(x + y) + (x − 2y)] = (x − 2y)(2x − y). Jawapan: C",
+      "explanations": {
+        "ms": "(2y − x)² = (x − 2y)², jadi ungkapan menjadi (x − 2y)[(x + y) + (x − 2y)] = (x − 2y)(2x − y). Jawapan: C",
+        "en": "Since (2y − x)² = (x − 2y)², the expression becomes (x − 2y)[(x + y) + (x − 2y)] = (x − 2y)(2x − y). Answer: C",
+        "zh": "因为 (2y − x)² = (x − 2y)²，整式化为 (x − 2y)[(x + y) + (x − 2y)] = (x − 2y)(2x − y)。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-12",
+      "questionNo": 12,
+      "questionText": "Rajah 4: PTUV ialah segi empat sama dan RQW ialah segi tiga kaki sama dengan RW = RQ; UWPQ ialah garis lurus; ∠PVW = 40°. Hitung nilai x, iaitu ∠WRQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "10°"
+        },
+        {
+          "label": "B",
+          "text": "20°"
+        },
+        {
+          "label": "C",
+          "text": "35°"
+        },
+        {
+          "label": "D",
+          "text": "45°"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diagonal UP membuat 45° dengan VP, jadi ∠UWV = 45° + 40° = 85° kerana ∠PVW = 40°. Dalam segi tiga kaki sama RQW dengan RW = RQ, sudut tapak ∠RWQ = ∠WQR = 85°, maka x = 180° − 85° − 85° = 10°. Jawapan: A",
+      "explanations": {
+        "ms": "Diagonal UP membuat 45° dengan VP, jadi ∠UWV = 45° + 40° = 85° kerana ∠PVW = 40°. Dalam segi tiga kaki sama RQW dengan RW = RQ, sudut tapak ∠RWQ = ∠WQR = 85°, maka x = 180° − 85° − 85° = 10°. Jawapan: A",
+        "en": "The diagonal UP makes 45° with VP, so the angle between VW and WQ is 40° + 45° = 85°. In the isosceles RQW with RW = RQ the base angles ∠RWQ = ∠WQR = 85°, hence x = 180° − 85° − 85° = 10°. Answer: A",
+        "zh": "segi empat sama 的对角线 UP 与 VP 成 45°，∠PVW = 40°，所以 VW 与 WQ 的夹角 = 40° + 45° = 85°。kaki sama RQW 中 RW = RQ，底角 ∠RWQ = ∠WQR = 85°，故 x = 180° − 85° − 85° = 10°。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 12,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-14",
+      "questionNo": 14,
+      "questionText": "Diberi bahawa set semesta, ξ = {x : x ialah integer}, set P = {x : x ialah gandaan 3} dan set Q = {x : x ialah gandaan 4}. Rajah 6: rantau I ialah P sahaja, II ialah P ∩ Q, III ialah Q sahaja, IV ialah di luar P dan Q. Cari rantau di mana nombor 118 berada.",
+      "options": [
+        {
+          "label": "A",
+          "text": "I"
+        },
+        {
+          "label": "B",
+          "text": "II"
+        },
+        {
+          "label": "C",
+          "text": "III"
+        },
+        {
+          "label": "D",
+          "text": "IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "118 ÷ 3 = 39 baki 1, jadi 118 bukan gandaan 3 dan tidak berada dalam P. 118 ÷ 4 = 29 baki 2, jadi bukan gandaan 4 dan tidak berada dalam Q. Maka 118 di rantau IV, di luar kedua-dua set. Jawapan: D",
+      "explanations": {
+        "ms": "118 ÷ 3 = 39 baki 1, jadi 118 bukan gandaan 3 dan tidak berada dalam P. 118 ÷ 4 = 29 baki 2, jadi bukan gandaan 4 dan tidak berada dalam Q. Maka 118 di rantau IV, di luar kedua-dua set. Jawapan: D",
+        "en": "118 ÷ 3 = 39 remainder 1, so 118 is not a multiple of 3 and lies outside P. 118 ÷ 4 = 29 remainder 2, so it is not a multiple of 4 and lies outside Q. Hence 118 sits in region IV. Answer: D",
+        "zh": "118 ÷ 3 = 39 余 1，不是 gandaan 3，不在 P；118 ÷ 4 = 29 余 2，不是 gandaan 4，不在 Q。所以 118 在 rantau IV，即两个 set 之外。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 14,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-16",
+      "questionNo": 16,
+      "questionText": "30000/(9 × 10⁻⁶) = 3/9 × …",
+      "options": [
+        {
+          "label": "A",
+          "text": "10^(4 − 6)"
+        },
+        {
+          "label": "B",
+          "text": "10^(4 + 6)"
+        },
+        {
+          "label": "C",
+          "text": "10^(−4 − 6)"
+        },
+        {
+          "label": "D",
+          "text": "10^(−4 + 6)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "30000/9 = 3 333.3 = (3/9) × 10⁴, dan membahagi dengan 10⁻⁶ bermakna mendarab 10⁶. Maka hasilnya (3/9) × 10^(4+6). Jawapan: B",
+      "explanations": {
+        "ms": "30000/9 = 3 333.3 = (3/9) × 10⁴, dan membahagi dengan 10⁻⁶ bermakna mendarab 10⁶. Maka hasilnya (3/9) × 10^(4+6). Jawapan: B",
+        "en": "30000/9 = 3 333.3 = (3/9) × 10⁴, and dividing by 10⁻⁶ multiplies by 10⁶. The blank is therefore 10^(4+6). Answer: B",
+        "zh": "先把 30000/9 写成 3 333.3 = (3/9) × 10⁴，再除以 10⁻⁶ 等于乘 10⁶，指数相加，所以空格应为 10^(4+6)，不是相减。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 16,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-17",
+      "questionNo": 17,
+      "questionText": "Diberi N₈ − 1 = 2(2⁶ + 2⁵ + 2⁰), cari nilai N.",
+      "options": [
+        {
+          "label": "A",
+          "text": "300"
+        },
+        {
+          "label": "B",
+          "text": "301"
+        },
+        {
+          "label": "C",
+          "text": "302"
+        },
+        {
+          "label": "D",
+          "text": "303"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "2(2⁶ + 2⁵ + 2⁰) = 2(64 + 32 + 1) = 194, jadi N₈ = 195. Dalam asas lapan, 195 = 3 × 64 + 0 × 8 + 3 = 303₈, maka N = 303. Jawapan: D",
+      "explanations": {
+        "ms": "2(2⁶ + 2⁵ + 2⁰) = 2(64 + 32 + 1) = 194, jadi N₈ = 195. Dalam asas lapan, 195 = 3 × 64 + 0 × 8 + 3 = 303₈, maka N = 303. Jawapan: D",
+        "en": "2(2⁶ + 2⁵ + 2⁰) = 2(64 + 32 + 1) = 194, so N₈ = 195. In base eight, 195 = 3 × 64 + 0 × 8 + 3 = 303₈, hence N = 303. Answer: D",
+        "zh": "2(2⁶ + 2⁵ + 2⁰) = 2(64 + 32 + 1) = 194，所以 N₈ = 195。asas lapan 中 195 = 3 × 64 + 0 × 8 + 3 = 303₈，故 N = 303。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-18",
+      "questionNo": 18,
+      "questionText": "⅔(p − 6) > −5p − 9 =",
+      "options": [
+        {
+          "label": "A",
+          "text": "p > −15/17"
+        },
+        {
+          "label": "B",
+          "text": "p > −3/17"
+        },
+        {
+          "label": "C",
+          "text": "p > −15/7"
+        },
+        {
+          "label": "D",
+          "text": "p > −3/7"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Darab semua sebutan dengan 3: 2p − 12 > −15p − 27. Kumpul sebutan p: 17p > −15, maka p > −15/17. Jawapan: A",
+      "explanations": {
+        "ms": "Darab semua sebutan dengan 3: 2p − 12 > −15p − 27. Kumpul sebutan p: 17p > −15, maka p > −15/17. Jawapan: A",
+        "en": "Multiply every term by 3: 2p − 12 > −15p − 27. Collecting the p terms gives 17p > −15, so p > −15/17. Answer: A",
+        "zh": "整式乘以 3：2p − 12 > −15p − 27。把 p 移到左边得 17p > −15，所以 p > −15/17。记得两边同乘正数时不等号方向不变。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-19",
+      "questionNo": 19,
+      "questionText": "Terdapat 25 biji bola berwarna dalam sebuah kotak, 5 biji bola adalah merah dan selebihnya bola hijau atau bola biru. Nisbah bola hijau kepada bola biru adalah 1 : 3. Sejumlah 12 biji bola berwarna hijau dan berwarna biru dimasukkan ke dalam kotak itu menggunakan nisbah yang sama. Sebiji bola dipilih secara rawak dari kotak itu. Cari kebarangkalian sebiji bola hijau dipilih.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/37"
+        },
+        {
+          "label": "B",
+          "text": "8/37"
+        },
+        {
+          "label": "C",
+          "text": "6/29"
+        },
+        {
+          "label": "D",
+          "text": "9/29"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bola bukan merah = 25 − 5 = 20, dibahagi 1 : 3 menjadi 5 hijau dan 15 biru. 12 biji tambahan dalam nisbah 1 : 3 menambah 3 hijau dan 9 biru. Hijau = 5 + 3 = 8, jumlah bola = 25 + 12 = 37, maka kebarangkalian = 8/37. Jawapan: B",
+      "explanations": {
+        "ms": "Bola bukan merah = 25 − 5 = 20, dibahagi 1 : 3 menjadi 5 hijau dan 15 biru. 12 biji tambahan dalam nisbah 1 : 3 menambah 3 hijau dan 9 biru. Hijau = 5 + 3 = 8, jumlah bola = 25 + 12 = 37, maka kebarangkalian = 8/37. Jawapan: B",
+        "en": "Non-red balls = 25 − 5 = 20, split 1 : 3 into 5 green and 15 blue. The 12 added balls in the same ratio bring 3 green and 9 blue. Green = 5 + 3 = 8 out of 25 + 12 = 37, so the probability is 8/37. Answer: B",
+        "zh": "非红色球 = 25 − 5 = 20，按 1 : 3 分为 5 绿、15 蓝；再按同 nisbah 加入 12 颗，即加 3 绿、9 蓝。hijau = 5 + 3 = 8，总数 = 25 + 12 = 37，kebarangkalian = 8/37。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-21",
+      "questionNo": 21,
+      "questionText": "Rajah 7: garis lurus PQ pada suatu satah Cartes yang melalui (0, 3) dan (4, 0). Nyatakan pintasan-x bagi garis lurus PQ itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(0, 3)"
+        },
+        {
+          "label": "B",
+          "text": "(4, 0)"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Garis lurus memotong paksi-x di titik (4, 0), jadi pintasan-x ialah nilai x pada titik itu, iaitu 4 (bukan pasangan tertib (4, 0)). Jawapan: D",
+      "explanations": {
+        "ms": "Garis lurus memotong paksi-x di titik (4, 0), jadi pintasan-x ialah nilai x pada titik itu, iaitu 4 (bukan pasangan tertib (4, 0)). Jawapan: D",
+        "en": "The line cuts the x-axis at (4, 0), so the x-intercept is the x-value there, which is 4 — not the ordered pair (4, 0). Answer: D",
+        "zh": "直线与 paksi-x 交于 (4, 0)，pintasan-x 指的是该点的 x 值，即 4，而不是有序对 (4, 0)，也不是 y 轴上的 3，所以答案是 4。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-22",
+      "questionNo": 22,
+      "questionText": "Diberi bahawa P berubah secara songsang dengan kuasa tiga Q. Ungkapkan P dalam sebutan Q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "P = kQ³"
+        },
+        {
+          "label": "B",
+          "text": "P = kQ^(1/3)"
+        },
+        {
+          "label": "C",
+          "text": "P = k/Q³"
+        },
+        {
+          "label": "D",
+          "text": "P = k/Q^(1/3)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Berubah secara songsang dengan kuasa tiga Q bermakna P × Q³ adalah malar, jadi P = k/Q³. Pilihan A ialah variasi langsung dan B menggunakan punca kuasa tiga. Jawapan: C",
+      "explanations": {
+        "ms": "Berubah secara songsang dengan kuasa tiga Q bermakna P × Q³ adalah malar, jadi P = k/Q³. Pilihan A ialah variasi langsung dan B menggunakan punca kuasa tiga. Jawapan: C",
+        "en": "Varying inversely as the cube of Q means P × Q³ is constant, so P = k/Q³. Choice A is a direct variation and B uses the cube root. Answer: C",
+        "zh": "与 Q 的三次方成 songsang，即 P × Q³ 为常数，所以 P = k/Q³。A 是 langsung，B 用了立方根，都不对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 22,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-23",
+      "questionNo": 23,
+      "questionText": "Ungkapkan 5/(3n) − (n − 6)/(6n²) sebagai satu pecahan tunggal dalam bentuk termudah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(3n − 6)/(2n²)"
+        },
+        {
+          "label": "B",
+          "text": "(3n + 2)/(2n²)"
+        },
+        {
+          "label": "C",
+          "text": "(2n − 3)/(3n²)"
+        },
+        {
+          "label": "D",
+          "text": "(2n + 1)/(3n²)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Samakan penyebut 6n²: 5/(3n) = 10n/(6n²). Maka 10n − (n − 6) = 9n + 6, dan (9n + 6)/(6n²) = (3n + 2)/(2n²). Jawapan: B",
+      "explanations": {
+        "ms": "Samakan penyebut 6n²: 5/(3n) = 10n/(6n²). Maka 10n − (n − 6) = 9n + 6, dan (9n + 6)/(6n²) = (3n + 2)/(2n²). Jawapan: B",
+        "en": "Use the common denominator 6n²: 5/(3n) = 10n/(6n²). Then 10n − (n − 6) = 9n + 6, and (9n + 6)/(6n²) simplifies to (3n + 2)/(2n²). Answer: B",
+        "zh": "通分到 6n²：5/(3n) = 10n/(6n²)，于是 10n − (n − 6) = 9n + 6，(9n + 6)/(6n²) 约简为 (3n + 2)/(2n²)。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-24",
+      "questionNo": 24,
+      "questionText": "Dalam Rajah 8, UOS ialah paksi bumi dan POQ ialah diameter bumi; Q berada pada kedudukan (40° U, 100° T). Cari kedudukan titik P.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(40° U, 100° T)"
+        },
+        {
+          "label": "B",
+          "text": "(40° U, 80° B)"
+        },
+        {
+          "label": "C",
+          "text": "(40° S, 100° T)"
+        },
+        {
+          "label": "D",
+          "text": "(40° S, 80° B)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "P dan Q ialah hujung diameter, jadi P ialah antipod Q. Antipod menukar latitud kepada lawan (40° U → 40° S) dan longitud kepada 180° − 100° = 80° pada arah bertentangan (100° T → 80° B). Maka P = (40° S, 80° B). Jawapan: D",
+      "explanations": {
+        "ms": "P dan Q ialah hujung diameter, jadi P ialah antipod Q. Antipod menukar latitud kepada lawan (40° U → 40° S) dan longitud kepada 180° − 100° = 80° pada arah bertentangan (100° T → 80° B). Maka P = (40° S, 80° B). Jawapan: D",
+        "en": "P and Q are ends of a diameter, so P is the antipode of Q. An antipode flips the latitude (40° N → 40° S) and sends the longitude to 180° − 100° = 80° on the opposite side (100° E → 80° W). So P = (40° S, 80° W). Answer: D",
+        "zh": "P、Q 是直径两端，P 是 Q 的 antipod：latitud 取反（40° U → 40° S），longitud 取 180° − 100° = 80° 且换向（100° T → 80° B）。故 P = (40° S, 80° B)。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 24,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-25",
+      "questionNo": 25,
+      "questionText": "Antara nombor berikut, yang manakah apabila dibundarkan kepada tiga angka bererti ialah 570?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5704"
+        },
+        {
+          "label": "B",
+          "text": "5698"
+        },
+        {
+          "label": "C",
+          "text": "570.5"
+        },
+        {
+          "label": "D",
+          "text": "569.7"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "569.7 dibundarkan kepada tiga angka bererti: 5, 6, 9 menjadi 570 kerana digit seterusnya 7 ≥ 5. 5704 menjadi 5700, 5698 menjadi 5700, dan 570.5 menjadi 571. Jawapan: D",
+      "explanations": {
+        "ms": "569.7 dibundarkan kepada tiga angka bererti: 5, 6, 9 menjadi 570 kerana digit seterusnya 7 ≥ 5. 5704 menjadi 5700, 5698 menjadi 5700, dan 570.5 menjadi 571. Jawapan: D",
+        "en": "569.7 to three significant figures is 570, because the next digit 7 rounds 9 up. 5704 gives 5700, 5698 gives 5700 and 570.5 gives 571. Answer: D",
+        "zh": "569.7 取三位 angka bererti：5、6、9，下一位 7 ≥ 5 进位得 570。5704 → 5700，5698 → 5700，570.5 → 571，均不符。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 25,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-26",
+      "questionNo": 26,
+      "questionText": "81 = ☐ (kotak kosong). Antara yang berikut, yang manakah nilai yang betul bagi kotak kosong itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9^(2/3)"
+        },
+        {
+          "label": "B",
+          "text": "9^(3/2)"
+        },
+        {
+          "label": "C",
+          "text": "27^(3/4)"
+        },
+        {
+          "label": "D",
+          "text": "27^(4/3)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "81 = 3⁴. Tulis 27 = 3³, maka 27^(4/3) = (3³)^(4/3) = 3⁴ = 81. Pilihan lain memberi 9^(2/3) = 4.33, 9^(3/2) = 27 dan 27^(3/4) = 11.84. Jawapan: D",
+      "explanations": {
+        "ms": "81 = 3⁴. Tulis 27 = 3³, maka 27^(4/3) = (3³)^(4/3) = 3⁴ = 81. Pilihan lain memberi 9^(2/3) = 4.33, 9^(3/2) = 27 dan 27^(3/4) = 11.84. Jawapan: D",
+        "en": "81 = 3⁴. Since 27 = 3³, 27^(4/3) = (3³)^(4/3) = 3⁴ = 81. The other choices give 9^(2/3) = 4.33, 9^(3/2) = 27 and 27^(3/4) = 11.84. Answer: D",
+        "zh": "81 = 3⁴。因为 27 = 3³，27^(4/3) = (3³)^(4/3) = 3⁴ = 81。其余选项分别得 9^(2/3) = 4.33、9^(3/2) = 27、27^(3/4) = 11.84。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 26,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-27",
+      "questionNo": 27,
+      "questionText": "Rajah 9: graf y = axⁿ yang melalui titik asalan dan membuka ke bawah, simetri pada paksi-y, dengan keadaan a dan n adalah pemalar. Antara yang berikut, yang manakah adalah benar tentang hubungan x dan y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a = 5, n = 2"
+        },
+        {
+          "label": "B",
+          "text": "a = 5, n = 3"
+        },
+        {
+          "label": "C",
+          "text": "a = −5, n = 2"
+        },
+        {
+          "label": "D",
+          "text": "a = −5, n = 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Graf melalui asalan dan membuka ke bawah, jadi a negatif. Bentuknya simetri pada paksi-y dan kedua-dua cabang menghala ke bawah, jadi n genap; nilai n = 2 dan a = −5. Jawapan: C",
+      "explanations": {
+        "ms": "Graf melalui asalan dan membuka ke bawah, jadi a negatif. Bentuknya simetri pada paksi-y dan kedua-dua cabang menghala ke bawah, jadi n genap; nilai n = 2 dan a = −5. Jawapan: C",
+        "en": "The curve passes through the origin and opens downward, so a is negative. It is symmetric about the y-axis with both branches turning down, so n is even: n = 2 and a = −5. Answer: C",
+        "zh": "graf 过原点且向下开口，所以 a 为负；图形关于 paksi-y 对称、两支都朝下，所以 n 为偶数，即 a = −5、n = 2。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-29",
+      "questionNo": 29,
+      "questionText": "Diberi bahawa y berubah secara langsung dengan z dan z = 1/(2x − 3) dan y = 2 apabila x = 3. Hitung nilai x bila y = 4.",
+      "options": [
+        {
+          "label": "A",
+          "text": "19/6"
+        },
+        {
+          "label": "B",
+          "text": "13/8"
+        },
+        {
+          "label": "C",
+          "text": "9/4"
+        },
+        {
+          "label": "D",
+          "text": "7/2"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "y = kz dan z = 1/(2x − 3). Apabila x = 3, z = 1/3 dan y = 2, maka k = 6. Apabila y = 4, z = 4/6 = 2/3, jadi 2x − 3 = 3/2 dan x = 9/4. Jawapan: C",
+      "explanations": {
+        "ms": "y = kz dan z = 1/(2x − 3). Apabila x = 3, z = 1/3 dan y = 2, maka k = 6. Apabila y = 4, z = 4/6 = 2/3, jadi 2x − 3 = 3/2 dan x = 9/4. Jawapan: C",
+        "en": "y = kz with z = 1/(2x − 3). At x = 3, z = 1/3 and y = 2, so k = 6. When y = 4, z = 4/6 = 2/3, hence 2x − 3 = 3/2 and x = 9/4. Answer: C",
+        "zh": "y = kz，z = 1/(2x − 3)。x = 3 时 z = 1/3、y = 2，得 k = 6。y = 4 时 z = 2/3，所以 2x − 3 = 3/2，x = 9/4。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-30",
+      "questionNo": 30,
+      "questionText": "Jadual 2: keputusan 30 orang murid dalam suatu ujian Matematik — gred A: tidak ditunjukkan | gred B: tidak ditunjukkan | gred C: 4 murid | gred D: tidak ditunjukkan. Bilangan murid yang memperoleh gred B dan gred D ialah separuh daripada semua murid di dalam kelas itu. Bilangan murid yang memperoleh gred B ialah dua kali bilangan murid yang memperoleh gred C. Cari mod.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gred A"
+        },
+        {
+          "label": "B",
+          "text": "Gred B"
+        },
+        {
+          "label": "C",
+          "text": "Gred C"
+        },
+        {
+          "label": "D",
+          "text": "Gred D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Gred B + D = 30/2 = 15 murid. Gred B = 2 × gred C = 8, maka gred D = 15 − 8 = 7 dan gred A = 30 − 15 − 4 = 11. Kekerapan tertinggi ialah gred A, jadi mod ialah gred A. Jawapan: A",
+      "explanations": {
+        "ms": "Gred B + D = 30/2 = 15 murid. Gred B = 2 × gred C = 8, maka gred D = 15 − 8 = 7 dan gred A = 30 − 15 − 4 = 11. Kekerapan tertinggi ialah gred A, jadi mod ialah gred A. Jawapan: A",
+        "en": "Grade B + D = 30/2 = 15 students. Grade B = 2 × grade C = 8, so grade D = 7 and grade A = 30 − 15 − 4 = 11. The highest frequency is grade A, so the mode is grade A. Answer: A",
+        "zh": "gred B + D = 30/2 = 15 人；gred B = 2 × gred C = 8，故 gred D = 7，gred A = 30 − 15 − 4 = 11。kekerapan 最高的是 gred A，mod = gred A。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-31",
+      "questionNo": 31,
+      "questionText": "Tinggi sebuah bangunan ialah 21 m. Sebuah menara berada 40 m dari bangunan itu. Sudut dongakan puncak menara itu dari puncak bangunan ialah 58°. Bangunan dan menara itu berada pada permukaan mengufuk. Hitung tinggi, dalam m, menara itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "45.99"
+        },
+        {
+          "label": "B",
+          "text": "54.92"
+        },
+        {
+          "label": "C",
+          "text": "68.17"
+        },
+        {
+          "label": "D",
+          "text": "85.01"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Beza tinggi = 40 tan 58° = 40 × 1.6003 = 64.01 m. Tinggi menara = 21 + 64.01 = 85.01 m. Jawapan: D",
+      "explanations": {
+        "ms": "Beza tinggi = 40 tan 58° = 40 × 1.6003 = 64.01 m. Tinggi menara = 21 + 64.01 = 85.01 m. Jawapan: D",
+        "en": "Height difference = 40 tan 58° = 40 × 1.6003 = 64.01 m. Height of the tower = 21 + 64.01 = 85.01 m. Answer: D",
+        "zh": "高度差 = 40 tan 58° = 40 × 1.6003 = 64.01 m，menara 高 = 21 + 64.01 = 85.01 m。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 31,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-32",
+      "questionNo": 32,
+      "questionText": "Diberi bahawa [1/4 0 ; 0 2] − x[1/2 3 ; 5 1] = [−3/4 −6 ; −10 0]. Cari nilai x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2"
+        },
+        {
+          "label": "B",
+          "text": "−1"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bandingkan unsur baris 1 lajur 2: 0 − 3x = −6, maka 3x = 6 dan x = 2. Semakan pada baris 2 lajur 1: 0 − 5(2) = −10, tepat. Jawapan: D",
+      "explanations": {
+        "ms": "Bandingkan unsur baris 1 lajur 2: 0 − 3x = −6, maka 3x = 6 dan x = 2. Semakan pada baris 2 lajur 1: 0 − 5(2) = −10, tepat. Jawapan: D",
+        "en": "Compare the row-1 column-2 entries: 0 − 3x = −6, so 3x = 6 and x = 2. Check with row 2 column 1: 0 − 5(2) = −10, which matches. Answer: D",
+        "zh": "比较第 1 行第 2 列：0 − 3x = −6，得 3x = 6，x = 2。用第 2 行第 1 列检验：0 − 5(2) = −10，吻合。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-33",
+      "questionNo": 33,
+      "questionText": "Jadual 3: skor yang diperoleh sekumpulan murid dalam suatu permainan — skor 0: 4 murid | skor 1: 8 murid | skor 2: 1 murid | skor 3: 1 murid | skor 4: 9 murid. Antara berikut, yang manakah benar tentang maklumat pada Jadual 3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Median ialah 1"
+        },
+        {
+          "label": "B",
+          "text": "Median ialah 2"
+        },
+        {
+          "label": "C",
+          "text": "Min ialah 3"
+        },
+        {
+          "label": "D",
+          "text": "Min ialah 4"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah kekerapan = 4 + 8 + 1 + 1 + 9 = 23, maka median ialah data ke-12. Data 0 ada 4, data 1 sampai ke-12, jadi median = 1. Min = (0 + 8 + 2 + 3 + 36)/23 = 49/23 ≈ 2.13, bukan 3 atau 4. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah kekerapan = 4 + 8 + 1 + 1 + 9 = 23, maka median ialah data ke-12. Data 0 ada 4, data 1 sampai ke-12, jadi median = 1. Min = (0 + 8 + 2 + 3 + 36)/23 = 49/23 ≈ 2.13, bukan 3 atau 4. Jawapan: A",
+        "en": "Total frequency = 4 + 8 + 1 + 1 + 9 = 23, so the median is the 12th value. Score 0 fills 4 places and score 1 fills up to 12, so the median is 1. The mean is (0 + 8 + 2 + 3 + 36)/23 = 49/23 ≈ 2.13, not 3 or 4. Answer: A",
+        "zh": "kekerapan 合计 4 + 8 + 1 + 1 + 9 = 23，中位数取第 12 个数据。skor 0 占 4 个，skor 1 排到第 12 个，故 median = 1。min = 49/23 ≈ 2.13，不是 3 或 4。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 33,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-34",
+      "questionNo": 34,
+      "questionText": "Rajah 10: segi tiga bersudut tegak RPQ dengan sudut tegak di P; RQS ialah garis lurus; r = ∠PRQ dan q = ∠PQS. Diberi sin q = 5/13, cari nilai bagi tan r.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12/13"
+        },
+        {
+          "label": "B",
+          "text": "13/12"
+        },
+        {
+          "label": "C",
+          "text": "5/12"
+        },
+        {
+          "label": "D",
+          "text": "12/5"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam segi tiga RPQ, ∠PRQ + ∠PQR = 90°. Oleh sebab RQS garis lurus, ∠PQR = 180° − q, maka r = q − 90° dan tan r = −1/tan q. Dengan sin q = 5/13, tan q = 5/12, jadi tan r = 12/5. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam segi tiga RPQ, ∠PRQ + ∠PQR = 90°. Oleh sebab RQS garis lurus, ∠PQR = 180° − q, maka r = q − 90° dan tan r = −1/tan q. Dengan sin q = 5/13, tan q = 5/12, jadi tan r = 12/5. Jawapan: D",
+        "en": "In triangle RPQ, ∠PRQ + ∠PQR = 90°. Because RQS is a straight line, ∠PQR = 180° − q, so r = q − 90° and tan r = −1/tan q. With sin q = 5/13, tan q = 5/12, hence tan r = 12/5. Answer: D",
+        "zh": "segi tiga RPQ 中 ∠PRQ + ∠PQR = 90°。因 RQS 为 garis lurus，∠PQR = 180° − q，故 r = q − 90°，tan r = −1/tan q。sin q = 5/13 时 tan q = 5/12，所以 tan r = 12/5。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-35",
+      "questionNo": 35,
+      "questionText": "Rajah 11: segi tiga bersudut tegak QRS dengan sudut tegak di R; PQR ialah garis lurus; QS = 13 cm dan QR = 5 cm; x = ∠QSR dan y = ∠PQS. Cari nilai bagi kos x + kos y.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−7/13"
+        },
+        {
+          "label": "B",
+          "text": "7/13"
+        },
+        {
+          "label": "C",
+          "text": "−17/13"
+        },
+        {
+          "label": "D",
+          "text": "17/13"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "QR = 5 dan QS = 13 memberi RS = 12. Pada S, kos x = RS/QS = 12/13. Sudut y ialah sudut cakah antara QP dan QS, jadi kos y = −kos ∠SQR = −QR/QS = −5/13. Jumlahnya 12/13 − 5/13 = 7/13. Jawapan: B",
+      "explanations": {
+        "ms": "QR = 5 dan QS = 13 memberi RS = 12. Pada S, kos x = RS/QS = 12/13. Sudut y ialah sudut cakah antara QP dan QS, jadi kos y = −kos ∠SQR = −QR/QS = −5/13. Jumlahnya 12/13 − 5/13 = 7/13. Jawapan: B",
+        "en": "QR = 5 and QS = 13 give RS = 12. At S, cos x = RS/QS = 12/13. The angle y is the obtuse angle between QP and QS, so cos y = −cos ∠SQR = −QR/QS = −5/13. The sum is 12/13 − 5/13 = 7/13. Answer: B",
+        "zh": "QR = 5、QS = 13，得 RS = 12。在 S 处 kos x = RS/QS = 12/13；y 是 QP 与 QS 之间的 钝角，故 kos y = −kos ∠SQR = −5/13。两者相加 = 12/13 − 5/13 = 7/13。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-37",
+      "questionNo": 37,
+      "questionText": "(⅓ × 302 067) dibundarkan kepada lima angka bererti ialah",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 068"
+        },
+        {
+          "label": "B",
+          "text": "10 069"
+        },
+        {
+          "label": "C",
+          "text": "100 680"
+        },
+        {
+          "label": "D",
+          "text": "100 690"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "302 067/3 = 100 689. Dibundarkan kepada lima angka bererti, digit selepas 9 ialah 9 yang ≥ 5, jadi 100 689 menjadi 100 690. Jawapan: D",
+      "explanations": {
+        "ms": "302 067/3 = 100 689. Dibundarkan kepada lima angka bererti, digit selepas 9 ialah 9 yang ≥ 5, jadi 100 689 menjadi 100 690. Jawapan: D",
+        "en": "302 067/3 = 100 689. Correcting to five significant figures takes the 9 up because the next digit is 9, giving 100 690. Answer: D",
+        "zh": "302 067/3 = 100 689，取五位 angka bererti 时最后一位是 9，下一位仍是 9，9 ≥ 5 要进位，所以 100 689 变成 100 690。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2019-38",
+      "questionNo": 38,
+      "questionText": "Rajah 13: gambar rajah Venn bagi set semesta ξ, set P dan set Q dengan P ∩ Q = {9}, P sahaja = {2}, Q sahaja = {3} dan di luar P dan Q = {6}. Senaraikan semua subset yang mungkin bagi P'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "{3}, {6}, {3, 6}"
+        },
+        {
+          "label": "B",
+          "text": "{2}, {9}, {2, 9}"
+        },
+        {
+          "label": "C",
+          "text": "{ }, {3}, {6}, {3, 6}"
+        },
+        {
+          "label": "D",
+          "text": "{ }, {2}, {9}, {2, 9}"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "P = {2, 9}, jadi P' = ξ tanpa P = {3, 6}. Subset bagi {3, 6} ialah set kosong, {3}, {6} dan {3, 6}. Jawapan: C",
+      "explanations": {
+        "ms": "P = {2, 9}, jadi P' = ξ tanpa P = {3, 6}. Subset bagi {3, 6} ialah set kosong, {3}, {6} dan {3, 6}. Jawapan: C",
+        "en": "P = {2, 9}, so P' = ξ without P = {3, 6}. The subsets of {3, 6} are the empty set, {3}, {6} and {3, 6}. Answer: C",
+        "zh": "P = {2, 9}，所以 P' = ξ 去掉 P = {3, 6}。其 subset 为 set kosong、{3}、{6}、{3, 6}。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2019 SPM(U) Matematik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.36.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    13,
+    15,
+    20,
+    28,
+    36,
+    39,
+    40
+  ],
+  "omittedNote": "7 soalan tidak dimasukkan ke dalam pek ini kerana pilihan jawapan atau maklumat pentingnya hanya terdapat pada rajah yang tidak dapat dipaparkan dalam format teks, atau kerana jawapan skema bercanggah dengan soalan. / 7 items are left out of this pack because their options, or the information needed to answer them, exist only inside a printed figure that the text-only pack format cannot carry, or because the publisher key contradicts the printed question: (1) the four answer options are drawings (Q20 pilihan imej pantulan pada grid, Q28 pilihan gambar rajah Venn); (2) the answer depends on a labelled position read off the figure (Q13 sudut antara MT dan tapak STU pada prisma, Q36 sudut x/y/w/z pada dua tiang tegak, Q39 sudut x/y pada bulatan); (3) the publisher key contradicts the printed question (Q15, Q40 — lihat answerKeyNote).",
+  "answerKeyNote": "Dua item (Q15 dan Q40) tidak dimasukkan kerana jawapan dalam skema bercanggah dengan pengiraan daripada soalan itu sendiri. / Two items (Q15 and Q40) are left out because the publisher key contradicts the arithmetic of the printed question: Q15 key = B (m = 4, r = 3, i.e. 11^(3/4)) but 11^(2/3) ÷ 11^(1/12) = 11^(7/12), so m = 12 and r = 7 (option D); Q40 key = B (0.47) but the plotted values give P mean 1.58 and Q mean 0.93, a difference of 0.65 which is not among the printed options. / 两题（Q15、Q40）因答案册答案与题干本身运算冲突而未收入：Q15 答案册作 B（m=4, r=3，即 11^(3/4)），但 11^(2/3) ÷ 11^(1/12) = 11^(7/12)，应为 m=12、r=7（选项 D）；Q40 答案册作 B（0.47），但图面数据算出 P 均值 1.58、Q 均值 0.93，差 0.65，不在任何选项内。",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "2019 SPM(U) Matematik K1+K2 Jawapan.pdf — 12 pages, K1 answer table on page 1 plus worked K2 solutions; publisher key, not the official Lembaga Peperiksaan answer sheet"
+}
