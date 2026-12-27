@@ -1,0 +1,1522 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "biologi",
+  "paperCode": "k1",
+  "year": 2024,
+  "questionCount": 28,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-01",
+      "questionNo": 1,
+      "questionText": "Antara yang berikut, yang manakah merupakan contoh bahan yang boleh dibuang ke dalam sinki makmal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Asid sulfurik pekat"
+        },
+        {
+          "label": "B",
+          "text": "Larutan alkohol"
+        },
+        {
+          "label": "C",
+          "text": "Larutan sukrosa"
+        },
+        {
+          "label": "D",
+          "text": "Darah ayam"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Larutan sukrosa ialah larutan gula yang mempunyai kepekatan rendah dan tidak bertoksik, jadi ia selamat dibuang ke dalam sinki makmal. Asid sulfurik pekat, larutan alkohol dan darah ayam pula ialah bahan buangan berbahaya yang mesti diuruskan dalam bekas khas dan tidak boleh dibuang ke sinki. Jawapan: C",
+      "explanations": {
+        "ms": "Larutan sukrosa ialah larutan gula yang mempunyai kepekatan rendah dan tidak bertoksik, jadi ia selamat dibuang ke dalam sinki makmal. Asid sulfurik pekat, larutan alkohol dan darah ayam pula ialah bahan buangan berbahaya yang mesti diuruskan dalam bekas khas dan tidak boleh dibuang ke sinki. Jawapan: C",
+        "en": "Sucrose solution is a low-concentration sugar solution that is non-toxic, so it can be safely disposed of into the laboratory sink. Concentrated sulphuric acid, alcohol solution and chicken blood are hazardous wastes that must go into dedicated containers instead. Answer: C",
+        "zh": "蔗糖溶液（larutan sukrosa）是浓度低、无毒的糖溶液，可以直接倒进实验室洗手池。浓硫酸、酒精溶液和鸡血属于危险废料，必须收进专用容器处理，不能倒入洗手池。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 1,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-03",
+      "questionNo": 3,
+      "questionText": "Rajah 2 menunjukkan satu carta bar bagi satu eksperimen yang dilukis oleh seorang murid.\n\nRajah 2: carta bar — tajuk: “Jenis aktiviti fizikal melawan kadar denyutan nadi”; paksi menegak: Kadar denyutan nadi (bilangan nadi per minit), skala 0-200; paksi mendatar: Jenis aktiviti fizikal (Berjalan, Berlari, Berehat).\n\nAntara yang berikut, aspek manakah yang merupakan satu kesilapan pada carta bar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tajuk graf"
+        },
+        {
+          "label": "B",
+          "text": "Lebar palang"
+        },
+        {
+          "label": "C",
+          "text": "Unit pada paksi"
+        },
+        {
+          "label": "D",
+          "text": "Label pada paksi"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tajuk carta bar mesti ditulis dalam bentuk “<label paksi-Y> melawan <label paksi-X>”, iaitu “Kadar denyutan nadi melawan jenis aktiviti fizikal”. Tajuk pada Rajah 2 menyusun kedua-dua kuantiti secara terbalik, jadi kesilapan terdapat pada tajuk graf. Lebar palang, unit pada paksi dan label pada paksi semuanya betul. Jawapan: A",
+      "explanations": {
+        "ms": "Tajuk carta bar mesti ditulis dalam bentuk “<label paksi-Y> melawan <label paksi-X>”, iaitu “Kadar denyutan nadi melawan jenis aktiviti fizikal”. Tajuk pada Rajah 2 menyusun kedua-dua kuantiti secara terbalik, jadi kesilapan terdapat pada tajuk graf. Lebar palang, unit pada paksi dan label pada paksi semuanya betul. Jawapan: A",
+        "en": "A bar chart title must read “<Y-axis label> versus <X-axis label>”, i.e. “Kadar denyutan nadi versus jenis aktiviti fizikal”. Rajah 2 puts those two quantities in reverse order, so the mistake is in the graph title; bar width, units and axis labels are all correct. Answer: A",
+        "zh": "柱形图的标题必须按“纵轴量 对 横轴量”的顺序写，也就是“脉搏率 对 体育活动种类”。Rajah 2 的标题把两个量写反了，所以错在标题；柱宽、轴的单位和标签都没问题。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 3,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-05",
+      "questionNo": 5,
+      "questionText": "Rajah 4 ialah satu model yang menunjukkan pergerakan bahan merentasi membran telap memilih.\n\nRajah 4: membran telap memilih memisahkan X yang mengandungi air suling daripada Y yang mengandungi kanji + glukosa.\n\nAntara yang berikut, yang manakah menunjukkan kandungan dalam X dan Y selepas 30 minit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Kanji + air suling + glukosa | Y: Glukosa + kanji + air suling"
+        },
+        {
+          "label": "B",
+          "text": "X: Glukosa + air suling | Y: Air suling + kanji"
+        },
+        {
+          "label": "C",
+          "text": "X: Kanji + air suling | Y: Air suling + glukosa"
+        },
+        {
+          "label": "D",
+          "text": "X: Glukosa + air suling | Y: Glukosa + kanji + air suling"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Membran telap memilih hanya membenarkan molekul kecil seperti air dan glukosa melaluinya, tetapi kanji tidak boleh melaluinya. Selepas 30 minit molekul glukosa meresap dari Y ke X dan air meresap ke kedua-dua arah, manakala kanji kekal di Y. Maka X mengandungi glukosa + air suling dan Y mengandungi glukosa + kanji + air suling. Jawapan: D",
+      "explanations": {
+        "ms": "Membran telap memilih hanya membenarkan molekul kecil seperti air dan glukosa melaluinya, tetapi kanji tidak boleh melaluinya. Selepas 30 minit molekul glukosa meresap dari Y ke X dan air meresap ke kedua-dua arah, manakala kanji kekal di Y. Maka X mengandungi glukosa + air suling dan Y mengandungi glukosa + kanji + air suling. Jawapan: D",
+        "en": "A selectively permeable membrane only lets small molecules such as water and glucose through, not starch. After 30 minutes glucose has diffused from Y into X and water is present on both sides, while starch stays in Y. So X holds glucose + distilled water and Y holds glucose + starch + distilled water. Answer: D",
+        "zh": "选择性透过膜只让水和葡萄糖这类小分子通过，淀粉（kanji）过不去。30 分钟后葡萄糖从 Y 扩散到 X、两边都有水，淀粉仍留在 Y，所以 X 是葡萄糖＋蒸馏水，Y 是葡萄糖＋淀粉＋蒸馏水。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 5,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-06",
+      "questionNo": 6,
+      "questionText": "Rajah 5 menunjukkan osmosmeter telur.\n\nRajah 5: osmosmeter telur — penyedut minuman ditembuskan melalui gam (glue) pada telur; membran telur di bahagian bawah telur terdedah dan direndam di dalam larutan.\n\nApakah langkah berjaga-jaga dalam eksperimen ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memastikan penyedut minuman terendam hingga ke dasar membran telur yang terdedah"
+        },
+        {
+          "label": "B",
+          "text": "Memastikan luas permukaan membran telur yang terendam adalah kecil"
+        },
+        {
+          "label": "C",
+          "text": "Memastikan larutan yang digunakan hipertonik terhadap sel telur"
+        },
+        {
+          "label": "D",
+          "text": "Memastikan membran telur sentiasa terendam dalam larutan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Langkah berjaga-jaga utama ialah memastikan membran telur sentiasa terendam di dalam larutan, supaya osmosis berjalan secara berterusan dan tiada penyejatan atau gangguan udara yang menjadikan data tidak sah. Menenggelamkan penyedut minuman hingga ke dasar atau mengecilkan luas permukaan membran tidak menghalang kesan itu. Jawapan: D",
+      "explanations": {
+        "ms": "Langkah berjaga-jaga utama ialah memastikan membran telur sentiasa terendam di dalam larutan, supaya osmosis berjalan secara berterusan dan tiada penyejatan atau gangguan udara yang menjadikan data tidak sah. Menenggelamkan penyedut minuman hingga ke dasar atau mengecilkan luas permukaan membran tidak menghalang kesan itu. Jawapan: D",
+        "en": "The key precaution is to keep the egg membrane always submerged in the solution so osmosis proceeds continuously, without evaporation or air disturbance that would make the readings invalid. Pushing the straw to the bottom or keeping the exposed membrane area small does not remove that problem. Answer: D",
+        "zh": "关键是让蛋膜始终浸在溶液里，这样渗透（osmosis）才能连续进行，不会因蒸发或空气干扰令数据失效。把吸管压到底、把露出的膜面积改小，都解决不了这个问题。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 6,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-07",
+      "questionNo": 7,
+      "questionText": "Ikan boleh hidup di bawah permukaan ais.\n\nApakah sifat air yang membolehkan keadaan itu berlaku?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air merupakan molekul berkutub"
+        },
+        {
+          "label": "B",
+          "text": "Air mempunyai ikatan hidrogen yang kuat"
+        },
+        {
+          "label": "C",
+          "text": "Air mempunyai muatan haba tentu yang tinggi"
+        },
+        {
+          "label": "D",
+          "text": "Air boleh melekat pada permukaan lain melalui daya lekitan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Apabila suhu air menurun, molekul air membentuk ikatan hidrogen dan tersusun dalam struktur kekisi kristal heksagon yang kurang tumpat daripada air cecair. Sebab itulah ais terapung di atas permukaan dan lapisan ais menjadi penebat, membolehkan ikan hidup di bawahnya. Jawapan: B",
+      "explanations": {
+        "ms": "Apabila suhu air menurun, molekul air membentuk ikatan hidrogen dan tersusun dalam struktur kekisi kristal heksagon yang kurang tumpat daripada air cecair. Sebab itulah ais terapung di atas permukaan dan lapisan ais menjadi penebat, membolehkan ikan hidup di bawahnya. Jawapan: B",
+        "en": "As water cools, hydrogen bonds arrange the molecules into a hexagonal crystal lattice that is less dense than liquid water. Ice therefore floats on the surface and the ice layer insulates the water below, which lets fish survive underneath. Answer: B",
+        "zh": "水温下降时，水分子靠氢键（ikatan hidrogen）排成六角形结晶格子，密度比液态水小，所以冰浮在水面，冰层又起保温作用，鱼才能在冰下生存。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 7,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-08",
+      "questionNo": 8,
+      "questionText": "Rajah 6 menunjukkan graf tenaga pengaktifan dalam satu tindak balas biokimia. Bahan M yang digunakan dalam tindak balas ini telah mempengaruhi tenaga pengaktifan.\n\nRajah 6: paksi menegak “Tenaga dalam sistem”, paksi mendatar “Tindak balas”; “Bahan tindak balas” dan “Hasil tindak balas” ditandakan pada lengkung; lengkung garis putus-putus (tanpa bahan M) mempunyai puncak yang lebih tinggi, lengkung garis penuh (dengan bahan M) mempunyai puncak yang lebih rendah.\n\nAntara yang berikut, padanan manakah yang betul tentang bahan M dan perubahan tenaga pengaktifan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahan M: Enzim | Perubahan tenaga pengaktifan: Menurun"
+        },
+        {
+          "label": "B",
+          "text": "Bahan M: Kofaktor | Perubahan tenaga pengaktifan: Meningkat"
+        },
+        {
+          "label": "C",
+          "text": "Bahan M: Substrat | Perubahan tenaga pengaktifan: Meningkat"
+        },
+        {
+          "label": "D",
+          "text": "Bahan M: Perencat | Perubahan tenaga pengaktifan: Menurun"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Enzim menurunkan tenaga pengaktifan sesuatu tindak balas biokimia, jadi lengkung tindak balas dengan bahan M mempunyai puncak yang lebih rendah daripada lengkung tanpa bahan M. Bahan yang menurunkan tenaga pengaktifan ialah enzim, bukan substrat, kofaktor atau perencat. Jawapan: A",
+      "explanations": {
+        "ms": "Enzim menurunkan tenaga pengaktifan sesuatu tindak balas biokimia, jadi lengkung tindak balas dengan bahan M mempunyai puncak yang lebih rendah daripada lengkung tanpa bahan M. Bahan yang menurunkan tenaga pengaktifan ialah enzim, bukan substrat, kofaktor atau perencat. Jawapan: A",
+        "en": "An enzyme lowers the activation energy of a biochemical reaction, so the curve with substance M peaks lower than the curve without it. The substance that lowers activation energy is an enzyme, not a substrate, cofactor or inhibitor. Answer: A",
+        "zh": "酶（enzim）的作用就是降低生化反应的活化能，所以加入物质 M 的曲线峰值更低。能降低活化能的是酶，不是底物（substrat）、辅因子（kofaktor）或抑制剂（perencat）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 8,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-09",
+      "questionNo": 9,
+      "questionText": "Rajah 7 menunjukkan proses fermentasi yang berbeza.\n\nRajah 7: Fermentasi → P (menghasilkan 210 kJ tenaga) dan Q (menghasilkan 150 kJ tenaga).\n\nAntara yang berikut, padanan manakah yang betul bagi P dan Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Menghasilkan asid laktik | Q: Penguraian glukosa tidak lengkap"
+        },
+        {
+          "label": "B",
+          "text": "P: Menghasilkan karbon dioksida | Q: Menghasilkan asid laktik"
+        },
+        {
+          "label": "C",
+          "text": "P: Penguraian glukosa tidak lengkap | Q: Melibatkan pengoksidaan piruvat"
+        },
+        {
+          "label": "D",
+          "text": "P: Melibatkan pengoksidaan piruvat | Q: Menghasilkan karbon dioksida"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "P menghasilkan 210 kJ tenaga, iaitu hasil fermentasi alkohol yang menguraikan glukosa dengan lebih lengkap dan membebaskan karbon dioksida. Q hanya menghasilkan 150 kJ, iaitu fermentasi asid laktik yang penguraian glukosanya tidak lengkap dan menghasilkan asid laktik. Jawapan: B",
+      "explanations": {
+        "ms": "P menghasilkan 210 kJ tenaga, iaitu hasil fermentasi alkohol yang menguraikan glukosa dengan lebih lengkap dan membebaskan karbon dioksida. Q hanya menghasilkan 150 kJ, iaitu fermentasi asid laktik yang penguraian glukosanya tidak lengkap dan menghasilkan asid laktik. Jawapan: B",
+        "en": "P yields 210 kJ, which fits alcoholic fermentation, where glucose is broken down more completely and carbon dioxide is released. Q yields only 150 kJ, which fits lactic acid fermentation, an incomplete breakdown of glucose that produces lactic acid. Answer: B",
+        "zh": "P 产出 210 kJ，符合酒精发酵：葡萄糖被较完整地分解并放出二氧化碳；Q 只有 150 kJ，符合乳酸发酵：葡萄糖分解不完整并产生乳酸。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 9,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-10",
+      "questionNo": 10,
+      "questionText": "Jadual 1 menunjukkan maklumat tentang sistem respirasi bagi dua individu yang berbeza.\n\nJadual 1: Individu X — Dinding bronkiol: Bengkak; Dinding alveolus: Normal. Individu Y — Dinding bronkiol: Normal; Dinding alveolus: Rosak.\n\nAntara yang berikut, yang manakah kesan terhadap kedua-dua individu tersebut?\n\nI  Individu X mengalami batuk berkahak\nII  Individu Y kelihatan pucat kebiruan pada kulit, bibir dan kuku\nIII  Individu Y mempunyai masalah respirasi yang berpanjangan\nIV  Individu X mempunyai masalah tidur",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Individu X mengalami asma kerana dinding bronkiolnya bengkak, jadi dia batuk berkahak. Individu Y mengalami emfisema kerana alveolusnya rosak, jadi pertukaran gas terjejas dan dia kelihatan pucat kebiruan serta mengalami masalah respirasi berpanjangan. Pasangan yang betul ialah I dan II. Jawapan: A",
+      "explanations": {
+        "ms": "Individu X mengalami asma kerana dinding bronkiolnya bengkak, jadi dia batuk berkahak. Individu Y mengalami emfisema kerana alveolusnya rosak, jadi pertukaran gas terjejas dan dia kelihatan pucat kebiruan serta mengalami masalah respirasi berpanjangan. Pasangan yang betul ialah I dan II. Jawapan: A",
+        "en": "Individual X has asthma from swollen bronchiole walls and therefore coughs with phlegm. Individual Y has emphysema from damaged alveoli, so gas exchange suffers and the person looks bluish and has a prolonged respiratory problem. The correct pair is I and II. Answer: A",
+        "zh": "X 是支气管壁肿胀的哮喘，所以咳痰（batuk berkahak）；Y 是肺泡受损的肺气肿，气体交换变差，会发青紫并有长期呼吸问题。正确的是 I 和 II。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 10,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-11",
+      "questionNo": 11,
+      "questionText": "Jadual 2 menunjukkan keputusan dapatan eksperimen yang dijalankan oleh sekumpulan murid di makmal.\n\nJadual 2: Suhu (°C) / Masa untuk hidrolisis kanji menjadi lengkap (s) / Kadar tindak balas (minit⁻¹) — 25/537/0.11; 30/400/0.15; 35/272/0.22; 40/300/0.20; 45/466/0.13.\n\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tindak balas bagi suhu optimum ialah 537 saat"
+        },
+        {
+          "label": "B",
+          "text": "Pada suhu 35 °C, kadar tindak balas adalah maksimum"
+        },
+        {
+          "label": "C",
+          "text": "Kadar tindak balas meningkat dua kali ganda bagi setiap peningkatan 10 °C"
+        },
+        {
+          "label": "D",
+          "text": "Apabila masa untuk hidrolisis kanji menjadi lengkap bertambah, kadar tindak balas meningkat"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Melihat Jadual 2, masa hidrolisis paling singkat ialah 272 s pada suhu 35 °C, dan kadar tindak balas paling tinggi ialah 0.22 minit⁻¹ pada suhu yang sama. Jadi suhu optimum enzim ialah 35 °C, bukan 537 s yang hanya masa dicatat pada 25 °C. Jawapan: B",
+      "explanations": {
+        "ms": "Melihat Jadual 2, masa hidrolisis paling singkat ialah 272 s pada suhu 35 °C, dan kadar tindak balas paling tinggi ialah 0.22 minit⁻¹ pada suhu yang sama. Jadi suhu optimum enzim ialah 35 °C, bukan 537 s yang hanya masa dicatat pada 25 °C. Jawapan: B",
+        "en": "In Jadual 2 the shortest hydrolysis time is 272 s at 35 °C and the highest reaction rate is 0.22 minit⁻¹ at the same temperature, so the optimum temperature is 35 °C. The 537 s figure is merely the time recorded at 25 °C. Answer: B",
+        "zh": "从 Jadual 2 看，35 °C 时水解时间最短（272 s）、反应速率最高（0.22 minit⁻¹），所以最适温度是 35 °C；537 s 只是 25 °C 那组的时间。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 11,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-12",
+      "questionNo": 12,
+      "questionText": "Maklumat berikut menunjukkan keputusan suatu eksperimen untuk menentukan nilai tenaga sebijik kacang gajus.\n\nJisim kacang gajus = 6 g\nIsi padu air suling = 20 ml\nSuhu awal air = 29 °C\nSuhu akhir air = 57 °C\n\nApakah nilai tenaga bagi kacang gajus itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.39 kJ g⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "0.80 kJ g⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "1.25 kJ g⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "2.55 kJ g⁻¹"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tenaga yang dipindahkan ke air = jisim air × muatan haba tentu air × kenaikan suhu = 20 × 4.2 × (57 − 29) = 2352 J. Nilai tenaga bagi setiap gram kacang gajus = 2352 ÷ 6 = 392 J g⁻¹, iaitu 0.39 kJ g⁻¹. Jawapan: A",
+      "explanations": {
+        "ms": "Tenaga yang dipindahkan ke air = jisim air × muatan haba tentu air × kenaikan suhu = 20 × 4.2 × (57 − 29) = 2352 J. Nilai tenaga bagi setiap gram kacang gajus = 2352 ÷ 6 = 392 J g⁻¹, iaitu 0.39 kJ g⁻¹. Jawapan: A",
+        "en": "Heat gained by the water = mass of water × specific heat capacity × temperature rise = 20 × 4.2 × (57 − 29) = 2352 J. Energy per gram of cashew nut = 2352 ÷ 6 = 392 J g⁻¹, i.e. 0.39 kJ g⁻¹. Answer: A",
+        "zh": "水吸收的热量 = 20 × 4.2 × (57 − 29) = 2352 J；每克腰果的热值 = 2352 ÷ 6 = 392 J g⁻¹，即 0.39 kJ g⁻¹。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 12,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-14",
+      "questionNo": 14,
+      "questionText": "Seorang remaja perempuan mula menunjukkan sikap taksub untuk mengawal berat badan. Walaupun begitu, dia masih mengambil makanan dengan banyak dan memuntahkan makanan yang dimakan itu.\n\nApakah masalah kesihatan yang dialami oleh remaja tersebut dan rawatan awal yang terbaik untuk menanganinya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Masalah kesihatan: Dismorfia otot | Rawatan awal: Merujuk pakar pemakanan"
+        },
+        {
+          "label": "B",
+          "text": "Masalah kesihatan: Bulimia nervosa | Rawatan awal: Menjalani psikoterapi"
+        },
+        {
+          "label": "C",
+          "text": "Masalah kesihatan: Anoreksia nervosa | Rawatan awal: Mengambil antidepresan"
+        },
+        {
+          "label": "D",
+          "text": "Masalah kesihatan: Gastritis | Rawatan awal: Mengambil antasid"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Remaja yang makan banyak kemudian memuntahkan makanan secara sengaja untuk mengawal berat badan menunjukkan bulimia nervosa. Rawatan awal yang sesuai ialah psikoterapi kerana puncanya berkaitan tingkah laku makan dan imej badan, bukan sekadar masalah perut. Jawapan: B",
+      "explanations": {
+        "ms": "Remaja yang makan banyak kemudian memuntahkan makanan secara sengaja untuk mengawal berat badan menunjukkan bulimia nervosa. Rawatan awal yang sesuai ialah psikoterapi kerana puncanya berkaitan tingkah laku makan dan imej badan, bukan sekadar masalah perut. Jawapan: B",
+        "en": "A teenager who eats heavily and then deliberately vomits to control weight shows bulimia nervosa. Psychotherapy is the suitable early treatment because the cause is an eating-behaviour and body-image problem, not a stomach problem. Answer: B",
+        "zh": "大量进食后故意催吐来控制体重，是神经性贪食症（bulimia nervosa）。早期最合适的处理是心理治疗（psikoterapi），因为根源在进食行为和身体意象，不是胃部毛病。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 14,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-16",
+      "questionNo": 16,
+      "questionText": "Pernyataan berikut tentang mekanisme pertahanan badan melawan penyakit.\n\nP - Fagosom bergabung dengan lisosom\nQ - Pseudopodium mengunjur ke arah bakteria\nR - Fagosit menyingkirkan sisa bakteria yang tercerna\nS - Lisozim memusnahkan bakteria di dalam fagosom\n\nAntara yang berikut, urutan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P, S, R, Q"
+        },
+        {
+          "label": "B",
+          "text": "Q, P, R, S"
+        },
+        {
+          "label": "C",
+          "text": "Q, P, S, R"
+        },
+        {
+          "label": "D",
+          "text": "P, S, Q, R"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Urutan fagositosis yang betul: Q pseudopodium mengunjur ke arah bakteria, P fagosom bergabung dengan lisosom, S lisozim memusnahkan bakteria di dalam fagosom, kemudian R fagosit menyingkirkan sisa bakteria yang tercerna. Jadi urutannya Q, P, S, R. Jawapan: C",
+      "explanations": {
+        "ms": "Urutan fagositosis yang betul: Q pseudopodium mengunjur ke arah bakteria, P fagosom bergabung dengan lisosom, S lisozim memusnahkan bakteria di dalam fagosom, kemudian R fagosit menyingkirkan sisa bakteria yang tercerna. Jadi urutannya Q, P, S, R. Jawapan: C",
+        "en": "Correct order of phagocytosis: Q the pseudopodium projects towards the bacterium, P the phagosome fuses with the lysosome, S lysozyme destroys the bacterium inside the phagosome, then R the phagocyte expels the digested remains. The order is Q, P, S, R. Answer: C",
+        "zh": "吞噬作用的正确顺序：Q 伪足伸向细菌，P 吞噬体与溶酶体融合，S 溶菌酶在吞噬体内消灭细菌，最后 R 吞噬细胞排出已消化的残渣。顺序是 Q、P、S、R。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 16,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-17",
+      "questionNo": 17,
+      "questionText": "Apakah hormon yang dirembeskan oleh lobus posterior kelenjar pituitari dalam sistem endokrin?\n\nI  Oksitosin\nII  Hormon peluteinan\nIII  Hormon perangsang folikel\nIV  Hormon antidiuresis",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lobus posterior kelenjar pituitari merembeskan oksitosin dan hormon antidiuresis (ADH). Hormon peluteinan dan hormon perangsang folikel pula dirembeskan oleh lobus anterior, jadi pasangan yang betul ialah I dan IV. Jawapan: B",
+      "explanations": {
+        "ms": "Lobus posterior kelenjar pituitari merembeskan oksitosin dan hormon antidiuresis (ADH). Hormon peluteinan dan hormon perangsang folikel pula dirembeskan oleh lobus anterior, jadi pasangan yang betul ialah I dan IV. Jawapan: B",
+        "en": "The posterior lobe of the pituitary gland secretes oxytocin and antidiuretic hormone (ADH). Luteinising hormone and follicle-stimulating hormone come from the anterior lobe, so the correct pair is I and IV. Answer: B",
+        "zh": "垂体后叶只分泌两种激素：催产素（oksitosin）和抗利尿激素（ADH）。黄体生成素（hormon peluteinan）和促卵泡激素（hormon perangsang folikel）都来自垂体前叶，所以正确的是 I 和 IV。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 17,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-18",
+      "questionNo": 18,
+      "questionText": "Maklumat berikut adalah mengenai isu kesihatan pada seorang individu.\n\n• Sentiasa haus\n• Mengalami penyahhidratan\n• Kencing dalam kuantiti yang banyak\n\nAntara yang berikut, hormon manakah yang gagal dirembeskan oleh kelenjar pituitari individu tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin"
+        },
+        {
+          "label": "B",
+          "text": "Tiroksina"
+        },
+        {
+          "label": "C",
+          "text": "Adrenalina"
+        },
+        {
+          "label": "D",
+          "text": "Hormon antidiuresis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sentiasa haus, mengalami penyahhidratan dan kencing dalam kuantiti yang banyak ialah tanda diabetes insipidus, iaitu lobus posterior kelenjar pituitari gagal merembeskan hormon antidiuresis (ADH). Tanpa ADH, penyerapan semula air di tubul ginjal berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Sentiasa haus, mengalami penyahhidratan dan kencing dalam kuantiti yang banyak ialah tanda diabetes insipidus, iaitu lobus posterior kelenjar pituitari gagal merembeskan hormon antidiuresis (ADH). Tanpa ADH, penyerapan semula air di tubul ginjal berkurang. Jawapan: D",
+        "en": "Constant thirst, dehydration and large volumes of urine point to diabetes insipidus, where the posterior lobe of the pituitary gland fails to secrete antidiuretic hormone (ADH). Without ADH, water reabsorption in the kidney tubules falls. Answer: D",
+        "zh": "总是口渴、严重脱水、尿量很大，是尿崩症（diabetes insipidus）的表现：垂体后叶无法分泌抗利尿激素（ADH），肾小管对水的重吸收减少，大量水分随尿液流失。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 18,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-19",
+      "questionNo": 19,
+      "questionText": "Rajah 10 menunjukkan keadaan dalam ginjal seorang individu.\n\nRajah 10: keratan ginjal dengan batu karang (kidney stone) di dalamnya.\n\nAntara yang berikut, tabiat pemakanan manakah yang menyebabkan masalah kesihatan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengambil banyak daging merah"
+        },
+        {
+          "label": "B",
+          "text": "Mengambil banyak kek dan manisan"
+        },
+        {
+          "label": "C",
+          "text": "Mengambil banyak makanan bergoreng"
+        },
+        {
+          "label": "D",
+          "text": "Mengambil banyak minuman berkarbonat"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Batu karang terbentuk apabila pemakanan banyak mengandungi daging merah, kerana daging merah meningkatkan asid urik serta bahan pembentuk batu seperti kalsium dan oksalat. Kek, manisan, makanan bergoreng dan minuman berkarbonat tidak membentuk batu karang secara langsung. Jawapan: A",
+      "explanations": {
+        "ms": "Batu karang terbentuk apabila pemakanan banyak mengandungi daging merah, kerana daging merah meningkatkan asid urik serta bahan pembentuk batu seperti kalsium dan oksalat. Kek, manisan, makanan bergoreng dan minuman berkarbonat tidak membentuk batu karang secara langsung. Jawapan: A",
+        "en": "Kidney stones form on a diet heavy in red meat, which raises uric acid and the stone-forming substances calcium and oxalate. Cakes, sweets, fried food and carbonated drinks do not directly form kidney stones. Answer: A",
+        "zh": "肾结石（batu karang）与常吃大量红肉有关：红肉会提高尿酸，并增加钙和草酸等形成结石的物质。蛋糕、甜点、油炸食物和碳酸饮料不会直接造成肾结石。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 19,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-21",
+      "questionNo": 21,
+      "questionText": "Sendi X membenarkan pergerakan berbentuk putaran dalam semua arah.\n\nApakah contoh bagi sendi X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sendi lutut"
+        },
+        {
+          "label": "B",
+          "text": "Sendi siku"
+        },
+        {
+          "label": "C",
+          "text": "Sendi punggung"
+        },
+        {
+          "label": "D",
+          "text": "Sendi tulang jari tangan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sendi yang membenarkan putaran dalam semua arah ialah sendi lesung, contohnya sendi punggung antara femur dan pelvis serta sendi bahu. Sendi lutut, sendi siku dan sendi tulang jari tangan hanyalah sendi engsel. Jawapan: C",
+      "explanations": {
+        "ms": "Sendi yang membenarkan putaran dalam semua arah ialah sendi lesung, contohnya sendi punggung antara femur dan pelvis serta sendi bahu. Sendi lutut, sendi siku dan sendi tulang jari tangan hanyalah sendi engsel. Jawapan: C",
+        "en": "A joint that allows rotation in every direction is a ball-and-socket joint, such as the hip joint between femur and pelvis and the shoulder joint. Knee, elbow and finger joints are hinge joints only. Answer: C",
+        "zh": "能在各个方向转动的球窝关节（sendi lesung），例子是股骨与骨盆之间的髋关节以及肩关节；膝、肘、手指关节都只是铰链关节（sendi engsel），做不到这种转动。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 21,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-22",
+      "questionNo": 22,
+      "questionText": "Antara yang berikut, urutan manakah yang betul bagi proses oogenesis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oogonium → Ovum → Oosit primer"
+        },
+        {
+          "label": "B",
+          "text": "Oogonium → Oosit primer → Oosit sekunder"
+        },
+        {
+          "label": "C",
+          "text": "Sel germa primordium → Ovum → Oogonium"
+        },
+        {
+          "label": "D",
+          "text": "Sel germa primordium → Oosit sekunder → Oogonium"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Oogonium berkembang menjadi oosit primer, kemudian oosit primer menjalani meiosis I untuk membentuk oosit sekunder dan jasad kutub pertama. Ovum hanya terbentuk selepas meiosis II, jadi urutan yang betul ialah oogonium → oosit primer → oosit sekunder. Jawapan: B",
+      "explanations": {
+        "ms": "Oogonium berkembang menjadi oosit primer, kemudian oosit primer menjalani meiosis I untuk membentuk oosit sekunder dan jasad kutub pertama. Ovum hanya terbentuk selepas meiosis II, jadi urutan yang betul ialah oogonium → oosit primer → oosit sekunder. Jawapan: B",
+        "en": "An oogonium develops into a primary oocyte, and the primary oocyte then undergoes meiosis I to form a secondary oocyte plus the first polar body. The ovum appears only after meiosis II, so the order is oogonium → primary oocyte → secondary oocyte. Answer: B",
+        "zh": "卵原细胞（oogonium）先发育成初级卵母细胞，再经减数第一次分裂形成次级卵母细胞和第一极体；卵细胞要等减数第二次分裂才出现。正确顺序是卵原细胞 → 初级卵母细胞 → 次级卵母细胞。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 22,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-27",
+      "questionNo": 27,
+      "questionText": "Seorang petani ingin meracuni rumpai di kebun buah-buahannya.\n\nAntara yang berikut, hormon manakah yang boleh digunakan oleh petani tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Auksin"
+        },
+        {
+          "label": "B",
+          "text": "Etilena"
+        },
+        {
+          "label": "C",
+          "text": "Sitokinin"
+        },
+        {
+          "label": "D",
+          "text": "Giberelin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Auksin pada kepekatan tinggi bertindak sebagai racun rumpai kerana ia mengganggu pertumbuhan rumpai sehingga rumpai mati. Etilena berkaitan pematangan buah, sitokinin berkaitan pembahagian sel dan giberelin berkaitan pemanjangan sel. Jawapan: A",
+      "explanations": {
+        "ms": "Auksin pada kepekatan tinggi bertindak sebagai racun rumpai kerana ia mengganggu pertumbuhan rumpai sehingga rumpai mati. Etilena berkaitan pematangan buah, sitokinin berkaitan pembahagian sel dan giberelin berkaitan pemanjangan sel. Jawapan: A",
+        "en": "Auxin at high concentration acts as a herbicide because it disturbs weed growth until the weeds die. Ethylene ripens fruit, cytokinin drives cell division and gibberellin drives cell elongation. Answer: A",
+        "zh": "高浓度生长素（auksin）会扰乱杂草生长，使它死亡，所以能当除草剂。乙烯与果实成熟有关，细胞分裂素与细胞分裂有关，赤霉素与细胞伸长有关。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 27,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-28",
+      "questionNo": 28,
+      "questionText": "Maklumat berikut adalah sebahagian daripada peringkat yang berlaku semasa pembentukan pundi embrio.\n\nP - Nukleus dalam sel megaspora akan bermitosis untuk menghasilkan sel dengan lapan nukleus\nQ - Sel induk megaspora membahagi secara meiosis untuk menghasilkan empat sel megaspora yang haploid\nR - Tiga sel megaspora akan merosot dan hanya satu sel megaspora akan berkembang\n\nAntara yang berikut, urutan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q → P → R"
+        },
+        {
+          "label": "B",
+          "text": "Q → R → P"
+        },
+        {
+          "label": "C",
+          "text": "P → Q → R"
+        },
+        {
+          "label": "D",
+          "text": "R → Q → P"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sel induk megaspora membahagi secara meiosis untuk menghasilkan empat megaspora haploid (Q), tiga daripadanya merosot dan hanya satu berkembang (R), kemudian nukleus megaspora bermitosis menjadi lapan nukleus (P). Jadi urutan yang betul ialah Q → R → P. Jawapan: B",
+      "explanations": {
+        "ms": "Sel induk megaspora membahagi secara meiosis untuk menghasilkan empat megaspora haploid (Q), tiga daripadanya merosot dan hanya satu berkembang (R), kemudian nukleus megaspora bermitosis menjadi lapan nukleus (P). Jadi urutan yang betul ialah Q → R → P. Jawapan: B",
+        "en": "The megaspore mother cell undergoes meiosis to give four haploid megaspores (Q); three degenerate and only one develops (R); then the megaspore nucleus undergoes mitosis to give eight nuclei (P). The correct order is Q → R → P. Answer: B",
+        "zh": "大孢子母细胞减数分裂产生四个单倍体大孢子（Q），其中三个退化、只有一个发育（R），随后大孢子核有丝分裂成八个核（P）。顺序是 Q → R → P。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 28,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-31",
+      "questionNo": 31,
+      "questionText": "Hutan paya bakau memainkan peranan sebagai penampan ombak.\n\nAdaptasi pokok bakau manakah yang berkaitan dengan peranan tumbuhan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempunyai batang yang besar, kuat dan berkulit tebal yang diselaputi kutikel"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai taburan pneumatofor yang tinggi di atas permukaan tanah"
+        },
+        {
+          "label": "C",
+          "text": "Mempunyai lentisel yang banyak pada bahagian akar"
+        },
+        {
+          "label": "D",
+          "text": "Mempunyai akar jangkang dan akar banir"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pokok bakau mempunyai akar jangkang dan akar banir yang mencengkam tanah lembut dan berlumpur dengan kuat. Akar ini menyokong pokok semasa ombak dan tiupan angin kuat, sesuai dengan peranannya sebagai penampan ombak. Jawapan: D",
+      "explanations": {
+        "ms": "Pokok bakau mempunyai akar jangkang dan akar banir yang mencengkam tanah lembut dan berlumpur dengan kuat. Akar ini menyokong pokok semasa ombak dan tiupan angin kuat, sesuai dengan peranannya sebagai penampan ombak. Jawapan: D",
+        "en": "Mangroves have prop roots and buttress roots that grip soft, muddy soil firmly. These roots support the tree against waves and strong wind, which matches its role as a wave barrier. Answer: D",
+        "zh": "红树有支柱根（akar jangkang）和板根（akar banir），牢牢抓住松软的泥地，在波浪和强风下支撑树身，正合它当防波屏障的角色。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 31,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-32",
+      "questionNo": 32,
+      "questionText": "Antara yang berikut, yang manakah adalah prokariot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Salmonella sp."
+        },
+        {
+          "label": "B",
+          "text": "Amoeba sp."
+        },
+        {
+          "label": "C",
+          "text": "Paramecium sp."
+        },
+        {
+          "label": "D",
+          "text": "Chlamydomonas sp."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Prokariot ialah sel yang tidak mempunyai nukleus berselaput membran dan tiada organel bermembran; Salmonella sp. ialah bakteria sebenar yang bersifat prokariot. Amoeba sp., Paramecium sp. dan Chlamydomonas sp. semuanya mempunyai nukleus dan bersifat eukariot. Jawapan: A",
+      "explanations": {
+        "ms": "Prokariot ialah sel yang tidak mempunyai nukleus berselaput membran dan tiada organel bermembran; Salmonella sp. ialah bakteria sebenar yang bersifat prokariot. Amoeba sp., Paramecium sp. dan Chlamydomonas sp. semuanya mempunyai nukleus dan bersifat eukariot. Jawapan: A",
+        "en": "Prokaryotes lack a membrane-bound nucleus and membrane-bound organelles; Salmonella sp. is a true bacterium and therefore prokaryotic. Amoeba sp., Paramecium sp. and Chlamydomonas sp. all have a nucleus and are eukaryotic. Answer: A",
+        "zh": "原核生物没有膜包被的细胞核，也没有膜性细胞器；Salmonella sp. 是真细菌，属原核。Amoeba sp.、Paramecium sp.、Chlamydomonas sp. 都有细胞核，属真核。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 32,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-33",
+      "questionNo": 33,
+      "questionText": "Rajah 18 menunjukkan pokok filogeni tumbuhan darat.\n\nRajah 18: Alga hijau → (tanpa tisu vaskular) X; (ada tisu vaskular) → (tanpa biji benih) Paku pakis; (ada biji benih) → (tidak berbunga) Y; (berbunga) Angiosperma.\n\nAntara yang berikut, pernyataan manakah yang betul berdasarkan pokok filogeni itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X menghasilkan debunga"
+        },
+        {
+          "label": "B",
+          "text": "X mempunyai tiub tapis"
+        },
+        {
+          "label": "C",
+          "text": "Y menghasilkan kon"
+        },
+        {
+          "label": "D",
+          "text": "Y mempunyai stamen"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam pokok filogeni itu Y ialah Gimnosperma kerana ia tumbuhan bertisu vaskular, berbiji benih tetapi tidak berbunga, dan biji benihnya dilindungi oleh kon. X pula ialah lumut yang tidak mempunyai tisu vaskular. Jadi pernyataan yang betul ialah Y menghasilkan kon. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam pokok filogeni itu Y ialah Gimnosperma kerana ia tumbuhan bertisu vaskular, berbiji benih tetapi tidak berbunga, dan biji benihnya dilindungi oleh kon. X pula ialah lumut yang tidak mempunyai tisu vaskular. Jadi pernyataan yang betul ialah Y menghasilkan kon. Jawapan: C",
+        "en": "In that phylogenetic tree Y is a gymnosperm: vascular, seed-bearing but not flowering, with seeds protected by cones. X is a moss without vascular tissue. The correct statement is therefore that Y produces cones. Answer: C",
+        "zh": "在这棵系统树里，Y 是有维管束、有种子但不开花、种子由球果保护的裸子植物；X 是没有维管束的苔藓类。所以正确的是 Y 产生球果（kon）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 33,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-34",
+      "questionNo": 34,
+      "questionText": "Rajah 19 menunjukkan satu amalan berkonsepkan teknologi hijau dalam melestarikan alam.\n\nRajah 19: Tumbuhan herba ditanam di atas Tanah; botol terpakai yang dipenuhi sisa makanan ditanam di dalam Lubang dengan Penutup di bahagian atas botol.\n\nAntara yang berikut, pernyataan manakah yang betul tentang amalan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Enzim sisa makanan bertindak menguraikan sebatian organik"
+        },
+        {
+          "label": "B",
+          "text": "Bakteria dalam sisa makanan menjalankan proses pendenitritan"
+        },
+        {
+          "label": "C",
+          "text": "Sisa pepejal organik menghasilkan biogas yang meningkatkan kadar pereputan"
+        },
+        {
+          "label": "D",
+          "text": "Mikroorganisma saprofit menguraikan sisa makanan kepada nitrat"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rajah 19 menunjukkan pengkomposan sisa makanan di dalam botol terpakai yang ditanam di dalam lubang tanah, iaitu teknik kompos in-situ. Mikroorganisma saprofit menguraikan sisa organik kepada bahan larut, dan salah satu hasilnya ialah nitrat yang boleh diserap oleh tumbuhan. Jawapan: D",
+      "explanations": {
+        "ms": "Rajah 19 menunjukkan pengkomposan sisa makanan di dalam botol terpakai yang ditanam di dalam lubang tanah, iaitu teknik kompos in-situ. Mikroorganisma saprofit menguraikan sisa organik kepada bahan larut, dan salah satu hasilnya ialah nitrat yang boleh diserap oleh tumbuhan. Jawapan: D",
+        "en": "Rajah 19 shows food waste being composted inside a used bottle buried in a soil hole, an in-situ composting technique. Saprophytic microorganisms break the organic waste down into soluble substances, one product being nitrate that plants can absorb. Answer: D",
+        "zh": "Rajah 19 是就地堆肥：把装厨余的旧瓶埋进土坑，靠腐生微生物（mikroorganisma saprofit）分解有机废物，产物之一是植物能吸收的硝酸盐。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 34,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-35",
+      "questionNo": 35,
+      "questionText": "Seorang pengusaha cendawan ingin meningkatkan pengeluaran cendawannya.\n\nApakah langkah yang boleh diambilnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gunakan serbuk kayu untuk meningkatkan saprofitisme"
+        },
+        {
+          "label": "B",
+          "text": "Gunakan sabut kelapa untuk meningkatkan mutualisme"
+        },
+        {
+          "label": "C",
+          "text": "Gunakan sekam padi untuk mengurangkan parasitisme"
+        },
+        {
+          "label": "D",
+          "text": "Gunakan pelepah kelapa sawit untuk mengurangkan persaingan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Cendawan ialah organisma saprofit yang memperoleh nutrien dengan menguraikan bahan organik mati. Serbuk kayu kaya dengan bahan organik dan menjadi medium yang sesuai untuk pertumbuhan miselium, jadi pengeluaran cendawan meningkat. Jawapan: A",
+      "explanations": {
+        "ms": "Cendawan ialah organisma saprofit yang memperoleh nutrien dengan menguraikan bahan organik mati. Serbuk kayu kaya dengan bahan organik dan menjadi medium yang sesuai untuk pertumbuhan miselium, jadi pengeluaran cendawan meningkat. Jawapan: A",
+        "en": "Mushrooms are saprophytes that obtain nutrients by decomposing dead organic matter. Sawdust is rich in organic matter and is a suitable medium for mycelium growth, so mushroom yield increases. Answer: A",
+        "zh": "菇类是腐生生物（saprofit），靠分解死的有机物取得养分。木屑有机质丰富，是适合菌丝生长的培养基，所以产量能提高；椰壳、稻壳、油棕叶柄的作用并不是加强腐生分解。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 35,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-36",
+      "questionNo": 36,
+      "questionText": "Antara yang berikut, yang manakah trait dominan dalam kajian Mendel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pod berwarna kuning"
+        },
+        {
+          "label": "B",
+          "text": "Biji benih berwarna hijau"
+        },
+        {
+          "label": "C",
+          "text": "Bunga berwarna ungu"
+        },
+        {
+          "label": "D",
+          "text": "Pokok rendah"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam kajian Mendel, trait dominan ialah trait yang muncul pada semua generasi F1, contohnya bunga berwarna ungu. Pod berwarna kuning, biji benih berwarna hijau dan pokok rendah pula ialah trait resesif yang tidak muncul pada generasi F1. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam kajian Mendel, trait dominan ialah trait yang muncul pada semua generasi F1, contohnya bunga berwarna ungu. Pod berwarna kuning, biji benih berwarna hijau dan pokok rendah pula ialah trait resesif yang tidak muncul pada generasi F1. Jawapan: C",
+        "en": "In Mendel's study the dominant trait is the one that appears in every F1 plant, for example purple flowers. Yellow pods, green seeds and short stems are recessive traits that do not appear in F1. Answer: C",
+        "zh": "孟德尔实验里，显性性状是在 F1 全部表现的性状，例如紫花（bunga ungu）。黄色豆荚、绿色种子和矮株都是 F1 不出现的隐性性状，只有隐性纯合时才看得见。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 36,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-37",
+      "questionNo": 37,
+      "questionText": "Rajah 20 menunjukkan pewarisan sejenis penyakit.\n\nRajah 20: Bapa (talasemia minor) dan Ibu (talasemia minor) mempunyai 1 anak normal, 1 anak talasemia minor dan 1 anak talasemia major.\n\nAntara yang berikut, yang manakah betul tentang perwarisan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anak yang menghidap talasemia major mewarisi satu alel resesif daripada bapa dan satu alel resesif daripada ibu"
+        },
+        {
+          "label": "B",
+          "text": "Anak yang menghidap talasemia minor mewarisi alel resesif daripada kromosom seks yang telah mengalami mutasi"
+        },
+        {
+          "label": "C",
+          "text": "Peratus hemoglobin anak yang menghidap talasemia major lebih tinggi berbanding anak yang menghidap talasemia minor"
+        },
+        {
+          "label": "D",
+          "text": "Kebarangkalian anak menghidap talasemia minor lebih rendah berbanding anak yang menghidap talasemia major"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kedua-dua ibu bapa ialah talasemia minor dengan genotip Tt, jadi anak talasemia major mesti bergenotip tt, iaitu mewarisi satu alel resesif t daripada bapa dan satu alel resesif t daripada ibu. Talasemia bukan penyakit gen terangkai kromosom seks. Jawapan: A",
+      "explanations": {
+        "ms": "Kedua-dua ibu bapa ialah talasemia minor dengan genotip Tt, jadi anak talasemia major mesti bergenotip tt, iaitu mewarisi satu alel resesif t daripada bapa dan satu alel resesif t daripada ibu. Talasemia bukan penyakit gen terangkai kromosom seks. Jawapan: A",
+        "en": "Both parents are thalassaemia minor with genotype Tt, so a thalassaemia major child must be tt: one recessive allele t from the father and one recessive allele t from the mother. Thalassaemia is not a sex-linked disorder. Answer: A",
+        "zh": "父母双方都是基因型 Tt 的地中海贫血轻型，重型孩子必是 tt，即从父亲得一个隐性等位基因、从母亲得一个隐性等位基因。此病不是性染色体连锁遗传。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 37,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-38",
+      "questionNo": 38,
+      "questionText": "Rajah 21 menunjukkan satu graf bagi sejenis variasi.\n\nRajah 21: paksi menegak “Bilangan organisma”, paksi mendatar “Ciri”; graf menunjukkan tiga palang berasingan pada nilai ciri yang berbeza (taburan diskrit).\n\nAntara yang berikut, pernyataan manakah yang berkaitan dengan jenis variasi dalam graf tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Warna bunga yang dipengaruhi oleh keasidan tanah"
+        },
+        {
+          "label": "B",
+          "text": "Pigmen melanin yang dipengaruhi oleh cahaya matahari"
+        },
+        {
+          "label": "C",
+          "text": "Jisim badan yang dipengaruhi oleh tabiat pemakanan"
+        },
+        {
+          "label": "D",
+          "text": "Ciri zigot yang dipengaruhi persenyawaan rawak"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Graf menunjukkan palang berasingan tanpa ciri perantaraan, iaitu variasi tak selanjar. Variasi tak selanjar dikawal oleh gen dan tidak dipengaruhi persekitaran; persenyawaan rawak yang menggabungkan gen berbeza ialah faktor genetik di belakangnya. Jawapan: D",
+      "explanations": {
+        "ms": "Graf menunjukkan palang berasingan tanpa ciri perantaraan, iaitu variasi tak selanjar. Variasi tak selanjar dikawal oleh gen dan tidak dipengaruhi persekitaran; persenyawaan rawak yang menggabungkan gen berbeza ialah faktor genetik di belakangnya. Jawapan: D",
+        "en": "The graph shows separate bars with no intermediate values, i.e. discontinuous variation. Discontinuous variation is genetic and unaffected by the environment; random fertilisation, which recombines different genes, is the genetic factor behind it. Answer: D",
+        "zh": "图上是彼此分离、没有中间值的柱，属不连续变异（variasi tak selanjar）。它由基因决定、不受环境影响；随机受精把不同基因重新组合，正是它背后的遗传因素。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 38,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-39",
+      "questionNo": 39,
+      "questionText": "Pernyataan berikut menunjukkan maklumat tentang penyakit Q.\n\n• Tak disjungsi pada satu kromosom\n• Dihidapi oleh lelaki\n• Menyebabkan kegagalan penghasilan sperma\n\nAntara yang berikut, padanan manakah yang betul tentang penyakit Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penyakit Q: Sindrom Turner | Jenis kromosom terlibat: Kromosom seks"
+        },
+        {
+          "label": "B",
+          "text": "Penyakit Q: Sindrom Klinefelter | Jenis kromosom terlibat: Kromosom seks"
+        },
+        {
+          "label": "C",
+          "text": "Penyakit Q: Sindrom Turner | Jenis kromosom terlibat: Autosom"
+        },
+        {
+          "label": "D",
+          "text": "Penyakit Q: Sindrom Klinefelter | Jenis kromosom terlibat: Autosom"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tak disjungsi pada satu kromosom, hanya dihidapi oleh lelaki dan menyebabkan kegagalan penghasilan sperma menunjuk kepada Sindrom Klinefelter dengan kariotip 44 + XXY. Sindrom Turner pula dihidapi oleh perempuan dengan kariotip 44 + XO. Jawapan: B",
+      "explanations": {
+        "ms": "Tak disjungsi pada satu kromosom, hanya dihidapi oleh lelaki dan menyebabkan kegagalan penghasilan sperma menunjuk kepada Sindrom Klinefelter dengan kariotip 44 + XXY. Sindrom Turner pula dihidapi oleh perempuan dengan kariotip 44 + XO. Jawapan: B",
+        "en": "Nondisjunction of one chromosome, found only in males and causing failure to produce sperm, points to Klinefelter syndrome with karyotype 44 + XXY. Turner syndrome affects females with karyotype 44 + XO. Answer: B",
+        "zh": "某条染色体不分离、只见于男性、导致无法产生精子，是克氏综合征（Sindrom Klinefelter），核型 44＋XXY；特纳综合征则是女性 44＋XO。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 39,
+        "file": "2024 SPM Biologi K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.41.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    2,
+    4,
+    13,
+    15,
+    20,
+    23,
+    24,
+    25,
+    26,
+    29,
+    30,
+    40
+  ],
+  "omittedNote": "Q2 (Rajah 1, unlabelled organelle drawing), Q4 (Rajah 3, unlabelled plant-cell drawing), Q13 (Rajah 8, only quadrant P is labelled on the Pinggan Sihat Malaysia circle), Q15 (Rajah 9, the swelling X has to be located on the unlabelled lymphatic diagram), Q20 (Rajah 11, the disease has to be recognised from an unlabelled bone drawing), Q23 (Rajah 12, the four growth phases A-D have no printed values and the answer depends on reading the curve gradient), Q24 (Rajah 13(a)/(b), the difference between the two root drawings is unlabelled), Q25 (Rajah 14, chloroplast structures A-D are unlabelled arrows), Q26 (Rajah 15, the leaf drawing carries no label naming the process), Q29 (Rajah 16, synergid cells have to be identified among unlabelled A-D arrows), Q30 (Rajah 17, X, Y and Z are unlabelled pointers inside the flower section), Q40 (Rajah 22, the biotechnology application is shown only as drawings). For every one of these the answer depends on identifying or locating an unlabelled structure, organism or picture, so no faithful text form exists.",
+  "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. Kesemua 28 soalan yang dimasukkan dipadankan dengan kunci itu (28/28). The answer key and reference explanations come from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 28 retained questions were matched against it (28/28).",
+  "verbatimSource": "2024 SPM Biologi Kertas 1 (4551/1), 12 halaman imbasan tanpa lapisan teks (dwibahasa; hanya baris Melayu diambil sebagai stem). Stem Melayu ditranskrip secara manual daripada imej halaman 200-300 dpi; lajur kanan halaman 116 (Q23) diuji semula pada 300 dpi sebelum ditolak. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 200-300 dpi page images.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p056-p060 (blok Kertas 1 2024) — jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan."
+}
