@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 31,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-01",
+      "questionNo": 1,
+      "questionText": "Kuantiti manakah adalah kuantiti asas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuasa"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga"
+        },
+        {
+          "label": "C",
+          "text": "Arus"
+        },
+        {
+          "label": "D",
+          "text": "Beza keupayaan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kuantiti asas ialah kuantiti yang tidak diterbitkan daripada kuantiti lain. Antara pilihan di sini hanya arus elektrik (unit ampere, A) ialah kuantiti asas. Kuasa, tenaga dan beza keupayaan semuanya kuantiti terbitan yang terbentuk daripada panjang, jisim, masa dan arus. Jawapan: C",
+      "explanations": {
+        "ms": "Kuantiti asas ialah kuantiti yang tidak diterbitkan daripada kuantiti lain. Antara pilihan di sini hanya arus elektrik (unit ampere, A) ialah kuantiti asas. Kuasa, tenaga dan beza keupayaan semuanya kuantiti terbitan yang terbentuk daripada panjang, jisim, masa dan arus. Jawapan: C",
+        "en": "A base quantity is not derived from any other quantity. Among the options only electric current (unit ampere, A) is a base quantity; power, energy and potential difference are all derived quantities built from length, mass, time and current. Answer: C",
+        "zh": "基本量（kuantiti asas）是不能由其他量推导出来的量。四个选项里只有电流 arus（单位 ampere，A）是基本量；kuasa 功率、tenaga 能量、beza keupayaan 电势差都是由长度、质量、时间和电流组合出来的导出量（kuantiti terbitan）。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Pemandu dan penumpang sebuah kereta dinasihatkan untuk memakai tali pinggang keledar. Tali pinggang keledar menghalang mereka daripada terhumban ke hadapan dan mencederakan mereka.\n\nTujuan pemakaian tali pinggang keledar adalah untuk mengurangkan kesan negatif bagi",
+      "options": [
+        {
+          "label": "A",
+          "text": "daya"
+        },
+        {
+          "label": "B",
+          "text": "inersia"
+        },
+        {
+          "label": "C",
+          "text": "jisim"
+        },
+        {
+          "label": "D",
+          "text": "berat"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tali pinggang keledar menahan badan supaya tidak terus bergerak ke hadapan dengan halaju malar ketika kereta berhenti mengejut. Sifat objek yang ingin mengekalkan keadaan geraknya itu ialah inersia, jadi kesan negatif yang dikurangkan ialah kesan inersia. Jawapan: B",
+      "explanations": {
+        "ms": "Tali pinggang keledar menahan badan supaya tidak terus bergerak ke hadapan dengan halaju malar ketika kereta berhenti mengejut. Sifat objek yang ingin mengekalkan keadaan geraknya itu ialah inersia, jadi kesan negatif yang dikurangkan ialah kesan inersia. Jawapan: B",
+        "en": "The belt stops the body from continuing forward at constant velocity when the car halts suddenly. The property that keeps an object in its state of motion is inertia, so the belt reduces the negative effect of inertia. Answer: B",
+        "zh": "车子突然停下时，安全带拦住身体，不让身体继续以恒定速度向前冲。物体保持原有运动状态的性质就是 inersia（惯性），所以安全带减少的是惯性的负面影响。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-03",
+      "questionNo": 3,
+      "questionText": "Rajah 1(a) menunjukkan Abu menjatuhkan sebuah kotak dari tebing pada ketinggian 15 m.\n\nRajah 1(a): Kotak dijatuhkan dari ketinggian 15 m ke permukaan Bumi | Rajah 1(b): Kotak yang sama dijatuhkan dari ketinggian 15 m ke permukaan Bulan\n\nSekiranya Abu melakukan aktiviti itu dengan kotak yang sama di bulan seperti yang ditunjukkan dalam Rajah 1(b), kuantiti manakah yang akan bertambah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Masa yang diambil untuk kotak sampai ke permukaan, t"
+        },
+        {
+          "label": "B",
+          "text": "Kekuatan medan graviti, g"
+        },
+        {
+          "label": "C",
+          "text": "Berat objek, W"
+        },
+        {
+          "label": "D",
+          "text": "Jisim objek, m"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Di Bulan kekuatan medan graviti g lebih kecil, maka pecutan jatuh lebih kecil. Dari s = ut + ½gt2 dengan s tetap dan u = 0, masa t bertambah apabila g berkurang. Berat W = mg juga berkurang manakala jisim m kekal. Jawapan: A",
+      "explanations": {
+        "ms": "Di Bulan kekuatan medan graviti g lebih kecil, maka pecutan jatuh lebih kecil. Dari s = ut + ½gt2 dengan s tetap dan u = 0, masa t bertambah apabila g berkurang. Berat W = mg juga berkurang manakala jisim m kekal. Jawapan: A",
+        "en": "On the Moon the gravitational field strength g is smaller, so the acceleration of the fall is smaller. From s = ut + ½gt2 with s fixed and u = 0, the time t increases when g decreases. Weight W = mg also decreases while mass m stays the same. Answer: A",
+        "zh": "月球上的 kekuatan medan graviti（重力场强度）g 更小，下落的 pecutan 更小。由 s = ut + ½gt²，在 s 固定、u = 0 时，g 变小就意味着时间 t 变长。berat（重量）W = mg 同时变小，jisim（质量）m 保持不变。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-05",
+      "questionNo": 5,
+      "questionText": "Rajah 3 menunjukkan sebiji buah durian gugur daripada dahan yang mempunyai ketinggian 5 m.\n\nRajah 3: Buah durian gugur daripada dahan yang setinggi 5 m\n\nApakah halaju buah durian sejurus sebelum ia mencecah tanah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.90 m s-1"
+        },
+        {
+          "label": "B",
+          "text": "10.15 m s-1"
+        },
+        {
+          "label": "C",
+          "text": "11.10 m s-1"
+        },
+        {
+          "label": "D",
+          "text": "13.94 m s-1"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Guna v2 = u2 + 2gs dengan u = 0, g = 9.81 m s-2 dan s = 5 m: v2 = 2(9.81)(5) = 98.1, maka v = 9.90 m s-1. Ini halaju sejurus sebelum durian mencecah tanah. Jawapan: A",
+      "explanations": {
+        "ms": "Guna v2 = u2 + 2gs dengan u = 0, g = 9.81 m s-2 dan s = 5 m: v2 = 2(9.81)(5) = 98.1, maka v = 9.90 m s-1. Ini halaju sejurus sebelum durian mencecah tanah. Jawapan: A",
+        "en": "Use v2 = u2 + 2gs with u = 0, g = 9.81 m s-2 and s = 5 m: v2 = 2(9.81)(5) = 98.1, so v = 9.90 m s-1, the velocity just before the durian hits the ground. Answer: A",
+        "zh": "用 v² = u² + 2gs，取 u = 0、g = 9.81 m s⁻²、s = 5 m：v² = 2 × 9.81 × 5 = 98.1，得 v = 9.90 m s⁻¹，这就是 durian 落地前的瞬间速度。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-06",
+      "questionNo": 6,
+      "questionText": "Rajah 4 menunjukkan sebuah roket sedang berlepas dari permukaan Bumi.\n\nRajah 4: Roket berlepas dari permukaan Bumi\n\nApakah faktor yang mempengaruhi halaju lepas supaya roket itu boleh berlepas dari permukaan bumi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jisim roket"
+        },
+        {
+          "label": "B",
+          "text": "Jisim roket dan Bumi"
+        },
+        {
+          "label": "C",
+          "text": "Jarak objek dari pusat Bumi"
+        },
+        {
+          "label": "D",
+          "text": "Jarak objek dari permukaan Bumi"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Halaju lepas v = √(2GM/r), dengan M jisim Bumi dan r jarak objek dari pusat Bumi. Jisim roket tidak muncul dalam rumus, jadi faktor yang betul ialah jarak objek dari pusat Bumi (bersama jisim Bumi). Jawapan: C",
+      "explanations": {
+        "ms": "Halaju lepas v = √(2GM/r), dengan M jisim Bumi dan r jarak objek dari pusat Bumi. Jisim roket tidak muncul dalam rumus, jadi faktor yang betul ialah jarak objek dari pusat Bumi (bersama jisim Bumi). Jawapan: C",
+        "en": "Escape velocity is v = √(2GM/r), where M is the mass of the Earth and r the distance of the object from the centre of the Earth. The mass of the rocket does not appear in the formula, so the correct factor is the distance from the centre of the Earth. Answer: C",
+        "zh": "逃逸速度（halaju lepas）v = √(2GM/r)，其中 M 是地球质量、r 是物体到地心的距离。火箭自身的jisim 不出现在公式里，所以正确因素是物体到地心的 jarak（距离），而不是到地表的距离。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Antara yang berikut, yang manakah ciri-ciri satelit bukan geopegun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Arah putarannya sama dengan arah putaran Bumi"
+        },
+        {
+          "label": "B",
+          "text": "Tempoh orbitnya boleh melebihi atau kurang daripada 24 jam"
+        },
+        {
+          "label": "C",
+          "text": "Digunakan untuk berkomunikasi dengan seluruh dunia"
+        },
+        {
+          "label": "D",
+          "text": "Kedudukan satelit berada di atas kedudukan geografi yang sama di permukaan Bumi"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Satelit bukan geopegun tidak berada di atas kedudukan geografi yang sama; tempoh orbitnya boleh lebih atau kurang daripada 24 jam dan arah putarannya tidak semestinya sama dengan putaran Bumi. Jawapan: B",
+      "explanations": {
+        "ms": "Satelit bukan geopegun tidak berada di atas kedudukan geografi yang sama; tempoh orbitnya boleh lebih atau kurang daripada 24 jam dan arah putarannya tidak semestinya sama dengan putaran Bumi. Jawapan: B",
+        "en": "A non-geostationary satellite does not stay above the same geographical location; its orbit period can be more or less than 24 hours and its direction of rotation need not match the Earth's rotation. Answer: B",
+        "zh": "非地球同步卫星（satelit bukan geopegun）不会停在同一地理点上空：tempoh orbit 轨道周期可以多于或少于 24 jam，旋转方向也不一定与地球自转相同。A、C、D 都是地球同步卫星的特征。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-09",
+      "questionNo": 9,
+      "questionText": "Seorang atlet lompat jauh dengan jisim 54 kg telah mencapai suatu jarak dari tapak berlepas.\n\nApakah daya graviti di antara atlet dengan Bumi?\n\n[Pemalar kegravitian, G = 6.67 × 10-11 Nm2kg-2]\n[Jisim Bumi = 5.97 × 1024 kg]\n[Jarak antara pusat bumi dan atlet, r = 6.37 × 106 m]",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.84 × 10-27 N"
+        },
+        {
+          "label": "B",
+          "text": "2.45 × 10-20 N"
+        },
+        {
+          "label": "C",
+          "text": "5.30 × 102 N"
+        },
+        {
+          "label": "D",
+          "text": "3.38 × 109 N"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "F = GMm/r2 = (6.67 × 10-11)(5.97 × 1024)(54)/(6.37 × 106)2 ≈ 5.30 × 102 N. Daya ini bersamaan kira-kira 530 N, iaitu pilihan C. Jawapan: C",
+      "explanations": {
+        "ms": "F = GMm/r2 = (6.67 × 10-11)(5.97 × 1024)(54)/(6.37 × 106)2 ≈ 5.30 × 102 N. Daya ini bersamaan kira-kira 530 N, iaitu pilihan C. Jawapan: C",
+        "en": "F = GMm/r2 = (6.67 × 10-11)(5.97 × 1024)(54)/(6.37 × 106)2 ≈ 5.30 × 102 N, about 530 N, which is option C. Answer: C",
+        "zh": "用 F = GMm/r² = (6.67 × 10⁻¹¹)(5.97 × 10²⁴)(54)/(6.37 × 10⁶)²，算得约 5.30 × 10² N，也就是 530 N 左右。其余选项的数量级相差极大。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Rajah 5 menunjukkan sebuah lastik berbentuk Y yang digunakan oleh seorang murid dalam suatu eksperimen untuk menentukan nilai v2 bagi jisim batu yang berbeza, m. Hubungan pemboleh ubah dalam eksperimen ini diberikan oleh:\n\nFD = mv2\n\ndengan keadaan\nm = jisim\nv = halaju batu\nF = daya tarikan\nD = jarak regangan\n\nRajah 5: Daya tarikan F, jarak regangan D, projektil\n\nPernyataan manakah yang betul mengenai eksperimen ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kecerunan graf v2 melawan 1/m bersamaan dengan nilai F"
+        },
+        {
+          "label": "B",
+          "text": "Halaju batu meningkat apabila jisim batu meningkat"
+        },
+        {
+          "label": "C",
+          "text": "Hasil darab F dan D sentiasa tetap bagi jisim batu yang berbeza"
+        },
+        {
+          "label": "D",
+          "text": "Apabila F bertambah, D bertambah"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Daripada FD = mv2, v2 = (FD)(1/m). Graf v2 melawan 1/m ialah garis lurus dengan kecerunan FD, dan FD tetap kerana F serta D ditetapkan semasa eksperimen. Jadi hasil darab F dan D sentiasa tetap bagi jisim batu yang berbeza. Jawapan: C",
+      "explanations": {
+        "ms": "Daripada FD = mv2, v2 = (FD)(1/m). Graf v2 melawan 1/m ialah garis lurus dengan kecerunan FD, dan FD tetap kerana F serta D ditetapkan semasa eksperimen. Jadi hasil darab F dan D sentiasa tetap bagi jisim batu yang berbeza. Jawapan: C",
+        "en": "From FD = mv2, v2 = (FD)(1/m). A graph of v2 against 1/m is a straight line whose gradient is FD, and FD stays constant because F and D are fixed in the experiment. So the product of F and D is always constant for different masses of the stone. Answer: C",
+        "zh": "由 FD = mv² 得 v² = FD × (1/m)。以 v² 对 1/m 作图是直线，斜率等于 FD；实验里 F 与 D 固定，所以 FD 不变——也就是说对不同质量的石块，F 与 D 的乘积始终相同。A 说斜率只是 F，漏了 D。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-11",
+      "questionNo": 11,
+      "questionText": "Rajah 6 menunjukkan botol plastik kosong diletakkan dalam peti sejuk. Selepas beberapa minit disejukkan, botol plastik itu kemek.\n\nRajah 6: Botol plastik kosong di dalam peti sejuk — sebelum beberapa minit | selepas beberapa minit botol itu kemek\n\nPenurunan suhu menyebabkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "jarak antara molekul udara berkurang"
+        },
+        {
+          "label": "B",
+          "text": "tenaga kinetik molekul udara bertambah"
+        },
+        {
+          "label": "C",
+          "text": "kadar pelanggaran antara molekul udara bertambah"
+        },
+        {
+          "label": "D",
+          "text": "bilangan molekul udara berkurangan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Suhu turun, tenaga kinetik purata molekul udara berkurang dan kadar pelanggaran dengan dinding botol berkurang. Untuk mengekalkan tekanan, isi padu gas mengecil, iaitu jarak antara molekul udara berkurang, maka botol kemek. Jawapan: A",
+      "explanations": {
+        "ms": "Suhu turun, tenaga kinetik purata molekul udara berkurang dan kadar pelanggaran dengan dinding botol berkurang. Untuk mengekalkan tekanan, isi padu gas mengecil, iaitu jarak antara molekul udara berkurang, maka botol kemek. Jawapan: A",
+        "en": "When the temperature falls, the average kinetic energy of the air molecules decreases and so does the rate of collision with the bottle wall. To keep the pressure in balance the gas volume shrinks, meaning the distance between air molecules decreases, so the bottle dents. Answer: A",
+        "zh": "温度下降后，空气分子的平均动能减小，与瓶壁碰撞的速率也下降。为了维持压力平衡，气体体积缩小，也就是分子之间的距离变小，瓶子于是被压瘪。bilangan molekul（分子数）并不改变。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-14",
+      "questionNo": 14,
+      "questionText": "Rajah 8 menunjukkan keratan rentas sebuah tangki riak apabila gelombang air bergerak dari kawasan A ke kawasan B.\n\nRajah 8: Tangki riak — kawasan A dengan air yang dalam | kawasan B dengan dasar ditutup plat kaca sehingga air lebih cetek\n\nApakah pemboleh ubah yang menyebabkan panjang gelombang berkurang?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Isi padu"
+        },
+        {
+          "label": "B",
+          "text": "Frekuensi"
+        },
+        {
+          "label": "C",
+          "text": "Kedalaman"
+        },
+        {
+          "label": "D",
+          "text": "Ketumpatan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gelombang air bergerak dari kawasan A yang dalam ke kawasan B yang cetek (dasar ditutup plat kaca). Frekuensi kekal, tetapi halaju berkurang apabila kedalaman berkurang, maka panjang gelombang λ = v/f juga berkurang. Jawapan: C",
+      "explanations": {
+        "ms": "Gelombang air bergerak dari kawasan A yang dalam ke kawasan B yang cetek (dasar ditutup plat kaca). Frekuensi kekal, tetapi halaju berkurang apabila kedalaman berkurang, maka panjang gelombang λ = v/f juga berkurang. Jawapan: C",
+        "en": "The water wave moves from the deeper region A into the shallower region B where the bed is covered by a glass plate. Frequency stays the same, but the speed drops with the smaller depth, so the wavelength λ = v/f also decreases. Answer: C",
+        "zh": "水波从较深的 kawasan A 进入底部铺了玻璃板的浅水区 kawasan B。frekuensi 频率不变，而 kedalaman 变浅使波速 v 下降，于是 panjang gelombang λ = v/f 变短。所以致因是 kedalaman（深度）。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-16",
+      "questionNo": 16,
+      "questionText": "Rajah 9 menunjukkan satu objek diletakkan 10 cm di hadapan sebuah cermin cekung yang mempunyai panjang fokus, f, 5 cm.\n\nRajah 9: Objek 10 cm di hadapan cermin cekung, f = 5 cm\n\nApakah ciri-ciri imej yang terbentuk?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nyata, sama saiz, songsang"
+        },
+        {
+          "label": "B",
+          "text": "Nyata, diperkecil, songsang"
+        },
+        {
+          "label": "C",
+          "text": "Maya, sama saiz, tegak"
+        },
+        {
+          "label": "D",
+          "text": "Maya, diperkecil, tegak"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Objek terletak 10 cm dari cermin cekung dengan f = 5 cm, iaitu u = 2f. Bagi u = 2f imej adalah nyata, songsang dan sama saiz dengan objek, terbentuk pada v = 2f. Jawapan: A",
+      "explanations": {
+        "ms": "Objek terletak 10 cm dari cermin cekung dengan f = 5 cm, iaitu u = 2f. Bagi u = 2f imej adalah nyata, songsang dan sama saiz dengan objek, terbentuk pada v = 2f. Jawapan: A",
+        "en": "The object is 10 cm from a concave mirror of focal length f = 5 cm, so u = 2f. At u = 2f the image is real, inverted and the same size as the object, formed at v = 2f. Answer: A",
+        "zh": "物体距 cermin cekung（凹面镜）10 cm，焦距 f = 5 cm，即 u = 2f。u = 2f 时成 nyata（实像）、songsang（倒立）、与物体 sama saiz（同大小），像距 v = 2f。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-17",
+      "questionNo": 17,
+      "questionText": "Rajah 10(a) dan Rajah 10(b) menunjukkan rajah sinar kanta cembung dengan panjang fokus yang sama dalam sebuah kamera yang menghasilkan satu imej dengan ketinggian, h1 dan h2.\n\nRajah 10(a): Objek pada satu jarak dari kanta, imej setinggi h1 | Rajah 10(b): Objek lebih dekat dengan kanta, imej setinggi h2\n\nManakah hubungan yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jarak objek: Sama | Ketinggian imej: Bertambah"
+        },
+        {
+          "label": "B",
+          "text": "Jarak objek: Bertambah | Ketinggian imej: Sama"
+        },
+        {
+          "label": "C",
+          "text": "Jarak objek: Berkurang | Ketinggian imej: Berkurang"
+        },
+        {
+          "label": "D",
+          "text": "Jarak objek: Berkurang | Ketinggian imej: Bertambah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pembesaran linear m = v/u = hi/ho. Untuk kanta dengan f tetap, apabila jarak objek u berkurang, jarak imej v bertambah dan ketinggian imej hi bertambah. Jadi hubungan yang betul: u berkurang, hi bertambah. Jawapan: D",
+      "explanations": {
+        "ms": "Pembesaran linear m = v/u = hi/ho. Untuk kanta dengan f tetap, apabila jarak objek u berkurang, jarak imej v bertambah dan ketinggian imej hi bertambah. Jadi hubungan yang betul: u berkurang, hi bertambah. Jawapan: D",
+        "en": "Linear magnification is m = v/u = hi/ho. With a fixed focal length, when the object distance u decreases the image distance v increases and the image height hi increases. The correct relationship is therefore u decreases, hi increases. Answer: D",
+        "zh": "线性放大率 m = v/u = hi/ho。焦距 f 固定时，物距 u 减小会使像距 v 增大、像高 hi 也变大。所以正确关系是 u berkurang（物距减小）时 hi bertambah（像高增大）。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-18",
+      "questionNo": 18,
+      "questionText": "Rajah 11(a) dan 11(b) menunjukkan imej dari kanta kamera yang mempunyai panjang fokus yang sama.\n\nRajah 11(a): Imej kamera — objek kelihatan besar dan memenuhi sebahagian besar bingkai | Rajah 11(b): Imej kamera — objek yang sama kelihatan lebih kecil, kerusi di kiri dan kanan turut kelihatan\n\nPasangan kedudukan objek manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah 11(a): u = 2f | Rajah 11(b): f < u < 2f"
+        },
+        {
+          "label": "B",
+          "text": "Rajah 11(a): u > 2f | Rajah 11(b): u = 2f"
+        },
+        {
+          "label": "C",
+          "text": "Rajah 11(a): u > 2f | Rajah 11(b): f < u < 2f"
+        },
+        {
+          "label": "D",
+          "text": "Rajah 11(a): f < u < 2f | Rajah 11(b): u > 2f"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Imej pada Rajah 11(a) lebih besar, jadi objek berada di antara f dan 2f (f < u < 2f) dan imej diperbesar. Imej pada Rajah 11(b) lebih kecil dengan pandangan lebih luas, jadi objek berada lebih jauh daripada 2f (u > 2f). Jawapan: D",
+      "explanations": {
+        "ms": "Imej pada Rajah 11(a) lebih besar, jadi objek berada di antara f dan 2f (f < u < 2f) dan imej diperbesar. Imej pada Rajah 11(b) lebih kecil dengan pandangan lebih luas, jadi objek berada lebih jauh daripada 2f (u > 2f). Jawapan: D",
+        "en": "The image in Diagram 11(a) is larger, so the object lies between f and 2f (f < u < 2f) and the image is magnified. The image in Diagram 11(b) is smaller in a wider view, so the object is beyond 2f (u > 2f). Answer: D",
+        "zh": "Rajah 11(a) 的像更大，说明物体在 f 与 2f 之间（f < u < 2f），成放大的像；Rajah 11(b) 视野更宽、像更小，说明物体在 2f 之外（u > 2f），成缩小的像。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Rajah 12 menunjukkan graf jarak imej, v melawan pembesaran linear, m.\n\nRajah 12: Graf garis lurus v melawan m, dengan pintasan pada paksi-v ditandakan X\n\nX diwakili oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "jarak objek"
+        },
+        {
+          "label": "B",
+          "text": "panjang fokus"
+        },
+        {
+          "label": "C",
+          "text": "kuasa kanta"
+        },
+        {
+          "label": "D",
+          "text": "jarak antara imej dengan objek"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gabungkan 1/f = 1/u + 1/v dengan m = v/u, iaitu u = v/m: 1/f = m/v + 1/v, maka v = fm + f. Graf v melawan m ialah garis lurus dengan pintasan-y f, jadi X ialah panjang fokus. Jawapan: B",
+      "explanations": {
+        "ms": "Gabungkan 1/f = 1/u + 1/v dengan m = v/u, iaitu u = v/m: 1/f = m/v + 1/v, maka v = fm + f. Graf v melawan m ialah garis lurus dengan pintasan-y f, jadi X ialah panjang fokus. Jawapan: B",
+        "en": "Combine 1/f = 1/u + 1/v with m = v/u, that is u = v/m: 1/f = m/v + 1/v, which gives v = fm + f. The graph of v against m is a straight line with y-intercept f, so X is the focal length. Answer: B",
+        "zh": "把 1/f = 1/u + 1/v 与 m = v/u（即 u = v/m）合并：1/f = m/v + 1/v，整理得 v = fm + f。v 对 m 的图是直线，纵轴截距为 f，所以 X 是 panjang fokus（焦距）。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-20",
+      "questionNo": 20,
+      "questionText": "Rajah 13 menunjukkan pekerja binaan sedang menolak troli dengan daya 500 N pada sudut 60° dari permukaan lantai.\n\nRajah 13: Pekerja menolak troli dengan daya 500 N pada sudut 60° dari lantai\n\nApakah daya bersih yang dikenakan pada troli secara mengufuk?",
+      "options": [
+        {
+          "label": "A",
+          "text": "50 N"
+        },
+        {
+          "label": "B",
+          "text": "250 N"
+        },
+        {
+          "label": "C",
+          "text": "433 N"
+        },
+        {
+          "label": "D",
+          "text": "866 N"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Daya mengufuk ialah komponen daya yang selari dengan lantai: Fx = F kos 60° = 500 × 0.5 = 250 N. Nilai 433 N ialah komponen menegak F sin 60°. Jawapan: B",
+      "explanations": {
+        "ms": "Daya mengufuk ialah komponen daya yang selari dengan lantai: Fx = F kos 60° = 500 × 0.5 = 250 N. Nilai 433 N ialah komponen menegak F sin 60°. Jawapan: B",
+        "en": "The horizontal component is F cos 60° = 500 × 0.5 = 250 N; the 433 N choice is the vertical component F sin 60°. Answer: B",
+        "zh": "水平方向的净力是推力沿地面的分量：Fx = F kos 60° = 500 × 0.5 = 250 N。433 N 是竖直分量 F sin 60°，866 N 是两倍的 cos 分量，都不是水平净力。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-21",
+      "questionNo": 21,
+      "questionText": "Rajah 14 menunjukkan dua gerabak, R dan S yang ditarik dengan daya, F yang sama. Dalam tempoh masa 30 saat, jarak yang dilalui oleh gerabak R dan gerabak S ialah 5 m dan 2 m masing-masing.\n\nRajah 14: Gerabak R ditarik dengan daya F | Gerabak S ditarik dengan daya F yang sama\n\nAntara yang berikut, yang manakah penyataan yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peningkatan jisim beban akan meningkatkan pecutan gerabak"
+        },
+        {
+          "label": "B",
+          "text": "Pengurangan halaju akan meningkatkan pecutan gerabak"
+        },
+        {
+          "label": "C",
+          "text": "Peningkatan halaju akan mengurangkan pecutan gerabak"
+        },
+        {
+          "label": "D",
+          "text": "Pengurangan jisim beban akan meningkatkan pecutan gerabak"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Daya F sama, gerabak R bergerak 5 m manakala S hanya 2 m dalam 30 s, jadi S lebih berat dan pecutannya lebih kecil. Dari F = ma, pecutan berkadar songsang dengan jisim: mengurangkan jisim beban meningkatkan pecutan. Jawapan: D",
+      "explanations": {
+        "ms": "Daya F sama, gerabak R bergerak 5 m manakala S hanya 2 m dalam 30 s, jadi S lebih berat dan pecutannya lebih kecil. Dari F = ma, pecutan berkadar songsang dengan jisim: mengurangkan jisim beban meningkatkan pecutan. Jawapan: D",
+        "en": "With the same force F, wagon R covers 5 m while S covers only 2 m in 30 s, so S is heavier and has the smaller acceleration. From F = ma, acceleration is inversely proportional to mass, so reducing the load mass increases the acceleration. Answer: D",
+        "zh": "拉力 F 相同，30 秒内 R 走 5 m 而 S 只走 2 m，说明 S 更重、pecutan 更小。由 F = ma，加速度与jisim 成反比：减小载重质量就会增大加速度。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Rajah 15 menunjukkan suatu objek yang beratnya 1 000 N ditarik dengan daya 850 N melalui satu satah condong bersudut 30°. Daya geseran yang bertindak ke atas objek tersebut ialah 150 N.\n\nRajah 15: Objek di atas satah condong 30° — berat 1 000 N, daya tarikan 850 N, daya geseran 150 N\n\nBerapakah daya paduan yang bertindak pada objek itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "200 N"
+        },
+        {
+          "label": "B",
+          "text": "500 N"
+        },
+        {
+          "label": "C",
+          "text": "600 N"
+        },
+        {
+          "label": "D",
+          "text": "1 200 N"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Daya paduan = W sin 30° + F - daya geseran = 1 000 × 0.5 + 850 - 150 = 500 + 850 - 150 = 1 200 N. Jawapan: D",
+      "explanations": {
+        "ms": "Daya paduan = W sin 30° + F - daya geseran = 1 000 × 0.5 + 850 - 150 = 500 + 850 - 150 = 1 200 N. Jawapan: D",
+        "en": "Resultant force = W sin 30° + F - friction = 1 000 × 0.5 + 850 - 150 = 500 + 850 - 150 = 1 200 N. Answer: D",
+        "zh": "合力（daya paduan）= W sin 30° + F − daya geseran = 1000 × 0.5 + 850 − 150 = 500 + 850 − 150 = 1200 N。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Rajah 16 menunjukkan sebuah barometer yang diletakkan dalam lombong bawah tanah.\n\nRajah 16: Barometer merkuri — vakum di bahagian atas tiub, ruang vakum 10 cm di atas turus merkuri, turus merkuri 90 cm, bekas merkuri dengan kedalaman 5 cm\n\nApakah tekanan atmosfera di dalam lombong bawah tanah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 cmHg"
+        },
+        {
+          "label": "B",
+          "text": "85 cmHg"
+        },
+        {
+          "label": "C",
+          "text": "90 cmHg"
+        },
+        {
+          "label": "D",
+          "text": "100 cmHg"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tekanan atmosfera di dalam lombong diimbangi oleh turus merkuri. Ketinggian turus merkuri dari paras merkuri dalam bekas hingga ke puncak turus ialah 90 cm, maka tekanan atmosfera = 90 cmHg. Jawapan: C",
+      "explanations": {
+        "ms": "Tekanan atmosfera di dalam lombong diimbangi oleh turus merkuri. Ketinggian turus merkuri dari paras merkuri dalam bekas hingga ke puncak turus ialah 90 cm, maka tekanan atmosfera = 90 cmHg. Jawapan: C",
+        "en": "The atmospheric pressure in the mine is balanced by the mercury column. The height of the column from the mercury level in the container to its top is 90 cm, so the atmospheric pressure is 90 cmHg. Answer: C",
+        "zh": "矿井内的大气压由 merkuri 水银柱平衡。水银柱从容器内液面到柱顶的高度是 90 cm，所以大气压 = 90 cmHg。10 cm 是柱顶真空段长度、5 cm 是容器内水银深度，都不是读压用的高度。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-24",
+      "questionNo": 24,
+      "questionText": "Rajah 17 menunjukkan dua akuarium berbeza bentuk diisi dengan air pada paras yang sama.\n\nRajah 17: Akuarium sempit dan akuarium lebar — paras air sama tinggi, ikan berada pada kedalaman 12 cm dalam kedua-dua akuarium\n\nTekanan ke atas ikan dipengaruhi oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "isi padu air"
+        },
+        {
+          "label": "B",
+          "text": "jisim ikan"
+        },
+        {
+          "label": "C",
+          "text": "diameter bekas"
+        },
+        {
+          "label": "D",
+          "text": "kedalaman ikan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tekanan bendalir P = ρgh hanya bergantung pada ketumpatan, pecutan graviti dan kedalaman. Kedua-dua akuarium mempunyai paras air yang sama dan ikan berada 12 cm di bawah permukaan, maka tekanan ke atas ikan ditentukan oleh kedalaman ikan. Jawapan: D",
+      "explanations": {
+        "ms": "Tekanan bendalir P = ρgh hanya bergantung pada ketumpatan, pecutan graviti dan kedalaman. Kedua-dua akuarium mempunyai paras air yang sama dan ikan berada 12 cm di bawah permukaan, maka tekanan ke atas ikan ditentukan oleh kedalaman ikan. Jawapan: D",
+        "en": "Fluid pressure P = ρgh depends only on density, gravitational acceleration and depth. Both aquariums have the same water level and the fish are 12 cm below the surface, so the pressure on the fish is fixed by the depth of the fish. Answer: D",
+        "zh": "液体压强 P = ρgh 只与密度、重力加速度和 kedalaman 深度有关。两个水族箱水面一样高、鱼都在水面下 12 cm，所以压在鱼身上的压强由鱼的深度决定，与容器形状、水量无关。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-25",
+      "questionNo": 25,
+      "questionText": "Rajah 18 menunjukkan satu model jek hidraulik. Tekanan yang dikenakan di R ialah 150 N cm-2.\n\nRajah 18: Jek hidraulik — omboh kecil di R, omboh besar dengan luas permukaan 200 cm2, injap A, injap B, tangki minyak, pemegang\n\nBerapakah berat maksimum yang boleh diangkat oleh omboh besar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "133 N"
+        },
+        {
+          "label": "B",
+          "text": "350 N"
+        },
+        {
+          "label": "C",
+          "text": "7 500 N"
+        },
+        {
+          "label": "D",
+          "text": "30 000 N"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tekanan dipindahkan tanpa berkurang dalam bendalir tertutup: P = F/A, maka F = P × A = 150 N cm-2 × 200 cm2 = 30 000 N. Berat maksimum yang boleh diangkat ialah 30 000 N. Jawapan: D",
+      "explanations": {
+        "ms": "Tekanan dipindahkan tanpa berkurang dalam bendalir tertutup: P = F/A, maka F = P × A = 150 N cm-2 × 200 cm2 = 30 000 N. Berat maksimum yang boleh diangkat ialah 30 000 N. Jawapan: D",
+        "en": "Pressure is transmitted undiminished in a closed fluid: P = F/A, so F = P × A = 150 N cm-2 × 200 cm2 = 30 000 N, the maximum weight the large piston can lift. Answer: D",
+        "zh": "密闭液体把压强原样传递：P = F/A，所以 F = P × A = 150 N cm⁻² × 200 cm² = 30 000 N，也就是 omboh besar 最多能顶起 30 000 N 的重量。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-26",
+      "questionNo": 26,
+      "questionText": "Rajah 19 menunjukkan sebuah belon udara panas yang berjisim 250 kg.\n\nRajah 19: Belon udara panas — daya apungan 2 400 N, berat 2 500 N\n\nBerapakah pecutan belon udara panas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.4 m s-2"
+        },
+        {
+          "label": "B",
+          "text": "2.5 m s-2"
+        },
+        {
+          "label": "C",
+          "text": "8.6 m s-2"
+        },
+        {
+          "label": "D",
+          "text": "9.6 m s-2"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya paduan = berat - daya apungan = 2 500 - 2 400 = 100 N ke bawah. Dari F = ma dengan m = 250 kg: a = 100/250 = 0.4 m s-2. Jawapan: A",
+      "explanations": {
+        "ms": "Daya paduan = berat - daya apungan = 2 500 - 2 400 = 100 N ke bawah. Dari F = ma dengan m = 250 kg: a = 100/250 = 0.4 m s-2. Jawapan: A",
+        "en": "Resultant force = weight - buoyant force = 2 500 - 2 400 = 100 N downwards. From F = ma with m = 250 kg: a = 100/250 = 0.4 m s-2. Answer: A",
+        "zh": "合力 = berat 重量 − daya apungan 浮力 = 2500 − 2400 = 100 N，方向向下。由 F = ma，m = 250 kg，得 a = 100/250 = 0.4 m s⁻²。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Rajah 20 menunjukkan susunan radas untuk menerangkan kelakuan objek bercas dalam medan elektrik. Bola polistirena bersalut logam disentuhkan pada plat positif.\n\nRajah 20: Dua plat logam disambung ke bekalan V.L.T, bola polistirena bersalut cat logam digantung dengan benang nilon di antara plat\n\nFrekuensi ayunan bola polistirena bertambah apabila",
+      "options": [
+        {
+          "label": "A",
+          "text": "panjang benang nilon bertambah"
+        },
+        {
+          "label": "B",
+          "text": "jisim bola polistirena bertambah"
+        },
+        {
+          "label": "C",
+          "text": "jarak antara plat logam bertambah"
+        },
+        {
+          "label": "D",
+          "text": "beza keupayaan antara plat logam bertambah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bola ditarik oleh daya elektrik F = qE. Apabila beza keupayaan antara plat bertambah, kekuatan medan elektrik E = V/d bertambah, daya bertambah dan ayunan jadi lebih laju. Menambah panjang benang atau jisim bola hanya memperlahankan ayunan. Jawapan: D",
+      "explanations": {
+        "ms": "Bola ditarik oleh daya elektrik F = qE. Apabila beza keupayaan antara plat bertambah, kekuatan medan elektrik E = V/d bertambah, daya bertambah dan ayunan jadi lebih laju. Menambah panjang benang atau jisim bola hanya memperlahankan ayunan. Jawapan: D",
+        "en": "The ball is driven by the electric force F = qE. When the potential difference between the plates increases, the field strength E = V/d increases, the force grows and the oscillation becomes faster. A longer thread or a heavier ball only slows the oscillation down. Answer: D",
+        "zh": "小球受电场力 F = qE 作用。两板间 beza keupayaan（电势差）增大时，场强 E = V/d 增大，电场力变大，ayunan 摆动加快、frekuensi 增大。加长 benang nilon 或加大球的质量只会让摆动变慢。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-28",
+      "questionNo": 28,
+      "questionText": "Rajah 21 menunjukkan dua litar elektrik A dan B yang mengandungi sel kering dan mentol yang serupa. Wayar penyambung dalam kedua-dua litar diperbuat daripada bahan dan panjang yang sama tetapi ketebalan yang berbeza. Mentol dalam litar B menyala lebih cerah.\n\nRajah 21: Litar A dengan wayar penyambung nipis | Litar B dengan wayar penyambung tebal\n\nHubungan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semakin bertambah ketebalan dawai, semakin berkurang arus"
+        },
+        {
+          "label": "B",
+          "text": "Semakin bertambah ketebalan dawai, semakin berkurang rintangan"
+        },
+        {
+          "label": "C",
+          "text": "Semakin berkurang ketebalan dawai, kecerahan mentol bertambah"
+        },
+        {
+          "label": "D",
+          "text": "Semakin berkurang ketebalan dawai, beza keupayaan merentasi mentol berkurang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dawai litar B lebih tebal, maka rintangannya lebih kecil (R = ρl/A). Rintangan jumlah litar berkurang, arus bertambah, beza keupayaan merentasi mentol bertambah dan mentol menyala lebih cerah. Jadi semakin tebal dawai, semakin kecil rintangan. Jawapan: B",
+      "explanations": {
+        "ms": "Dawai litar B lebih tebal, maka rintangannya lebih kecil (R = ρl/A). Rintangan jumlah litar berkurang, arus bertambah, beza keupayaan merentasi mentol bertambah dan mentol menyala lebih cerah. Jadi semakin tebal dawai, semakin kecil rintangan. Jawapan: B",
+        "en": "The wire in circuit B is thicker, so its resistance is smaller (R = ρl/A). The total resistance falls, the current rises, the potential difference across the bulb rises and the bulb glows brighter. Hence the thicker the wire, the lower the resistance. Answer: B",
+        "zh": "litar B 的导线更粗，电阻更小（R = ρl/A）。总电阻变小，arus 电流变大，灯泡两端的电势差变大，所以更亮。结论是 dawai 越 tebal 电阻越 kecil。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-29",
+      "questionNo": 29,
+      "questionText": "Rajah 22 menunjukkan satu cerek elektrik dengan voltan 240 V, rintangan 25 Ω dan arus 9.6 A.\n\nRajah 22: Cerek elektrik\n\nBerapakah jumlah kuasa yang dilesapkan oleh cerek itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "25 W"
+        },
+        {
+          "label": "B",
+          "text": "240 W"
+        },
+        {
+          "label": "C",
+          "text": "2 304 W"
+        },
+        {
+          "label": "D",
+          "text": "6 000 W"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kuasa yang dilesapkan P = V2/R = (240)2/25 = 2 304 W. Nilai ini sama dengan P = VI = 240 × 9.6 = 2 304 W. Jawapan: C",
+      "explanations": {
+        "ms": "Kuasa yang dilesapkan P = V2/R = (240)2/25 = 2 304 W. Nilai ini sama dengan P = VI = 240 × 9.6 = 2 304 W. Jawapan: C",
+        "en": "Power dissipated P = V2/R = (240)2/25 = 2 304 W, which equals P = VI = 240 × 9.6 = 2 304 W. Answer: C",
+        "zh": "耗散功率 P = V²/R = 240²/25 = 2304 W，与 P = VI = 240 × 9.6 = 2304 W 结果一致，可以互相验算。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-30",
+      "questionNo": 30,
+      "questionText": "Rajah 23 menunjukkan graf beza keupayaan, V melawan arus, I.\n\nRajah 23: Graf V melawan I — pintasan paksi-V ialah 3.0 V pada I = 0, dan V = 0.5 V apabila I = 3.0 A\n\nBerapakah magnitud rintangan dalam, r?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.17 Ω"
+        },
+        {
+          "label": "B",
+          "text": "0.83 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1.00 Ω"
+        },
+        {
+          "label": "D",
+          "text": "1.20 Ω"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rintangan dalam r ialah nilai mutlak kecerunan graf V melawan I: r = (3.0 - 0.5)/(3.0 - 0) = 2.5/3.0 = 0.83 Ω. Pintasan-V 3.0 V ialah daya gerak elektrik sel. Jawapan: B",
+      "explanations": {
+        "ms": "Rintangan dalam r ialah nilai mutlak kecerunan graf V melawan I: r = (3.0 - 0.5)/(3.0 - 0) = 2.5/3.0 = 0.83 Ω. Pintasan-V 3.0 V ialah daya gerak elektrik sel. Jawapan: B",
+        "en": "The internal resistance r is the magnitude of the gradient of the V against I graph: r = (3.0 - 0.5)/(3.0 - 0) = 2.5/3.0 = 0.83 Ω. The V-intercept of 3.0 V is the e.m.f. of the cell. Answer: B",
+        "zh": "内阻 rintangan dalam r 等于 V 对 I 图线斜率的绝对值：r = (3.0 − 0.5)/(3.0 − 0) = 2.5/3.0 = 0.83 Ω。纵轴截距 3.0 V 是电池的 daya gerak elektrik（电动势）。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-31",
+      "questionNo": 31,
+      "questionText": "Rajah 24 menunjukkan sebuah penjana elektrik.\n\nRajah 24: Penjana — magnet S/S dan U/N, gegelung berputar, gelang gelincir, berus karbon, perintang R\n\nApakah jenis arus yang mengalir dalam perintang R dan magnitud arus aruhan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Maksimum"
+        },
+        {
+          "label": "B",
+          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Minimum"
+        },
+        {
+          "label": "C",
+          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Maksimum"
+        },
+        {
+          "label": "D",
+          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Minimum"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Gelang gelincir (split ring) dalam penjana ini menukar sambungan setiap setengah putaran, jadi arus dalam perintang R ialah arus terus (a.t). Gegelung dalam kedudukan mengufuk memotong fluks magnet paling banyak, maka arus aruhan maksimum. Jawapan: A",
+      "explanations": {
+        "ms": "Gelang gelincir (split ring) dalam penjana ini menukar sambungan setiap setengah putaran, jadi arus dalam perintang R ialah arus terus (a.t). Gegelung dalam kedudukan mengufuk memotong fluks magnet paling banyak, maka arus aruhan maksimum. Jawapan: A",
+        "en": "The split ring reverses the connections every half turn, so the current in resistor R is direct current (d.c). With the coil in the horizontal position it cuts the most magnetic flux, so the induced current is maximum. Answer: A",
+        "zh": "这台发电机的 gelang gelincir（split ring，换向器）每半圈换一次接线，所以流过 perintang R 的是 arus terus（a.t，直流）。线圈处于水平位置时切割磁感线最多，arus aruhan 达到 maksimum。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Rajah 26 menunjukkan dua buah transformer X dan Y yang mempunyai voltan output yang berlainan. Bilangan lilitan di kedua-dua transformer adalah sama.\n\nRajah 26: Transformer X — input 240 V, output 450 V | Transformer Y — input 240 V, output 480 V\n\nPasangan faktor yang manakah adalah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Transformer X: Menggunakan gegelung dawai kuprum | Transformer Y: Menggunakan gegelung dawai nikrom"
+        },
+        {
+          "label": "B",
+          "text": "Transformer X: Menggunakan teras besi berlamina | Transformer Y: Menggunakan teras besi padu"
+        },
+        {
+          "label": "C",
+          "text": "Transformer X: Menggunakan teras besi keluli | Transformer Y: Menggunakan teras besi lembut"
+        },
+        {
+          "label": "D",
+          "text": "Transformer X: Menggunakan diameter dawai gegelung lebih besar | Transformer Y: Menggunakan diameter dawai gegelung lebih kecil"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kedua-dua transformer mempunyai bilangan lilitan yang sama, jadi voltan output berbeza hanya disebabkan kehilangan tenaga dalam teras. Teras besi lembut memberi kehilangan hysteresis lebih kecil, maka transformer Y (480 V) menggunakan teras besi lembut dan X (450 V) menggunakan teras besi keluli. Hanya pasangan C sepadan. Jawapan: C",
+      "explanations": {
+        "ms": "Kedua-dua transformer mempunyai bilangan lilitan yang sama, jadi voltan output berbeza hanya disebabkan kehilangan tenaga dalam teras. Teras besi lembut memberi kehilangan hysteresis lebih kecil, maka transformer Y (480 V) menggunakan teras besi lembut dan X (450 V) menggunakan teras besi keluli. Hanya pasangan C sepadan. Jawapan: C",
+        "en": "Both transformers have the same number of turns, so the different output voltage must come from energy loss in the core. A soft iron core gives a smaller hysteresis loss, so transformer Y (480 V) uses a soft iron core and X (450 V) uses a steel core; only pair C matches. Answer: C",
+        "zh": "两个变压器匝数相同，输出电压不同只能由铁芯的能量损耗造成。teras besi lembut（软铁芯）的磁滞损耗更小，所以输出较高的 Y（480 V）配软铁芯、输出较低的 X（450 V）配 teras besi keluli（钢芯）。只有 C 这一对符合。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-37",
+      "questionNo": 37,
+      "questionText": "Suatu bahan radioaktif yang kuat dalam keadaan pepejal perlu dipindahkan dari satu tempat eksperimen ke dalam bekas penyimpanan.\n\nLangkah keselamatan manakah yang terbaik untuk mengendalikan situasi itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggunakan lengan robotik"
+        },
+        {
+          "label": "B",
+          "text": "Menggunakan forsep"
+        },
+        {
+          "label": "C",
+          "text": "Memakai lencana simbol radioaktif"
+        },
+        {
+          "label": "D",
+          "text": "Menyimpan bahan dalam bekas logam"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bahan radioaktif yang kuat tidak boleh dipegang terus. Menggunakan lengan robotik menjauhkan tubuh manusia daripada sumber sinaran ketika memindahkan bahan, jadi risiko pendedahan paling kecil. Forsep terlalu dekat dan lencana tidak melindungi. Jawapan: A",
+      "explanations": {
+        "ms": "Bahan radioaktif yang kuat tidak boleh dipegang terus. Menggunakan lengan robotik menjauhkan tubuh manusia daripada sumber sinaran ketika memindahkan bahan, jadi risiko pendedahan paling kecil. Forsep terlalu dekat dan lencana tidak melindungi. Jawapan: A",
+        "en": "A strong radioactive solid must not be handled directly. Using robotic arms keeps the human body away from the source while the material is moved, so the exposure risk is smallest; forceps are far too close and a badge gives no shielding. Answer: A",
+        "zh": "强放射性固体不能直接用手接触。用 lengan robotik（机械臂）搬运可以让人体远离放射源，把受照风险降到最低；forsep 镊子离得太近，戴 lencana 徽章完全没有屏蔽作用。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-38",
+      "questionNo": 38,
+      "questionText": "Rajah 30 menunjukkan sebuah reaktor nuklear untuk menjana tenaga elektrik.\n\nRajah 30: Reaktor nuklear — rod uranium, rod kawalan boron, moderator grafit, air\n\nAntara yang berikut, yang manakah merupakan pasangan yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahagian: Moderator grafit | Fungsi: Menurunkan suhu reaktor"
+        },
+        {
+          "label": "B",
+          "text": "Bahagian: Rod kawalan boron | Fungsi: Memperlahankan kelajuan neutron"
+        },
+        {
+          "label": "C",
+          "text": "Bahagian: Moderator grafit | Fungsi: Menghalang kebocoran sinar radioaktif"
+        },
+        {
+          "label": "D",
+          "text": "Bahagian: Rod kawalan boron | Fungsi: Serap neutron berlebihan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rod kawalan boron menyerap neutron berlebihan untuk mengawal kadar pembelahan nukleus. Moderator grafit memperlahankan neutron, bukan menurunkan suhu reaktor atau menghalang kebocoran sinaran. Jadi pasangan yang betul ialah rod kawalan boron - serap neutron berlebihan. Jawapan: D",
+      "explanations": {
+        "ms": "Rod kawalan boron menyerap neutron berlebihan untuk mengawal kadar pembelahan nukleus. Moderator grafit memperlahankan neutron, bukan menurunkan suhu reaktor atau menghalang kebocoran sinaran. Jadi pasangan yang betul ialah rod kawalan boron - serap neutron berlebihan. Jawapan: D",
+        "en": "The boron control rod absorbs the excess neutrons to control the rate of nuclear fission. The graphite moderator slows neutrons down; it neither lowers the reactor temperature nor blocks radiation leakage. The correct match is boron control rod - absorb excess neutrons. Answer: D",
+        "zh": "控制棒（rod kawalan boron）吸收多余中子，控制核裂变速率；moderator grafit（石墨慢化剂）的作用是减慢中子，既不降温也挡不住辐射外泄。所以正确配对是控制棒—serap neutron berlebihan。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Antara yang berikut, yang manakah kelebihan menggunakan bahan api nuklear berbanding dengan bahan api fosil untuk menjana tenaga elektrik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengurangkan pemanasan global"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga yang boleh diperbaharui"
+        },
+        {
+          "label": "C",
+          "text": "Kurang impak persekitaran"
+        },
+        {
+          "label": "D",
+          "text": "Kos sumber yang tinggi"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bahan api nuklear menghasilkan tenaga tanpa gas rumah hijau dan tanpa jelaga, jadi impak kepada persekitaran lebih kecil berbanding bahan api fosil. Ia bukan tenaga boleh diperbaharui dan kos pembinaan reaktor tinggi. Jawapan: C",
+      "explanations": {
+        "ms": "Bahan api nuklear menghasilkan tenaga tanpa gas rumah hijau dan tanpa jelaga, jadi impak kepada persekitaran lebih kecil berbanding bahan api fosil. Ia bukan tenaga boleh diperbaharui dan kos pembinaan reaktor tinggi. Jawapan: C",
+        "en": "Nuclear fuel generates energy without greenhouse gases or soot, so its impact on the environment is smaller than that of fossil fuels. It is not a renewable source and the cost of building a reactor is high. Answer: C",
+        "zh": "核燃料发电不排放温室气体、不产生烟尘，对 persekitaran 环境的冲击比 bahan api fosil 小。它并不是 tenaga boleh diperbaharui（可再生能源），反应堆建设成本也很高。所以答案是 kurang impak persekitaran。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-40",
+      "questionNo": 40,
+      "questionText": "Antara yang berikut, yang manakah terlibat dalam proses pelakuran nukleus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kripton"
+        },
+        {
+          "label": "B",
+          "text": "Barium"
+        },
+        {
+          "label": "C",
+          "text": "Hidrogen"
+        },
+        {
+          "label": "D",
+          "text": "Uranium"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pelakuran nukleus ialah penggabungan nukleus ringan menjadi nukleus yang lebih berat sambil membebaskan tenaga. Hidrogen (isotop deuterium dan tritium) ialah bahan api yang terlibat; kripton, barium dan uranium terlibat dalam pembelahan. Jawapan: C",
+      "explanations": {
+        "ms": "Pelakuran nukleus ialah penggabungan nukleus ringan menjadi nukleus yang lebih berat sambil membebaskan tenaga. Hidrogen (isotop deuterium dan tritium) ialah bahan api yang terlibat; kripton, barium dan uranium terlibat dalam pembelahan. Jawapan: C",
+        "en": "Nuclear fusion joins light nuclei into a heavier nucleus while releasing energy. Hydrogen (the deuterium and tritium isotopes) is the fuel involved; krypton, barium and uranium appear in fission. Answer: C",
+        "zh": "pelakuran nukleus（核聚变）是轻核结合成更重的核并释放能量，参与的燃料是 hidrogen 氢（氘与氚）。kripton 氪、barium 钡、uranium 铀都是核裂变那边的元素。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.26.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    4,
+    7,
+    12,
+    13,
+    15,
+    32,
+    34,
+    35,
+    36
+  ],
+  "omittedNote": "9 soalan tidak dimasukkan: Q4 dan Q7 kerana pilihan jawapan itu sendiri berupa graf; Q12 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q13 (bandul Barton) kerana jawapannya bergantung pada perbandingan panjang tali pada rajah dan pilihan A serta B kedua-duanya boleh dipertahankan dari segi fizik; Q15 kerana kunci penerbit menjawab A (gelombang ultrasonik) sedangkan 2.4 GHz ialah gelombang elektromagnet mikro, jadi kunci itu bercanggah dengan fizik; Q32 kerana B dan D kedua-duanya betul (F = BIL: medan magnet lebih kuat atau konduktor lebih panjang sama-sama menambah daya lastik); Q34, Q35 dan Q36 kerana arah arus / kekutuban hanya boleh dibaca daripada leraian litar pada rajah. / 9 questions are omitted: Q4 and Q7 offer graphs as the options; Q12 prints only three options while this app requires four; Q13 (Barton pendulum) needs a visual comparison of thread lengths and both A and B are defensible; Q15's publisher key (ultrasonic wave) contradicts the 2.4 GHz electromagnetic data in the stem; Q32 has two correct options (F = BIL); Q34, Q35 and Q36 depend on the circuit layout printed in the drawing. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, \"2021 SPM - 2022 SPM Fizik K1+K2 Jawapan\" (J1–J4 = 2021 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}
