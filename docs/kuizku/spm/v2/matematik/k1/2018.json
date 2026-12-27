@@ -1,0 +1,1365 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2018,
+  "questionCount": 25,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-01",
+      "questionNo": 1,
+      "questionText": "Bundarkan 890486 betul kepada tiga angka bererti.",
+      "options": [
+        {
+          "label": "A",
+          "text": "890"
+        },
+        {
+          "label": "B",
+          "text": "891"
+        },
+        {
+          "label": "C",
+          "text": "890 000"
+        },
+        {
+          "label": "D",
+          "text": "891 000"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tiga angka bererti bermaksud tiga digit pertama yang bukan sifar, iaitu 8, 9 dan 0. Digit selepasnya ialah 4, jadi nilai kekal dan sifar mengisi tempat berikut: 890 000. A dan B salah kerana hanya mengekalkan tiga digit tanpa mengisi tempat perpuluhan. Jawapan: C",
+      "explanations": {
+        "ms": "Tiga angka bererti bermaksud tiga digit pertama yang bukan sifar, iaitu 8, 9 dan 0. Digit selepasnya ialah 4, jadi nilai kekal dan sifar mengisi tempat berikut: 890 000. A dan B salah kerana hanya mengekalkan tiga digit tanpa mengisi tempat perpuluhan. Jawapan: C",
+        "en": "Three significant figures means the first three non-zero digits, namely 8, 9 and 0. The next digit is 4, so no rounding up is needed and zeros fill the remaining places: 890 000. A and B are wrong because they keep only three digits without filling the place values. Answer: C",
+        "zh": "三位有效数字指前三个非零数字 8、9、0。下一位是 4，小于 5，不需进位，其余位用 0 补满：890 000。A 与 B 只留三个数字、没有补位，数值差了一千倍。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan empat keping kad berlabel dengan nombor yang disusun dengan turutan menaik.\n(Rajah 1: kad berturutan — 1583 · 4962 · Q · 6007)\nAntara berikut, yang manakah mewakili Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.32 × 10⁴"
+        },
+        {
+          "label": "B",
+          "text": "5.32 × 10³"
+        },
+        {
+          "label": "C",
+          "text": "5.32 × 10⁻³"
+        },
+        {
+          "label": "D",
+          "text": "5.32 × 10⁻⁴"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Empat kad disusun menaik: 1 583 < 4 962 < Q < 6 007. Jadi Q mesti antara 4 962 dan 6 007, iaitu 5 320. Dalam bentuk piawai 5 320 = 5.32 × 10³. A (53 200) terlalu besar, C dan D terlalu kecil. Jawapan: B",
+      "explanations": {
+        "ms": "Empat kad disusun menaik: 1 583 < 4 962 < Q < 6 007. Jadi Q mesti antara 4 962 dan 6 007, iaitu 5 320. Dalam bentuk piawai 5 320 = 5.32 × 10³. A (53 200) terlalu besar, C dan D terlalu kecil. Jawapan: B",
+        "en": "The four cards are in ascending order: 1 583 < 4 962 < Q < 6 007, so Q must lie between 4 962 and 6 007, that is 5 320. In standard form 5 320 = 5.32 × 10³. A (53 200) is too big while C and D are far too small. Answer: B",
+        "zh": "四张卡按升序排列：1 583 < 4 962 < Q < 6 007，所以 Q 必须落在 4 962 与 6 007 之间，即 5 320。写成标准形式 5 320 = 5.32 × 10³。A 是 53 200 太大，C、D 又太小。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-03",
+      "questionNo": 3,
+      "questionText": "Puan Normah membungkus 25 kg manisan sempena perkahwinan anak perempuannya. Kesemua manisan tersebut dimasukkan ke dalam 200 bekas kecil dan diagihkan kepada tetamu.\nHitung purata jisim, dalam g, manisan dalam setiap bekas.",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 × 10⁻³"
+        },
+        {
+          "label": "B",
+          "text": "1.25 × 10⁻²"
+        },
+        {
+          "label": "C",
+          "text": "1.25 × 10²"
+        },
+        {
+          "label": "D",
+          "text": "8 × 10³"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tukar unit dahulu: 25 kg = 25 000 g. Purata jisim = 25 000 g ÷ 200 = 125 g. Dalam bentuk piawai 125 = 1.25 × 10², dan kerana soalan meminta dalam g, jawapannya 1.25 × 10². Jawapan: C",
+      "explanations": {
+        "ms": "Tukar unit dahulu: 25 kg = 25 000 g. Purata jisim = 25 000 g ÷ 200 = 125 g. Dalam bentuk piawai 125 = 1.25 × 10², dan kerana soalan meminta dalam g, jawapannya 1.25 × 10². Jawapan: C",
+        "en": "Convert the unit first: 25 kg = 25 000 g. Average mass = 25 000 g ÷ 200 = 125 g. In standard form 125 = 1.25 × 10², and since grams are required the answer is 1.25 × 10². Answer: C",
+        "zh": "先换单位：25 kg = 25 000 g。平均质量 = 25 000 g ÷ 200 = 125 g。写成标准形式 125 = 1.25 × 10²。题目要求以 g 作答，所以不再换算。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-04",
+      "questionNo": 4,
+      "questionText": "Diberi bahawa P₅ = 347₈, cari nilai P.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1344"
+        },
+        {
+          "label": "B",
+          "text": "1411"
+        },
+        {
+          "label": "C",
+          "text": "2342"
+        },
+        {
+          "label": "D",
+          "text": "3413"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "347₈ = 3 × 8² + 4 × 8 + 7 = 192 + 32 + 7 = 231. Tukar 231 ke asas 5: 231 ÷ 125 = 1 baki 106; 106 ÷ 25 = 4 baki 6; 6 ÷ 5 = 1 baki 1; 1 ÷ 1 = 1. Jadi 231 = 1411₅, iaitu P = 1411. Jawapan: B",
+      "explanations": {
+        "ms": "347₈ = 3 × 8² + 4 × 8 + 7 = 192 + 32 + 7 = 231. Tukar 231 ke asas 5: 231 ÷ 125 = 1 baki 106; 106 ÷ 25 = 4 baki 6; 6 ÷ 5 = 1 baki 1; 1 ÷ 1 = 1. Jadi 231 = 1411₅, iaitu P = 1411. Jawapan: B",
+        "en": "347₈ = 3 × 8² + 4 × 8 + 7 = 192 + 32 + 7 = 231. Converting 231 to base 5: 231 ÷ 125 = 1 remainder 106; 106 ÷ 25 = 4 remainder 6; 6 ÷ 5 = 1 remainder 1; 1 ÷ 1 = 1, giving 1411₅. So P = 1411. Answer: B",
+        "zh": "先化八进制：347₈ = 3 × 64 + 4 × 8 + 7 = 192 + 32 + 7 = 231。再把 231 化五进制：231 ÷ 125 = 1 余 106，106 ÷ 25 = 4 余 6，6 ÷ 5 = 1 余 1，1 ÷ 1 = 1，得 1411₅，所以 P = 1411。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-05",
+      "questionNo": 5,
+      "questionText": "101110₂ − 10111₂ = 1p1q1₂\nCari nilai p dan nilai q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = 0, q = 0"
+        },
+        {
+          "label": "B",
+          "text": "p = 0, q = 1"
+        },
+        {
+          "label": "C",
+          "text": "p = 1, q = 0"
+        },
+        {
+          "label": "D",
+          "text": "p = 1, q = 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "101110₂ = 32 + 8 + 4 + 2 = 46 dan 10111₂ = 16 + 4 + 2 + 1 = 23, jadi 46 − 23 = 23. Dalam asas dua, 23 = 16 + 4 + 2 + 1 = 10111₂. Bandingkan dengan 1p1q1₂: digit ke-3 dari kanan ialah p = 0 dan digit ke-2 ialah q = 1. Jawapan: B",
+      "explanations": {
+        "ms": "101110₂ = 32 + 8 + 4 + 2 = 46 dan 10111₂ = 16 + 4 + 2 + 1 = 23, jadi 46 − 23 = 23. Dalam asas dua, 23 = 16 + 4 + 2 + 1 = 10111₂. Bandingkan dengan 1p1q1₂: digit ke-3 dari kanan ialah p = 0 dan digit ke-2 ialah q = 1. Jawapan: B",
+        "en": "101110₂ = 46 and 10111₂ = 23, so the difference is 23. In base two, 23 = 16 + 4 + 2 + 1 = 10111₂. Matching 1p1q1₂ position by position, p = 0 and q = 1. Answer: B",
+        "zh": "先化十进制：101110₂ = 46，10111₂ = 23，相减得 23。再把 23 化二进制：16 + 4 + 2 + 1 = 10111₂。与 1p1q1₂ 逐位对照，第三位 p = 0、第二位 q = 1。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-09",
+      "questionNo": 9,
+      "questionText": "P ialah satu translasi (−2, 3) dan Q ialah satu putaran 90° ikut arah jam pada asalan.\nNyatakan koordinat imej bagi titik (2, 5) di bawah gabungan penjelmaan PQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(−8, 0)"
+        },
+        {
+          "label": "B",
+          "text": "(8, 0)"
+        },
+        {
+          "label": "C",
+          "text": "(3, 1)"
+        },
+        {
+          "label": "D",
+          "text": "(7, 1)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gabungan PQ bermaksud Q dikenakan dahulu, kemudian P. Putaran 90° ikut arah jam pada asalan memetakan (x, y) kepada (y, −x), jadi (2, 5) → (5, −2). Kemudian translasi (−2, 3) memberi (5 − 2, −2 + 3) = (3, 1). Jawapan: C",
+      "explanations": {
+        "ms": "Gabungan PQ bermaksud Q dikenakan dahulu, kemudian P. Putaran 90° ikut arah jam pada asalan memetakan (x, y) kepada (y, −x), jadi (2, 5) → (5, −2). Kemudian translasi (−2, 3) memberi (5 − 2, −2 + 3) = (3, 1). Jawapan: C",
+        "en": "The combined transformation PQ applies Q first, then P. A clockwise rotation of 90° about the origin maps (x, y) to (y, −x), so (2, 5) → (5, −2). The translation (−2, 3) then gives (5 − 2, −2 + 3) = (3, 1). Answer: C",
+        "zh": "组合变换 PQ 表示先做 Q 再做 P。绕原点顺时针转 90° 把 (x, y) 映成 (y, −x)，所以 (2, 5) → (5, −2)；再平移 (−2, 3) 得 (5 − 2, −2 + 3) = (3, 1)。顺序颠倒会算错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-11",
+      "questionNo": 11,
+      "questionText": "Rajah 6 menunjukkan titik P pada suatu satah Cartes; θ ialah sudut yang ditandakan pada asalan O.\n(Rajah 6: P(−8, 15) dengan θ diukur dari paksi-x positif ke garis OP)\nCari nilai bagi kos θ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−8/15"
+        },
+        {
+          "label": "B",
+          "text": "−15/8"
+        },
+        {
+          "label": "C",
+          "text": "−8/17"
+        },
+        {
+          "label": "D",
+          "text": "−15/17"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "OP ialah hipotenus segi tiga tegak dengan sisi mengufuk 8 dan sisi tegak 15, jadi OP = √(8² + 15²) = √(64 + 225) = √289 = 17. Oleh sebab θ berada di kuadran kedua, kos θ = sisi bersebelahan ÷ hipotenus = −8/17. Jawapan: C",
+      "explanations": {
+        "ms": "OP ialah hipotenus segi tiga tegak dengan sisi mengufuk 8 dan sisi tegak 15, jadi OP = √(8² + 15²) = √(64 + 225) = √289 = 17. Oleh sebab θ berada di kuadran kedua, kos θ = sisi bersebelahan ÷ hipotenus = −8/17. Jawapan: C",
+        "en": "OP is the hypotenuse of a right triangle with horizontal side 8 and vertical side 15, so OP = √(8² + 15²) = √289 = 17. Because θ lies in the second quadrant, kos θ = adjacent ÷ hypotenuse = −8/17. Answer: C",
+        "zh": "OP 是直角三角形的斜边，水平边 8、竖直边 15，所以 OP = √(64 + 225) = √289 = 17。θ 落在第二象限，余弦为负：kos θ = 邻边 ÷ 斜边 = −8/17。A 与 B 用了错误的边，D 少了负号。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-14",
+      "questionNo": 14,
+      "questionText": "Rajah 8 menunjukkan sebatang tiang tegak, KT di atas tanah mengufuk yang diikat dengan dua utas tali, KJ dan KL.\n(Rajah 8: p dan q ialah sudut pada K di bawah garis mengufuk; s dan r ialah sudut pada J dan L di atas tanah)\nAntara berikut, yang manakah mempunyai nilai sudut yang sama dengan sudut tunduk L dari K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "p"
+        },
+        {
+          "label": "B",
+          "text": "q"
+        },
+        {
+          "label": "C",
+          "text": "r"
+        },
+        {
+          "label": "D",
+          "text": "s"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sudut tunduk L dari K ialah sudut di antara garis pandangan KL dengan garis mengufuk pada K. Sudut itu sama dengan sudut dongakan K dari L, iaitu sudut di antara LK dengan garis mengufuk pada L, yang ditandakan r. Jawapan: C",
+      "explanations": {
+        "ms": "Sudut tunduk L dari K ialah sudut di antara garis pandangan KL dengan garis mengufuk pada K. Sudut itu sama dengan sudut dongakan K dari L, iaitu sudut di antara LK dengan garis mengufuk pada L, yang ditandakan r. Jawapan: C",
+        "en": "The angle of depression of L from K is the angle between the line of sight KL and the horizontal at K. It equals the angle of elevation of K from L, that is the angle between LK and the horizontal at L, which is labelled r. Answer: C",
+        "zh": "从 K 看 L 的俯角，是视线 KL 与 K 处水平线之间的角。由平行水平线性质，它等于从 L 看 K 的仰角，即 LK 与 L 处水平线之间的角，图中标为 r。p、q 在 K，s 在 J，都不对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 14,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-15",
+      "questionNo": 15,
+      "questionText": "Rajah 9 menunjukkan dua buah rumah, Q dan R di dalam satu kawasan kediaman. S ialah sebuah tangki air yang terletak di atas bukit dan berada tegak di atas titik P. SP = 30 m. Sudut tunduk bagi titik Q dari titik S ialah 50° dan jarak di antara Q dan R ialah 10 m.\nHitung sudut dongakan bagi titik S dari titik R.",
+      "options": [
+        {
+          "label": "A",
+          "text": "35° 45′"
+        },
+        {
+          "label": "B",
+          "text": "40° 28′"
+        },
+        {
+          "label": "C",
+          "text": "40°"
+        },
+        {
+          "label": "D",
+          "text": "50°"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam segi tiga tegak SPQ, tan 50° = 30/PQ, maka PQ = 30 ÷ tan 50° = 30 ÷ 1.19175 = 25.17 m. Jadi PR = 25.17 + 10 = 35.17 m. Sudut dongakan S dari R: tan θ = 30/35.17 = 0.8529, maka θ = 40.47° ≈ 40° 28′. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam segi tiga tegak SPQ, tan 50° = 30/PQ, maka PQ = 30 ÷ tan 50° = 30 ÷ 1.19175 = 25.17 m. Jadi PR = 25.17 + 10 = 35.17 m. Sudut dongakan S dari R: tan θ = 30/35.17 = 0.8529, maka θ = 40.47° ≈ 40° 28′. Jawapan: B",
+        "en": "In the right triangle SPQ, tan 50° = 30/PQ, so PQ = 30 ÷ tan 50° = 25.17 m and PR = 25.17 + 10 = 35.17 m. Angle of elevation of S from R: tan θ = 30/35.17 = 0.8529, so θ = 40.47° ≈ 40° 28′. Answer: B",
+        "zh": "先算 PQ：在直角三角形 SPQ 中 tan 50° = 30/PQ，PQ = 30 ÷ 1.19175 ≈ 25.17 m，故 PR = 25.17 + 10 = 35.17 m。再从 R 看 S：tan θ = 30/35.17 = 0.8529，θ ≈ 40.47° ≈ 40° 28′。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 15,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-16",
+      "questionNo": 16,
+      "questionText": "Rajah 10 menunjukkan kedudukan titik-titik K, S, N dan F di atas suatu satah mengufuk.\nTitik K berada ke utara S. Bearing N dari F ialah 160° dan bearing S dari N ialah 050°.\nDiberi FS = FN, cari bearing F dari S.",
+      "options": [
+        {
+          "label": "A",
+          "text": "060°"
+        },
+        {
+          "label": "B",
+          "text": "120°"
+        },
+        {
+          "label": "C",
+          "text": "240°"
+        },
+        {
+          "label": "D",
+          "text": "300°"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Letak N pada asalan. Bearing S dari N ialah 050°, jadi arah N ke S ialah 050°. Bearing N dari F ialah 160°, jadi arah N ke F ialah 340°. Sudut terkecil di antara 050° dan 340° ialah 70°, jadi ∠FNS = 70°. Kerana FS = FN, segi tiga itu kaki sama dan ∠FSN = 70° juga. Arah S ke N ialah 230°, maka bearing F dari S ialah 230° + 70° = 300°. Jawapan: D",
+      "explanations": {
+        "ms": "Letak N pada asalan. Bearing S dari N ialah 050°, jadi arah N ke S ialah 050°. Bearing N dari F ialah 160°, jadi arah N ke F ialah 340°. Sudut terkecil di antara 050° dan 340° ialah 70°, jadi ∠FNS = 70°. Kerana FS = FN, segi tiga itu kaki sama dan ∠FSN = 70° juga. Arah S ke N ialah 230°, maka bearing F dari S ialah 230° + 70° = 300°. Jawapan: D",
+        "en": "Put N at the origin. The bearing of S from N is 050°, so N→S points at 050°. The bearing of N from F is 160°, so N→F points at 340°. The angle FNS is therefore 360° − (340° − 50°) = 70°. Since FS = FN, the base angle FSN is also 70°. S→N points at 230°, so the bearing of F from S is 230° + 70° = 300°. Answer: D",
+        "zh": "以 N 为基准：S 在 N 的 050° 方向，F 在 N 的 340° 方向，故 ∠FNS = 70°（340° 与 050° 之间的较小角）。因 FS = FN，等腰三角形底角 ∠FSN = 70°。S 到 N 的方向是 230°，所以 F 相对 S 的 bearing = 230° + 70° = 300°。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 16,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-17",
+      "questionNo": 17,
+      "questionText": "Ungkapkan (pq − p³q)/(1 − p²) ÷ q/(2p + 2) dalam bentuk termudah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2p(p² + 1)"
+        },
+        {
+          "label": "B",
+          "text": "2p(p + 1)"
+        },
+        {
+          "label": "C",
+          "text": "1/(2(p + 1))"
+        },
+        {
+          "label": "D",
+          "text": "1/(2p(p + 1))"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Faktorkan pengangka: pq − p³q = pq(1 − p²). Oleh itu (pq − p³q)/(1 − p²) = pq. Kemudian pq ÷ q/(2p + 2) = pq × (2p + 2)/q = 2p + 2 = 2(p + 1). Jawapan: B",
+      "explanations": {
+        "ms": "Faktorkan pengangka: pq − p³q = pq(1 − p²). Oleh itu (pq − p³q)/(1 − p²) = pq. Kemudian pq ÷ q/(2p + 2) = pq × (2p + 2)/q = 2p + 2 = 2(p + 1). Jawapan: B",
+        "en": "Factorise the numerator: pq − p³q = pq(1 − p²), so (pq − p³q)/(1 − p²) = pq. Then pq ÷ q/(2p + 2) = pq × (2p + 2)/q = 2p + 2 = 2(p + 1). Answer: B",
+        "zh": "先分解分子：pq − p³q = pq(1 − p²)，与分母约掉后得 pq。再把除法转成乘法：pq × (2p + 2)/q = 2p + 2 = 2(p + 1)。A 多乘了 (p² + 1)，C、D 把 q 留在分母。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-19",
+      "questionNo": 19,
+      "questionText": "Ungkapkan x/3 − (x + 2)/5 sebagai satu pecahan tunggal dalam bentuk termudah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2(x − 1)/15"
+        },
+        {
+          "label": "B",
+          "text": "2(x + 1)/15"
+        },
+        {
+          "label": "C",
+          "text": "2(x + 3)/15"
+        },
+        {
+          "label": "D",
+          "text": "2(x − 3)/15"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Samakan penyebut kepada 15: x/3 = 5x/15 dan (x + 2)/5 = (3x + 6)/15. Tolak: (5x − 3x − 6)/15 = (2x − 6)/15 = 2(x − 3)/15. Jawapan: D",
+      "explanations": {
+        "ms": "Samakan penyebut kepada 15: x/3 = 5x/15 dan (x + 2)/5 = (3x + 6)/15. Tolak: (5x − 3x − 6)/15 = (2x − 6)/15 = 2(x − 3)/15. Jawapan: D",
+        "en": "Put both fractions over 15: x/3 = 5x/15 and (x + 2)/5 = (3x + 6)/15. Subtracting gives (5x − 3x − 6)/15 = (2x − 6)/15 = 2(x − 3)/15. Answer: D",
+        "zh": "通分到 15：x/3 = 5x/15，(x + 2)/5 = (3x + 6)/15。相减得 (5x − 3x − 6)/15 = (2x − 6)/15 = 2(x − 3)/15。注意减号要分配到整个 (x + 2)。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-20",
+      "questionNo": 20,
+      "questionText": "Rajah 12 menunjukkan harga bagi dua jenis buah-buahan.\n(Rajah 12: Tembikai 1 kg = RM3.00; Betik 1 kg = RM1.50)\nKamela membeli x kg tembikai dan y kg betik dengan harga RM60.\nTulis persamaan bagi jisim betik dalam sebutan jisim tembikai.",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = 40 − 2x"
+        },
+        {
+          "label": "B",
+          "text": "y = 40 − 3x"
+        },
+        {
+          "label": "C",
+          "text": "y = 60 − x"
+        },
+        {
+          "label": "D",
+          "text": "y = 60 + x"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kos = 3x + 1.5y = 60. Bahagi dua: 2x + y = 40, jadi y = 40 − 2x. Pilihan B (40 − 3x) salah kerana menggunakan harga tembikai bagi betik. Jawapan: A",
+      "explanations": {
+        "ms": "Kos = 3x + 1.5y = 60. Bahagi dua: 2x + y = 40, jadi y = 40 − 2x. Pilihan B (40 − 3x) salah kerana menggunakan harga tembikai bagi betik. Jawapan: A",
+        "en": "Total cost = 3x + 1.5y = 60. Halving gives 2x + y = 40, so y = 40 − 2x. Option B (40 − 3x) is wrong because it uses the watermelon price for the papaya. Answer: A",
+        "zh": "总价 = 3x + 1.5y = 60，两边除以 1.5 得 2x + y = 40，所以 y = 40 − 2x。B 用了西瓜的单价 RM3 去算木瓜，概念错位。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-21",
+      "questionNo": 21,
+      "questionText": "Zarra membeli tiga bungkus roti dan sebotol air mineral. Harga bagi tiga bungkus roti adalah sama dengan harga bagi sebotol air mineral.\nJika Zarra membayar RM6 dan mendapat baki 60 sen, cari harga bagi sebungkus roti.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM0.90"
+        },
+        {
+          "label": "B",
+          "text": "RM1.35"
+        },
+        {
+          "label": "C",
+          "text": "RM1.50"
+        },
+        {
+          "label": "D",
+          "text": "RM1.80"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah dibelanjakan = RM6 − RM0.60 = RM5.40. Katakan harga sebungkus roti = w, maka harga sebotol air mineral = 3w. Persamaan: 3w + 3w = 6w = 5.40, jadi w = RM0.90. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah dibelanjakan = RM6 − RM0.60 = RM5.40. Katakan harga sebungkus roti = w, maka harga sebotol air mineral = 3w. Persamaan: 3w + 3w = 6w = 5.40, jadi w = RM0.90. Jawapan: A",
+        "en": "Amount spent = RM6 − RM0.60 = RM5.40. Let a packet of bread cost w, then the bottle of mineral water costs 3w. So 3w + 3w = 6w = 5.40, giving w = RM0.90. Answer: A",
+        "zh": "实际花费 = RM6 − RM0.60 = RM5.40。设一包面包 w 元，则一瓶矿泉水 3w 元。3w + 3w = 6w = 5.40，得 w = RM0.90。记住要把找回的 60 sen 先扣掉。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-23",
+      "questionNo": 23,
+      "questionText": "Cari penyelesaian untuk (1/3)(x − 5) ≤ (2x + 3)/5.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x ≤ −34"
+        },
+        {
+          "label": "B",
+          "text": "x ≤ −24"
+        },
+        {
+          "label": "C",
+          "text": "x ≥ −24"
+        },
+        {
+          "label": "D",
+          "text": "x ≥ −34"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Darab kedua-dua belah dengan 15: 5(x − 5) ≤ 3(2x + 3), iaitu 5x − 25 ≤ 6x + 9. Tolak 5x dan 9: −34 ≤ x, jadi x ≥ −34. Jawapan: D",
+      "explanations": {
+        "ms": "Darab kedua-dua belah dengan 15: 5(x − 5) ≤ 3(2x + 3), iaitu 5x − 25 ≤ 6x + 9. Tolak 5x dan 9: −34 ≤ x, jadi x ≥ −34. Jawapan: D",
+        "en": "Multiply both sides by 15: 5(x − 5) ≤ 3(2x + 3), that is 5x − 25 ≤ 6x + 9. Subtracting 5x and 9 gives −34 ≤ x, so x ≥ −34. Answer: D",
+        "zh": "两边乘 15（公分母）：5(x − 5) ≤ 3(2x + 3)，展开 5x − 25 ≤ 6x + 9。移项得 −34 ≤ x，即 x ≥ −34。这里没有除以负数，不等号方向不变。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-27",
+      "questionNo": 27,
+      "questionText": "Jadual 1 ialah jadual gundalan bagi skor markah yang diperoleh sekumpulan murid dalam satu kuiz.\n(Jadual 1 — Markah 20: 6 murid; 21: 11; 22: 12; 23: 14; 24: 17)\nCari beza antara skor median dan skor mod.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.6"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "2.4"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jumlah kekerapan = 6 + 11 + 12 + 14 + 17 = 60. Median ialah data ke-30 dan ke-31; kekerapan longgokan sampai markah 22 ialah 6 + 11 + 12 = 29, jadi kedua-duanya berada pada markah 23, median = 23. Mod ialah markah dengan kekerapan tertinggi, iaitu 24 (17 murid). Beza = 24 − 23 = 1. Jawapan: B",
+      "explanations": {
+        "ms": "Jumlah kekerapan = 6 + 11 + 12 + 14 + 17 = 60. Median ialah data ke-30 dan ke-31; kekerapan longgokan sampai markah 22 ialah 6 + 11 + 12 = 29, jadi kedua-duanya berada pada markah 23, median = 23. Mod ialah markah dengan kekerapan tertinggi, iaitu 24 (17 murid). Beza = 24 − 23 = 1. Jawapan: B",
+        "en": "Total frequency = 6 + 11 + 12 + 14 + 17 = 60. The median is the average of the 30th and 31st values; cumulative frequency up to mark 22 is 29, so both fall in mark 23 and the median is 23. The mode is the mark with the highest frequency, 24. Difference = 24 − 23 = 1. Answer: B",
+        "zh": "总频数 = 6 + 11 + 12 + 14 + 17 = 60 人。中位数取第 30 与第 31 个数据；累计到分数 22 只有 29 人，所以两者都落在分数 23，中位数 = 23。众数是人数最多的分数 24（17 人）。相差 24 − 23 = 1。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-31",
+      "questionNo": 31,
+      "questionText": "Satu kajian yang dijalankan ke atas 48 orang murid menunjukkan terdapat 26 orang murid suka warna merah dan 24 orang murid suka warna biru. Terdapat 5 orang murid tidak menyukai kedua-dua warna itu.\nCari bilangan murid yang suka kedua-dua warna merah dan biru.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "7"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Katakan x murid suka kedua-dua warna. Murid yang suka sekurang-kurangnya satu warna = 48 − 5 = 43. Dengan prinsip inclusion-exclusion: 26 + 24 − x = 43, jadi 50 − x = 43 dan x = 7. Jawapan: B",
+      "explanations": {
+        "ms": "Katakan x murid suka kedua-dua warna. Murid yang suka sekurang-kurangnya satu warna = 48 − 5 = 43. Dengan prinsip inclusion-exclusion: 26 + 24 − x = 43, jadi 50 − x = 43 dan x = 7. Jawapan: B",
+        "en": "Let x be the number who like both colours. Students liking at least one colour = 48 − 5 = 43. By inclusion-exclusion, 26 + 24 − x = 43, so 50 − x = 43 and x = 7. Answer: B",
+        "zh": "设两种颜色都喜欢的 x 人。至少喜欢一种的人数 = 48 − 5 = 43。用容斥原理：26 + 24 − x = 43，即 50 − x = 43，x = 7。想成 26 + 24 − 43 = 7 更直接。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 31,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-32",
+      "questionNo": 32,
+      "questionText": "Diberi bahawa persamaan bagi suatu garis lurus ialah 3x − 2y = 7.\nCari pintasan-x bagi garis lurus itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−7/3"
+        },
+        {
+          "label": "B",
+          "text": "−7/2"
+        },
+        {
+          "label": "C",
+          "text": "7/3"
+        },
+        {
+          "label": "D",
+          "text": "7/2"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pintasan-x diperoleh dengan menggantikan y = 0: 3x − 2(0) = 7, jadi 3x = 7 dan x = 7/3. Jawapan: C",
+      "explanations": {
+        "ms": "Pintasan-x diperoleh dengan menggantikan y = 0: 3x − 2(0) = 7, jadi 3x = 7 dan x = 7/3. Jawapan: C",
+        "en": "The x-intercept is found by setting y = 0: 3x − 2(0) = 7, so 3x = 7 and x = 7/3. Answer: C",
+        "zh": "求 x 轴截距要让 y = 0：3x − 2(0) = 7，得 3x = 7，x = 7/3。A 的负号来自误把 2y 移项成负数，B 则是把 y 截距的算法套在 x 上。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-34",
+      "questionNo": 34,
+      "questionText": "Rajah 17 menunjukkan garis lurus PQ yang dilukis pada suatu satah Cartes.\n(Rajah 17: garis lurus melalui P(0, k), (3, 0) dan Q(6, 5))\nCari nilai k.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−5"
+        },
+        {
+          "label": "B",
+          "text": "−7/3"
+        },
+        {
+          "label": "C",
+          "text": "9/5"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kecerunan PQ = (5 − 0)/(6 − 3) = 5/3. Guna titik (3, 0): y = (5/3)(x − 3). Pada x = 0, y = (5/3)(−3) = −5, jadi k = −5. Jawapan: A",
+      "explanations": {
+        "ms": "Kecerunan PQ = (5 − 0)/(6 − 3) = 5/3. Guna titik (3, 0): y = (5/3)(x − 3). Pada x = 0, y = (5/3)(−3) = −5, jadi k = −5. Jawapan: A",
+        "en": "Gradient of PQ = (5 − 0)/(6 − 3) = 5/3. Using the point (3, 0): y = (5/3)(x − 3). At x = 0, y = (5/3)(−3) = −5, so k = −5. Answer: A",
+        "zh": "先求斜率：(5 − 0)/(6 − 3) = 5/3。用点 (3, 0) 写方程 y = (5/3)(x − 3)。令 x = 0 得 y = (5/3)(−3) = −5，所以 k = −5。选项 D 的 3 是把 x 截距当 k。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-35",
+      "questionNo": 35,
+      "questionText": "Dalam satu acara sukan sekolah, pasukan Biru mempunyai 4 orang peserta. Kebarangkalian memilih seorang peserta bagi acara itu untuk pasukan Kuning dan pasukan Merah masing-masing ialah 1/2 dan 1/3.\nCari bilangan keseluruhan peserta bagi acara itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "16"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jumlah kebarangkalian = 1. Kebarangkalian pasukan Biru = 1 − 1/2 − 1/3 = 1/6. Kerana Biru ada 4 peserta, 4/N = 1/6, jadi N = 24 peserta. Jawapan: D",
+      "explanations": {
+        "ms": "Jumlah kebarangkalian = 1. Kebarangkalian pasukan Biru = 1 − 1/2 − 1/3 = 1/6. Kerana Biru ada 4 peserta, 4/N = 1/6, jadi N = 24 peserta. Jawapan: D",
+        "en": "Total probability = 1. Probability for the Blue team = 1 − 1/2 − 1/3 = 1/6. Since Blue has 4 participants, 4/N = 1/6, so N = 24 participants. Answer: D",
+        "zh": "三队概率合计为 1，Biru 队 = 1 − 1/2 − 1/3 = 1/6。因为 Biru 有 4 人，4/N = 1/6，所以总人数 N = 24。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-36",
+      "questionNo": 36,
+      "questionText": "Rajah 18 menunjukkan papan sasaran memanah yang terdiri dari lima bulatan sepusat dengan lebar yang sama. Jejari papan sasaran itu ialah 50 cm.\nSebatang anak panah dilepaskan ke papan sasaran itu.\nCari kebarangkalian anak panah itu terkena pada kawasan IV.",
+      "options": [
+        {
+          "label": "A",
+          "text": "7/25"
+        },
+        {
+          "label": "B",
+          "text": "9/25"
+        },
+        {
+          "label": "C",
+          "text": "16/25"
+        },
+        {
+          "label": "D",
+          "text": "18/25"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Lima bulatan sepusat dengan lebar sama bermakna setiap gelang selebar 50 ÷ 5 = 10 cm, jadi jejari dalam dan luar kawasan IV ialah 30 cm dan 40 cm. Luas kawasan IV = π(40² − 30²) = 700π, luas papan = π(50²) = 2 500π. Kebarangkalian = 700/2 500 = 7/25. Jawapan: A",
+      "explanations": {
+        "ms": "Lima bulatan sepusat dengan lebar sama bermakna setiap gelang selebar 50 ÷ 5 = 10 cm, jadi jejari dalam dan luar kawasan IV ialah 30 cm dan 40 cm. Luas kawasan IV = π(40² − 30²) = 700π, luas papan = π(50²) = 2 500π. Kebarangkalian = 700/2 500 = 7/25. Jawapan: A",
+        "en": "Five concentric circles of equal width mean each ring is 50 ÷ 5 = 10 cm wide, so area IV lies between radii 30 cm and 40 cm. Its area = π(40² − 30²) = 700π while the board area = π(50²) = 2 500π. Probability = 700/2 500 = 7/25. Answer: A",
+        "zh": "五个同心圆宽度相同，每环宽 50 ÷ 5 = 10 cm，故区域 IV 位于半径 30 cm 与 40 cm 之间。IV 的面积 = π(40² − 30²) = 700π，靶面总面积 = π(50²) = 2 500π，概率 = 700/2 500 = 7/25。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 36,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-37",
+      "questionNo": 37,
+      "questionText": "Diberi bahawa p berubah secara langsung dengan punca kuasa tiga z dan secara songsang dengan kuasa dua y.\nJika p ∝ zˢ/yᵐ, nyatakan nilai s dan nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "s = 1/3, m = 2"
+        },
+        {
+          "label": "B",
+          "text": "s = 1/3, m = −2"
+        },
+        {
+          "label": "C",
+          "text": "s = 3, m = 2"
+        },
+        {
+          "label": "D",
+          "text": "s = 3, m = −2"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Punca kuasa tiga z bermaksud z^(1/3), jadi s = 1/3. Berubah secara songsang dengan kuasa dua y bermaksud y² berada di penyebut, iaitu m = 2. Maka p ∝ z^(1/3)/y², jadi s = 1/3 dan m = 2. Jawapan: A",
+      "explanations": {
+        "ms": "Punca kuasa tiga z bermaksud z^(1/3), jadi s = 1/3. Berubah secara songsang dengan kuasa dua y bermaksud y² berada di penyebut, iaitu m = 2. Maka p ∝ z^(1/3)/y², jadi s = 1/3 dan m = 2. Jawapan: A",
+        "en": "The cube root of z means z^(1/3), so s = 1/3. Varying inversely as the square of y puts y² in the denominator, so m = 2. Hence p ∝ z^(1/3)/y², giving s = 1/3 and m = 2. Answer: A",
+        "zh": "「与 z 的立方根成正比」写作 z^(1/3)，故 s = 1/3；「与 y 的平方成反比」表示 y² 在分母，故 m = 2。所以 p ∝ z^(1/3)/y²，s = 1/3、m = 2。m 写成负数等于把 y² 搬到分子。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-38",
+      "questionNo": 38,
+      "questionText": "Jadual 3 menunjukkan masa yang diperlukan untuk menyiapkan satu lembaran kerja, p dan bilangan murid, q.\n(Jadual 3: p = 12 apabila q = 2; p = r apabila q = 4)\nDiberi bahawa p berubah secara songsang dengan kuasa tiga bilangan murid, q.\nCari nilai r.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3/2"
+        },
+        {
+          "label": "B",
+          "text": "9/8"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "96"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "p berubah secara songsang dengan q³, jadi p q³ = k. Guna p = 12, q = 2: k = 12 × 2³ = 96. Apabila q = 4: r × 4³ = 96, jadi r = 96/64 = 1.5 = 3/2. Jawapan: A",
+      "explanations": {
+        "ms": "p berubah secara songsang dengan q³, jadi p q³ = k. Guna p = 12, q = 2: k = 12 × 2³ = 96. Apabila q = 4: r × 4³ = 96, jadi r = 96/64 = 1.5 = 3/2. Jawapan: A",
+        "en": "p varies inversely as q³, so p q³ = k. With p = 12 and q = 2: k = 12 × 8 = 96. When q = 4: r × 64 = 96, so r = 96/64 = 1.5 = 3/2. Answer: A",
+        "zh": "p 与 q³ 成反比，故 p q³ = k。代入 p = 12、q = 2 得 k = 12 × 8 = 96。当 q = 4：r × 64 = 96，r = 96/64 = 1.5 = 3/2。人数翻倍、时间按立方缩到八分之一。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-39",
+      "questionNo": 39,
+      "questionText": "Diberi bahawa M ialah matriks 2×2 dan M⁻¹ = 1/((−1)(3) − (2)(−6)) (p −2; q −1).\nCari nilai p dan nilai q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = 3, q = 6"
+        },
+        {
+          "label": "B",
+          "text": "p = −3, q = 6"
+        },
+        {
+          "label": "C",
+          "text": "p = 3, q = −6"
+        },
+        {
+          "label": "D",
+          "text": "p = −3, q = −6"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bagi M = (a b; c d), M⁻¹ = 1/(ad − bc) × (d −b; −c a). Penyebut yang diberi ialah (−1)(3) − (2)(−6), iaitu ad − bc dengan a = −1, b = 2, c = −6, d = 3. Adjoint = (d −b; −c a) = (3 −2; 6 −1), jadi p = 3 dan q = 6. Jawapan: A",
+      "explanations": {
+        "ms": "Bagi M = (a b; c d), M⁻¹ = 1/(ad − bc) × (d −b; −c a). Penyebut yang diberi ialah (−1)(3) − (2)(−6), iaitu ad − bc dengan a = −1, b = 2, c = −6, d = 3. Adjoint = (d −b; −c a) = (3 −2; 6 −1), jadi p = 3 dan q = 6. Jawapan: A",
+        "en": "For M = (a b; c d), M⁻¹ = 1/(ad − bc) × (d −b; −c a). The given denominator (−1)(3) − (2)(−6) is ad − bc with a = −1, b = 2, c = −6, d = 3. The adjoint (d −b; −c a) = (3 −2; 6 −1), so p = 3 and q = 6. Answer: A",
+        "zh": "对 M = (a b; c d)，逆矩阵 = 1/(ad − bc) × (d −b; −c a)。分母 (−1)(3) − (2)(−6) 对应 a = −1、b = 2、c = −6、d = 3，其伴随矩阵为 (d −b; −c a) = (3 −2; 6 −1)，故 p = 3、q = 6。注意伴随矩阵要交换 a、d 并给 b、c 加负号。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 39,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2018-40",
+      "questionNo": 40,
+      "questionText": "3(1 −3; 5 4) − 2(4 −6; 0 2) + (1 −2; 3 −8) =",
+      "options": [
+        {
+          "label": "A",
+          "text": "(−4 1; 16 2)"
+        },
+        {
+          "label": "B",
+          "text": "(12 −23; 16 0)"
+        },
+        {
+          "label": "C",
+          "text": "(−4 1; 18 0)"
+        },
+        {
+          "label": "D",
+          "text": "(12 −23; 18 2)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kira unsur demi unsur: baris 1 = 3(1) − 2(4) + 1 = 3 − 8 + 1 = −4 dan 3(−3) − 2(−6) + (−2) = −9 + 12 − 2 = 1. Baris 2 = 3(5) − 2(0) + 3 = 18 dan 3(4) − 2(2) + (−8) = 12 − 4 − 8 = 0. Hasilnya (−4 1; 18 0). Jawapan: C",
+      "explanations": {
+        "ms": "Kira unsur demi unsur: baris 1 = 3(1) − 2(4) + 1 = 3 − 8 + 1 = −4 dan 3(−3) − 2(−6) + (−2) = −9 + 12 − 2 = 1. Baris 2 = 3(5) − 2(0) + 3 = 18 dan 3(4) − 2(2) + (−8) = 12 − 4 − 8 = 0. Hasilnya (−4 1; 18 0). Jawapan: C",
+        "en": "Work element by element: row 1 = 3(1) − 2(4) + 1 = −4 and 3(−3) − 2(−6) + (−2) = −9 + 12 − 2 = 1. Row 2 = 3(5) − 2(0) + 3 = 18 and 3(4) − 2(2) + (−8) = 12 − 4 − 8 = 0. The result is (−4 1; 18 0). Answer: C",
+        "zh": "逐元素计算：第一行 3(1) − 2(4) + 1 = −4，3(−3) − 2(−6) + (−2) = −9 + 12 − 2 = 1；第二行 3(5) − 2(0) + 3 = 18，3(4) − 2(2) + (−8) = 12 − 4 − 8 = 0。结果是 (−4 1; 18 0)。标量乘法要乘遍每个元素。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Matematik Kertas 1 (1449/1)",
+        "questionNo": 40,
+        "file": "2018 SPM Matematik K1.pdf (1449/1), printed pages 5-31"
+      }
+    }
+  ],
+  "packVersion": "2.45.0",
+  "answerBasis": "self_determined",
+  "omittedFigureQuestions": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    18,
+    22,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    33
+  ],
+  "omittedNote": "15 soalan tidak dimasukkan ke dalam pek ini kerana jawapannya hanya boleh ditentukan daripada rajah bercetak atau tulisan tangan calon: (a) pilihan jawapan itu sendiri ialah graf atau gambar rajah (Q12, Q24, Q28, Q30); (b) jawapan memerlukan pembacaan nilai daripada rajah (Q6, Q7, Q8, Q10, Q18, Q25, Q26, Q33); (c) notasi bercetak tidak dapat ditiru perkataan demi perkataan kerana tulisan tangan calon menutupi simbol eksponen (Q22); (d) jawapan bergantung kepada kedudukan kawasan berlorek dalam rajah Venn (Q29). / 15 items are left out of this pack because their answer can only be decided from a printed figure or from the candidate's pencil work: (a) the answer options are themselves graphs or pictures (Q12, Q24, Q28, Q30); (b) the answer has to be read off the figure (Q6, Q7, Q8, Q10, Q18, Q25, Q26, Q33); (c) the printed notation cannot be transcribed verbatim because pencil work covers the exponent symbol (Q22); (d) the answer depends on where the shaded region sits in a Venn diagram (Q29). / 原卷 15 题被剔除，因为答案只能从印刷图形或考生手写笔迹判断：(a) 选项本身是曲线图或图形（Q12、Q24、Q28、Q30）；(b) 答案须读图取数（Q6、Q7、Q8、Q10、Q18、Q25、Q26、Q33）；(c) 考生笔迹覆盖了指数符号，印刷记号无法逐字转录（Q22）；(d) 答案取决于文氏图阴影区位置（Q29）。",
+  "answerKeyNote": "Jawapan bagi 25 item ini ditentukan sendiri melalui pengiraan daripada data bercetak pada kertas soalan, bukan disalin daripada buku jawapan penerbit, kerana tiada buku jawapan SPM 2018 Matematik dalam koleksi rujukan (kompilasi Pustaka Yakin hanya merangkumi 2021-2025). Setiap jawapan disemak dengan pengiraan kedua. / The answers for these 25 items were determined by independent calculation from the printed data on the question paper, not copied from a publisher answer key, because no SPM 2018 Matematik answer booklet exists in the reference collection (the Pustaka Yakin compilation only covers 2021-2025); every answer was re-checked by a second calculation. / 本次收录 25 题的答案均由原卷印刷数据独立演算得出，不是抄自出版社答案册——参考库中并无 SPM 2018 Matematik 答案册（合订本只收 2021–2025），每题都做过第二遍验算。",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Tiada buku jawapan 2018 dalam koleksi rujukan (kompilasi Pustaka Yakin hanya merangkumi 2021-2025). Semua jawapan ditentukan sendiri melalui pengiraan berdasarkan data bercetak pada kertas soalan, dan disemak semula dengan pengiraan kedua (answerBasis: self_determined)."
+}
