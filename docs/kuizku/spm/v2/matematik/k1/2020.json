@@ -1,0 +1,1781 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2020,
+  "questionCount": 33,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-01",
+      "questionNo": 1,
+      "questionText": "Bundarkan 0.02435 kepada tiga angka bererti dan kemudian ditambah dengan 0.00732.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.132 × 10⁻²"
+        },
+        {
+          "label": "B",
+          "text": "3.162 × 10⁻²"
+        },
+        {
+          "label": "C",
+          "text": "3.167 × 10⁻²"
+        },
+        {
+          "label": "D",
+          "text": "3.172 × 10⁻²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "0.02435 dibundarkan kepada tiga angka bererti menjadi 0.0244 kerana digit keempat, 3, kurang daripada 5. Kemudian 0.0244 + 0.00732 = 0.03172 = 3.172 × 10⁻². Jawapan: D",
+      "explanations": {
+        "ms": "0.02435 dibundarkan kepada tiga angka bererti menjadi 0.0244 kerana digit keempat, 3, kurang daripada 5. Kemudian 0.0244 + 0.00732 = 0.03172 = 3.172 × 10⁻². Jawapan: D",
+        "en": "0.02435 rounded to three significant figures is 0.0244 because the fourth digit, 3, is below 5. Then 0.0244 + 0.00732 = 0.03172 = 3.172 × 10⁻². Answer: D",
+        "zh": "0.02435 取三位 angka bererti 时第四位是 3，小于 5 故舍去，得 0.0244；再加 0.00732 得 0.03172 = 3.172 × 10⁻²。3.132、3.162、3.167 都是进位方向或位数算错的结果。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-02",
+      "questionNo": 2,
+      "questionText": "Nyatakan nilai bagi digit 2 dalam nombor 1326₈, dalam asas sepuluh.",
+      "options": [
+        {
+          "label": "A",
+          "text": "128"
+        },
+        {
+          "label": "B",
+          "text": "64"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam nombor 1326₈ digit paling kanan berada di tempat 8⁰, jadi digit 2 berada di tempat 8¹ dan nilainya ialah 2 × 8 = 16. Nilai 128 ialah 8² dan 64 ialah 8² juga salah tempat bagi digit ini. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam nombor 1326₈ digit paling kanan berada di tempat 8⁰, jadi digit 2 berada di tempat 8¹ dan nilainya ialah 2 × 8 = 16. Nilai 128 ialah 8² dan 64 ialah 8² juga salah tempat bagi digit ini. Jawapan: C",
+        "en": "In 1326₈ the rightmost digit sits in the 8⁰ place, so the digit 2 occupies the 8¹ place and is worth 2 × 8 = 16. The value 128 would need the 8² place, and 64 is 8² as well, so both are out of place. Answer: C",
+        "zh": "1326₈ 最右位是 8⁰，所以数字 2 在 8¹ 位，nilai = 2 × 8 = 16。128 属于 8² 位，64 也是 8²，都不在这个位置。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-03",
+      "questionNo": 3,
+      "questionText": "Cari hasil tambah 0.0368 dan 12.1 × 10⁻³.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.45 × 10⁻⁴"
+        },
+        {
+          "label": "B",
+          "text": "4.89 × 10⁻²"
+        },
+        {
+          "label": "C",
+          "text": "4.89 × 10²"
+        },
+        {
+          "label": "D",
+          "text": "4.45 × 10⁴"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "12.1 × 10⁻³ = 0.0121. Hasil tambah 0.0368 + 0.0121 = 0.0489, dan dalam bentuk angka bererti 0.0489 = 4.89 × 10⁻². Jawapan: B",
+      "explanations": {
+        "ms": "12.1 × 10⁻³ = 0.0121. Hasil tambah 0.0368 + 0.0121 = 0.0489, dan dalam bentuk angka bererti 0.0489 = 4.89 × 10⁻². Jawapan: B",
+        "en": "12.1 × 10⁻³ = 0.0121, so 0.0368 + 0.0121 = 0.0489. Written in standard form this is 4.89 × 10⁻². Answer: B",
+        "zh": "12.1 × 10⁻³ = 0.0121，相加 0.0368 + 0.0121 = 0.0489 = 4.89 × 10⁻²。选项 A、D 把指数符号搞错，C 的指数大了两位。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-04",
+      "questionNo": 4,
+      "questionText": "P dan Q adalah dua nombor dalam asas dua. Beza antara P dan Q ialah 10011₂. Nyatakan nilai bagi P dan Q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "P = 110₂, Q = 11011₂"
+        },
+        {
+          "label": "B",
+          "text": "P = 101₂, Q = 11010₂"
+        },
+        {
+          "label": "C",
+          "text": "P = 1010₂, Q = 11011₂"
+        },
+        {
+          "label": "D",
+          "text": "P = 1100₂, Q = 11111₂"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "P = 1100₂ = 12 dan Q = 11111₂ = 31; beza Q − P = 19 = 10011₂, tepat seperti yang diberi. Pasangan lain memberi beza yang berlainan, contohnya 101₂ dan 11010₂ berbeza 21. Jawapan: D",
+      "explanations": {
+        "ms": "P = 1100₂ = 12 dan Q = 11111₂ = 31; beza Q − P = 19 = 10011₂, tepat seperti yang diberi. Pasangan lain memberi beza yang berlainan, contohnya 101₂ dan 11010₂ berbeza 21. Jawapan: D",
+        "en": "P = 1100₂ = 12 and Q = 11111₂ = 31, so Q − P = 19 = 10011₂, exactly the given difference. The other pairs give other differences, for instance 101₂ and 11010₂ differ by 21. Answer: D",
+        "zh": "P = 1100₂ = 12、Q = 11111₂ = 31，beza = 19 = 10011₂，与题干给的差值相符。其他配对差值不同，例如 101₂ 与 11010₂ 相差 21。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-05",
+      "questionNo": 5,
+      "questionText": "Hitung 184.38/(0.12 × 350), betul kepada dua angka bererti.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.3"
+        },
+        {
+          "label": "B",
+          "text": "4.4"
+        },
+        {
+          "label": "C",
+          "text": "43"
+        },
+        {
+          "label": "D",
+          "text": "44"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "0.12 × 350 = 42, jadi 184.38/42 = 4.3900. Dibundarkan kepada dua angka bererti menjadi 4.4 kerana digit ketiga ialah 9. Jawapan: B",
+      "explanations": {
+        "ms": "0.12 × 350 = 42, jadi 184.38/42 = 4.3900. Dibundarkan kepada dua angka bererti menjadi 4.4 kerana digit ketiga ialah 9. Jawapan: B",
+        "en": "0.12 × 350 = 42, so 184.38/42 = 4.3900. Rounding to two significant figures gives 4.4 because the third digit is 9. Answer: B",
+        "zh": "0.12 × 350 = 42，184.38/42 = 4.3900，取两位 angka bererti 得 4.4（第三位是 9，要进位）。43、44 是多乘 10 的结果。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-06",
+      "questionNo": 6,
+      "questionText": "Rajah 1 menunjukkan sebuah heksagon sekata, M dan sebahagian daripada poligon sekata, N. RS ialah sisi sepunya bagi M dan N. Rajah 1: sudut di R di antara sisi heksagon M dan sisi poligon N yang bukan RS ialah 105°. Cari jumlah sudut pedalaman bagi poligon N.",
+      "options": [
+        {
+          "label": "A",
+          "text": "720"
+        },
+        {
+          "label": "B",
+          "text": "900"
+        },
+        {
+          "label": "C",
+          "text": "1080"
+        },
+        {
+          "label": "D",
+          "text": "1440"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sudut pedalaman heksagon sekata ialah 120°. Di R, tiga sudut memenuhi 360°: 120° + 105° + sudut pedalaman N = 360°, jadi sudut pedalaman N = 135°. Daripada (n − 2) × 180/n = 135° kita dapat n = 8, maka jumlah sudut pedalaman N ialah (8 − 2) × 180° = 1080°. Jawapan: C",
+      "explanations": {
+        "ms": "Sudut pedalaman heksagon sekata ialah 120°. Di R, tiga sudut memenuhi 360°: 120° + 105° + sudut pedalaman N = 360°, jadi sudut pedalaman N = 135°. Daripada (n − 2) × 180/n = 135° kita dapat n = 8, maka jumlah sudut pedalaman N ialah (8 − 2) × 180° = 1080°. Jawapan: C",
+        "en": "The interior angle of a regular hexagon is 120°. At R the angles fill 360°: 120° + 105° + interior angle of N = 360°, so the interior angle of N is 135°. From (n − 2) × 180/n = 135° we get n = 8, hence the interior angle sum of N is (8 − 2) × 180° = 1080°. Answer: C",
+        "zh": "heksagon sekata 每个 sudut pedalaman 是 120°。在 R 处三个角凑成 360°：120° + 105° + N 的内角 = 360°，得 N 的内角 135°，即 (n − 2) × 180/n = 135°，n = 8，所以 jumlah sudut pedalaman = 6 × 180° = 1080°。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-07",
+      "questionNo": 7,
+      "questionText": "Dalam Rajah 2, LMQRST ialah sebuah heksagon sekata dan KLMN ialah garis lurus. Rajah 2: x ialah sudut di L di antara LK dan LT; y ialah sudut di Q di antara QR dan QP; MQ adalah selari dengan PN; ∠QPN = 70°. Cari nilai x + y.",
+      "options": [
+        {
+          "label": "A",
+          "text": "130°"
+        },
+        {
+          "label": "B",
+          "text": "170°"
+        },
+        {
+          "label": "C",
+          "text": "180°"
+        },
+        {
+          "label": "D",
+          "text": "190°"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "x ialah sudut peluaran heksagon di L, jadi x = 180° − 120° = 60°. Oleh sebab MQ selari dengan PN, ∠MQP dan ∠QPN ialah sudut dalam sebelah sisi yang berjumlah 180°, jadi ∠MQP = 180° − 70° = 110°. Di sekeliling Q: 120° + 110° + y = 360°, maka y = 130° dan x + y = 60° + 130° = 190°. Jawapan: D",
+      "explanations": {
+        "ms": "x ialah sudut peluaran heksagon di L, jadi x = 180° − 120° = 60°. Oleh sebab MQ selari dengan PN, ∠MQP dan ∠QPN ialah sudut dalam sebelah sisi yang berjumlah 180°, jadi ∠MQP = 180° − 70° = 110°. Di sekeliling Q: 120° + 110° + y = 360°, maka y = 130° dan x + y = 60° + 130° = 190°. Jawapan: D",
+        "en": "x is the exterior angle of the hexagon at L, so x = 180° − 120° = 60°. Because MQ is parallel to PN, ∠MQP and ∠QPN are interior angles on the same side adding to 180°, so ∠MQP = 180° − 70° = 110°. Around Q: 120° + 110° + y = 360°, giving y = 130° and x + y = 60° + 130° = 190°. Answer: D",
+        "zh": "x 是 heksagon 在 L 的外角，x = 180° − 120° = 60°。因 MQ selari dengan PN，∠MQP 与 ∠QPN 是同旁内角，和为 180°，故 ∠MQP = 110°。Q 处三边围成 360°：120° + 110° + y = 360°，y = 130°，x + y = 190°。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-10",
+      "questionNo": 10,
+      "questionText": "Rajah 5 menunjukkan sebuah segi empat sama PQRS dan sebuah segi tiga bersudut tegak TRU. Rajah 5: sudut tegak di R, titik T terletak pada sisi SR dan TU = 25 cm. Diberi bahawa luas segi empat sama itu ialah 324 cm² dan ST : TR = 1 : 5. Cari nilai bagi tan ∠RUT.",
+      "options": [
+        {
+          "label": "A",
+          "text": "15/√400"
+        },
+        {
+          "label": "B",
+          "text": "√301/18"
+        },
+        {
+          "label": "C",
+          "text": "18/√301"
+        },
+        {
+          "label": "D",
+          "text": "√400/15"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Luas segi empat sama 324 cm² memberi sisi 18 cm, jadi ST + TR = 18 cm. Dengan ST : TR = 1 : 5, TR = 15 cm dan ST = 3 cm. Segi tiga TRU bersudut tegak di R, maka RU = √(25² − 15²) = √400 = 20 cm. tan ∠RUT = TR/RU = 15/√400. Jawapan: A",
+      "explanations": {
+        "ms": "Luas segi empat sama 324 cm² memberi sisi 18 cm, jadi ST + TR = 18 cm. Dengan ST : TR = 1 : 5, TR = 15 cm dan ST = 3 cm. Segi tiga TRU bersudut tegak di R, maka RU = √(25² − 15²) = √400 = 20 cm. tan ∠RUT = TR/RU = 15/√400. Jawapan: A",
+        "en": "The square has area 324 cm², so its side is 18 cm and ST + TR = 18 cm. With ST : TR = 1 : 5, TR = 15 cm and ST = 3 cm. Triangle TRU is right-angled at R, so RU = √(25² − 15²) = √400 = 20 cm. tan ∠RUT = TR/RU = 15/√400. Answer: A",
+        "zh": "segi empat sama 面积 324 cm²，边长 18 cm，故 ST + TR = 18 cm。由 ST : TR = 1 : 5 得 TR = 15 cm、ST = 3 cm。segi tiga TRU 在 R 处直角，RU = √(25² − 15²) = 20 cm，tan ∠RUT = TR/RU = 15/√400。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-11",
+      "questionNo": 11,
+      "questionText": "Dalam Rajah 6, PR dan QS ialah garis lurus. M dan R masing-masing adalah titik tengah bagi PR dan QS. Rajah 6: PQ = 25 cm, QR = 7 cm, ∠PRQ = 90° dan x ialah sudut di M di antara MP dan MS. Cari tan x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−12/7"
+        },
+        {
+          "label": "B",
+          "text": "−7/12"
+        },
+        {
+          "label": "C",
+          "text": "7/12"
+        },
+        {
+          "label": "D",
+          "text": "12/7"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "PR = √(25² − 7²) = √576 = 24 cm, jadi MR = 12 cm kerana M titik tengah PR. R pula titik tengah QS, jadi RS = QR = 7 cm. Dalam segi tiga MRS yang bersudut tegak di R, tan bagi sudut di M ialah RS/MR = 7/12. Sudut x ialah sudut pelengkap sudut itu, maka tan x = −7/12. Jawapan: B",
+      "explanations": {
+        "ms": "PR = √(25² − 7²) = √576 = 24 cm, jadi MR = 12 cm kerana M titik tengah PR. R pula titik tengah QS, jadi RS = QR = 7 cm. Dalam segi tiga MRS yang bersudut tegak di R, tan bagi sudut di M ialah RS/MR = 7/12. Sudut x ialah sudut pelengkap sudut itu, maka tan x = −7/12. Jawapan: B",
+        "en": "PR = √(25² − 7²) = √576 = 24 cm, so MR = 12 cm since M is the midpoint of PR. R is the midpoint of QS, so RS = QR = 7 cm. In the right-angled triangle MRS (right angle at R) the tangent of the angle at M is RS/MR = 7/12. The angle x is the supplement of that angle, so tan x = −7/12. Answer: B",
+        "zh": "PR = √(25² − 7²) = 24 cm，M 是 PR 中点，MR = 12 cm；R 是 QS 中点，RS = QR = 7 cm。在直角 segi tiga MRS（直角在 R）里，M 处那个角的正切是 RS/MR = 7/12。x 与该角互补，所以 tan x = −7/12。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-13",
+      "questionNo": 13,
+      "questionText": "Rajah 8 menunjukkan sebuah menara tegak PR yang mempunyai ketinggian 80 m, di atas tanah mengufuk. Rajah 8: titik Q terletak pada menara itu dengan PQ = 50 m. Sudut tunduk S dari R ialah 55°. Hitung sudut dongakan Q dari S.",
+      "options": [
+        {
+          "label": "A",
+          "text": "26.77°"
+        },
+        {
+          "label": "B",
+          "text": "41.75°"
+        },
+        {
+          "label": "C",
+          "text": "48.24°"
+        },
+        {
+          "label": "D",
+          "text": "63.23°"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sudut tunduk S dari R sama dengan sudut dongakan R dari S, maka PS = 80/tan 55° ≈ 56.0 m. PQ = 50 m, jadi tan ∠QSP = 50/56.0 ≈ 0.8929 dan ∠QSP ≈ 41.75°. Jawapan: B",
+      "explanations": {
+        "ms": "Sudut tunduk S dari R sama dengan sudut dongakan R dari S, maka PS = 80/tan 55° ≈ 56.0 m. PQ = 50 m, jadi tan ∠QSP = 50/56.0 ≈ 0.8929 dan ∠QSP ≈ 41.75°. Jawapan: B",
+        "en": "The angle of depression of S from R equals the angle of elevation of R from S, so PS = 80/tan 55° ≈ 56.0 m. With PQ = 50 m, tan ∠QSP = 50/56.0 ≈ 0.8929 and ∠QSP ≈ 41.75°. Answer: B",
+        "zh": "由 R 看 S 的 sudut tunduk 等于由 S 看 R 的 sudut dongakan，故 PS = 80/tan 55° ≈ 56.0 m。PQ = 50 m，tan ∠QSP = 50/56.0 ≈ 0.8929，∠QSP ≈ 41.75°。26.77° 是拿 80 当邻边、48.24° 是拿 80 与 50 配错边。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 13,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-14",
+      "questionNo": 14,
+      "questionText": "Rajah 9 menunjukkan kedudukan sebuah feri di sebuah jeti. Sauh telah diturunkan sehingga ke dasar laut. Panjang rantai sauh ialah 30 m. Sudut dongakan P dari sauh, Q ialah 51°. Cari panjang tegak, dalam m, titik P dari dasar laut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "47.67"
+        },
+        {
+          "label": "B",
+          "text": "38.60"
+        },
+        {
+          "label": "C",
+          "text": "23.31"
+        },
+        {
+          "label": "D",
+          "text": "18.88"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Panjang tegak titik P dari dasar laut ialah komponen mengufuk rantai sauh: 30 sin 51° ≈ 30 × 0.7771 = 23.31 m. Nilai 38.60 m ialah 30 kos 51°, iaitu komponen mengufuk, bukan panjang tegak. Jawapan: C",
+      "explanations": {
+        "ms": "Panjang tegak titik P dari dasar laut ialah komponen mengufuk rantai sauh: 30 sin 51° ≈ 30 × 0.7771 = 23.31 m. Nilai 38.60 m ialah 30 kos 51°, iaitu komponen mengufuk, bukan panjang tegak. Jawapan: C",
+        "en": "The vertical length of P above the seabed is the vertical component of the chain: 30 sin 51° ≈ 30 × 0.7771 = 23.31 m. The value 38.60 m is 30 cos 51°, the horizontal component, not the vertical one. Answer: C",
+        "zh": "P 到底部的 panjang tegak 是 rantai sauh 的竖直分量：30 sin 51° ≈ 23.31 m。38.60 m 是 30 kos 51°（水平分量），用错了 sin/kos。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 14,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-17",
+      "questionNo": 17,
+      "questionText": "Harga sehelai kemeja ialah RM(3x + 7) dan harga sehelai seluar ialah RM(2x − y). Tentukan beza harga pembelian bagi 5 helai kemeja dan 3 seluar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "9x + y + 7"
+        },
+        {
+          "label": "B",
+          "text": "9x − y + 7"
+        },
+        {
+          "label": "C",
+          "text": "9x + 3y + 35"
+        },
+        {
+          "label": "D",
+          "text": "9x − 3y + 7"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "5 helai kemeja berharga 5(3x + 7) = 15x + 35 dan 3 helai seluar berharga 3(2x − y) = 6x − 3y. Bezanya ialah 15x + 35 − (6x − 3y) = 9x + 3y + 35. Jawapan: C",
+      "explanations": {
+        "ms": "5 helai kemeja berharga 5(3x + 7) = 15x + 35 dan 3 helai seluar berharga 3(2x − y) = 6x − 3y. Bezanya ialah 15x + 35 − (6x − 3y) = 9x + 3y + 35. Jawapan: C",
+        "en": "Five shirts cost 5(3x + 7) = 15x + 35 and three pairs of trousers cost 3(2x − y) = 6x − 3y. The difference is 15x + 35 − (6x − 3y) = 9x + 3y + 35. Answer: C",
+        "zh": "5 件衬衫 = 5(3x + 7) = 15x + 35；3 条长裤 = 3(2x − y) = 6x − 3y。相差 = 15x + 35 − (6x − 3y) = 9x + 3y + 35。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-18",
+      "questionNo": 18,
+      "questionText": "Permudahkan: (9 − 4k²)/p ÷ (3 − 2k)/p³",
+      "options": [
+        {
+          "label": "A",
+          "text": "p²(3 + 2k)"
+        },
+        {
+          "label": "B",
+          "text": "p²(3 − 2k)"
+        },
+        {
+          "label": "C",
+          "text": "1/(p²(3 + 2k))"
+        },
+        {
+          "label": "D",
+          "text": "1/(p²(3 − 2k))"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "9 − 4k² = (3 + 2k)(3 − 2k). Tukar bahagi kepada darab: (9 − 4k²)/p × p³/(3 − 2k) = (3 + 2k)(3 − 2k) × p³/(p(3 − 2k)) = p²(3 + 2k). Jawapan: A",
+      "explanations": {
+        "ms": "9 − 4k² = (3 + 2k)(3 − 2k). Tukar bahagi kepada darab: (9 − 4k²)/p × p³/(3 − 2k) = (3 + 2k)(3 − 2k) × p³/(p(3 − 2k)) = p²(3 + 2k). Jawapan: A",
+        "en": "9 − 4k² = (3 + 2k)(3 − 2k). Turning the division into multiplication: (9 − 4k²)/p × p³/(3 − 2k) = (3 + 2k)(3 − 2k) × p³/(p(3 − 2k)) = p²(3 + 2k). Answer: A",
+        "zh": "9 − 4k² = (3 + 2k)(3 − 2k)。除法改成乘法：(9 − 4k²)/p × p³/(3 − 2k) = p²(3 + 2k)，因为 p³ 除以 p 只剩 p²，而 (3 − 2k) 约掉。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-19",
+      "questionNo": 19,
+      "questionText": "Diberi bahawa T = 2U/(3U − T), ungkapkan U dalam sebutan T.",
+      "options": [
+        {
+          "label": "A",
+          "text": "U = T²/(3T − 2)"
+        },
+        {
+          "label": "B",
+          "text": "U = T²/(3T + 2)"
+        },
+        {
+          "label": "C",
+          "text": "U = T/(3T − 2)"
+        },
+        {
+          "label": "D",
+          "text": "U = T/(3 − 2T)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Darab silang: T(3U − T) = 2U, jadi 3TU − T² = 2U dan U(3T − 2) = T². Maka U = T²/(3T − 2). Jawapan: A",
+      "explanations": {
+        "ms": "Darab silang: T(3U − T) = 2U, jadi 3TU − T² = 2U dan U(3T − 2) = T². Maka U = T²/(3T − 2). Jawapan: A",
+        "en": "Cross-multiply: T(3U − T) = 2U, so 3TU − T² = 2U and U(3T − 2) = T². Hence U = T²/(3T − 2). Answer: A",
+        "zh": "交叉相乘：T(3U − T) = 2U，即 3TU − T² = 2U，整理得 U(3T − 2) = T²，所以 U = T²/(3T − 2)。把 T² 误写成 T 就得到 C、D。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-20",
+      "questionNo": 20,
+      "questionText": "Rajah 11 menunjukkan sebuah segi empat tepat PQRS. Seutas wayar dengan panjang (28 + x) cm telah digunakan untuk membentuk segi empat tepat itu. Rajah 11: QR = x cm. Diberi bahawa panjang PQ ialah 8 cm lebih panjang daripada QR. Cari jumlah panjang, dalam cm, wayar itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "16"
+        },
+        {
+          "label": "C",
+          "text": "24"
+        },
+        {
+          "label": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Perimeter segi empat tepat itu ialah jumlah panjang wayar, iaitu 28 + x. Perimeter juga 2[(x + 8) + x] = 4x + 16. Maka 4x + 16 = 28 + x, iaitu 3x = 12 dan x = 4. Jumlah panjang wayar = 28 + 4 = 32 cm. Jawapan: D",
+      "explanations": {
+        "ms": "Perimeter segi empat tepat itu ialah jumlah panjang wayar, iaitu 28 + x. Perimeter juga 2[(x + 8) + x] = 4x + 16. Maka 4x + 16 = 28 + x, iaitu 3x = 12 dan x = 4. Jumlah panjang wayar = 28 + 4 = 32 cm. Jawapan: D",
+        "en": "The perimeter of the rectangle is the whole wire, 28 + x. The same perimeter is 2[(x + 8) + x] = 4x + 16. So 4x + 16 = 28 + x, giving 3x = 12 and x = 4. The wire is 28 + 4 = 32 cm long. Answer: D",
+        "zh": "周长等于整条 wayar，即 28 + x；周长又是 2[(x + 8) + x] = 4x + 16。解 4x + 16 = 28 + x 得 x = 4，所以 wayar = 28 + 4 = 32 cm。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-21",
+      "questionNo": 21,
+      "questionText": "Permudahkan: [(e²f)³ × e⁻³f⁻²]/(e⁴f⁻⁵)",
+      "options": [
+        {
+          "label": "A",
+          "text": "f⁶/e⁵"
+        },
+        {
+          "label": "B",
+          "text": "f⁶/e"
+        },
+        {
+          "label": "C",
+          "text": "f⁷/e²"
+        },
+        {
+          "label": "D",
+          "text": "f⁴/e²"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "(e²f)³ = e⁶f³, maka pengangka e⁶f³ × e⁻³f⁻² = e³f. Pembahagi e⁴f⁻⁵ memberi e³⁻⁴ = e⁻¹ dan f¹⁻⁽⁻⁵⁾ = f⁶. Hasilnya f⁶/e. Jawapan: B",
+      "explanations": {
+        "ms": "(e²f)³ = e⁶f³, maka pengangka e⁶f³ × e⁻³f⁻² = e³f. Pembahagi e⁴f⁻⁵ memberi e³⁻⁴ = e⁻¹ dan f¹⁻⁽⁻⁵⁾ = f⁶. Hasilnya f⁶/e. Jawapan: B",
+        "en": "(e²f)³ = e⁶f³, so the numerator is e⁶f³ × e⁻³f⁻² = e³f. Dividing by e⁴f⁻⁵ gives e³⁻⁴ = e⁻¹ and f¹⁻⁽⁻⁵⁾ = f⁶, hence f⁶/e. Answer: B",
+        "zh": "(e²f)³ = e⁶f³，分子 = e⁶f³ × e⁻³f⁻² = e³f；再除以 e⁴f⁻⁵，e 的指数 3 − 4 = −1，f 的指数 1 + 5 = 6，得 f⁶/e。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-22",
+      "questionNo": 22,
+      "questionText": "Antara berikut, yang manakah merupakan kerja mengira yang betul untuk h/3 + 2 ≥ 3h − 2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "h + 6 ≥ 9h − 6 ; −8h ≥ −12 ; h ≥ 3/2"
+        },
+        {
+          "label": "B",
+          "text": "h + 2 ≥ 9h − 6 ; −8h ≥ −8 ; h ≥ 1"
+        },
+        {
+          "label": "C",
+          "text": "h + 6 ≥ 9h − 6 ; −8h ≥ −12 ; h ≤ 3/2"
+        },
+        {
+          "label": "D",
+          "text": "h + 2 ≥ 9h − 6 ; −8h ≥ −8 ; h ≤ 1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Darab kedua-dua belah dengan 3: h + 6 ≥ 9h − 6, jadi −8h ≥ −12. Membahagi dengan −8 membalikkan tanda ketaksamaan, maka h ≤ 3/2. Pilihan C betul pada kedua-dua langkah; A hanya terlepas arah ketaksamaan di akhir. Jawapan: C",
+      "explanations": {
+        "ms": "Darab kedua-dua belah dengan 3: h + 6 ≥ 9h − 6, jadi −8h ≥ −12. Membahagi dengan −8 membalikkan tanda ketaksamaan, maka h ≤ 3/2. Pilihan C betul pada kedua-dua langkah; A hanya terlepas arah ketaksamaan di akhir. Jawapan: C",
+        "en": "Multiplying both sides by 3 gives h + 6 ≥ 9h − 6, so −8h ≥ −12. Dividing by −8 reverses the inequality, giving h ≤ 3/2. Option C is right at both steps, while A misses the reversal at the end. Answer: C",
+        "zh": "两边乘 3：h + 6 ≥ 9h − 6，整理得 −8h ≥ −12；除以 −8 时不等号要翻转，故 h ≤ 3/2。选项 C 两步都对，A 最后没翻转，B 与 D 连乘 3 都做错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 22,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-23",
+      "questionNo": 23,
+      "questionText": "Cari penyelesaian bagi 6 − 3/4 m < 1/2 (m + 8).",
+      "options": [
+        {
+          "label": "A",
+          "text": "m < 8/5"
+        },
+        {
+          "label": "B",
+          "text": "m > 8/5"
+        },
+        {
+          "label": "C",
+          "text": "m < −8/5"
+        },
+        {
+          "label": "D",
+          "text": "m > −8/5"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Darab dengan 4: 24 − 3m < 2m + 16, jadi 8 < 5m dan m > 8/5. Arah ketaksamaan kekal kerana kita hanya menambah dan menolak, bukan membahagi dengan nombor negatif. Jawapan: B",
+      "explanations": {
+        "ms": "Darab dengan 4: 24 − 3m < 2m + 16, jadi 8 < 5m dan m > 8/5. Arah ketaksamaan kekal kerana kita hanya menambah dan menolak, bukan membahagi dengan nombor negatif. Jawapan: B",
+        "en": "Multiply by 4: 24 − 3m < 2m + 16, so 8 < 5m and m > 8/5. The direction is unchanged because only addition and subtraction are used, not division by a negative number. Answer: B",
+        "zh": "两边乘 4：24 − 3m < 2m + 16，整理得 8 < 5m，即 m > 8/5。全程只用加减，不等号方向不变；写成 m < 8/5 或负数解都是符号处理错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-24",
+      "questionNo": 24,
+      "questionText": "Diberi bahawa 6/5 + (k − 2)/4 = k, cari nilai bagi k.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/19"
+        },
+        {
+          "label": "B",
+          "text": "14/15"
+        },
+        {
+          "label": "C",
+          "text": "7/5"
+        },
+        {
+          "label": "D",
+          "text": "22/15"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Darab dengan 20: 24 + 5(k − 2) = 20k, jadi 24 + 5k − 10 = 20k dan 14 = 15k. Maka k = 14/15. Jawapan: B",
+      "explanations": {
+        "ms": "Darab dengan 20: 24 + 5(k − 2) = 20k, jadi 24 + 5k − 10 = 20k dan 14 = 15k. Maka k = 14/15. Jawapan: B",
+        "en": "Multiply by 20: 24 + 5(k − 2) = 20k, so 24 + 5k − 10 = 20k and 14 = 15k, giving k = 14/15. Answer: B",
+        "zh": "两边乘 20：24 + 5(k − 2) = 20k，即 24 + 5k − 10 = 20k，14 = 15k，k = 14/15。4/19 是把 5k 移到另一边的符号算错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 24,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-26",
+      "questionNo": 26,
+      "questionText": "Rajah 13: skor yang diperoleh seorang peserta dalam satu kuiz ialah 11, 18, 17, 14, 15, 12, 13, 12. Tentukan skor median.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "13.5"
+        },
+        {
+          "label": "C",
+          "text": "14"
+        },
+        {
+          "label": "D",
+          "text": "14.5"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Susun skor menaik: 11, 12, 12, 13, 14, 15, 17, 18. Bilangan data 8 ialah genap, jadi median ialah min bagi data ke-4 dan ke-5: (13 + 14)/2 = 13.5. Jawapan: B",
+      "explanations": {
+        "ms": "Susun skor menaik: 11, 12, 12, 13, 14, 15, 17, 18. Bilangan data 8 ialah genap, jadi median ialah min bagi data ke-4 dan ke-5: (13 + 14)/2 = 13.5. Jawapan: B",
+        "en": "Sort the scores: 11, 12, 12, 13, 14, 15, 17, 18. There are 8 values, an even count, so the median is the mean of the 4th and 5th: (13 + 14)/2 = 13.5. Answer: B",
+        "zh": "由小到大排列：11, 12, 12, 13, 14, 15, 17, 18。共 8 个数据（偶数），median 取第 4、5 个的平均：(13 + 14)/2 = 13.5。只取中间一个会得 13 或 14。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 26,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-27",
+      "questionNo": 27,
+      "questionText": "Jadual 1 menunjukkan jisim bagi 20 orang murid. Jadual 1 (Jisim (kg) : bilangan murid): 41 − 45 : 1 | 46 − 50 : 3 | 51 − 55 : 5 | 56 − 60 : 7 | 61 − 65 : 2 | 66 − 70 : 2. Hitung min jisim, dalam kg, bagi seorang murid.",
+      "options": [
+        {
+          "label": "A",
+          "text": "53.5"
+        },
+        {
+          "label": "B",
+          "text": "54.0"
+        },
+        {
+          "label": "C",
+          "text": "55.5"
+        },
+        {
+          "label": "D",
+          "text": "56.0"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Guna titik tengah setiap kelas: 43, 48, 53, 58, 63, 68. Hasil tambah = 43 × 1 + 48 × 3 + 53 × 5 + 58 × 7 + 63 × 2 + 68 × 2 = 43 + 144 + 265 + 406 + 126 + 136 = 1120. Min = 1120/20 = 56.0 kg. Jawapan: D",
+      "explanations": {
+        "ms": "Guna titik tengah setiap kelas: 43, 48, 53, 58, 63, 68. Hasil tambah = 43 × 1 + 48 × 3 + 53 × 5 + 58 × 7 + 63 × 2 + 68 × 2 = 43 + 144 + 265 + 406 + 126 + 136 = 1120. Min = 1120/20 = 56.0 kg. Jawapan: D",
+        "en": "Use the midpoint of each class: 43, 48, 53, 58, 63, 68. The total is 43 × 1 + 48 × 3 + 53 × 5 + 58 × 7 + 63 × 2 + 68 × 2 = 1120, so the mean is 1120/20 = 56.0 kg. Answer: D",
+        "zh": "用每组的中点值 43, 48, 53, 58, 63, 68：总和 = 43 + 144 + 265 + 406 + 126 + 136 = 1120，min jisim = 1120/20 = 56.0 kg。直接用组边界或组中位数会算偏。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-29",
+      "questionNo": 29,
+      "questionText": "Diberi bahawa set P = {abjad dalam perkataan “KOTA”} dan set Q = {abjad dalam perkataan “BATU”}. Senaraikan semua unsur dalam set (P ∩ Q)'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "{ }"
+        },
+        {
+          "label": "B",
+          "text": "{A, T}"
+        },
+        {
+          "label": "C",
+          "text": "{K, O, B, U}"
+        },
+        {
+          "label": "D",
+          "text": "{K, O, T, A, B, U}"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "P = {K, O, T, A} dan Q = {B, A, T}, maka P ∩ Q = {A, T}. Set semesta di sini ialah P ∪ Q = {K, O, T, A, B, U}, jadi (P ∩ Q)' = {K, O, B, U}. Jawapan: C",
+      "explanations": {
+        "ms": "P = {K, O, T, A} dan Q = {B, A, T}, maka P ∩ Q = {A, T}. Set semesta di sini ialah P ∪ Q = {K, O, T, A, B, U}, jadi (P ∩ Q)' = {K, O, B, U}. Jawapan: C",
+        "en": "P = {K, O, T, A} and Q = {B, A, T}, so P ∩ Q = {A, T}. The universal set here is P ∪ Q = {K, O, T, A, B, U}, hence (P ∩ Q)' = {K, O, B, U}. Answer: C",
+        "zh": "P = {K, O, T, A}、Q = {B, A, T}，故 P ∩ Q = {A, T}；set semesta 取 P ∪ Q = {K, O, T, A, B, U}，(P ∩ Q)' = {K, O, B, U}。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-30",
+      "questionNo": 30,
+      "questionText": "Rajah 14: gambar rajah Venn bagi set P, set Q dan set R dengan set semesta ξ = P ∪ Q ∪ R, dan bilangan unsur: P sahaja 6, Q sahaja 8, P ∩ Q sahaja 1, P ∩ R sahaja 9, Q ∩ R sahaja 3, P ∩ Q ∩ R 2, R sahaja 10. Cari n(P ∪ Q ∩ R').",
+      "options": [
+        {
+          "label": "A",
+          "text": "17"
+        },
+        {
+          "label": "B",
+          "text": "16"
+        },
+        {
+          "label": "C",
+          "text": "15"
+        },
+        {
+          "label": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "(P ∪ Q) ∩ R' bermaksud unsur yang berada dalam P atau Q tetapi bukan dalam R, iaitu P sahaja 6 + P ∩ Q sahaja 1 + Q sahaja 8 = 15. Kawasan R (9, 3, 2, 10) dikecualikan semuanya. Jawapan: C",
+      "explanations": {
+        "ms": "(P ∪ Q) ∩ R' bermaksud unsur yang berada dalam P atau Q tetapi bukan dalam R, iaitu P sahaja 6 + P ∩ Q sahaja 1 + Q sahaja 8 = 15. Kawasan R (9, 3, 2, 10) dikecualikan semuanya. Jawapan: C",
+        "en": "(P ∪ Q) ∩ R' means elements in P or Q but not in R, namely P only 6 + P ∩ Q only 1 + Q only 8 = 15. Every region inside R (9, 3, 2, 10) is excluded. Answer: C",
+        "zh": "(P ∪ Q) ∩ R' 指属于 P 或 Q 但不属于 R 的元素：P 独有 6 + P ∩ Q 独有 1 + Q 独有 8 = 15。R 内的 9、3、2、10 全部排除。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-31",
+      "questionNo": 31,
+      "questionText": "Rajah 15 ialah sebuah gambar rajah Venn yang menunjukkan suatu keputusan kaji selidik yang dijalankan oleh sebuah syarikat ke atas sekumpulan 255 orang berkenaan telefon bimbit kegemaran mereka. Diberi bahawa n(P) = 165, n(Q) = 105 dan n(R) = 95. Seramai 40 orang lebih suka kedua-dua jenama P dan jenama Q, 35 orang lebih suka kedua-dua jenama Q dan jenama R, 60 orang lebih suka kedua-dua jenama P dan jenama R dan 10 orang lebih suka ketiga-tiga jenama telefon bimbit tersebut. Berapa bilangan orang yang lebih suka jenama P dan jenama Q tetapi bukan jenama R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10"
+        },
+        {
+          "label": "B",
+          "text": "15"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "n(P ∩ Q) = 40 dan n(P ∩ Q ∩ R) = 10, jadi kawasan P ∩ Q sahaja = 40 − 10 = 30 orang. Kawasan itu tepat bagi 'P dan Q tetapi bukan R'. Jawapan: D",
+      "explanations": {
+        "ms": "n(P ∩ Q) = 40 dan n(P ∩ Q ∩ R) = 10, jadi kawasan P ∩ Q sahaja = 40 − 10 = 30 orang. Kawasan itu tepat bagi 'P dan Q tetapi bukan R'. Jawapan: D",
+        "en": "n(P ∩ Q) = 40 and n(P ∩ Q ∩ R) = 10, so the region of P ∩ Q only is 40 − 10 = 30 people, which is exactly 'P and Q but not R'. Answer: D",
+        "zh": "n(P ∩ Q) = 40，n(P ∩ Q ∩ R) = 10，所以 P ∩ Q 独有区 = 40 − 10 = 30 人，正是「P 与 Q 但不含 R」。15、20、10 都是把交集或并集读错。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 31,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-32",
+      "questionNo": 32,
+      "questionText": "Diberi persamaan garis lurus ST ialah 8 − 3x − 2y = 0. Cari pintasan-y bagi ST.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−8"
+        },
+        {
+          "label": "B",
+          "text": "−4"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pintasan-y berlaku apabila x = 0. Ganti x = 0: 8 − 0 − 2y = 0, jadi 2y = 8 dan y = 4. Jawapan: C",
+      "explanations": {
+        "ms": "Pintasan-y berlaku apabila x = 0. Ganti x = 0: 8 − 0 − 2y = 0, jadi 2y = 8 dan y = 4. Jawapan: C",
+        "en": "The y-intercept is where x = 0. Substituting x = 0 gives 8 − 0 − 2y = 0, so 2y = 8 and y = 4. Answer: C",
+        "zh": "pintasan-y 出现在 x = 0：8 − 0 − 2y = 0，2y = 8，y = 4。把式子整理成 y = 4 − 1.5x 也能直接读出截距 4。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-33",
+      "questionNo": 33,
+      "questionText": "Rajah 16: garis lurus KL pada suatu satah Cartes, dengan K(−4, 11) dan garis itu memintas paksi-y pada 5. Hitung kecerunan KL.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3/2"
+        },
+        {
+          "label": "B",
+          "text": "−5/4"
+        },
+        {
+          "label": "C",
+          "text": "−11/9"
+        },
+        {
+          "label": "D",
+          "text": "−4/11"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dua titik pada KL ialah K(−4, 11) dan pintasan-y (0, 5). Kecerunan = (5 − 11)/(0 − (−4)) = −6/4 = −3/2. Jawapan: A",
+      "explanations": {
+        "ms": "Dua titik pada KL ialah K(−4, 11) dan pintasan-y (0, 5). Kecerunan = (5 − 11)/(0 − (−4)) = −6/4 = −3/2. Jawapan: A",
+        "en": "Two points on KL are K(−4, 11) and the y-intercept (0, 5). The gradient is (5 − 11)/(0 − (−4)) = −6/4 = −3/2. Answer: A",
+        "zh": "KL 上两点为 K(−4, 11) 与 pintasan-y (0, 5)，kecerunan = (5 − 11)/(0 + 4) = −6/4 = −3/2。−5/4 是把纵差取成 5 的结果。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 33,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-34",
+      "questionNo": 34,
+      "questionText": "Rajah 17 menunjukkan 15 keping kad nombor mengikut segi tiga Pascal: baris 1: 1 | baris 2: 1, 1 | baris 3: 1, 2, 1 | baris 4: 1, 3, 3, 1 | baris 5: 1, 4, 6, 4, 1. Suatu kad dipilih secara rawak. Nyatakan kebarangkalian kad yang dipilih itu ialah nombor gandaan 3.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2/15"
+        },
+        {
+          "label": "B",
+          "text": "11/15"
+        },
+        {
+          "label": "C",
+          "text": "1/5"
+        },
+        {
+          "label": "D",
+          "text": "1/3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "15 kad mengandungi nilai 1, 1, 1, 1, 1, 2, 3, 3, 4, 6, 4, 1, 1, 1, 1 mengikut baris segi tiga Pascal, dengan gandaan 3 ialah 3, 3 dan 6 sahaja, iaitu 3 kad. Kebarangkalian = 3/15 = 1/5. Jawapan: C",
+      "explanations": {
+        "ms": "15 kad mengandungi nilai 1, 1, 1, 1, 1, 2, 3, 3, 4, 6, 4, 1, 1, 1, 1 mengikut baris segi tiga Pascal, dengan gandaan 3 ialah 3, 3 dan 6 sahaja, iaitu 3 kad. Kebarangkalian = 3/15 = 1/5. Jawapan: C",
+        "en": "The 15 cards hold the values of the Pascal triangle rows, and the only multiples of 3 are 3, 3 and 6, that is 3 cards. The probability is 3/15 = 1/5. Answer: C",
+        "zh": "segi tiga Pascal 的 15 张卡里，gandaan 3 只有 3、3、6 三张，kebarangkalian = 3/15 = 1/5。把 1 也算进去会得 11/15 或 2/15。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-35",
+      "questionNo": 35,
+      "questionText": "Rajah 18: sekeping roda hadiah dengan empat sektor dan satu penunjuk tetap, dengan sudut sektor Baucer tunai 110°, Hamper 25°, Cuba lagi 60° dan sektor Hadiah istimewa ialah baki daripada roda itu. Setiap sektor dilabel dengan ganjaran yang ditawarkan oleh sebuah pasar raya. Pelanggan yang berbelanja lebih daripada RM300 akan diberi peluang untuk memutar roda itu hanya sekali. Hitung kebarangkalian bahawa seorang pelanggan akan memenangi hadiah istimewa.",
+      "options": [
+        {
+          "label": "A",
+          "text": "11/36"
+        },
+        {
+          "label": "B",
+          "text": "11/24"
+        },
+        {
+          "label": "C",
+          "text": "15/24"
+        },
+        {
+          "label": "D",
+          "text": "25/36"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jumlah sudut roda 360°. Sektor Hadiah istimewa = 360° − 110° − 25° − 60° = 165°. Kebarangkalian = 165/360 = 11/24. Jawapan: B",
+      "explanations": {
+        "ms": "Jumlah sudut roda 360°. Sektor Hadiah istimewa = 360° − 110° − 25° − 60° = 165°. Kebarangkalian = 165/360 = 11/24. Jawapan: B",
+        "en": "The wheel has 360°. The special-gift sector is 360° − 110° − 25° − 60° = 165°, so the probability is 165/360 = 11/24. Answer: B",
+        "zh": "整圈 360°，Hadiah istimewa 扇区 = 360° − 110° − 25° − 60° = 165°，kebarangkalian = 165/360 = 11/24。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-36",
+      "questionNo": 36,
+      "questionText": "Sebuah kotak mengandungi guli biru, guli merah dan guli hijau. Sebiji guli dipilih secara rawak daripada kotak itu. Kebarangkalian memilih sebiji guli biru dan sebiji guli merah masing-masing ialah 1/3 dan 5/12. Diberi jumlah bilangan guli di dalam kotak itu ialah 240 biji guli, hitung bilangan guli hijau.",
+      "options": [
+        {
+          "label": "A",
+          "text": "60"
+        },
+        {
+          "label": "B",
+          "text": "80"
+        },
+        {
+          "label": "C",
+          "text": "100"
+        },
+        {
+          "label": "D",
+          "text": "180"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Guli biru = 1/3 × 240 = 80 dan guli merah = 5/12 × 240 = 100. Jadi guli hijau = 240 − 80 − 100 = 60 biji. Jawapan: A",
+      "explanations": {
+        "ms": "Guli biru = 1/3 × 240 = 80 dan guli merah = 5/12 × 240 = 100. Jadi guli hijau = 240 − 80 − 100 = 60 biji. Jawapan: A",
+        "en": "Blue marbles = 1/3 × 240 = 80 and red marbles = 5/12 × 240 = 100, so green marbles = 240 − 80 − 100 = 60. Answer: A",
+        "zh": "蓝色 = 1/3 × 240 = 80、红色 = 5/12 × 240 = 100，所以绿色 = 240 − 180 = 60 颗。180 是红蓝合计，不是绿色的数量。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 36,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-37",
+      "questionNo": 37,
+      "questionText": "Diberi bahawa P berubah secara langsung dengan √q dengan keadaan P = 2 apabila q = 100. Ungkapkan P dalam sebutan q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "P = 1/50 √q"
+        },
+        {
+          "label": "B",
+          "text": "P = 1/5 √q"
+        },
+        {
+          "label": "C",
+          "text": "P = 5 √q"
+        },
+        {
+          "label": "D",
+          "text": "P = 50 √q"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "P berubah secara langsung dengan √q bermaksud P = k√q. Dengan P = 2 dan q = 100, 2 = k × 10, jadi k = 1/5 dan P = (1/5)√q. Jawapan: B",
+      "explanations": {
+        "ms": "P berubah secara langsung dengan √q bermaksud P = k√q. Dengan P = 2 dan q = 100, 2 = k × 10, jadi k = 1/5 dan P = (1/5)√q. Jawapan: B",
+        "en": "P varies directly with √q means P = k√q. Using P = 2 and q = 100 gives 2 = k × 10, so k = 1/5 and P = (1/5)√q. Answer: B",
+        "zh": "P 与 √q 正比即 P = k√q；代入 P = 2、q = 100 得 2 = 10k，k = 1/5，故 P = (1/5)√q。用 q 而不是 √q 会得 1/50。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-38",
+      "questionNo": 38,
+      "questionText": "Diberi bahawa y berubah secara songsang dengan kuasa dua x dengan keadaan y = 4 apabila x = 3. Hitung nilai x apabila y = 9.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/9"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "9/2"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "y berubah secara songsang dengan kuasa dua x bermaksud y = k/x². Dengan y = 4 dan x = 3, 4 = k/9, jadi k = 36. Apabila y = 9: 9 = 36/x², x² = 4 dan x = 2. Jawapan: B",
+      "explanations": {
+        "ms": "y berubah secara songsang dengan kuasa dua x bermaksud y = k/x². Dengan y = 4 dan x = 3, 4 = k/9, jadi k = 36. Apabila y = 9: 9 = 36/x², x² = 4 dan x = 2. Jawapan: B",
+        "en": "y varies inversely as the square of x means y = k/x². With y = 4 and x = 3, 4 = k/9 so k = 36. When y = 9: 9 = 36/x², x² = 4 and x = 2. Answer: B",
+        "zh": "y 与 x 的平方成反比，即 y = k/x²；代入 y = 4、x = 3 得 k = 36。y = 9 时 9 = 36/x²，x² = 4，x = 2。误当成正比会得 9/2。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-39",
+      "questionNo": 39,
+      "questionText": "Jadual 2 menunjukkan nilai-nilai pemboleh ubah r, s dan t dengan keadaan r berubah secara langsung dengan kuasa dua s dan secara songsang dengan t. Jadual 2 (r, s, t): 10, 4, 8 | m, 9, 3. Hitung nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "135"
+        },
+        {
+          "label": "B",
+          "text": "40"
+        },
+        {
+          "label": "C",
+          "text": "5/2"
+        },
+        {
+          "label": "D",
+          "text": "20/27"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "r = ks²/t. Dengan r = 10, s = 4 dan t = 8: 10 = k × 16/8 = 2k, jadi k = 5. Bila s = 9 dan t = 3: m = 5 × 81/3 = 135. Jawapan: A",
+      "explanations": {
+        "ms": "r = ks²/t. Dengan r = 10, s = 4 dan t = 8: 10 = k × 16/8 = 2k, jadi k = 5. Bila s = 9 dan t = 3: m = 5 × 81/3 = 135. Jawapan: A",
+        "en": "r = ks²/t. Using r = 10, s = 4 and t = 8 gives 10 = k × 16/8 = 2k, so k = 5. For s = 9 and t = 3: m = 5 × 81/3 = 135. Answer: A",
+        "zh": "r = ks²/t；代入 10 = k × 16/8 = 2k，得 k = 5。s = 9、t = 3 时 m = 5 × 81/3 = 135。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 39,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2020-40",
+      "questionNo": 40,
+      "questionText": "Hitung: [3/5 2 ; 0 1] − 4[1/10 −1/2 ; 3 −1] =",
+      "options": [
+        {
+          "label": "A",
+          "text": "[1/5 0 ; −12 −3]"
+        },
+        {
+          "label": "B",
+          "text": "[−1/5 0 ; −12 −3]"
+        },
+        {
+          "label": "C",
+          "text": "[1/5 4 ; 12 5]"
+        },
+        {
+          "label": "D",
+          "text": "[1/5 4 ; −12 5]"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kira setiap unsur: 3/5 − 4(1/10) = 3/5 − 2/5 = 1/5; 2 − 4(−1/2) = 2 + 2 = 4; 0 − 4(3) = −12; 1 − 4(−1) = 1 + 4 = 5. Hasilnya [1/5 4 ; −12 5]. Jawapan: D",
+      "explanations": {
+        "ms": "Kira setiap unsur: 3/5 − 4(1/10) = 3/5 − 2/5 = 1/5; 2 − 4(−1/2) = 2 + 2 = 4; 0 − 4(3) = −12; 1 − 4(−1) = 1 + 4 = 5. Hasilnya [1/5 4 ; −12 5]. Jawapan: D",
+        "en": "Element by element: 3/5 − 4(1/10) = 3/5 − 2/5 = 1/5; 2 − 4(−1/2) = 2 + 2 = 4; 0 − 4(3) = −12; 1 − 4(−1) = 1 + 4 = 5, giving [1/5 4 ; −12 5]. Answer: D",
+        "zh": "逐元素计算：3/5 − 4(1/10) = 1/5；2 − 4(−1/2) = 4；0 − 12 = −12；1 − 4(−1) = 5，得 [1/5 4 ; −12 5]。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2020
+      },
+      "contentYear": 2020,
+      "sourceRef": {
+        "paper": "SPM 2020 Matematik Kertas 1 (1449/1)",
+        "questionNo": 40,
+        "file": "2020 SPM(U) Matematik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.37.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    8,
+    9,
+    12,
+    15,
+    16,
+    25,
+    28
+  ],
+  "omittedNote": "7 soalan tidak dimasukkan ke dalam pek ini kerana pilihan jawapan atau maklumat pentingnya hanya wujud di dalam rajah bercetak yang tidak dapat dipaparkan dalam format teks. / 7 items are left out of this pack because their options, or the information needed to answer them, exist only inside a printed figure that the text-only pack format cannot carry: (1) the four answer options are drawings (Q15 empat pilihan kedudukan bearing P, Q, R; Q28 empat pilihan graf kubik); (2) the answer has to be read off the figure data (Q9 jejari dua bulatan pada grid segi empat sama; Q25 tinggi palang carta palang bagi empat hari); (3) the answer depends on a labelled position of an angle inside a figure (Q8 kedudukan sudut 145° dan x pada bulatan; Q12 penamaan sudut antara satah RSX dan tapak VWX pada prisma tegak; Q16 kedudukan dua sudut pada sfera bumi).",
+  "answerKeyNote": "Jadual jawapan Kertas 1 dalam buku jawapan ini dibaca terus daripada lapisan teks fail dan disemak dengan pengiraan setiap soalan; semua 40 item sepadan, tiada percanggahan ditemui, jadi tiada item yang dikeluarkan atas sebab percanggahan jawapan. / The K1 answer table was read straight from the file's text layer and cross-checked against an independent worked solution for every item; all 40 items agree, no contradiction was found, so no item was dropped for an answer-key conflict. / 本卷答案表直接读取答案册 PDF 的文本层，并逐题独立演算对照，40 项全部一致，未发现冲突，因此没有因答案册矛盾而剔除的题。",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "2020 SPM(U) Matematik K1+K2 Jawapan.pdf — 11 pages, K1 answer table on page 1 (read from the embedded text layer) plus worked K2 solutions; publisher key, not the official Lembaga Peperiksaan answer sheet"
+}
