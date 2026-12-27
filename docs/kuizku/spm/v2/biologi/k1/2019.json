@@ -1,0 +1,1896 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "biologi",
+  "paperCode": "k1",
+  "year": 2019,
+  "questionCount": 35,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-03",
+      "questionNo": 3,
+      "questionText": "Rajah 3 menunjukkan satu carta palang bagi kepadatan organel X dalam dua jenis sel: kepadatan organel X adalah tinggi dalam sel hati dan sangat rendah dalam sel otot penerbangan.\n\nApakah fungsi organel X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghasilkan gentian gelendong"
+        },
+        {
+          "label": "B",
+          "text": "Mengangkut enzim yang telah disintesis"
+        },
+        {
+          "label": "C",
+          "text": "Menghasilkan tenaga dalam bentuk ATP"
+        },
+        {
+          "label": "D",
+          "text": "Merembeskan mukus untuk melindungi membran mukus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kepadatan organel X sangat tinggi dalam sel hati, iaitu sel yang aktif merembeskan enzim dan protein, tetapi sangat rendah dalam sel otot penerbangan. Jasad Golgi mengubah suai, menyusun dan mengangkut enzim serta protein yang telah disintesis sebelum ia dirembeskan keluar daripada sel. Mitokondrion yang menghasilkan ATP sepatutnya lebih banyak dalam otot penerbangan, manakala sentriol yang menghasilkan gentian gelendong tidak berkaitan dengan rembesan. Jawapan: B",
+      "explanations": {
+        "ms": "Kepadatan organel X sangat tinggi dalam sel hati, iaitu sel yang aktif merembeskan enzim dan protein, tetapi sangat rendah dalam sel otot penerbangan. Jasad Golgi mengubah suai, menyusun dan mengangkut enzim serta protein yang telah disintesis sebelum ia dirembeskan keluar daripada sel. Mitokondrion yang menghasilkan ATP sepatutnya lebih banyak dalam otot penerbangan, manakala sentriol yang menghasilkan gentian gelendong tidak berkaitan dengan rembesan. Jawapan: B",
+        "en": "Organelle X is very dense in liver cells, which actively secrete enzymes and proteins, but very sparse in flight muscle cells. The Golgi apparatus modifies, sorts and transports enzymes and proteins that have already been synthesised before they are secreted out of the cell. Mitochondria producing ATP would be denser in flight muscle instead, and centrioles producing spindle fibres have nothing to do with secretion. Answer: B",
+        "zh": "细胞器 X 在肝细胞里密度很高，而肝细胞是大量分泌酶和蛋白质的细胞；在飞行肌细胞里却很低。高尔基体负责把已经合成的酶和蛋白质加工、分类并运输，然后分泌到细胞外，正好符合这个分布。相反，产生 ATP 的线粒体应该飞行肌更多，产生纺锤丝的着丝粒与分泌无关。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 3,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-04",
+      "questionNo": 4,
+      "questionText": "Rajah 4 menunjukkan pergerakan bahan merentas membran plasma: bahan bergerak dari luar sel yang kepekatannya rendah ke dalam sel yang kepekatannya tinggi melalui protein pembawa, dengan penggunaan ATP.\n\nAntara pernyataan berikut, yang manakah menerangkan pergerakan bahan dalam Rajah 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pergerakan bahan menuruni kecerunan kepekatan dengan bantuan protein liang"
+        },
+        {
+          "label": "B",
+          "text": "Pergerakan bahan menentang kecerunan kepekatan dengan bantuan protein liang"
+        },
+        {
+          "label": "C",
+          "text": "Pergerakan bahan dari kawasan berkepekatan rendah ke kawasan berkepekatan tinggi dengan bantuan protein pembawa"
+        },
+        {
+          "label": "D",
+          "text": "Pergerakan bahan dari kawasan berkepekatan tinggi ke kawasan berkepekatan rendah dengan bantuan protein pembawa"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam Rajah 4 bahan bergerak dari luar sel yang kepekatannya rendah ke dalam sel yang kepekatannya tinggi, iaitu menentang kecerunan kepekatan, dan pergerakan itu berlaku melalui protein pembawa sambil menggunakan ATP. Gabungan ketiga-tiga ciri ini ialah pengangkutan aktif, bukan resapan ringkas, resapan berbantu atau osmosis. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam Rajah 4 bahan bergerak dari luar sel yang kepekatannya rendah ke dalam sel yang kepekatannya tinggi, iaitu menentang kecerunan kepekatan, dan pergerakan itu berlaku melalui protein pembawa sambil menggunakan ATP. Gabungan ketiga-tiga ciri ini ialah pengangkutan aktif, bukan resapan ringkas, resapan berbantu atau osmosis. Jawapan: C",
+        "en": "In Diagram 4 the substances move from outside the cell, where the concentration is low, into the cell, where the concentration is high, that is against the concentration gradient, and the movement goes through a carrier protein while ATP is used. Those three features together describe active transport, not simple or facilitated diffusion and not osmosis. Answer: C",
+        "zh": "图 4 里物质是从浓度低的细胞外移动到浓度高的细胞内，也就是逆浓度梯度，而且要通过载体蛋白并消耗 ATP。逆梯度、载体蛋白、耗能三个条件同时出现，就是主动运输；顺梯度经孔蛋白的是协助扩散，不需要载体蛋白的是简单扩散。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 4,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-05",
+      "questionNo": 5,
+      "questionText": "Rajah 5 menunjukkan pakaian daripada kain sutera yang disidai di ampaian. Suhu persekitaran ialah 45°C dan kelembapan relatif udara sangat rendah.\n\nApakah yang akan berlaku pada pakaian itu selepas 5 jam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Berkedut"
+        },
+        {
+          "label": "B",
+          "text": "Warna pudar"
+        },
+        {
+          "label": "C",
+          "text": "Lebih berkilat"
+        },
+        {
+          "label": "D",
+          "text": "Tiada perubahan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sutera ialah gentian protein semula jadi yang mudah rosak apabila terdedah kepada suhu tinggi dan udara yang sangat kering. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dan gentian sutera kehilangan kelembapan semula jadi, menyebabkan warna pakaian menjadi pudar. Fabrik tidak berkedut kerana ia tidak dibasuh atau diperah, tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: B",
+      "explanations": {
+        "ms": "Sutera ialah gentian protein semula jadi yang mudah rosak apabila terdedah kepada suhu tinggi dan udara yang sangat kering. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dan gentian sutera kehilangan kelembapan semula jadi, menyebabkan warna pakaian menjadi pudar. Fabrik tidak berkedut kerana ia tidak dibasuh atau diperah, tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: B",
+        "en": "Silk is a natural protein fibre that degrades when exposed to high temperature and very dry air. At 45°C with very low relative humidity water evaporates quickly and the silk loses its natural moisture, so the colour of the clothes fades. The cloth does not crumple because it is neither washed nor wrung, does not become shinier, and certainly does not stay unchanged. Answer: B",
+        "zh": "丝绸是天然的蛋白质纤维，遇上高温和极干燥的空气容易老化。在 45°C、相对湿度极低的情况下水分蒸发很快，丝纤维失去原有水分，颜色就会褪淡（warna pudar）。衣服没有洗也没有拧，不会皱；更不会变得更亮；也不可能是毫无变化。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 5,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-07",
+      "questionNo": 7,
+      "questionText": "Rajah 7 menunjukkan satu eksperimen untuk mengkaji tindak balas enzim pada suhu 37°C: larutan lipase ditambah ke dalam susu penuh krim di dalam tabung uji.\n\nApakah keputusan selepas 15 minit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hasil tindak balas: Asid amino | pH: Meningkat"
+        },
+        {
+          "label": "B",
+          "text": "Hasil tindak balas: Asid amino | pH: Menurun"
+        },
+        {
+          "label": "C",
+          "text": "Hasil tindak balas: Asid lemak | pH: Menurun"
+        },
+        {
+          "label": "D",
+          "text": "Hasil tindak balas: Asid lemak | pH: Meningkat"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lipase menghidrolisis lemak dalam susu penuh krim kepada asid lemak dan gliserol, jadi hasil tindak balasnya ialah asid lemak, bukan asid amino kerana susu penuh krim kaya dengan lemak. Asid lemak yang terbentuk meningkatkan keasidan campuran, maka nilai pH menurun selepas 15 minit pada suhu optimum 37°C. Jawapan: C",
+      "explanations": {
+        "ms": "Lipase menghidrolisis lemak dalam susu penuh krim kepada asid lemak dan gliserol, jadi hasil tindak balasnya ialah asid lemak, bukan asid amino kerana susu penuh krim kaya dengan lemak. Asid lemak yang terbentuk meningkatkan keasidan campuran, maka nilai pH menurun selepas 15 minit pada suhu optimum 37°C. Jawapan: C",
+        "en": "Lipase hydrolyses the fat in full cream milk into fatty acids and glycerol, so the product is fatty acids, not amino acids, because full cream milk is rich in fat rather than protein. The fatty acids formed raise the acidity of the mixture, so the pH falls after 15 minutes at the optimum 37°C. Answer: C",
+        "zh": "脂肪酶把全脂牛奶里的脂肪水解成脂肪酸和甘油，所以产物是脂肪酸而不是氨基酸，因为全脂奶富含脂肪。生成的脂肪酸使混合物酸性增强，pH 下降；在 37°C 最适温度下 15 分钟内反应就会明显进行。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 7,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-08",
+      "questionNo": 8,
+      "questionText": "Rajah 8 menunjukkan satu proses yang berlaku dalam sistem pencernaan manusia: 3H₂O + trigliserida → gliserol + Y.\n\nAntara yang berikut, yang manakah Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Trigliserida"
+        },
+        {
+          "label": "B",
+          "text": "Asid lemak"
+        },
+        {
+          "label": "C",
+          "text": "Gliserol"
+        },
+        {
+          "label": "D",
+          "text": "Lipid"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Persamaan menunjukkan hidrolisis trigliserida: tiga molekul air diperlukan untuk memecahkan satu trigliserida, dan hasilnya ialah gliserol ditambah tiga asid lemak. Oleh sebab gliserol sudah ditulis pada bahagian hasil, Y mestilah asid lemak, bukan trigliserida atau lipid kerana kedua-duanya ialah bahan tindak balas. Jawapan: B",
+      "explanations": {
+        "ms": "Persamaan menunjukkan hidrolisis trigliserida: tiga molekul air diperlukan untuk memecahkan satu trigliserida, dan hasilnya ialah gliserol ditambah tiga asid lemak. Oleh sebab gliserol sudah ditulis pada bahagian hasil, Y mestilah asid lemak, bukan trigliserida atau lipid kerana kedua-duanya ialah bahan tindak balas. Jawapan: B",
+        "en": "The equation shows the hydrolysis of a triglyceride: three water molecules are needed to break one triglyceride, and the products are glycerol plus three fatty acids. Since glycerol is already written on the product side, Y must be the fatty acids; triglyceride and lipid are the starting material, not the product. Answer: B",
+        "zh": "方程式表示甘油三酯的水解：一个甘油三酯需要三分子水才能拆开，产物是甘油加上三分子脂肪酸。既然甘油已经写在产物一侧，Y 就只能是脂肪酸；甘油三酯和脂质是反应物，不是产物。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 8,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-11",
+      "questionNo": 11,
+      "questionText": "Berikut adalah penerangan tentang kitar sel oleh dua orang murid Biologi. Murid pertama: \"Sintesis sel berlaku termasuklah penghasilan organel baharu.\" Murid kedua: \"Kadar metabolisme sel adalah tinggi.\"\n\nApakah fasa yang diterangkan oleh murid tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "G₁"
+        },
+        {
+          "label": "B",
+          "text": "S"
+        },
+        {
+          "label": "C",
+          "text": "G₂"
+        },
+        {
+          "label": "D",
+          "text": "Fasa M"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Fasa G₂ berlaku selepas fasa S dan sebelum mitosis. Dalam fasa ini sel mensintesis organel dan bahan yang diperlukan untuk pembahagian sel, dan kadar metabolisme sel adalah tinggi kerana banyak protein struktural perlu dihasilkan. Fasa G₁ pula menumpukan pertumbuhan saiz sel, fasa S menyalin DNA, manakala fasa M ialah pembahagian nukleus. Jawapan: C",
+      "explanations": {
+        "ms": "Fasa G₂ berlaku selepas fasa S dan sebelum mitosis. Dalam fasa ini sel mensintesis organel dan bahan yang diperlukan untuk pembahagian sel, dan kadar metabolisme sel adalah tinggi kerana banyak protein struktural perlu dihasilkan. Fasa G₁ pula menumpukan pertumbuhan saiz sel, fasa S menyalin DNA, manakala fasa M ialah pembahagian nukleus. Jawapan: C",
+        "en": "The G₂ phase follows the S phase and precedes mitosis. In this phase the cell synthesises organelles and materials needed for cell division, and the rate of cell metabolism is high because many structural proteins must be made. G₁ is mainly cell growth in size, S is DNA replication, and M is nuclear division. Answer: C",
+        "zh": "G₂ 期紧接在 S 期之后、有丝分裂之前。这一期细胞合成分裂所需的细胞器和物质，代谢速率高，因为要制造大量结构蛋白。G₁ 期主要是细胞体积增长，S 期复制 DNA，M 期才是细胞核分裂，所以两位学生描述的是 G₂ 期。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 11,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-12",
+      "questionNo": 12,
+      "questionText": "Pernyataan di bawah merujuk kepada satu teknik dalam pertanian: \"Eksplan dikultur dalam medium kultur yang steril. Kalus terbentuk dan berkembang menjadi anak-anak pokok.\"\n\nApakah teknik tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembiakbakaan"
+        },
+        {
+          "label": "B",
+          "text": "Kejuruteraan genetik"
+        },
+        {
+          "label": "C",
+          "text": "Hidroponik"
+        },
+        {
+          "label": "D",
+          "text": "Pengklonan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Eksplan yang dikultur dalam medium steril, membentuk kalus kemudian berkembang menjadi anak pokok, ialah kultur tisu. Kultur tisu menghasilkan anak pokok yang seiras dengan induk daripada satu eksplan, maka ia satu bentuk pengklonan; ia bukan pembiakbakaan, kejuruteraan genetik atau hidroponik. Jawapan: D",
+      "explanations": {
+        "ms": "Eksplan yang dikultur dalam medium steril, membentuk kalus kemudian berkembang menjadi anak pokok, ialah kultur tisu. Kultur tisu menghasilkan anak pokok yang seiras dengan induk daripada satu eksplan, maka ia satu bentuk pengklonan; ia bukan pembiakbakaan, kejuruteraan genetik atau hidroponik. Jawapan: D",
+        "en": "An explant cultured in a sterile medium that forms a callus and then develops into plantlets is tissue culture. Tissue culture produces plantlets genetically identical to the parent from a single explant, so it is a form of cloning; it is not selective breeding, genetic engineering or hydroponics. Answer: D",
+        "zh": "外植体在无菌培养基中先形成愈伤组织，再长成小植株，这就是组织培养。组织培养由一个外植体产生与母株完全一样的小植株，属于无性繁殖即克隆（pengklonan）；不是杂交育种、基因工程，也不是水培。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 12,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-13",
+      "questionNo": 13,
+      "questionText": "Pencernaan makanan yang tidak lengkap boleh berlaku dalam manusia sekiranya",
+      "options": [
+        {
+          "label": "A",
+          "text": "suhu badan 40°C"
+        },
+        {
+          "label": "B",
+          "text": "kepekatan enzim pencernaan tinggi"
+        },
+        {
+          "label": "C",
+          "text": "hormon tiroksina meningkat"
+        },
+        {
+          "label": "D",
+          "text": "nilai pH yang sangat rendah dalam perut"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Enzim pencernaan manusia bekerja paling baik pada suhu badan normal kira-kira 37°C. Apabila suhu badan naik ke 40°C enzim mula ternyahasli dan kadar tindak balasnya menurun, maka pencernaan menjadi tidak lengkap. Kepekatan enzim yang tinggi dan pH yang sangat rendah dalam perut adalah keadaan normal yang menggalakkan pencernaan, manakala tiroksina mengawal kadar metabolisme asas. Jawapan: A",
+      "explanations": {
+        "ms": "Enzim pencernaan manusia bekerja paling baik pada suhu badan normal kira-kira 37°C. Apabila suhu badan naik ke 40°C enzim mula ternyahasli dan kadar tindak balasnya menurun, maka pencernaan menjadi tidak lengkap. Kepekatan enzim yang tinggi dan pH yang sangat rendah dalam perut adalah keadaan normal yang menggalakkan pencernaan, manakala tiroksina mengawal kadar metabolisme asas. Jawapan: A",
+        "en": "Human digestive enzymes work best at the normal body temperature of about 37°C. When body temperature rises to 40°C the enzymes begin to denature and their reaction rate falls, so digestion becomes incomplete. A high enzyme concentration and the very low pH in the stomach are normal conditions that promote digestion, while thyroxine controls the basal metabolic rate. Answer: A",
+        "zh": "人体消化酶在约 37°C 的常温下活性最好。体温升到 40°C 时酶开始变性，反应速率下降，消化就不完整。酶浓度高、胃内 pH 很低本来就是有利消化的正常条件；甲状腺素调节的是基础代谢率。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 13,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-15",
+      "questionNo": 15,
+      "questionText": "Jadual 1 menunjukkan keputusan yang diperoleh dalam eksperimen untuk menentukan nilai tenaga dalam kacang tanah.\n\nJadual 1 — Jisim kacang tanah (g): 0.7 | Isi padu air yang dipanaskan (ml): 15 | Peningkatan suhu air (°C): 55\n\n[Muatan haba tentu air = 4.2 J g⁻¹ °C⁻¹]\n\nHitungkan nilai tenaga dalam kacang tanah tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.426 kJ g⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "4.95 kJ g⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "2426 kJ g⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "4950 kJ g⁻¹"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tenaga yang dilepaskan oleh kacang tanah = mcθ = 15 g × 4.2 J g⁻¹ °C⁻¹ × 55°C = 3465 J = 3.465 kJ. Nilai tenaga per gram = 3.465 kJ ÷ 0.7 g = 4.95 kJ g⁻¹. Pilihan 2.426 kJ g⁻¹ ialah hasil jika suhu tidak didarab dengan jisim air, manakala 2426 dan 4950 kJ g⁻¹ ialah kesilapan unit, bukan nilai tenaga per gram. Jawapan: B",
+      "explanations": {
+        "ms": "Tenaga yang dilepaskan oleh kacang tanah = mcθ = 15 g × 4.2 J g⁻¹ °C⁻¹ × 55°C = 3465 J = 3.465 kJ. Nilai tenaga per gram = 3.465 kJ ÷ 0.7 g = 4.95 kJ g⁻¹. Pilihan 2.426 kJ g⁻¹ ialah hasil jika suhu tidak didarab dengan jisim air, manakala 2426 dan 4950 kJ g⁻¹ ialah kesilapan unit, bukan nilai tenaga per gram. Jawapan: B",
+        "en": "Energy released by the groundnut = mcθ = 15 g × 4.2 J g⁻¹ °C⁻¹ × 55°C = 3465 J = 3.465 kJ. Energy value per gram = 3.465 kJ ÷ 0.7 g = 4.95 kJ g⁻¹. The 2.426 kJ g⁻¹ option comes from dividing incorrectly, while 2426 and 4950 kJ g⁻¹ are unit errors rather than a value per gram. Answer: B",
+        "zh": "花生放出的热量 = mcθ = 15 g × 4.2 J g⁻¹ °C⁻¹ × 55°C = 3465 J = 3.465 kJ。单位质量的能量值 = 3.465 kJ ÷ 0.7 g = 4.95 kJ g⁻¹。2.426 那一项是没有把水的质量算进去的错误结果，2426 和 4950 则是单位换算错误。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 15,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-16",
+      "questionNo": 16,
+      "questionText": "Persamaan kimia di bawah menunjukkan sebahagian daripada tindak balas dalam fotosintesis: 24H₂O → 24H⁺ + 24OH⁻\n\nApakah yang akan berlaku kepada ion hidroksil apabila kehilangan elektron?\n\nI  Menghasilkan glukosa\nII  Menghasilkan tenaga\nIII  Menghasilkan oksigen\nIV  Menghasilkan kumpulan hidroksil",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam fotolisis, ion hidroksil melepaskan elektron lalu membentuk air dan oksigen, jadi oksigen dihasilkan. Elektron yang dilepaskan bersama ion hidrogen kemudian digunakan untuk menurunkan karbon dioksida menjadi glukosa. Maka pernyataan I dan III betul, manakala menghasilkan tenaga (II) dan menghasilkan kumpulan hidroksil (IV) tidak berlaku. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam fotolisis, ion hidroksil melepaskan elektron lalu membentuk air dan oksigen, jadi oksigen dihasilkan. Elektron yang dilepaskan bersama ion hidrogen kemudian digunakan untuk menurunkan karbon dioksida menjadi glukosa. Maka pernyataan I dan III betul, manakala menghasilkan tenaga (II) dan menghasilkan kumpulan hidroksil (IV) tidak berlaku. Jawapan: B",
+        "en": "In photolysis the hydroxyl ions lose electrons and form water and oxygen, so oxygen is produced. The released electrons, together with hydrogen ions, are then used to reduce carbon dioxide into glucose. Statements I and III are therefore correct, while producing energy (II) and producing hydroxyl groups (IV) do not happen in this step. Answer: B",
+        "zh": "光解过程中羟基离子失去电子后生成水和氧气，所以会产生氧气（III 正确）；释放出的电子与氢离子一起用来把二氧化碳还原成葡萄糖（I 正确）。产生能量与产生羟基团都不属于这一步的反应。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 16,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-17",
+      "questionNo": 17,
+      "questionText": "Rajah 11 menunjukkan dua kaedah untuk mengatasi obesiti.\n\nKaedah X (diet) — persamaan: penurunan berat badan; perbezaan: pengambilan karbohidrat yang rendah.\nKaedah Y (pembedahan) — persamaan: penurunan berat badan; perbezaan: mengurangkan panjang usus.\n\nAntara masalah kesihatan berikut, yang manakah disebabkan oleh kaedah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diet X: Pencernaan tidak lengkap | Pembedahan Y: Sembelit"
+        },
+        {
+          "label": "B",
+          "text": "Diet X: Diabetes insipidus | Pembedahan Y: Diabetes melitus"
+        },
+        {
+          "label": "C",
+          "text": "Diet X: Hiperglisemia | Pembedahan Y: Hilang selera makan"
+        },
+        {
+          "label": "D",
+          "text": "Diet X: Hipoglisemia | Pembedahan Y: Kekurangan nutrien"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Diet X mengurangkan pengambilan karbohidrat, maka glukosa darah boleh turun terlalu rendah dan menyebabkan hipoglisemia. Pembedahan Y memendekkan usus kecil, sehingga luas permukaan untuk penyerapan berkurang dan pesakit mengalami kekurangan nutrien. Sembelit, diabetes dan hiperglisemia tidak selaras dengan kekurangan karbohidrat atau pemendekan usus. Jawapan: D",
+      "explanations": {
+        "ms": "Diet X mengurangkan pengambilan karbohidrat, maka glukosa darah boleh turun terlalu rendah dan menyebabkan hipoglisemia. Pembedahan Y memendekkan usus kecil, sehingga luas permukaan untuk penyerapan berkurang dan pesakit mengalami kekurangan nutrien. Sembelit, diabetes dan hiperglisemia tidak selaras dengan kekurangan karbohidrat atau pemendekan usus. Jawapan: D",
+        "en": "Diet X cuts carbohydrate intake, so blood glucose can fall too low and cause hypoglycaemia. Surgery Y shortens the small intestine, so the surface area for absorption decreases and the patient suffers nutrient deficiency. Constipation, diabetes and hyperglycaemia do not follow from low carbohydrate intake or a shortened intestine. Answer: D",
+        "zh": "饮食法 X 减少碳水化合物的摄入，血糖可能降得过低而出现低血糖（hipoglisemia）。手术法 Y 缩短小肠，吸收面积减少，病人会出现营养不足（kekurangan nutrien）。便秘、糖尿病和高血糖都与少吃碳水或缩短肠道对不上。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 17,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-20",
+      "questionNo": 20,
+      "questionText": "Persamaan manakah menunjukkan hutang oksigen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glukosa + oksigen → karbon dioksida + air + tenaga"
+        },
+        {
+          "label": "B",
+          "text": "Asid laktik + oksigen → karbon dioksida + air + tenaga"
+        },
+        {
+          "label": "C",
+          "text": "Glukosa → etanol + karbon dioksida + tenaga"
+        },
+        {
+          "label": "D",
+          "text": "Glukosa → asid laktik + tenaga"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Hutang oksigen berlaku apabila otot bekerja kuat dan bekalan oksigen tidak mencukupi, sehingga glukosa diuraikan secara anaerob kepada asid laktik. Asid laktik yang terkumpul kemudian dioksidakan semula apabila oksigen cukup, dan itulah hutang oksigen. Persamaan A ialah respirasi aerob, B ialah pembayaran balik hutang oksigen, dan C ialah penapaian yis. Jawapan: D",
+      "explanations": {
+        "ms": "Hutang oksigen berlaku apabila otot bekerja kuat dan bekalan oksigen tidak mencukupi, sehingga glukosa diuraikan secara anaerob kepada asid laktik. Asid laktik yang terkumpul kemudian dioksidakan semula apabila oksigen cukup, dan itulah hutang oksigen. Persamaan A ialah respirasi aerob, B ialah pembayaran balik hutang oksigen, dan C ialah penapaian yis. Jawapan: D",
+        "en": "Oxygen debt arises when muscles work hard and the oxygen supply is insufficient, so glucose is broken down anaerobically into lactic acid. The accumulated lactic acid is later oxidised again once oxygen is available, and that is the oxygen debt. Equation A is aerobic respiration, B is the repayment of the debt, and C is yeast fermentation. Answer: D",
+        "zh": "氧债发生在肌肉剧烈运动、供氧不足时，葡萄糖无氧分解成乳酸；等氧气充足后，积累的乳酸再被氧化掉，这部分额外耗氧就是氧债。A 是有氧呼吸，B 是偿还氧债，C 是酵母发酵。所以表示氧债的是葡萄糖→乳酸。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 20,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-21",
+      "questionNo": 21,
+      "questionText": "Rajah 14 menunjukkan sistem respirasi satu organisma akuatik, iaitu insang ikan; P menunjuk kepada insang.\n\nApakah penyesuaian struktur P bagi pertukaran gas yang optimum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempunyai lengkung insang yang bertulang"
+        },
+        {
+          "label": "B",
+          "text": "Permukaan filamen yang berlapis-lapis dan tebal"
+        },
+        {
+          "label": "C",
+          "text": "Kaya dengan jaringan kapilari darah"
+        },
+        {
+          "label": "D",
+          "text": "Mempunyai sebaris sisir insang"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Insang ikan mempunyai filamen yang halus dan banyak lamela, dan setiap lamela kaya dengan jaringan kapilari darah. Darah mengalir dalam arah berlawanan dengan air yang melalui lamela, iaitu mekanisme lawan-arus, dan kapilari yang padat inilah penyesuaian utama untuk pertukaran gas yang optimum. Lengkung insang bertulang hanya penyokong, manakala filamen tebal dan berlapis akan menyukarkan pertukaran gas. Jawapan: C",
+      "explanations": {
+        "ms": "Insang ikan mempunyai filamen yang halus dan banyak lamela, dan setiap lamela kaya dengan jaringan kapilari darah. Darah mengalir dalam arah berlawanan dengan air yang melalui lamela, iaitu mekanisme lawan-arus, dan kapilari yang padat inilah penyesuaian utama untuk pertukaran gas yang optimum. Lengkung insang bertulang hanya penyokong, manakala filamen tebal dan berlapis akan menyukarkan pertukaran gas. Jawapan: C",
+        "en": "A fish gill has fine filaments carrying many lamellae, and each lamella is rich in blood capillaries. Blood flows in the opposite direction to the water passing over the lamellae, that is a counter-current arrangement, and this dense capillary network is the key adaptation for optimal gaseous exchange. A bony gill arch is only support, while thick layered filaments would hinder gas exchange. Answer: C",
+        "zh": "鱼鳃的鳃丝上有很多鳃小片，每片鳃小片都布满毛细血管；血流方向与水流的相反，构成逆流交换，这层密集的毛细血管网就是最适气体交换的关键适应。有骨的鳃弓只是支撑结构，鳃丝又厚又分层反而不利气体交换。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 21,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-22",
+      "questionNo": 22,
+      "questionText": "Rajah 15 menunjukkan sebahagian struktur respirasi seekor penyu, iaitu alveolus dalam peparu.\n\nApakah ciri struktur respirasi penyu untuk kemandirian dalam habitatnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Salur respirasi yang sempit"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai luas permukaan yang besar"
+        },
+        {
+          "label": "C",
+          "text": "Mempunyai mekanisme tukar ganti lawan-arus"
+        },
+        {
+          "label": "D",
+          "text": "Susunan sel epithelium yang berlapis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Struktur respirasi penyu ialah peparu yang mengandungi berjuta alveolus, dan setiap alveolus menambah luas permukaan untuk pertukaran gas. Luas permukaan yang besar membolehkan penyu menyerap cukup oksigen semasa menyelam dan semasa berada di darat. Salur sempit, mekanisme lawan-arus dan epithelium berlapis tidak menggambarkan alveolus peparu. Jawapan: B",
+      "explanations": {
+        "ms": "Struktur respirasi penyu ialah peparu yang mengandungi berjuta alveolus, dan setiap alveolus menambah luas permukaan untuk pertukaran gas. Luas permukaan yang besar membolehkan penyu menyerap cukup oksigen semasa menyelam dan semasa berada di darat. Salur sempit, mekanisme lawan-arus dan epithelium berlapis tidak menggambarkan alveolus peparu. Jawapan: B",
+        "en": "A turtle's respiratory structure is the lung, which contains millions of alveoli, and each alveolus adds to the surface area for gas exchange. The large total surface area lets the turtle take in enough oxygen while diving and while on land. A narrow tract, a counter-current mechanism and a layered epithelium do not describe lung alveoli. Answer: B",
+        "zh": "龟的呼吸结构是肺，肺里有大量肺泡，每个肺泡都在增加气体交换的表面积；表面积大，才能在潜水时和陆地上摄取足够氧气。管道狭窄、逆流机制、上皮分层都不是肺泡的特点。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 22,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-23",
+      "questionNo": 23,
+      "questionText": "Seorang penerjun udara berada pada ketinggian 3248 meter dari aras laut dan bersedia untuk melakukan terjunan udara.\n\nAntara keadaan berikut, yang manakah akan dialami oleh penerjun udara itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Otot interkosta dan otot diafragma mengecut dengan lebih perlahan"
+        },
+        {
+          "label": "B",
+          "text": "Lebih banyak oksigen disedut bagi mengembalikan oksigen ke paras normal"
+        },
+        {
+          "label": "C",
+          "text": "Kemoreseptor periferi kurang dirangsang untuk menghantar impuls ke medula oblongata"
+        },
+        {
+          "label": "D",
+          "text": "Kurang karbon dioksida bergabung dengan hemoglobin untuk membentuk karbaminohemoglobin"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pada ketinggian 3248 meter tekanan separa oksigen dalam udara jauh lebih rendah, maka kemoreseptor periferi lebih kuat dirangsang dan pusat pernafasan meningkatkan kadar serta kedalaman pernafasan. Akibatnya lebih banyak udara, dan dengan itu lebih banyak oksigen, disedut untuk mengembalikan bekalan oksigen ke paras normal. Pilihan A, C dan D bertentangan dengan tindak balas badan pada altitud tinggi. Jawapan: B",
+      "explanations": {
+        "ms": "Pada ketinggian 3248 meter tekanan separa oksigen dalam udara jauh lebih rendah, maka kemoreseptor periferi lebih kuat dirangsang dan pusat pernafasan meningkatkan kadar serta kedalaman pernafasan. Akibatnya lebih banyak udara, dan dengan itu lebih banyak oksigen, disedut untuk mengembalikan bekalan oksigen ke paras normal. Pilihan A, C dan D bertentangan dengan tindak balas badan pada altitud tinggi. Jawapan: B",
+        "en": "At 3248 metres the partial pressure of oxygen in the air is much lower, so the peripheral chemoreceptors are stimulated more strongly and the respiratory centre increases the rate and depth of breathing. As a result more air, and therefore more oxygen, is inhaled to restore the oxygen supply to its normal level. Options A, C and D contradict the body's response at high altitude. Answer: B",
+        "zh": "在 3248 米高处，空气的氧分压明显降低，外周化学感受器受到更强刺激，呼吸中枢提高呼吸频率和深度，于是吸入更多空气、也就吸入更多氧气，把供氧拉回正常水平。A、C、D 三项都与高海拔时的生理反应相反。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 23,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-24",
+      "questionNo": 24,
+      "questionText": "Rajah 16 menunjukkan satu piramid rantai makanan: Rumput (9850 kJ) → Belalang → Katak → Ular, dengan tenaga dipindahkan dan kehilangan tenaga pada setiap aras.\n\nBerapakah jumlah tenaga yang diterima oleh katak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "98.5 kJ"
+        },
+        {
+          "label": "B",
+          "text": "246.5 kJ"
+        },
+        {
+          "label": "C",
+          "text": "985 kJ"
+        },
+        {
+          "label": "D",
+          "text": "4925 kJ"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam piramid rantai makanan ini rumput menyimpan 9850 kJ. Hanya kira-kira 10% tenaga dipindahkan ke aras seterusnya, jadi belalang menerima 985 kJ dan katak menerima 985 kJ × 10% = 98.5 kJ. Nilai 246.5, 985 dan 4925 kJ mewakili aras atau pengiraan yang salah. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam piramid rantai makanan ini rumput menyimpan 9850 kJ. Hanya kira-kira 10% tenaga dipindahkan ke aras seterusnya, jadi belalang menerima 985 kJ dan katak menerima 985 kJ × 10% = 98.5 kJ. Nilai 246.5, 985 dan 4925 kJ mewakili aras atau pengiraan yang salah. Jawapan: A",
+        "en": "In this food-chain pyramid the grass holds 9850 kJ. Only about 10% of the energy is transferred to the next level, so the grasshopper receives 985 kJ and the frog receives 985 kJ × 10% = 98.5 kJ. The values 246.5, 985 and 4925 kJ represent the wrong level or a wrong calculation. Answer: A",
+        "zh": "这个食物链金字塔中草含 9850 kJ；能量每级只传递约 10%，所以蚱蜢得到 985 kJ，青蛙得到985 kJ × 10% = 98.5 kJ。246.5、985 和 4925 kJ 分别是算错层级或算错比例的结果。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 24,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-26",
+      "questionNo": 26,
+      "questionText": "Sekumpulan penyelidik telah menjalankan satu kajian untuk menganggar saiz populasi penyu belimbing yang mendatari Pantai Rantau Abang, Terengganu.\n\nData di bawah merupakan dapatan kajian ini.\n\nJadual — Tahun: 1985 | 2015. Bilangan penyu yang ditanda dalam tangkapan pertama: 15 | 5. Bilangan penyu dalam tangkapan kedua: 10 | 3. Bilangan penyu yang bertanda dalam tangkapan kedua: 3 | 1.\n\nApakah kesimpulan yang boleh dibuat daripada data yang ditunjukkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Populasi penyu pada tahun 1985 ialah hampir empat kali ganda lebih banyak berbanding populasi penyu pada tahun 2015"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah bilangan penyu yang ditangkap pada tangkapan kedua ialah 17 ekor untuk dua tahun tersebut"
+        },
+        {
+          "label": "C",
+          "text": "Populasi penyu berkurangan sebanyak dua kali ganda dari tahun 1985 hingga 2015"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah bilangan penyu yang hidup pada tahun 2015 ialah 4 ekor"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Anggaran populasi menggunakan indeks Lincoln: 1985 ialah (15 × 10) ÷ 3 = 50 ekor, manakala 2015 ialah (5 × 3) ÷ 1 = 15 ekor. Nisbah 50 kepada 15 ialah kira-kira 3.3, iaitu hampir empat kali ganda, jadi populasi 1985 hampir empat kali populasi 2015. Pilihan B, C dan D tidak sepadan dengan pengiraan ini. Jawapan: A",
+      "explanations": {
+        "ms": "Anggaran populasi menggunakan indeks Lincoln: 1985 ialah (15 × 10) ÷ 3 = 50 ekor, manakala 2015 ialah (5 × 3) ÷ 1 = 15 ekor. Nisbah 50 kepada 15 ialah kira-kira 3.3, iaitu hampir empat kali ganda, jadi populasi 1985 hampir empat kali populasi 2015. Pilihan B, C dan D tidak sepadan dengan pengiraan ini. Jawapan: A",
+        "en": "The population estimate uses the Lincoln index: for 1985 it is (15 × 10) ÷ 3 = 50 turtles, while for 2015 it is (5 × 3) ÷ 1 = 15 turtles. The ratio of 50 to 15 is about 3.3, that is almost four times, so the 1985 population is almost four times the 2015 population. Options B, C and D do not match this calculation. Answer: A",
+        "zh": "用林肯指数估算：1985 年是 (15 × 10) ÷ 3 = 50 只，2015 年是 (5 × 3) ÷ 1 = 15 只。50 与 15 的比值约 3.3，接近四倍，所以 1985 年的种群差不多是 2015 年的四倍。B、C、D 都与这个计算不符。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 26,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-28",
+      "questionNo": 28,
+      "questionText": "Bahan pencemar manakah yang menurunkan nilai pH tanah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Plumbum"
+        },
+        {
+          "label": "B",
+          "text": "Sulfur dioksida"
+        },
+        {
+          "label": "C",
+          "text": "Karbon monoksida"
+        },
+        {
+          "label": "D",
+          "text": "Klorofluorokarbon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sulfur dioksida larut dalam air hujan membentuk hujan asid yang mengandungi ion hidrogen, dan ion ini memasuki tanah lalu menurunkan nilai pH tanah. Plumbum ialah logam berat yang bertoksik tetapi tidak mengubah pH, manakala karbon monoksida dan klorofluorokarbon tidak membentuk asid dalam tanah. Jawapan: B",
+      "explanations": {
+        "ms": "Sulfur dioksida larut dalam air hujan membentuk hujan asid yang mengandungi ion hidrogen, dan ion ini memasuki tanah lalu menurunkan nilai pH tanah. Plumbum ialah logam berat yang bertoksik tetapi tidak mengubah pH, manakala karbon monoksida dan klorofluorokarbon tidak membentuk asid dalam tanah. Jawapan: B",
+        "en": "Sulphur dioxide dissolves in rainwater to form acid rain containing hydrogen ions, and these ions enter the soil and lower its pH. Lead is a toxic heavy metal that does not change pH, while carbon monoxide and chlorofluorocarbon do not form acid in the soil. Answer: B",
+        "zh": "二氧化硫溶于雨水形成含氢离子的酸雨，氢离子进入土壤后把土壤 pH 拉低。铅是有毒重金属，但不会改变 pH；一氧化碳和氯氟碳在土壤里也不会成酸。所以降低土壤 pH 的是二氧化硫。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 28,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-29",
+      "questionNo": 29,
+      "questionText": "Antara aktiviti yang berikut, yang manakah menyebabkan kesan rumah hijau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembebasan sulfur dioksida dari kilang"
+        },
+        {
+          "label": "B",
+          "text": "Pembebasan klorofluorokarbon daripada aerosol"
+        },
+        {
+          "label": "C",
+          "text": "Pembebasan karbon dioksida daripada pembakaran hutan"
+        },
+        {
+          "label": "D",
+          "text": "Pembebasan karbon monoksida daripada kenderaan bermotor"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kesan rumah hijau disebabkan oleh gas rumah hijau yang memerangkap haba, dan karbon dioksida daripada pembakaran hutan ialah gas rumah hijau utama dalam pilihan ini. Sulfur dioksida dan karbon monoksida mencemarkan udara tetapi bukan penyebab utama kesan rumah hijau, manakala klorofluorokarbon terutama merosakkan lapisan ozon. Jawapan: C",
+      "explanations": {
+        "ms": "Kesan rumah hijau disebabkan oleh gas rumah hijau yang memerangkap haba, dan karbon dioksida daripada pembakaran hutan ialah gas rumah hijau utama dalam pilihan ini. Sulfur dioksida dan karbon monoksida mencemarkan udara tetapi bukan penyebab utama kesan rumah hijau, manakala klorofluorokarbon terutama merosakkan lapisan ozon. Jawapan: C",
+        "en": "The greenhouse effect is caused by greenhouse gases that trap heat, and the carbon dioxide released by forest burning is the main greenhouse gas among these options. Sulphur dioxide and carbon monoxide pollute the air but are not the main cause of the greenhouse effect, while chlorofluorocarbon mainly damages the ozone layer. Answer: C",
+        "zh": "温室效应来自能截留热量的温室气体，选项中烧毁森林释放的二氧化碳正是最主要的温室气体。二氧化硫和一氧化碳会污染空气，但不是温室效应的主因；氯氟碳主要破坏臭氧层。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 29,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-31",
+      "questionNo": 31,
+      "questionText": "Rajah 20 menunjukkan mekanisme kawal atur tekanan darah. Apabila tekanan darah meningkat, laluan J membawa tekanan darah kembali normal. Apabila tekanan darah menurun, laluan K membawa tekanan darah kembali normal.\n\nPernyataan yang manakah betul tentang J dan K?",
+      "options": [
+        {
+          "label": "A",
+          "text": "J: Meningkat pada otot kardium dalam jantung dan otot licin pada arteri | K: Menurun pada otot kardium dalam jantung dan otot licin pada arteri"
+        },
+        {
+          "label": "B",
+          "text": "J: Menurun pada otot kardium dalam jantung dan otot licin pada arteri | K: Meningkat pada otot kardium dalam jantung dan otot licin pada arteri"
+        },
+        {
+          "label": "C",
+          "text": "J: Menurun pada otot kardium dalam jantung tetapi meningkat pada otot licin pada arteri | K: Meningkat pada otot kardium dalam jantung tetapi menurun pada otot licin pada arteri"
+        },
+        {
+          "label": "D",
+          "text": "J: Meningkat pada otot kardium dalam jantung tetapi menurun pada otot licin pada arteri | K: Menurun pada otot kardium dalam jantung tetapi meningkat pada otot licin pada arteri"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Apabila tekanan darah meningkat, laluan J perlu menurunkannya kembali: kadar pengecutan otot kardium jantung menurun dan otot licin pada arteri mengendur supaya arteri melebar, jadi tekanan turun. Apabila tekanan darah menurun, laluan K melakukan sebaliknya, iaitu kedua-dua kadar pengecutan meningkat. Oleh itu J menurun dan K meningkat pada kedua-dua otot tersebut. Jawapan: B",
+      "explanations": {
+        "ms": "Apabila tekanan darah meningkat, laluan J perlu menurunkannya kembali: kadar pengecutan otot kardium jantung menurun dan otot licin pada arteri mengendur supaya arteri melebar, jadi tekanan turun. Apabila tekanan darah menurun, laluan K melakukan sebaliknya, iaitu kedua-dua kadar pengecutan meningkat. Oleh itu J menurun dan K meningkat pada kedua-dua otot tersebut. Jawapan: B",
+        "en": "When blood pressure rises, path J must bring it back down: the contraction rate of the cardiac muscle falls and the smooth muscle of the arteries relaxes so the arteries widen, lowering the pressure. When blood pressure falls, path K does the opposite and both contraction rates increase. Hence J decreases and K increases for both muscle types. Answer: B",
+        "zh": "血压升高时，J 这条路径要把血压降回来：心肌收缩频率下降，动脉平滑肌舒张让血管变宽，血压随之下降。血压下降时 K 路径正好相反，心肌与动脉平滑肌的收缩频率都提高。所以 J 两者都减少、K 两者都增加。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 31,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-32",
+      "questionNo": 32,
+      "questionText": "Sepasang suami isteri baru sahaja menimang cahaya mata. Mereka menolak pemvaksinan terhadap bayi mereka.\n\nBagaimanakah pasangan tersebut dapat diyakinkan untuk mendapatkan pemvaksinan bagi bayi mereka?\n\nI  Pemvaksinan membolehkan sel darah putih bayi menghasilkan antibodi terhadap patogen tertentu\nII  Antibodi yang terhasil akan kekal di dalam aliran darah bayi\nIII  Pemvaksinan dapat melindungi bayi daripada semua jenis jangkitan patogen\nIV  Vaksin yang disuntik mengandungi antibodi terpilih untuk melindungi daripada jangkitan patogen",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pemvaksinan menyuntik antigen yang tidak berbahaya, dan sel darah putih bayi dirangsang untuk menghasilkan antibodi khusus terhadap patogen tersebut, lalu antibodi itu kekal dalam aliran darah dan memberikan keimunan. Pernyataan III salah kerana vaksin hanya melindungi daripada patogen tertentu, dan IV salah kerana vaksin mengandungi antigen, bukan antibodi siap. Jawapan: A",
+      "explanations": {
+        "ms": "Pemvaksinan menyuntik antigen yang tidak berbahaya, dan sel darah putih bayi dirangsang untuk menghasilkan antibodi khusus terhadap patogen tersebut, lalu antibodi itu kekal dalam aliran darah dan memberikan keimunan. Pernyataan III salah kerana vaksin hanya melindungi daripada patogen tertentu, dan IV salah kerana vaksin mengandungi antigen, bukan antibodi siap. Jawapan: A",
+        "en": "Vaccination injects harmless antigens, and the baby's white blood cells are stimulated to produce antibodies specific to those pathogens; the antibodies then remain in the bloodstream and give immunity. Statement III is wrong because a vaccine protects only against particular pathogens, and IV is wrong because the vaccine contains antigens, not ready-made antibodies. Answer: A",
+        "zh": "疫苗注射的是无害的抗原，会刺激婴儿的白细胞产生针对这些病原体的特异性抗体，抗体留在血液里提供免疫。III 错在疫苗只防特定病原体，不可能防所有感染；IV 错在疫苗含的是抗原，不是现成抗体。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 32,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-33",
+      "questionNo": 33,
+      "questionText": "Rajah 21 menunjukkan susunan radas satu eksperimen, iaitu potometer, dengan satu pucuk berdaun dan gelembung udara pada kedudukan L; skala bacaan terletak antara L dan M.\n\nAntara faktor berikut, yang manakah menyebabkan gelembung udara bergerak dari L ke M dalam masa yang paling singkat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suhu persekitaran berkurang"
+        },
+        {
+          "label": "B",
+          "text": "Kelembapan udara relatif bertambah"
+        },
+        {
+          "label": "C",
+          "text": "Keamatan cahaya berkurang"
+        },
+        {
+          "label": "D",
+          "text": "Pergerakan udara bertambah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Gelembung udara bergerak dari L ke M kerana air disedut ke atas oleh transpirasi melalui pucuk berdaun, dan pergerakan itu paling cepat apabila transpirasi paling tinggi. Pergerakan udara yang bertambah mengeluarkan wap air di sekeliling daun dan mengekalkan kecerunan kepekatan, maka transpirasi meningkat. Suhu rendah, kelembapan tinggi dan cahaya lemah pula mengurangkan transpirasi. Jawapan: D",
+      "explanations": {
+        "ms": "Gelembung udara bergerak dari L ke M kerana air disedut ke atas oleh transpirasi melalui pucuk berdaun, dan pergerakan itu paling cepat apabila transpirasi paling tinggi. Pergerakan udara yang bertambah mengeluarkan wap air di sekeliling daun dan mengekalkan kecerunan kepekatan, maka transpirasi meningkat. Suhu rendah, kelembapan tinggi dan cahaya lemah pula mengurangkan transpirasi. Jawapan: D",
+        "en": "The air bubble moves from L to M because water is pulled upwards by transpiration through the leafy shoot, and this movement is fastest when transpiration is highest. Increased air movement removes water vapour around the leaves and maintains the concentration gradient, so transpiration rises. Low temperature, high humidity and weak light all reduce transpiration. Answer: D",
+        "zh": "气泡从 L 移向 M，是因为带叶枝条的蒸腾作用把水往上拉，蒸腾越强移动越快。空气流动加快会把叶片周围的水汽带走，维持浓度梯度，蒸腾随之增强。温度低、湿度高、光照弱都会让蒸腾减弱，气泡移动反而更慢。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 33,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-34",
+      "questionNo": 34,
+      "questionText": "Maklumat berikut menunjukkan fungsi sebahagian daripada otak manusia:\n• Pusat kawalan suhu badan\n• Pusat kawalan mengesan kehausan dan kelaparan\n\nApakah bahagian otak tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Serebrum"
+        },
+        {
+          "label": "B",
+          "text": "Serebelum"
+        },
+        {
+          "label": "C",
+          "text": "Hipotalamus"
+        },
+        {
+          "label": "D",
+          "text": "Medula oblongata"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hipotalamus ialah pusat kawalan suhu badan serta pusat yang mengesan kehausan dan kelaparan, dan ia juga mengawal rembesan hormon daripada kelenjar pituitari. Serebrum mengawal pemikiran dan pergerakan voluntari, serebelum mengawal keseimbangan dan koordinasi, manakala medula oblongata mengawal denyutan jantung, pernafasan dan tekanan darah. Jawapan: C",
+      "explanations": {
+        "ms": "Hipotalamus ialah pusat kawalan suhu badan serta pusat yang mengesan kehausan dan kelaparan, dan ia juga mengawal rembesan hormon daripada kelenjar pituitari. Serebrum mengawal pemikiran dan pergerakan voluntari, serebelum mengawal keseimbangan dan koordinasi, manakala medula oblongata mengawal denyutan jantung, pernafasan dan tekanan darah. Jawapan: C",
+        "en": "The hypothalamus is the control centre for body temperature and the centre that detects thirst and hunger, and it also controls hormone secretion from the pituitary gland. The cerebrum controls thought and voluntary movement, the cerebellum controls balance and coordination, while the medulla oblongata controls heartbeat, breathing and blood pressure. Answer: C",
+        "zh": "下丘脑是体温调节中枢，也是感受口渴与饥饿的中枢，还控制垂体分泌激素。大脑控制思维和随意运动，小脑控制平衡与协调，延髓控制心跳、呼吸和血压。因此题中功能对应的是下丘脑。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 34,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-35",
+      "questionNo": 35,
+      "questionText": "Rajah 22 menunjukkan dua ekor haiwan, iaitu belalang dan katak.\n\nAntara pernyataan berikut, yang manakah menerangkan pergerakan melompat pada kedua-dua haiwan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Otot fleksor mengendur, otot ekstensor mengecut dan kaki diluruskan"
+        },
+        {
+          "label": "B",
+          "text": "Otot fleksor mengecut, otot ekstensor mengendur dan kaki diluruskan"
+        },
+        {
+          "label": "C",
+          "text": "Otot fleksor mengecut, otot ekstensor mengendur dan kaki berlipat menjadi bentuk 'Z'"
+        },
+        {
+          "label": "D",
+          "text": "Otot fleksor mengendur, otot ekstensor mengecut dan kaki berlipat menjadi bentuk 'Z'"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pergerakan melompat memerlukan kaki diluruskan dengan kuat dan pantas. Otot ekstensor mengecut untuk meluruskan kaki, manakala otot fleksor mengendur kerana otot antagonis ini tidak boleh mengecut serentak. Bentuk 'Z' berlaku semasa kaki berlipat untuk bersedia melompat atau mendarat, bukan semasa melompat. Jawapan: A",
+      "explanations": {
+        "ms": "Pergerakan melompat memerlukan kaki diluruskan dengan kuat dan pantas. Otot ekstensor mengecut untuk meluruskan kaki, manakala otot fleksor mengendur kerana otot antagonis ini tidak boleh mengecut serentak. Bentuk 'Z' berlaku semasa kaki berlipat untuk bersedia melompat atau mendarat, bukan semasa melompat. Jawapan: A",
+        "en": "A jump requires the legs to be straightened strongly and quickly. The extensor muscles contract to straighten the legs while the flexor muscles relax, because these antagonistic muscles cannot contract at the same time. The 'Z' shape appears when the legs fold to prepare for a jump or to land, not while jumping. Answer: A",
+        "zh": "跳跃时腿要快速有力地伸直：伸肌收缩把腿拉直，屈肌同时放松，因为一对拮抗肌不可能同时收缩。腿折成 'Z' 形是起跳前或落地缓冲时的姿势，不是腾空跳跃时的状态。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 35,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-36",
+      "questionNo": 36,
+      "questionText": "Rajah 23 menunjukkan carta palang mengenai beberapa masalah sistem otot rangka berdasarkan bilangan pesakit, umur dan jantina. Bar bercorak condong sangat tinggi bagi lelaki muda dan tiada bagi perempuan muda, manakala bar bertitik paling tinggi bagi perempuan tua dan rendah bagi lelaki tua.\n\nApakah masalah sistem otot rangka yang dihadapi oleh lelaki dan perempuan berdasarkan graf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bar bercorak: Artritis gout | Bar bertitik: Osteoporosis"
+        },
+        {
+          "label": "B",
+          "text": "Bar bercorak: Artritis reumatoid | Bar bertitik: Distrofi otot"
+        },
+        {
+          "label": "C",
+          "text": "Bar bercorak: Artritis reumatoid | Bar bertitik: Artritis gout"
+        },
+        {
+          "label": "D",
+          "text": "Bar bercorak: Distrofi otot | Bar bertitik: Osteoporosis"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Artritis gout lebih banyak dialami oleh lelaki, dan carta palang menunjukkan bar bercorak condong sangat tinggi bagi lelaki muda serta tiada bagi perempuan muda. Osteoporosis pula berkait rapat dengan kekurangan estrogen selepas menopaus, dan bar bertitik paling tinggi bagi perempuan tua. Artritis reumatoid dan distrofi otot tidak menunjukkan corak jantina dan umur seperti itu. Jawapan: A",
+      "explanations": {
+        "ms": "Artritis gout lebih banyak dialami oleh lelaki, dan carta palang menunjukkan bar bercorak condong sangat tinggi bagi lelaki muda serta tiada bagi perempuan muda. Osteoporosis pula berkait rapat dengan kekurangan estrogen selepas menopaus, dan bar bertitik paling tinggi bagi perempuan tua. Artritis reumatoid dan distrofi otot tidak menunjukkan corak jantina dan umur seperti itu. Jawapan: A",
+        "en": "Gout arthritis is far more common in men, and the bar chart shows the diagonally hatched bar very high for young men and absent for young women. Osteoporosis is closely linked to estrogen deficiency after menopause, and the dotted bar is highest for elderly women. Rheumatoid arthritis and muscular dystrophy do not show that sex and age pattern. Answer: A",
+        "zh": "痛风性关节炎以男性居多，图中斜纹柱在年轻男性很高、在年轻女性为零，正符合这一点。骨质疏松与绝经后雌激素不足关系密切，点状柱在老年女性最高。类风湿性关节炎和肌营养不良不会呈现这样的性别与年龄分布。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 36,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-38",
+      "questionNo": 38,
+      "questionText": "Rajah 25 menunjukkan penghantaran impuls saraf merentasi sinaps. Bahan Z meresap merentasi sinaps dan meneruskan impuls ke neuron postsinaptik.\n\nApakah bahan Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adrenalina"
+        },
+        {
+          "label": "B",
+          "text": "Aldosteron"
+        },
+        {
+          "label": "C",
+          "text": "Asetilkolina"
+        },
+        {
+          "label": "D",
+          "text": "Hormon antidiuresis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sinaps ialah ruang kecil antara neuron, dan impuls tidak dapat melintasinya tanpa bahan kimia. Asetilkolina dirembeskan ke dalam sinaps, meresap merentasi ruang itu lalu merangsang neuron postsinaptik meneruskan impuls. Adrenalina, aldosteron dan hormon antidiuresis ialah hormon yang diangkut melalui darah, bukan neurotransmitter sinaps. Jawapan: C",
+      "explanations": {
+        "ms": "Sinaps ialah ruang kecil antara neuron, dan impuls tidak dapat melintasinya tanpa bahan kimia. Asetilkolina dirembeskan ke dalam sinaps, meresap merentasi ruang itu lalu merangsang neuron postsinaptik meneruskan impuls. Adrenalina, aldosteron dan hormon antidiuresis ialah hormon yang diangkut melalui darah, bukan neurotransmitter sinaps. Jawapan: C",
+        "en": "A synapse is the small gap between neurones, and an impulse cannot cross it without a chemical. Acetylcholine is secreted into the synapse, diffuses across the gap and stimulates the postsynaptic neurone to carry the impulse on. Adrenaline, aldosterone and antidiuretic hormone are hormones carried in the blood, not synaptic neurotransmitters. Answer: C",
+        "zh": "突触是神经元之间的小缝隙，神经冲动必须靠化学物质才能越过。乙酰胆碱被释放到突触里，扩散过缝隙后刺激突触后神经元继续传导。肾上腺素、醛固酮和抗利尿激素都是随血液运输的激素，不是突触递质。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 38,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-39",
+      "questionNo": 39,
+      "questionText": "Rajah 26 menunjukkan seorang individu yang berada di kawasan bersalji: beliau memakai pakaian tebal dan tinggal di dalam iglu.\n\nAntara yang berikut, yang manakah menerangkan keadaan individu tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keaktifan individu: Kekal aktif | Kadar rembesan adrenalina: Menurun | Kadar metabolisme: Menurun"
+        },
+        {
+          "label": "B",
+          "text": "Keaktifan individu: Kurang aktif | Kadar rembesan adrenalina: Meningkat | Kadar metabolisme: Menurun"
+        },
+        {
+          "label": "C",
+          "text": "Keaktifan individu: Kekal aktif | Kadar rembesan adrenalina: Meningkat | Kadar metabolisme: Meningkat"
+        },
+        {
+          "label": "D",
+          "text": "Keaktifan individu: Kurang aktif | Kadar rembesan adrenalina: Menurun | Kadar metabolisme: Meningkat"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Di kawasan bersalji suhu persekitaran sangat rendah, maka hipotalamus merangsang rembesan adrenalina yang lebih banyak. Adrenalina meningkatkan kadar metabolisme sel untuk menghasilkan lebih banyak haba, jadi individu kekal aktif walaupun dalam kesejukan. Pilihan yang menyatakan individu kurang aktif atau metabolisme menurun tidak sesuai dengan keperluan mengekalkan suhu badan. Jawapan: C",
+      "explanations": {
+        "ms": "Di kawasan bersalji suhu persekitaran sangat rendah, maka hipotalamus merangsang rembesan adrenalina yang lebih banyak. Adrenalina meningkatkan kadar metabolisme sel untuk menghasilkan lebih banyak haba, jadi individu kekal aktif walaupun dalam kesejukan. Pilihan yang menyatakan individu kurang aktif atau metabolisme menurun tidak sesuai dengan keperluan mengekalkan suhu badan. Jawapan: C",
+        "en": "In a snowy area the surrounding temperature is very low, so the hypothalamus stimulates a greater secretion of adrenaline. Adrenaline raises the cell metabolic rate to generate more heat, so the individual stays active despite the cold. Options stating that the person is less active or that metabolism falls do not fit the need to maintain body temperature. Answer: C",
+        "zh": "雪地环境气温很低，下丘脑会促使肾上腺分泌更多肾上腺素。肾上腺素提高细胞代谢率以产生更多热量，所以这个人即使受冻也保持活跃。说他不活跃或代谢下降的选项，都不符合维持体温的需要。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 39,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-40",
+      "questionNo": 40,
+      "questionText": "Hormon apakah yang dirembeskan oleh kelenjar adrenal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aldosteron"
+        },
+        {
+          "label": "B",
+          "text": "Tiroksina"
+        },
+        {
+          "label": "C",
+          "text": "Testosteron"
+        },
+        {
+          "label": "D",
+          "text": "Hormon antidiuresis"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kelenjar adrenal merembeskan aldosteron, iaitu hormon yang mengawal keseimbangan air dan garam mineral dengan meningkatkan penyerapan semula ion natrium di ginjal. Tiroksina dirembeskan oleh kelenjar tiroid, testosteron oleh gonad, dan hormon antidiuresis oleh hipotalamus lalu disimpan dalam kelenjar pituitari. Jawapan: A",
+      "explanations": {
+        "ms": "Kelenjar adrenal merembeskan aldosteron, iaitu hormon yang mengawal keseimbangan air dan garam mineral dengan meningkatkan penyerapan semula ion natrium di ginjal. Tiroksina dirembeskan oleh kelenjar tiroid, testosteron oleh gonad, dan hormon antidiuresis oleh hipotalamus lalu disimpan dalam kelenjar pituitari. Jawapan: A",
+        "en": "The adrenal gland secretes aldosterone, the hormone that regulates water and mineral salt balance by increasing sodium ion reabsorption in the kidney. Thyroxine comes from the thyroid gland, testosterone from the gonads, and antidiuretic hormone from the hypothalamus, stored in the pituitary gland. Answer: A",
+        "zh": "肾上腺分泌醛固酮，它通过促进肾脏对钠离子的重吸收来调节水和无机盐平衡。甲状腺素由甲状腺分泌，睾酮由性腺分泌，抗利尿激素由下丘脑产生、贮存于垂体。所以肾上腺的激素是醛固酮。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 40,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-43",
+      "questionNo": 43,
+      "questionText": "Hormon manakah yang akan menghentikan kitar haid semasa hamil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Estrogen"
+        },
+        {
+          "label": "B",
+          "text": "Progesteron"
+        },
+        {
+          "label": "C",
+          "text": "Hormon peluteinan"
+        },
+        {
+          "label": "D",
+          "text": "Hormon perangsang folikel"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Semasa hamil, korpus luteum dan kemudian plasenta merembeskan progesteron pada aras tinggi. Progesteron mengekalkan dinding uterus dan menghalang hipotalamus merembeskan hormon perangsang folikel serta hormon peluteinan, maka tiada pengovulan dan kitar haid berhenti. Estrogen tidak menghalang kitar haid sepenuhnya, manakala hormon peluteinan dan hormon perangsang folikel merangsang kitar haid. Jawapan: B",
+      "explanations": {
+        "ms": "Semasa hamil, korpus luteum dan kemudian plasenta merembeskan progesteron pada aras tinggi. Progesteron mengekalkan dinding uterus dan menghalang hipotalamus merembeskan hormon perangsang folikel serta hormon peluteinan, maka tiada pengovulan dan kitar haid berhenti. Estrogen tidak menghalang kitar haid sepenuhnya, manakala hormon peluteinan dan hormon perangsang folikel merangsang kitar haid. Jawapan: B",
+        "en": "During pregnancy the corpus luteum, and later the placenta, secrete progesterone at a high level. Progesterone maintains the uterine wall and prevents the hypothalamus from releasing follicle stimulating hormone and luteinising hormone, so there is no ovulation and the menstrual cycle stops. Estrogen does not stop the cycle completely, while luteinising hormone and follicle stimulating hormone drive the cycle. Answer: B",
+        "zh": "怀孕期间黄体、之后是胎盘持续分泌高水平孕酮。孕酮维持子宫内膜，并抑制下丘脑释放促卵泡激素和黄体生成素，因此没有排卵，月经周期停止。雌激素不能完全抑制周期，而黄体生成素和促卵泡激素本身是推动周期的激素。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 43,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-44",
+      "questionNo": 44,
+      "questionText": "Antara yang berikut, yang manakah fungsi hormon peluteinan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Merangsang pengovulan"
+        },
+        {
+          "label": "B",
+          "text": "Merangsang kitar haid"
+        },
+        {
+          "label": "C",
+          "text": "Merangsang penempelan embrio"
+        },
+        {
+          "label": "D",
+          "text": "Merangsang penebalan dinding uterus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hormon peluteinan memuncak dengan cepat dan mencetuskan pengovulan, iaitu pelepasan ovum matang daripada ovari. Selepas itu ia merangsang pembentukan korpus luteum yang merembeskan progesteron. Merangsang kitar haid, penempelan embrio dan penebalan dinding uterus ialah peranan estrogen dan progesteron. Jawapan: A",
+      "explanations": {
+        "ms": "Hormon peluteinan memuncak dengan cepat dan mencetuskan pengovulan, iaitu pelepasan ovum matang daripada ovari. Selepas itu ia merangsang pembentukan korpus luteum yang merembeskan progesteron. Merangsang kitar haid, penempelan embrio dan penebalan dinding uterus ialah peranan estrogen dan progesteron. Jawapan: A",
+        "en": "Luteinising hormone peaks sharply and triggers ovulation, the release of the mature ovum from the ovary. It then stimulates the formation of the corpus luteum, which secretes progesterone. Driving the menstrual cycle, embryo implantation and thickening of the uterine wall are roles of estrogen and progesterone. Answer: A",
+        "zh": "黄体生成素会迅速达到高峰并触发排卵，即成熟卵子从卵巢排出；之后它还促使黄体形成，由黄体分泌孕酮。推动月经周期、帮助胚胎着床和使子宫内膜增厚，都是雌激素与孕酮的作用。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 44,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-45",
+      "questionNo": 45,
+      "questionText": "Maklumat berikut berkaitan dengan pewarisan: Alel untuk rambut merah, b, adalah resesif kepada alel rambut perang, B. Sepasang suami isteri yang berambut perang mempunyai 5 orang anak yang mana 3 daripadanya berambut merah dan 2 daripadanya berambut perang.\n\nAntara yang berikut, yang manakah menerangkan situasi tersebut?\n\nI  Alel B daripada bapa berkombinasi dengan alel B daripada ibu\nII  Alel b daripada bapa berkombinasi dengan alel b daripada ibu\nIII  Nisbah fenotip ialah 1:1\nIV  Tiada anak yang mempunyai alel heterozigot dihasilkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kedua-dua ibu bapa berambut perang tetapi mempunyai anak berambut merah yang resesif, jadi kedua-duanya mesti heterozigot Bb. Kacukan Bb × Bb boleh menghasilkan anak BB (perang) apabila alel B bapa bergabung dengan alel B ibu, dan anak bb (merah) apabila alel b bapa bergabung dengan alel b ibu. Nisbah fenotip sebenar ialah 3:1, bukan 1:1, dan anak heterozigot Bb memang dihasilkan. Jawapan: A",
+      "explanations": {
+        "ms": "Kedua-dua ibu bapa berambut perang tetapi mempunyai anak berambut merah yang resesif, jadi kedua-duanya mesti heterozigot Bb. Kacukan Bb × Bb boleh menghasilkan anak BB (perang) apabila alel B bapa bergabung dengan alel B ibu, dan anak bb (merah) apabila alel b bapa bergabung dengan alel b ibu. Nisbah fenotip sebenar ialah 3:1, bukan 1:1, dan anak heterozigot Bb memang dihasilkan. Jawapan: A",
+        "en": "Both parents are blond yet have a red-haired child, which is the recessive phenotype, so both parents must be heterozygous Bb. The cross Bb × Bb can produce a BB (blond) child when the father's B combines with the mother's B, and a bb (red) child when the father's b combines with the mother's b. The expected phenotypic ratio is 3:1, not 1:1, and heterozygous Bb children are indeed produced. Answer: A",
+        "zh": "父母都是金发，却生出红发（隐性性状）的孩子，说明双亲都是杂合子 Bb。Bb × Bb 这一杂交中，父方 B 与母方 B 结合可得 BB 金发孩子；父方 b 与母方 b 结合可得 bb 红发孩子。理论表型比是 3:1 而不是 1:1，而且一定会有杂合子 Bb 的孩子。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 45,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-46",
+      "questionNo": 46,
+      "questionText": "Rajah 29 menunjukkan rajah skema bagi sejenis penyakit genetik yang dikenali sebagai hemofilia. Ibu: XᴴXʰ; bapa: XᴴY. Anak-anak: XᴴXᴴ, XᴴY (P), XᴴXʰ, XʰY (Q).\n\nAntara pernyataan berikut, yang manakah betul?\n\nI  P ialah pembawa\nII  Semua anak lelaki menghidap hemofilia\nIII  Q menghidap hemofilia\nIV  Semua anak perempuan adalah normal",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kacukan XᴴXʰ × XᴴY menghasilkan anak XᴴXᴴ (perempuan normal), XᴴY (lelaki normal, P), XᴴXʰ (perempuan pembawa tetapi normal) dan XʰY (lelaki hemofilia, Q). Maka P bukan pembawa kerana P ialah lelaki XᴴY, tidak semua anak lelaki hemofilia kerana P normal, Q memang menghidap hemofilia, dan semua anak perempuan normal dari segi fenotip. Jawapan: D",
+      "explanations": {
+        "ms": "Kacukan XᴴXʰ × XᴴY menghasilkan anak XᴴXᴴ (perempuan normal), XᴴY (lelaki normal, P), XᴴXʰ (perempuan pembawa tetapi normal) dan XʰY (lelaki hemofilia, Q). Maka P bukan pembawa kerana P ialah lelaki XᴴY, tidak semua anak lelaki hemofilia kerana P normal, Q memang menghidap hemofilia, dan semua anak perempuan normal dari segi fenotip. Jawapan: D",
+        "en": "The cross XᴴXʰ × XᴴY gives XᴴXᴴ (normal daughter), XᴴY (normal son, P), XᴴXʰ (carrier but normal daughter) and XʰY (haemophiliac son, Q). P is not a carrier because P is the XᴴY son, not all sons are haemophiliac because P is normal, Q does have haemophilia, and all daughters are phenotypically normal. Answer: D",
+        "zh": "杂交 XᴴXʰ × XᴴY 的子代为 XᴴXᴴ（正常女儿）、XᴴY（正常儿子，即 P）、XᴴXʰ（携带者但表型正常）与 XʰY（血友病儿子，即 Q）。所以 P 是 XᴴY 不是携带者；并非所有儿子都患病，因为 P 正常；Q 确实患血友病；所有女儿表型都正常。正确组合是 III 和 IV。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 46,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-48",
+      "questionNo": 48,
+      "questionText": "Penyakit pewarisan boleh diwarisi sama ada disebabkan oleh gen terangkai seks atau gen yang cacat.\n\nAntara contoh berikut, yang manakah betul bagi penyakit pewarisan yang disebabkan oleh gen yang cacat?\n\nI  Sindrom Down\nII  Sindrom Turner\nIII  Talasemia\nIV  Albinisme",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Gen yang cacat ialah gen bermutasi pada autosom yang menyebabkan penyakit pewarisan seperti talasemia dan albinisme. Sindrom Down dan sindrom Turner bukan disebabkan gen cacat tetapi oleh bilangan kromosom yang tidak normal akibat kegagalan pemisahan kromosom semasa meiosis. Jawapan: D",
+      "explanations": {
+        "ms": "Gen yang cacat ialah gen bermutasi pada autosom yang menyebabkan penyakit pewarisan seperti talasemia dan albinisme. Sindrom Down dan sindrom Turner bukan disebabkan gen cacat tetapi oleh bilangan kromosom yang tidak normal akibat kegagalan pemisahan kromosom semasa meiosis. Jawapan: D",
+        "en": "A defective gene is a mutated gene on an autosome that causes inherited diseases such as thalassaemia and albinism. Down syndrome and Turner syndrome are not caused by defective genes but by an abnormal chromosome number resulting from failure of chromosome separation during meiosis. Answer: D",
+        "zh": "缺陷基因是常染色体上的突变基因，会引起地中海贫血（talasemia）和白化病（albinisme）这类遗传病。唐氏综合征和特纳综合征不是基因缺陷，而是减数分裂时染色体没有正常分离导致染色体数目异常。所以正确组合是 III 和 IV。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 48,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-49",
+      "questionNo": 49,
+      "questionText": "Jadual 2 menunjukkan variasi bagi sekumpulan murid.\n\nJadual 2 — Ciri: Kehadiran lesung pipit | Ada: 20 murid | Tiada: 5 murid\n\nAntara yang berikut, yang manakah betul mengenai trait itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Merupakan trait dominan"
+        },
+        {
+          "label": "B",
+          "text": "Merupakan trait resesif"
+        },
+        {
+          "label": "C",
+          "text": "Membentuk graf taburan normal"
+        },
+        {
+          "label": "D",
+          "text": "Boleh diukur secara kuantitatif"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Lesung pipit ialah trait kualitatif yang dikawal oleh sepasang alel dan muncul dalam dua keadaan sahaja, ada atau tiada, jadi ia tidak membentuk graf taburan normal dan tidak boleh diukur secara kuantitatif. Dalam sampel ini 20 murid mempunyai lesung pipit dan hanya 5 tidak, jadi kehadiran lesung pipit ialah trait dominan. Jawapan: A",
+      "explanations": {
+        "ms": "Lesung pipit ialah trait kualitatif yang dikawal oleh sepasang alel dan muncul dalam dua keadaan sahaja, ada atau tiada, jadi ia tidak membentuk graf taburan normal dan tidak boleh diukur secara kuantitatif. Dalam sampel ini 20 murid mempunyai lesung pipit dan hanya 5 tidak, jadi kehadiran lesung pipit ialah trait dominan. Jawapan: A",
+        "en": "Dimples are a qualitative trait controlled by a pair of alleles and appear in only two states, present or absent, so they do not form a normal distribution curve and cannot be measured quantitatively. In this sample 20 students have dimples and only 5 do not, so the presence of dimples is the dominant trait. Answer: A",
+        "zh": "酒窝是质量性状，由一对等位基因控制，只有“有”和“没有”两种状态，所以不会形成正态分布曲线，也不能用数量来测量。样本中 20 人有酒窝、只有 5 人没有，说明有酒窝是显性性状。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 49,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-50",
+      "questionNo": 50,
+      "questionText": "Rajah 31 menunjukkan dua sel darah merah. Sel pertama mempunyai antigen A sahaja; sel kedua mempunyai antigen A dan antigen Rh.\n\nApakah jenis variasi yang ditunjukkan dalam Rajah 31 dan apakah faktor yang menyebabkannya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jenis variasi: Selanjar | Faktor: Genetik sahaja"
+        },
+        {
+          "label": "B",
+          "text": "Jenis variasi: Selanjar | Faktor: Genetik dan persekitaran"
+        },
+        {
+          "label": "C",
+          "text": "Jenis variasi: Tidak selanjar | Faktor: Genetik sahaja"
+        },
+        {
+          "label": "D",
+          "text": "Jenis variasi: Tidak selanjar | Faktor: Genetik dan persekitaran"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kumpulan darah ABO dan faktor Rh ialah trait kualitatif yang mempunyai beberapa kategori sahaja dan tidak berubah secara berterusan, jadi variasi itu tidak selanjar. Jenis antigen pada sel darah merah ditentukan sepenuhnya oleh gen, tanpa pengaruh persekitaran, maka faktornya genetik sahaja. Variasi selanjar seperti ketinggian pula dipengaruhi genetik dan persekitaran. Jawapan: C",
+      "explanations": {
+        "ms": "Kumpulan darah ABO dan faktor Rh ialah trait kualitatif yang mempunyai beberapa kategori sahaja dan tidak berubah secara berterusan, jadi variasi itu tidak selanjar. Jenis antigen pada sel darah merah ditentukan sepenuhnya oleh gen, tanpa pengaruh persekitaran, maka faktornya genetik sahaja. Variasi selanjar seperti ketinggian pula dipengaruhi genetik dan persekitaran. Jawapan: C",
+        "en": "ABO blood group and the Rh factor are qualitative traits with only a few categories that do not change continuously, so the variation is discontinuous. The type of antigen on the red blood cell is determined entirely by genes with no environmental influence, so the factor is genetic only. Continuous variation such as height is influenced by both genetics and environment. Answer: C",
+        "zh": "ABO 血型和 Rh 因子都属于质量性状，只有几个类别、不会连续变化，所以是不连续变异。红细胞上的抗原类型完全由基因决定，不受环境影响，因此因素只有遗传。身高这类连续变异才同时受遗传与环境影响。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 50,
+        "file": "2019 SPM Biologi K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.47.0",
+  "answerBasis": "self_determined",
+  "omittedFigureQuestions": [
+    1,
+    2,
+    6,
+    9,
+    10,
+    14,
+    18,
+    19,
+    25,
+    27,
+    30,
+    37,
+    41,
+    42,
+    47
+  ],
+  "omittedNote": "Q1 (Rajah 1, vili usus kecil hanya lukisan tanpa label, sistem perlu dicam), Q2 (Rajah 2, Y ialah vakuol mengecut Paramecium sp. yang hanya ditunjuk anak panah), Q6 (semua empat pilihan jawapan ialah lukisan struktur protein), Q9 (Rajah 9, fasa pembahagian sel perlu dicam daripada susunan kromosom), Q10 (semua pilihan jawapan ialah lukisan pembahagian sel), Q14 (pilihan A-D tiada satu pun memadankan kombinasi nutrisi yang betul bagi P, Q dan R), Q18 (Rajah 12, struktur Q pada kloroplas hanya anak panah), Q19 (Rajah 13, organisma unisel perlu dicam daripada lukisan sebelum nisbah luas permukaan kepada isi padu boleh dinilai), Q25 (Rajah 17, paku pakis pada dahan pokok perlu dicam daripada lukisan), Q27 (semua pilihan jawapan ialah graf), Q30 (Rajah 19, dua jenis sel darah perlu dicam daripada lukisan), Q37 (Rajah 24, S ialah sel penerima tunas rasa; pilihan A dan D sama-sama boleh dipertahankan), Q41 (Rajah 27, berkas vaskular perlu dicam daripada keratan rentas batang), Q42 (Rajah 28 kalendar haid; pilihan B dan D sama-sama benar secara fisiologi), Q47 (Rajah 30, peringkat meiosis perlu dicam daripada lukisan dan tiada pilihan yang sepadan dengan penyakit yang dimaksudkan). For every one of these the answer depends on identifying or locating an unlabelled structure, organism or picture, the options are drawings themselves, or the printed options leave more than one defensible choice, so no faithful text form exists.",
+  "answerKeyNote": "Kunci jawapan bagi 2019 ditentukan sendiri daripada data tercetak kertas ini (answerBasis = self_determined), bukan skema rasmi Lembaga Peperiksaan. 35 soalan dalam pek ini semuanya disemak dua kali terhadap stem dan pilihan jawapan yang dicetak. The 2019 answers are self-determined from the printed data of the paper, not the official Lembaga Peperiksaan marking scheme.",
+  "verbatimSource": "2019 SPM Biologi Kertas 1 (4551/1), 48 halaman imbasan tanpa lapisan teks (dwibahasa; bahasa Inggeris di atas, baris Melayu condong di bawah — hanya baris Melayu diambil sebagai stem). 50 soalan bercetak, 35 soalan diambil. Stem Melayu ditranskrip secara manual daripada imej halaman 170 dpi. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 170 dpi page images.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Tiada kunci jawapan penerbit bagi 2019. Kesemua 35 jawapan ditentukan sendiri daripada data tercetak pada kertas ini (answerBasis = self_determined). No publisher answer key exists for 2019; every answer was determined from the printed data of this paper."
+}
