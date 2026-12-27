@@ -1,0 +1,1573 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 29,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-01",
+      "questionNo": 1,
+      "questionText": "Antara berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 050 kilometer = 1.05 × 10⁻³ kilometer"
+        },
+        {
+          "label": "B",
+          "text": "0.75 teraliter = 7.5 × 10¹ teraliter"
+        },
+        {
+          "label": "C",
+          "text": "0.089 femtometer = 8.9 × 10⁻¹ femtometer"
+        },
+        {
+          "label": "D",
+          "text": "2 160 gigabait = 2.16 × 10³ gigabait"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tukar setiap kuantiti kepada bentuk angka tunggal. 1 050 km = 1.05 × 10³ km, bukan 1.05 × 10⁻³ km. 0.75 TL = 7.5 × 10⁻¹ TL, bukan 7.5 × 10¹ TL. 0.089 fm = 8.9 × 10⁻² fm, bukan 8.9 × 10⁻¹ fm. Hanya 2 160 gigabait = 2.16 × 10³ gigabait betul kerana 2 160 = 2.16 × 1 000. Jawapan: D",
+      "explanations": {
+        "ms": "Tukar setiap kuantiti kepada bentuk angka tunggal. 1 050 km = 1.05 × 10³ km, bukan 1.05 × 10⁻³ km. 0.75 TL = 7.5 × 10⁻¹ TL, bukan 7.5 × 10¹ TL. 0.089 fm = 8.9 × 10⁻² fm, bukan 8.9 × 10⁻¹ fm. Hanya 2 160 gigabait = 2.16 × 10³ gigabait betul kerana 2 160 = 2.16 × 1 000. Jawapan: D",
+        "en": "Convert each quantity to a single number. 1 050 km = 1.05 × 10³ km, not 1.05 × 10⁻³ km. 0.75 TL = 7.5 × 10⁻¹ TL, not 7.5 × 10¹ TL. 0.089 fm = 8.9 × 10⁻² fm, not 8.9 × 10⁻¹ fm. Only 2 160 gigabait = 2.16 × 10³ gigabait is correct because 2 160 = 2.16 × 1 000. Answer: D",
+        "zh": "把每个量写成单个数字的 bentuk angka。1 050 km = 1.05 × 10³ km，不是 10⁻³；0.75 TL 应为7.5 × 10⁻¹ TL，不是 10¹；0.089 fm 应为 8.9 × 10⁻² fm，不是 10⁻¹；只有 2 160 gigabait = 2.16 × 10³ gigabait 正确，因为 2 160 = 2.16 × 1 000。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Apakah kelemahan penggunaan kad kredit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tidak perlu membawa wang tunai yang banyak"
+        },
+        {
+          "label": "B",
+          "text": "Memudahkan pembelian secara dalam talian"
+        },
+        {
+          "label": "C",
+          "text": "Berbelanja lebih daripada sepatutnya"
+        },
+        {
+          "label": "D",
+          "text": "Memudahkan untuk membuat pembayaran"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kelemahan kad kredit ialah pengguna mudah berbelanja lebih daripada sepatutnya kerana had kredit menggoda pembelian tanpa tunai, dan faedah dikenakan pada baki tertunggak. Pilihan lain pula ialah kelebihan kad kredit: tidak perlu wang tunai banyak, mudah membeli dalam talian dan mudah membuat pembayaran. Jawapan: C",
+      "explanations": {
+        "ms": "Kelemahan kad kredit ialah pengguna mudah berbelanja lebih daripada sepatutnya kerana had kredit menggoda pembelian tanpa tunai, dan faedah dikenakan pada baki tertunggak. Pilihan lain pula ialah kelebihan kad kredit: tidak perlu wang tunai banyak, mudah membeli dalam talian dan mudah membuat pembayaran. Jawapan: C",
+        "en": "The weakness of a credit card is that the user tends to overspend, because the credit limit encourages buying without cash and interest is charged on the outstanding balance. The other options are advantages of a credit card: no need to carry much cash, convenient online buying and easy payment. Answer: C",
+        "zh": "kad kredit 的缺点是持有人容易 berbelanja lebih daripada sepatutnya，因为信用额度让人不带现金就消费，未清余额还要付 faedah。其余三项都是 kad kredit 的优点：不必带大量现金、方便 dalam talian 购物、付款方便。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-03",
+      "questionNo": 3,
+      "questionText": "Jumlah wang dalam akaun simpanan Puan Sarina pada awal tahun ialah sebanyak RM3 000. Kadar faedah yang diperoleh ialah 5% setahun dan dengan pengkompaunan 2 kali setahun. Berapakah jumlah simpanannya pada akhir tahun kelima?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM3 394.22"
+        },
+        {
+          "label": "B",
+          "text": "RM3 566.06"
+        },
+        {
+          "label": "C",
+          "text": "RM3 828.85"
+        },
+        {
+          "label": "D",
+          "text": "RM3 840.25"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Faedah 5% setahun dikompaun 2 kali setahun, jadi kadar setiap tempoh ialah 5%/2 = 2.5% dan bilangan tempoh dalam 5 tahun ialah 2 × 5 = 10. Jumlah simpanan = 3 000 × (1.025)¹⁰ = 3 000 × 1.280085 = RM3 840.25. Jawapan: D",
+      "explanations": {
+        "ms": "Faedah 5% setahun dikompaun 2 kali setahun, jadi kadar setiap tempoh ialah 5%/2 = 2.5% dan bilangan tempoh dalam 5 tahun ialah 2 × 5 = 10. Jumlah simpanan = 3 000 × (1.025)¹⁰ = 3 000 × 1.280085 = RM3 840.25. Jawapan: D",
+        "en": "The 5% annual interest is compounded twice a year, so the rate per period is 5%/2 = 2.5% and the number of periods in 5 years is 2 × 5 = 10. Total savings = 3 000 × (1.025)¹⁰ = 3 000 × 1.280085 = RM3 840.25. Answer: D",
+        "zh": "5% setahun 每年配息两次，所以每期 kadar 为 5%/2 = 2.5%，5 年共 2 × 5 = 10 期。Jumlah simpanan = 3 000 × (1.025)¹⁰ = 3 000 × 1.280085 = RM3 840.25。其余选项3 394.22、3 566.06、3 828.85 都不对。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-04",
+      "questionNo": 4,
+      "questionText": "Antara berikut, yang manakah merupakan contoh yang betul bagi aset dan liabiliti?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aset: Harta — Liabiliti: Pelaburan"
+        },
+        {
+          "label": "B",
+          "text": "Aset: Cukai — Liabiliti: Hartanah"
+        },
+        {
+          "label": "C",
+          "text": "Aset: Hutang — Liabiliti: Baki ansuran"
+        },
+        {
+          "label": "D",
+          "text": "Aset: Simpanan — Liabiliti: Pinjaman"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Aset ialah apa yang dimiliki, liabiliti ialah apa yang terhutang. Simpanan (wang di bank) ialah aset manakala pinjaman ialah liabiliti, jadi D betul. Harta dan pelaburan kedua-duanya aset; cukai bukan aset dan hartanah ialah aset; hutang sudah pun liabiliti dan baki ansuran juga liabiliti. Jawapan: D",
+      "explanations": {
+        "ms": "Aset ialah apa yang dimiliki, liabiliti ialah apa yang terhutang. Simpanan (wang di bank) ialah aset manakala pinjaman ialah liabiliti, jadi D betul. Harta dan pelaburan kedua-duanya aset; cukai bukan aset dan hartanah ialah aset; hutang sudah pun liabiliti dan baki ansuran juga liabiliti. Jawapan: D",
+        "en": "An asset is what you own, a liability is what you owe. Simpanan (money in the bank) is an asset while pinjaman is a liability, so D is correct. Harta and pelaburan are both assets; cukai is not an asset and hartanah is an asset; hutang is already a liability and so is baki ansuran. Answer: D",
+        "zh": "aset 是你拥有的，liabiliti 是你欠的。Simpanan（银行存款）是 aset，pinjaman 是 liabiliti，所以 D 正确。Harta 与 pelaburan 都是 aset；cukai 不是 aset，hartanah 才是 aset；hutang 本身已是 liabiliti，baki ansuran 也是 liabiliti。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-05",
+      "questionNo": 5,
+      "questionText": "Jelita makan tengah hari di sebuah restoran makanan segera. Apakah jenis cukai yang akan dikenakan ke atasnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cukai jalan"
+        },
+        {
+          "label": "B",
+          "text": "Cukai pintu"
+        },
+        {
+          "label": "C",
+          "text": "Cukai pendapatan"
+        },
+        {
+          "label": "D",
+          "text": "Cukai jualan dan perkhidmatan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Restoran makanan segera ialah perniagaan yang menjual barang dan perkhidmatan, jadi cukai yang dikenakan ialah cukai jualan dan perkhidmatan (SST). Cukai jalan dikenakan pada kenderaan, cukai pintu pada hartanah dan cukai pendapatan pada pendapatan individu atau syarikat. Jawapan: D",
+      "explanations": {
+        "ms": "Restoran makanan segera ialah perniagaan yang menjual barang dan perkhidmatan, jadi cukai yang dikenakan ialah cukai jualan dan perkhidmatan (SST). Cukai jalan dikenakan pada kenderaan, cukai pintu pada hartanah dan cukai pendapatan pada pendapatan individu atau syarikat. Jawapan: D",
+        "en": "A fast food restaurant sells goods and services, so the tax imposed is cukai jualan dan perkhidmatan (SST). Cukai jalan is charged on vehicles, cukai pintu on property and cukai pendapatan on the income of a person or company. Answer: D",
+        "zh": "快餐店属于售卖货物与服务的生意，所以征收的是 cukai jualan dan perkhidmatan（SST）。Cukai jalan 对车辆征收，cukai pintu 对房产征收，cukai pendapatan 对个人或公司收入征收。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Rajah 1 menunjukkan graf laju-masa bagi pergerakan suatu zarah dalam tempoh 10 saat. Rajah 1: Graf laju-masa — pada 0 saat laju 10 m s⁻¹, pada 2 saat laju naik ke u dan kekal u sehingga 8 saat, pada 10 saat laju 40 m s⁻¹. Diberi jarak yang dilalui dalam tempoh 8 saat pertama ialah 220 m, hitung nilai u.",
+      "options": [
+        {
+          "label": "A",
+          "text": "21.25"
+        },
+        {
+          "label": "B",
+          "text": "25"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "31.43"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jarak dalam 8 saat pertama ialah luas di bawah graf. Dari 0 hingga 2 saat bentuknya trapezium: ½(10 + u)(2) = 10 + u. Dari 2 hingga 8 saat laju kekal u selama 6 saat: 6u. Maka 10 + u + 6u = 220, iaitu 10 + 7u = 220, 7u = 210, u = 30. Jawapan: C",
+      "explanations": {
+        "ms": "Jarak dalam 8 saat pertama ialah luas di bawah graf. Dari 0 hingga 2 saat bentuknya trapezium: ½(10 + u)(2) = 10 + u. Dari 2 hingga 8 saat laju kekal u selama 6 saat: 6u. Maka 10 + u + 6u = 220, iaitu 10 + 7u = 220, 7u = 210, u = 30. Jawapan: C",
+        "en": "The distance in the first 8 seconds is the area under the graph. From 0 to 2 s it is a trapezium: ½(10 + u)(2) = 10 + u. From 2 to 8 s the speed stays at u for 6 s: 6u. Hence 10 + u + 6u = 220, that is 10 + 7u = 220, 7u = 210, u = 30. Answer: C",
+        "zh": "前 8 saat 的 jarak 等于 graf 下方的 luas。0 到 2 saat 是 trapezium：½(10 + u)(2) = 10 + u；2 到 8 saat laju 保持 u 共 6 saat：6u。于是 10 + u + 6u = 220，即 7u = 210，u = 30。代入 21.25、25、31.43 都算不出 220 m。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Rajah 2 menunjukkan graf suatu fungsi kuadratik yang menyilang paksi-x masing-masing di titik R dan titik S. Rajah 2: Graf f(x) = x² − 7x − 8 menyilang paksi-x di titik R (sebelah kiri O) dan titik S (sebelah kanan O). Cari koordinat titik R dan titik S.",
+      "options": [
+        {
+          "label": "A",
+          "text": "R(−8, 0) , S(1, 0)"
+        },
+        {
+          "label": "B",
+          "text": "R(−1, 0) , S(8, 0)"
+        },
+        {
+          "label": "C",
+          "text": "R(0, −8) , S(0, 1)"
+        },
+        {
+          "label": "D",
+          "text": "R(0, −1) , S(0, 8)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Titik yang menyilang paksi-x mempunyai y = 0, jadi selesaikan x² − 7x − 8 = 0. Pemfaktoran (x − 8)(x + 1) = 0 memberi x = 8 atau x = −1. Maka R(−1, 0) dan S(8, 0), iaitu pilihan B. Jawapan: B",
+      "explanations": {
+        "ms": "Titik yang menyilang paksi-x mempunyai y = 0, jadi selesaikan x² − 7x − 8 = 0. Pemfaktoran (x − 8)(x + 1) = 0 memberi x = 8 atau x = −1. Maka R(−1, 0) dan S(8, 0), iaitu pilihan B. Jawapan: B",
+        "en": "Points on the x-axis have y = 0, so solve x² − 7x − 8 = 0. Factoring gives (x − 8)(x + 1) = 0, so x = 8 or x = −1. Hence R(−1, 0) and S(8, 0), which is option B. Answer: B",
+        "zh": "paksi-x 上的点 y = 0，所以解 x² − 7x − 8 = 0。分解得 (x − 8)(x + 1) = 0，x = 8 或 x = −1，因此 R(−1, 0)、S(8, 0)。选项 A 把 punca 顺序与大小弄反，C 与 D 把点放到 paksi-y 上。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 8,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-09",
+      "questionNo": 9,
+      "questionText": "Diberi bahawa p berubah secara songsang dengan punca kuasa dua q dan p = 4 apabila q = 25. Ungkapkan p dalam sebutan q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = (4/5)√q"
+        },
+        {
+          "label": "B",
+          "text": "p = 20/√q"
+        },
+        {
+          "label": "C",
+          "text": "p = 4/(5√q)"
+        },
+        {
+          "label": "D",
+          "text": "p = 20√q"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "p berubah secara songsang dengan punca kuasa dua q, jadi p = k/√q. Gantikan p = 4 dan q = 25: 4 = k/5, maka k = 20. Oleh itu p = 20/√q. Jawapan: B",
+      "explanations": {
+        "ms": "p berubah secara songsang dengan punca kuasa dua q, jadi p = k/√q. Gantikan p = 4 dan q = 25: 4 = k/5, maka k = 20. Oleh itu p = 20/√q. Jawapan: B",
+        "en": "p varies inversely as the square root of q, so p = k/√q. Substitute p = 4 and q = 25: 4 = k/5, so k = 20. Therefore p = 20/√q. Answer: B",
+        "zh": "p 与 q 的 punca kuasa dua 成 songsang，所以 p = k/√q。代入 p = 4、q = 25：4 = k/5，得 k = 20，因此 p = 20/√q。（4/5）√q 是正比形式，20√q 方向也错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Rajah 3 menunjukkan satu garis lurus PQ dilukis pada suatu satah Cartes. Rajah 3: Garis lurus PQ melalui P(−6, 0) dan Q(0, 3). Tentukan kecerunan garis lurus PQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "1/2"
+        },
+        {
+          "label": "C",
+          "text": "−1/2"
+        },
+        {
+          "label": "D",
+          "text": "−2"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kecerunan garis lurus = (perubahan y)/(perubahan x) = (3 − 0)/(0 − (−6)) = 3/6 = 1/2. Garis menaik dari kiri ke kanan, jadi kecerunan positif, bukan −1/2 atau −2. Jawapan: B",
+      "explanations": {
+        "ms": "Kecerunan garis lurus = (perubahan y)/(perubahan x) = (3 − 0)/(0 − (−6)) = 3/6 = 1/2. Garis menaik dari kiri ke kanan, jadi kecerunan positif, bukan −1/2 atau −2. Jawapan: B",
+        "en": "Gradient = (change in y)/(change in x) = (3 − 0)/(0 − (−6)) = 3/6 = 1/2. The line rises from left to right so the gradient is positive, not −1/2 or −2. Answer: B",
+        "zh": "kecerunan = (y 的变化)/(x 的变化) = (3 − 0)/(0 − (−6)) = 3/6 = 1/2。直线从左向右上升，所以 kecerunan 为正，不可能是 −1/2 或 −2；2 则是把分子分母倒过来。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-16",
+      "questionNo": 16,
+      "questionText": "Diberi bahawa set semesta, ξ = {10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20}, set P = {12, 14, 16, 18} dan set Q = {14, 15, 16, 17}. Tentukan semua unsur bagi set (P ∪ Q)′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "{11, 13, 19}"
+        },
+        {
+          "label": "B",
+          "text": "{10, 11, 13, 19, 20}"
+        },
+        {
+          "label": "C",
+          "text": "{12, 14, 15, 16, 17, 18}"
+        },
+        {
+          "label": "D",
+          "text": "{10, 11, 12, 13, 15, 17, 18, 19, 20}"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "P ∪ Q = {12, 14, 15, 16, 17, 18}. Pelengkapnya dalam set semesta ξ ialah unsur ξ yang tidak ada dalam P ∪ Q, iaitu {10, 11, 13, 19, 20}. Jawapan: B",
+      "explanations": {
+        "ms": "P ∪ Q = {12, 14, 15, 16, 17, 18}. Pelengkapnya dalam set semesta ξ ialah unsur ξ yang tidak ada dalam P ∪ Q, iaitu {10, 11, 13, 19, 20}. Jawapan: B",
+        "en": "P ∪ Q = {12, 14, 15, 16, 17, 18}. Its complement in the universal set ξ is the elements of ξ not in P ∪ Q, namely {10, 11, 13, 19, 20}. Answer: B",
+        "zh": "先求 P ∪ Q = {12, 14, 15, 16, 17, 18}，再在 set semesta ξ 里取补集，即 ξ 中不在 P ∪ Q 的元素：{10, 11, 13, 19, 20}。选项 A 漏了 10 与 20，C 其实是 P ∪ Q 本身。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 16,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-17",
+      "questionNo": 17,
+      "questionText": "Rajah 8 menunjukkan satu bentuk hujah deduktif. Rajah 8: Premis 1 — Jika m ÷ 8 = −2, maka m = −16; Premis 2 — m = 16; Kesimpulan — ........ Apakah kesimpulan bagi hujah deduktif tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "m ÷ 8 = −2"
+        },
+        {
+          "label": "B",
+          "text": "m ÷ 8 ≠ −2"
+        },
+        {
+          "label": "C",
+          "text": "Jika m = −6, maka m ÷ 8 = −2"
+        },
+        {
+          "label": "D",
+          "text": "Jika m ≠ −6, maka m ÷ 8 = −2"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Premis 1 berbentuk “jika A maka B”, dengan A ialah m ÷ 8 = −2 dan B ialah m = −16. Premis 2 menyatakan m = 16, iaitu bukan −16, jadi A tidak berlaku dan B tidak berlaku, maka kesimpulannya m ÷ 8 ≠ −2. (Dalam kertas asal pilihan C dan D tercetak m = −6 dan m ≠ −6.) Jawapan: B",
+      "explanations": {
+        "ms": "Premis 1 berbentuk “jika A maka B”, dengan A ialah m ÷ 8 = −2 dan B ialah m = −16. Premis 2 menyatakan m = 16, iaitu bukan −16, jadi A tidak berlaku dan B tidak berlaku, maka kesimpulannya m ÷ 8 ≠ −2. (Dalam kertas asal pilihan C dan D tercetak m = −6 dan m ≠ −6.) Jawapan: B",
+        "en": "Premise 1 has the form “if A then B”, with A being m ÷ 8 = −2 and B being m = −16. Premise 2 says m = 16, which is not −16, so A is false and B is false, giving the conclusion m ÷ 8 ≠ −2. (The printed options C and D wrongly show −6 instead of −16.) Answer: B",
+        "zh": "Premis 1 是“jika A maka B”，其中 A 为 m ÷ 8 = −2，B 为 m = −16。Premis 2 说 m = 16，并不是 −16，即 A 不成立，于是结论为 m ÷ 8 ≠ −2。（原卷选项 C、D 把 −16 印成 −6，属原卷印误，此处照抄。）选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-18",
+      "questionNo": 18,
+      "questionText": "Rajah 9 menunjukkan plot batang-dan-daun bagi umur pekerja di sebuah syarikat. Rajah 9: Batang 2 — daun 3, 7 | Batang 3 — daun 0, 1, 3, 4, 6, 8 | Batang 4 — daun 1, 2, 4, 4, 4, 5, 6, 9 | Batang 5 — daun 0, 1, 2, 3, 5. Kekunci: 2 | 3 bermakna 23. Cari julat umur yang paling kerap muncul.",
+      "options": [
+        {
+          "label": "A",
+          "text": "23 hingga 27"
+        },
+        {
+          "label": "B",
+          "text": "30 hingga 38"
+        },
+        {
+          "label": "C",
+          "text": "41 hingga 49"
+        },
+        {
+          "label": "D",
+          "text": "50 hingga 55"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kira bilangan daun bagi setiap batang: batang 2 ada 2 daun (23, 27), batang 3 ada 6 daun, batang 4 ada 8 daun (41, 42, 44, 44, 44, 45, 46, 49), batang 5 ada 5 daun. Batang 4 paling banyak, jadi julat umur yang paling kerap muncul ialah 41 hingga 49. Jawapan: C",
+      "explanations": {
+        "ms": "Kira bilangan daun bagi setiap batang: batang 2 ada 2 daun (23, 27), batang 3 ada 6 daun, batang 4 ada 8 daun (41, 42, 44, 44, 44, 45, 46, 49), batang 5 ada 5 daun. Batang 4 paling banyak, jadi julat umur yang paling kerap muncul ialah 41 hingga 49. Jawapan: C",
+        "en": "Count the leaves under each stem: stem 2 has 2 leaves (23, 27), stem 3 has 6 leaves, stem 4 has 8 leaves (41, 42, 44, 44, 44, 45, 46, 49), stem 5 has 5 leaves. Stem 4 has the most, so the age range that appears most often is 41 to 49. Answer: C",
+        "zh": "按 batang 数 daun：batang 2 有 2 个（23、27），batang 3 有 6 个，batang 4 有 8 个（41、42、44、44、44、45、46、49），batang 5 有 5 个。batang 4 的 daun 最多，所以最常出现的 umur 区间是 41 hingga 49。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Jadual 2 menunjukkan markah Matematik bagi 30 orang murid dalam suatu ujian. Jadual 2: 1–20 — 2 orang | 21–40 — 7 orang | 41–60 — 5 orang | 61–80 — 11 orang | 81–100 — 5 orang. Cari min markah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "56.67"
+        },
+        {
+          "label": "B",
+          "text": "57.17"
+        },
+        {
+          "label": "C",
+          "text": "66.67"
+        },
+        {
+          "label": "D",
+          "text": "67.17"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gunakan titik tengah setiap kelas: (1 + 20)/2 = 10.5, 30.5, 50.5, 70.5 dan 90.5. Min = (2×10.5 + 7×30.5 + 5×50.5 + 11×70.5 + 5×90.5)/30 = (21 + 213.5 + 252.5 + 775.5 + 452.5)/30 = 1 715/30 = 57.17. Jawapan: B",
+      "explanations": {
+        "ms": "Gunakan titik tengah setiap kelas: (1 + 20)/2 = 10.5, 30.5, 50.5, 70.5 dan 90.5. Min = (2×10.5 + 7×30.5 + 5×50.5 + 11×70.5 + 5×90.5)/30 = (21 + 213.5 + 252.5 + 775.5 + 452.5)/30 = 1 715/30 = 57.17. Jawapan: B",
+        "en": "Use the midpoint of each class: (1 + 20)/2 = 10.5, 30.5, 50.5, 70.5 and 90.5. Mean = (2×10.5 + 7×30.5 + 5×50.5 + 11×70.5 + 5×90.5)/30 = (21 + 213.5 + 252.5 + 775.5 + 452.5)/30 = 1 715/30 = 57.17. Answer: B",
+        "zh": "用各组的 titik tengah：10.5、30.5、50.5、70.5、90.5（第一组取 (1 + 20)/2）。Min = (2×10.5 + 7×30.5 + 5×50.5 + 11×70.5 + 5×90.5)/30 = 1 715/30 = 57.17。若改用 11、31、51、71、91 作代表值会得 57.67，那是常见错法。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-20",
+      "questionNo": 20,
+      "questionText": "Diberi bahawa kebarangkalian Ben lulus dalam subjek Kimia dan Matematik masing-masing ialah 0.4 dan 0.7. Hitung kebarangkalian bahawa Ben tidak akan gagal kedua-dua mata pelajaran tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.18"
+        },
+        {
+          "label": "B",
+          "text": "0.28"
+        },
+        {
+          "label": "C",
+          "text": "0.72"
+        },
+        {
+          "label": "D",
+          "text": "0.82"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kebarangkalian gagal Kimia = 1 − 0.4 = 0.6 dan gagal Matematik = 1 − 0.7 = 0.3. Kebarangkalian gagal kedua-duanya = 0.6 × 0.3 = 0.18. Maka kebarangkalian tidak gagal kedua-dua mata pelajaran = 1 − 0.18 = 0.82. Jawapan: D",
+      "explanations": {
+        "ms": "Kebarangkalian gagal Kimia = 1 − 0.4 = 0.6 dan gagal Matematik = 1 − 0.7 = 0.3. Kebarangkalian gagal kedua-duanya = 0.6 × 0.3 = 0.18. Maka kebarangkalian tidak gagal kedua-dua mata pelajaran = 1 − 0.18 = 0.82. Jawapan: D",
+        "en": "Probability of failing Chemistry = 1 − 0.4 = 0.6 and of failing Mathematics = 1 − 0.7 = 0.3. Probability of failing both = 0.6 × 0.3 = 0.18, so the probability of not failing either subject is 1 − 0.18 = 0.82. Answer: D",
+        "zh": "gagal Kimia 的 kebarangkalian = 1 − 0.4 = 0.6，gagal Matematik = 1 − 0.7 = 0.3，两科都 gagal = 0.6 × 0.3 = 0.18。所以“tidak akan gagal kedua-dua”即至少一科 lulus 的kebarangkalian = 1 − 0.18 = 0.82。0.18 正是两科都 gagal 的概率，属反向误选。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-21",
+      "questionNo": 21,
+      "questionText": "Permudahkan: (√(p⁻⁴ × q⁴)) / (p × p × q × q)",
+      "options": [
+        {
+          "label": "A",
+          "text": "p⁻⁴"
+        },
+        {
+          "label": "B",
+          "text": "p⁻⁸"
+        },
+        {
+          "label": "C",
+          "text": "p⁻⁶ q⁶"
+        },
+        {
+          "label": "D",
+          "text": "p⁻¹⁰ q⁶"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "√(p⁻⁴ × q⁴) = p⁻² × q² kerana punca kuasa dua membahagi dua indeks. Penyebut p × p × q × q = p² q². Maka hasilnya p⁻² q² / (p² q²) = p⁻²⁻² = p⁻⁴. Jawapan: A",
+      "explanations": {
+        "ms": "√(p⁻⁴ × q⁴) = p⁻² × q² kerana punca kuasa dua membahagi dua indeks. Penyebut p × p × q × q = p² q². Maka hasilnya p⁻² q² / (p² q²) = p⁻²⁻² = p⁻⁴. Jawapan: A",
+        "en": "√(p⁻⁴ × q⁴) = p⁻² × q² because the square root halves the indices. The denominator p × p × q × q = p² q². So the result is p⁻² q² / (p² q²) = p⁻²⁻² = p⁻⁴. Answer: A",
+        "zh": "根号把指数减半：√(p⁻⁴ × q⁴) = p⁻² × q²；分母 p × p × q × q = p² q²。于是 p⁻² q² ÷ (p² q²) = p⁻²⁻² = p⁻⁴，q 完全约掉，不可能出现 q⁶。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Rajah 10 menunjukkan segi tiga bersudut tegak PQR. Rajah 10: Segi tiga PQR dengan sudut tegak di Q, PR = 3.36 × 10³ cm (hipotenus) dan QR = 3.24 × 10³ cm. Hitung luas PQR dalam cm².",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.44 × 10⁶"
+        },
+        {
+          "label": "B",
+          "text": "1.50 × 10⁶"
+        },
+        {
+          "label": "C",
+          "text": "5.35 × 10⁶"
+        },
+        {
+          "label": "D",
+          "text": "5.54 × 10⁶"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sudut tegak di Q, jadi PR ialah hipotenus dan PQ = √(PR² − QR²) = √((3.36 × 10³)² − (3.24 × 10³)²) = √(0.792 × 10⁶) ≈ 0.89 × 10³ cm. Luas = ½ × PQ × QR = ½ × 0.89 × 10³ × 3.24 × 10³ ≈ 1.44 × 10⁶ cm². Jawapan: A",
+      "explanations": {
+        "ms": "Sudut tegak di Q, jadi PR ialah hipotenus dan PQ = √(PR² − QR²) = √((3.36 × 10³)² − (3.24 × 10³)²) = √(0.792 × 10⁶) ≈ 0.89 × 10³ cm. Luas = ½ × PQ × QR = ½ × 0.89 × 10³ × 3.24 × 10³ ≈ 1.44 × 10⁶ cm². Jawapan: A",
+        "en": "The right angle is at Q, so PR is the hypotenuse and PQ = √(PR² − QR²) = √((3.36 × 10³)² − (3.24 × 10³)²) = √(0.792 × 10⁶) ≈ 0.89 × 10³ cm. Area = ½ × PQ × QR = ½ × 0.89 × 10³ × 3.24 × 10³ ≈ 1.44 × 10⁶ cm². Answer: A",
+        "zh": "直角在 Q，PR 是 hipotenus，先用 Pythagoras 求 tinggi：PQ = √(3.36² − 3.24²) × 10³ = √0.792 × 10³ ≈ 0.89 × 10³ cm。Luas = ½ × PQ × QR = ½ × 0.89 × 10³ × 3.24 × 10³ ≈ 1.44 × 10⁶ cm²。其余选项是把斜边当 tinggi 或直接相乘的错算。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 22,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Rajah 11 menunjukkan tiga tali yang diikat untuk menyokong tiang bendera dalam keadaan PQ dan RS adalah selari. Rajah 11: T ialah kaki tiang bendera, P dan R terletak pada garis mengufuk di sebelah kiri T, Q dan S terletak pada tiang dengan Q lebih tinggi daripada S. Kecerunan PQ ialah 4/3. Jarak mengufuk P dan tinggi tegak S dari T masing-masing ialah 4.8 m dan 2.1 m. Hitung jarak PR dalam m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.6"
+        },
+        {
+          "label": "B",
+          "text": "2.0"
+        },
+        {
+          "label": "C",
+          "text": "2.8"
+        },
+        {
+          "label": "D",
+          "text": "3.2"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kecerunan PQ = 4/3 bermaksud QT/PT = 4/3, jadi QT = 4/3 × 4.8 = 6.4 m. Oleh sebab PQ selari dengan RS, segi tiga RST serupa dengan segi tiga PQT: RT/PT = ST/QT, maka RT = 4.8 × 2.1/6.4 = 1.575 m. PR = PT − RT = 4.8 − 1.575 = 3.225 ≈ 3.2 m. Jawapan: D",
+      "explanations": {
+        "ms": "Kecerunan PQ = 4/3 bermaksud QT/PT = 4/3, jadi QT = 4/3 × 4.8 = 6.4 m. Oleh sebab PQ selari dengan RS, segi tiga RST serupa dengan segi tiga PQT: RT/PT = ST/QT, maka RT = 4.8 × 2.1/6.4 = 1.575 m. PR = PT − RT = 4.8 − 1.575 = 3.225 ≈ 3.2 m. Jawapan: D",
+        "en": "Gradient of PQ = 4/3 means QT/PT = 4/3, so QT = 4/3 × 4.8 = 6.4 m. Because PQ is parallel to RS, triangle RST is similar to triangle PQT: RT/PT = ST/QT, so RT = 4.8 × 2.1/6.4 = 1.575 m. PR = PT − RT = 4.8 − 1.575 = 3.225 ≈ 3.2 m. Answer: D",
+        "zh": "kecerunan PQ = 4/3 即 QT/PT = 4/3，得 QT = 4/3 × 4.8 = 6.4 m。因 PQ 与 RS selari，segi tiga RST 与 PQT 相似：RT/PT = ST/QT，所以 RT = 4.8 × 2.1/6.4 = 1.575 m。PR = PT − RT = 4.8 − 1.575 = 3.225 ≈ 3.2 m。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-24",
+      "questionNo": 24,
+      "questionText": "Cari punca-punca bagi persamaan kuadratik x² − 4x = 4/3 (2 − x/2).",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = −2 , x = 4/3"
+        },
+        {
+          "label": "B",
+          "text": "x = 2 , x = −4/3"
+        },
+        {
+          "label": "C",
+          "text": "x = 4 , x = −2/3"
+        },
+        {
+          "label": "D",
+          "text": "x = 4 , x = 2/3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kembangkan: x² − 4x = 8/3 − 2x/3. Darab kedua-dua belah dengan 3: 3x² − 12x = 8 − 2x, iaitu 3x² − 10x − 8 = 0. Pemfaktoran (3x + 2)(x − 4) = 0 memberi x = −2/3 atau x = 4. Jawapan: C",
+      "explanations": {
+        "ms": "Kembangkan: x² − 4x = 8/3 − 2x/3. Darab kedua-dua belah dengan 3: 3x² − 12x = 8 − 2x, iaitu 3x² − 10x − 8 = 0. Pemfaktoran (3x + 2)(x − 4) = 0 memberi x = −2/3 atau x = 4. Jawapan: C",
+        "en": "Expand: x² − 4x = 8/3 − 2x/3. Multiply both sides by 3: 3x² − 12x = 8 − 2x, that is 3x² − 10x − 8 = 0. Factoring (3x + 2)(x − 4) = 0 gives x = −2/3 or x = 4. Answer: C",
+        "zh": "先展开右边：x² − 4x = 8/3 − 2x/3，两边乘 3 得 3x² − 12x = 8 − 2x，整理成 3x² − 10x − 8 = 0。分解 (3x + 2)(x − 4) = 0，得 x = −2/3 或 x = 4。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 24,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-26",
+      "questionNo": 26,
+      "questionText": "Diberi bahawa pq + 1 = q² + p. Ungkapkan p dalam sebutan q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = (q² + 1)/(q + 1)"
+        },
+        {
+          "label": "B",
+          "text": "p = (q² + 1)/(q − 1)"
+        },
+        {
+          "label": "C",
+          "text": "p = q + 1"
+        },
+        {
+          "label": "D",
+          "text": "p = q − 1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Susun semula: pq + 1 = q² + p, maka pq − p = q² − 1. Faktorkan p(q − 1) = (q − 1)(q + 1). Oleh sebab q ≠ 1, bahagi kedua-dua belah dengan (q − 1) memberi p = q + 1. Jawapan: C",
+      "explanations": {
+        "ms": "Susun semula: pq + 1 = q² + p, maka pq − p = q² − 1. Faktorkan p(q − 1) = (q − 1)(q + 1). Oleh sebab q ≠ 1, bahagi kedua-dua belah dengan (q − 1) memberi p = q + 1. Jawapan: C",
+        "en": "Rearrange: pq + 1 = q² + p, so pq − p = q² − 1. Factorise: p(q − 1) = (q − 1)(q + 1). Since q ≠ 1, divide both sides by (q − 1) to get p = q + 1. Answer: C",
+        "zh": "移项：pq + 1 = q² + p → pq − p = q² − 1。提取公因式：p(q − 1) = (q − 1)(q + 1)。因 q ≠ 1，两边约掉 (q − 1)，得 p = q + 1。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 26,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Paras air, h dalam sebuah tangki berubah secara songsang dengan masa, t. Selepas 40 minit, paras air dalam tangki ialah 1 250 cm. Hitung paras air selepas 5/3 jam dalam cm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "312.5"
+        },
+        {
+          "label": "B",
+          "text": "500"
+        },
+        {
+          "label": "C",
+          "text": "750"
+        },
+        {
+          "label": "D",
+          "text": "833.3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "h berubah secara songsang dengan t, jadi h × t = k. Dengan h = 1 250 cm pada t = 40 minit, k = 1 250 × 40 = 50 000. Masa 5/3 jam = 100 minit, maka h = 50 000/100 = 500 cm. Jawapan: B",
+      "explanations": {
+        "ms": "h berubah secara songsang dengan t, jadi h × t = k. Dengan h = 1 250 cm pada t = 40 minit, k = 1 250 × 40 = 50 000. Masa 5/3 jam = 100 minit, maka h = 50 000/100 = 500 cm. Jawapan: B",
+        "en": "h varies inversely as t, so h × t = k. With h = 1 250 cm at t = 40 minutes, k = 1 250 × 40 = 50 000. The time 5/3 hours = 100 minutes, so h = 50 000/100 = 500 cm. Answer: B",
+        "zh": "h 与 t 成 songsang，所以 h × t = k。用 h = 1 250 cm、t = 40 minit 得 k = 50 000。5/3 jam = 100 minit，于是 h = 50 000/100 = 500 cm。（直接把 5/3 当分钟会得 833.3，属错选。）选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-28",
+      "questionNo": 28,
+      "questionText": "Diberi bahawa [3 2 ; −5 4]([1 ; −x]) = ([−x ; −17]). Hitung nilai x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3"
+        },
+        {
+          "label": "B",
+          "text": "−1"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Darabkan matriks: baris 1 memberi 3(1) + 2(−x) = 3 − 2x dan ini mesti sama dengan −x, jadi 3 − 2x = −x, iaitu x = 3. Semakan baris 2: −5(1) + 4(−3) = −17, betul. Jawapan: D",
+      "explanations": {
+        "ms": "Darabkan matriks: baris 1 memberi 3(1) + 2(−x) = 3 − 2x dan ini mesti sama dengan −x, jadi 3 − 2x = −x, iaitu x = 3. Semakan baris 2: −5(1) + 4(−3) = −17, betul. Jawapan: D",
+        "en": "Multiply the matrices: row 1 gives 3(1) + 2(−x) = 3 − 2x, which must equal −x, so 3 − 2x = −x, that is x = 3. Check row 2: −5(1) + 4(−3) = −17, correct. Answer: D",
+        "zh": "做 matriks 乘法：第一行 3(1) + 2(−x) = 3 − 2x，须等于 −x，所以 3 − 2x = −x，x = 3。再用第二行检验：−5(1) + 4(−3) = −17 成立。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 28,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-30",
+      "questionNo": 30,
+      "questionText": "Rajah 14 menunjukkan dua bulatan, P dan Q yang dilukis dengan skala 1 : m. Diberi luas bulatan P dan bulatan Q, masing-masing ialah 1 386 cm² dan 154 cm². Hitung nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/9"
+        },
+        {
+          "label": "B",
+          "text": "1/3"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nisbah luas bulatan P kepada Q ialah 1 386 : 154 = 9 : 1. Nisbah luas bersamaan kuasa dua nisbah jejari, jadi nisbah jejari = √9 : √1 = 3 : 1. Kedua-dua bulatan dilukis dengan skala 1 : m yang sama, maka m = 3. Jawapan: C",
+      "explanations": {
+        "ms": "Nisbah luas bulatan P kepada Q ialah 1 386 : 154 = 9 : 1. Nisbah luas bersamaan kuasa dua nisbah jejari, jadi nisbah jejari = √9 : √1 = 3 : 1. Kedua-dua bulatan dilukis dengan skala 1 : m yang sama, maka m = 3. Jawapan: C",
+        "en": "The ratio of the area of circle P to Q is 1 386 : 154 = 9 : 1. The area ratio equals the square of the radius ratio, so the radius ratio is √9 : √1 = 3 : 1. Both circles are drawn with the same scale 1 : m, hence m = 3. Answer: C",
+        "zh": "两圆 luas 之比为 1 386 : 154 = 9 : 1。luas 之比是 jejari 之比的平方，所以 jejari 之比 = √9 : √1 = 3 : 1。两圆用同一个 skala 1 : m 绘制，故 m = 3（1/3 是把比倒过来，9 是忘开平方）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-32",
+      "questionNo": 32,
+      "questionText": "Jadual 3 menunjukkan satu tinjauan sukan kegemaran bagi 50 orang murid. Jadual 3: Badminton — 24 respons | Hoki — 26 respons | Badminton dan hoki sahaja — 7 | Badminton dan renang sahaja — 3 | Renang dan hoki sahaja — 9 | Badminton, hoki dan renang — 5 | Tiada respons — 2. Hitung bilangan murid yang minat sukan renang sahaja.",
+      "options": [
+        {
+          "label": "A",
+          "text": "27"
+        },
+        {
+          "label": "B",
+          "text": "21"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Badminton sahaja = 24 − (7 + 3 + 5) = 9 dan hoki sahaja = 26 − (7 + 9 + 5) = 5. Jumlah yang sudah dikira = 9 + 5 + 7 + 3 + 9 + 5 = 38, dan 2 murid tiada respons. Maka renang sahaja = 50 − 38 − 2 = 10. Jawapan: D",
+      "explanations": {
+        "ms": "Badminton sahaja = 24 − (7 + 3 + 5) = 9 dan hoki sahaja = 26 − (7 + 9 + 5) = 5. Jumlah yang sudah dikira = 9 + 5 + 7 + 3 + 9 + 5 = 38, dan 2 murid tiada respons. Maka renang sahaja = 50 − 38 − 2 = 10. Jawapan: D",
+        "en": "Badminton only = 24 − (7 + 3 + 5) = 9 and hockey only = 26 − (7 + 9 + 5) = 5. The students already accounted for = 9 + 5 + 7 + 3 + 9 + 5 = 38, and 2 gave no response. So swimming only = 50 − 38 − 2 = 10. Answer: D",
+        "zh": "先求只打 Badminton：24 − (7 + 3 + 5) = 9；只打 Hoki：26 − (7 + 9 + 5) = 5。已计入的人数 9 + 5 + 7 + 3 + 9 + 5 = 38，另有 2 人 tiada respons。所以 renang sahaja = 50 − 38 − 2 = 10。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Rajah 16 ialah carta pai menunjukkan bilangan murid yang menyertai suatu bengkel KBAT anjuran sebuah yayasan. Seramai 60 orang murid telah menyertai bengkel tersebut. Jadual 4 menunjukkan yuran bagi mata pelajaran yang terlibat. Setiap seorang murid mendaftar untuk satu mata pelajaran sahaja. Rajah 16: Sains 8 murid, Fizik 11 murid, Biologi 10 murid, Kimia 10 murid, Matematik Tambahan dan Matematik selebihnya. Jadual 4: Matematik RM4 | Matematik Tambahan RM6 | Sains RM3 | Fizik RM5 | Biologi RM5 | Kimia RM5. Diberi nisbah bilangan murid yang menyertai bengkel Matematik kepada murid yang menyertai bengkel Matematik Tambahan ialah 2 : 1. Hitung jumlah kutipan yuran yang diterima oleh pihak penganjur daripada semua murid.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM277"
+        },
+        {
+          "label": "B",
+          "text": "RM284"
+        },
+        {
+          "label": "C",
+          "text": "RM291"
+        },
+        {
+          "label": "D",
+          "text": "RM389"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah murid Matematik dan Matematik Tambahan = 60 − (8 + 11 + 10 + 10) = 21, dan nisbahnya 2 : 1, jadi Matematik 14 murid dan Matematik Tambahan 7 murid. Kutipan = 14×4 + 7×6 + 8×3 + 11×5 + 10×5 + 10×5 = 56 + 42 + 24 + 55 + 50 + 50 = RM277. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah murid Matematik dan Matematik Tambahan = 60 − (8 + 11 + 10 + 10) = 21, dan nisbahnya 2 : 1, jadi Matematik 14 murid dan Matematik Tambahan 7 murid. Kutipan = 14×4 + 7×6 + 8×3 + 11×5 + 10×5 + 10×5 = 56 + 42 + 24 + 55 + 50 + 50 = RM277. Jawapan: A",
+        "en": "Students in Mathematics and Additional Mathematics = 60 − (8 + 11 + 10 + 10) = 21, in the ratio 2 : 1, so Mathematics 14 students and Additional Mathematics 7 students. Collection = 14×4 + 7×6 + 8×3 + 11×5 + 10×5 + 10×5 = 56 + 42 + 24 + 55 + 50 + 50 = RM277. Answer: A",
+        "zh": "Matematik 与 Matematik Tambahan 合计 60 − (8 + 11 + 10 + 10) = 21 人，按 2 : 1 分配得 Matematik 14 人、Matematik Tambahan 7 人。Kutipan = 14×4 + 7×6 + 8×3 + 11×5 + 10×5 + 10×5 = 56 + 42 + 24 + 55 + 50 + 50 = RM277。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 33,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-34",
+      "questionNo": 34,
+      "questionText": "Sebuah kotak yang mengandungi tiga keping kad dengan label huruf G, E dan T. Dua keping kad dipilih secara rawak dari kotak satu demi satu tanpa pemulangan. Antara ruang sampel berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "{GE, GT, ET}"
+        },
+        {
+          "label": "B",
+          "text": "{GG, GE, GT, EE, ET, TT}"
+        },
+        {
+          "label": "C",
+          "text": "{GE, GT, EG, ET, TG, TE}"
+        },
+        {
+          "label": "D",
+          "text": "{GG, GE, GT, EE, EG, ET, TT, TG, TE}"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dua kad diambil satu demi satu tanpa pemulangan, jadi susunan penting dan kad yang sama tidak boleh berulang. Ruang sampel yang betul ialah {GE, GT, EG, ET, TG, TE}, enam kes berbeza. Jawapan: C",
+      "explanations": {
+        "ms": "Dua kad diambil satu demi satu tanpa pemulangan, jadi susunan penting dan kad yang sama tidak boleh berulang. Ruang sampel yang betul ialah {GE, GT, EG, ET, TG, TE}, enam kes berbeza. Jawapan: C",
+        "en": "Two cards are taken one by one without replacement, so order matters and the same card cannot repeat. The correct sample space is {GE, GT, EG, ET, TG, TE}, six distinct cases. Answer: C",
+        "zh": "两张卡 one by one tanpa pemulangan 取出，所以有顺序且同一张卡不能重复。正确的 ruang sampel 是 {GE, GT, EG, ET, TG, TE}，共 6 种；A 只有 3 种，B 与 D 含 GG、TT 这类重复取牌，不可能。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-35",
+      "questionNo": 35,
+      "questionText": "Samer bercadang untuk membeli sebuah rumah dengan harga jualan RM550 000 dalam masa 5 tahun akan datang. Wang pendahuluan sebanyak 10% perlu dibayar sekiranya dia membeli rumah itu. Jumlah pendapatan bulanan Samer ialah RM7 200. Jumlah perbelanjaan tetap dan tidak tetap bulanan Samer ialah RM4 000. Jika dia menyimpan wang pendahuluan rumah itu secara bulanan, berapakah baki pendapatan bulanan Samer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM2 283.33"
+        },
+        {
+          "label": "B",
+          "text": "RM2 480"
+        },
+        {
+          "label": "C",
+          "text": "RM2 880"
+        },
+        {
+          "label": "D",
+          "text": "RM3 108.33"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Wang pendahuluan = 10% × RM550 000 = RM55 000, disimpan dalam 5 tahun = 60 bulan, jadi simpanan bulanan = 55 000/60 = RM916.67. Baki pendapatan bulanan = 7 200 − 4 000 − 916.67 = RM2 283.33. Jawapan: A",
+      "explanations": {
+        "ms": "Wang pendahuluan = 10% × RM550 000 = RM55 000, disimpan dalam 5 tahun = 60 bulan, jadi simpanan bulanan = 55 000/60 = RM916.67. Baki pendapatan bulanan = 7 200 − 4 000 − 916.67 = RM2 283.33. Jawapan: A",
+        "en": "Deposit = 10% × RM550 000 = RM55 000, saved over 5 years = 60 months, so the monthly saving is 55 000/60 = RM916.67. Balance of monthly income = 7 200 − 4 000 − 916.67 = RM2 283.33. Answer: A",
+        "zh": "Wang pendahuluan = 10% × RM550 000 = RM55 000，5 年共 60 个月，每月要存 55 000/60 = RM916.67。Baki pendapatan bulanan = 7 200 − 4 000 − 916.67 = RM2 283.33。若不把首期摊到 60 个月就会错选较大数值。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-37",
+      "questionNo": 37,
+      "questionText": "Diberi bahawa [5 −2 ; −7 3]([2 ; 3]) = 1/(2x) ([16 ; −20]). Hitung nilai x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "4/3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Darabkan dahulu matriks di kiri: [5 −2 ; −7 3]([2 ; 3]) = ([5×2 + (−2)×3 ; −7×2 + 3×3]) = ([4 ; −5]). Bandingkan dengan kanan ([16 ; −20])/(2x): 4 = 16/(2x), maka 2x = 4 dan x = 2; semakan −5 = −20/4 betul. Jawapan: B",
+      "explanations": {
+        "ms": "Darabkan dahulu matriks di kiri: [5 −2 ; −7 3]([2 ; 3]) = ([5×2 + (−2)×3 ; −7×2 + 3×3]) = ([4 ; −5]). Bandingkan dengan kanan ([16 ; −20])/(2x): 4 = 16/(2x), maka 2x = 4 dan x = 2; semakan −5 = −20/4 betul. Jawapan: B",
+        "en": "Multiply the left matrices first: [5 −2 ; −7 3]([2 ; 3]) = ([5×2 + (−2)×3 ; −7×2 + 3×3]) = ([4 ; −5]). Compare with ([16 ; −20])/(2x): 4 = 16/(2x), so 2x = 4 and x = 2; check −5 = −20/4, correct. Answer: B",
+        "zh": "先算左边的 matriks 乘积：[5 −2 ; −7 3]([2 ; 3]) = ([4 ; −5])。与右边 ([16 ; −20])/(2x) 比较：4 = 16/(2x)，得 2x = 4，x = 2；用第二行检验 −5 = −20/4 成立。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Jadual 5 menunjukkan bilangan pengunjung ke karnival STEM. Jadual 5: Isnin — 100110₂ | Selasa — 55₁₀ | Rabu — 2201₃ | Khamis — 124₈. Hitung purata bilangan pengunjung sepanjang empat hari karnival itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "50.8"
+        },
+        {
+          "label": "B",
+          "text": "52.0"
+        },
+        {
+          "label": "C",
+          "text": "61.5"
+        },
+        {
+          "label": "D",
+          "text": "62.5"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tukar setiap hari ke asas sepuluh: 100110₂ = 32 + 4 + 2 = 38; 55₁₀ = 55; 2201₃ = 2×27 + 2×9 + 0 + 1 = 73; 124₈ = 64 + 16 + 4 = 84. Jumlah = 38 + 55 + 73 + 84 = 250, maka purata = 250/4 = 62.5. Jawapan: D",
+      "explanations": {
+        "ms": "Tukar setiap hari ke asas sepuluh: 100110₂ = 32 + 4 + 2 = 38; 55₁₀ = 55; 2201₃ = 2×27 + 2×9 + 0 + 1 = 73; 124₈ = 64 + 16 + 4 = 84. Jumlah = 38 + 55 + 73 + 84 = 250, maka purata = 250/4 = 62.5. Jawapan: D",
+        "en": "Convert each day to base ten: 100110₂ = 32 + 4 + 2 = 38; 55₁₀ = 55; 2201₃ = 2×27 + 2×9 + 0 + 1 = 73; 124₈ = 64 + 16 + 4 = 84. Total = 38 + 55 + 73 + 84 = 250, so the mean is 250/4 = 62.5. Answer: D",
+        "zh": "逐日换成 asas sepuluh：100110₂ = 32 + 4 + 2 = 38；55₁₀ = 55；2201₃ = 2×27 + 2×9 + 1 = 73；124₈ = 64 + 16 + 4 = 84。合计 38 + 55 + 73 + 84 = 250，purata = 250/4 = 62.5。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 39,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2021-40",
+      "questionNo": 40,
+      "questionText": "Antara berikut, yang manakah merupakan kelebihan menggunakan kad kredit? I  Menikmati sistem ganjaran rebat tunai dan penebusan mata | II  Boleh berbelanja lebih daripada kemampuan | III  Dikenakan yuran tahunan, caj kewangan dan caj bayaran lewat | IV  Memberi kemudahan untuk membuat pembelian barangan dan perkhidmatan secara dalam talian",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kelebihan kad kredit ialah I (ganjaran rebat tunai dan penebusan mata) dan IV (kemudahan membeli barangan dan perkhidmatan secara dalam talian). II ialah kelemahan kerana menggalakkan berbelanja melebihi kemampuan, dan III ialah beban kos, bukan kelebihan. Jawapan: B",
+      "explanations": {
+        "ms": "Kelebihan kad kredit ialah I (ganjaran rebat tunai dan penebusan mata) dan IV (kemudahan membeli barangan dan perkhidmatan secara dalam talian). II ialah kelemahan kerana menggalakkan berbelanja melebihi kemampuan, dan III ialah beban kos, bukan kelebihan. Jawapan: B",
+        "en": "The advantages of a credit card are I (cash rebate and points redemption) and IV (convenience of buying goods and services online). II is a weakness because it encourages spending beyond one's means, and III is a cost burden, not an advantage. Answer: B",
+        "zh": "kad kredit 的 kelebihan 是 I（rebat tunai 与 penebusan mata 奖励）和 IV（可在 dalam talian 购买货物与服务）。II 属于 kelemahan（鼓励超出能力的消费），III 是费用负担。所以只有 I dan IV 正确。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
+        "questionNo": 40,
+        "file": "01_KSsSPM_MM2021.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.29.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    6,
+    11,
+    12,
+    13,
+    14,
+    15,
+    25,
+    29,
+    31,
+    36,
+    38
+  ],
+  "omittedNote": "11 soalan tidak dimasukkan ke dalam pek ini kerana pilihan jawapan atau maklumat pentingnya hanya terdapat pada rajah yang tidak dapat dipaparkan dalam format teks. / 11 items are left out of this pack because their options, or the information needed to answer them, exist only inside a printed figure that the text-only pack format cannot carry: (1) the four answer options are graphs or drawings (Q6, Q12, Q31); (2) the answer needs a value read off a grid, a combined transformation or a weighted network (Q11, Q14, Q15); (3) the figure itself decides the answer and its word description is ambiguous (Q13 lokus, Q25 kawasan berlorek, Q29 dua tangen); (4) the publisher key prints only the word \"Error\" for the item, so there is no usable answer (Q36); (5) the answer needs the cumulative curve read off an ogive (Q38).",
+  "answerKeyNote": "Kunci jawapan bagi pek ini diambil daripada skema \"SKEMA SPM SEBENAR MATEMATIK P1 2021\" terbitan pihak ketiga, bukan skema rasmi Lembaga Peperiksaan. Soalan 36 ditanda \"Error\" dalam skema tersebut, jadi soalan itu tidak dimasukkan. / The answer key for this pack comes from a third-party \"SKEMA SPM SEBENAR MATEMATIK P1 2021\" sheet, not the official Lembaga Peperiksaan marking scheme; item 36 is marked \"Error\" there and is therefore not included.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "SKEMA SPM SEBENAR MATEMATIK P1 2021 — 2021 SPM Matematik K1 Jawapan.pdf (2 pages, publisher key; not the official Lembaga Peperiksaan answer sheet)"
+}
