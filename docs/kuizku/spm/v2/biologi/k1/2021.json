@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Jalinan endoplasma kasar"
+          "text": "Jalinan endoplasma kasar",
+          "textEn": "Rough endoplasmic reticulum"
         },
         {
           "label": "B",
-          "text": "Jasad golgi"
+          "text": "Jasad golgi",
+          "textEn": "Golgi apparatus"
         },
         {
           "label": "C",
-          "text": "Lisosom"
+          "text": "Lisosom",
+          "textEn": "Lysosome"
         },
         {
           "label": "D",
-          "text": "Ribosom"
+          "text": "Ribosom",
+          "textEn": "Ribosome"
         }
       ],
       "correctAnswer": "C",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 2,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Mitochondrion is hydrolysed in component P.\n\nWhat is component P?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-06",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "DNA: Mengandungi gula ribosa | RNA: Mengandungi gula deoksiribosa"
+          "text": "DNA: Mengandungi gula ribosa | RNA: Mengandungi gula deoksiribosa",
+          "textEn": "DNA: Contains ribose sugar | RNA: Contains deoxyribose sugar"
         },
         {
           "label": "B",
-          "text": "DNA: Adenina berpasangan dengan timina | RNA: Adenina berpasangan dengan urasil"
+          "text": "DNA: Adenina berpasangan dengan timina | RNA: Adenina berpasangan dengan urasil",
+          "textEn": "DNA: Adenine pairs with thymine | RNA: Adenine pairs with uracil"
         },
         {
           "label": "C",
-          "text": "DNA: Terdiri daripada rantai polinukleotida tunggal | RNA: Terdiri daripada dua rantai polinukleotida"
+          "text": "DNA: Terdiri daripada rantai polinukleotida tunggal | RNA: Terdiri daripada dua rantai polinukleotida",
+          "textEn": "DNA: Consists of single polynucleotide chain | RNA: Consists of two polynucleotide chains"
         },
         {
           "label": "D",
-          "text": "DNA: Polimer lebih pendek | RNA: Polimer lebih panjang"
+          "text": "DNA: Polimer lebih pendek | RNA: Polimer lebih panjang",
+          "textEn": "DNA: Shorter polymer | RNA: Longer polymer"
         }
       ],
       "correctAnswer": "B",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 6,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Which of the following matches is correct for DNA and RNA?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-07",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Lipase dan tripsin"
+          "text": "Lipase dan tripsin",
+          "textEn": "Lipase and trypsin"
         },
         {
           "label": "B",
-          "text": "Amilase dan lipase"
+          "text": "Amilase dan lipase",
+          "textEn": "Amylase and lipase"
         },
         {
           "label": "C",
-          "text": "Amilase dan laktase"
+          "text": "Amilase dan laktase",
+          "textEn": "Amylase and lactase"
         },
         {
           "label": "D",
-          "text": "Protease dan pektinase"
+          "text": "Protease dan pektinase",
+          "textEn": "Protease and pectinase"
         }
       ],
       "correctAnswer": "B",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 7,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Which of the following pairs of enzyme is used in the production of bio detergent?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-08",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kromatin menebal dan memendek"
+          "text": "Kromatin menebal dan memendek",
+          "textEn": "Chromatin thicken and shorten"
         },
         {
           "label": "B",
-          "text": "Bivalen tersusun di satah khatulistiwa"
+          "text": "Bivalen tersusun di satah khatulistiwa",
+          "textEn": "Bivalents are arranged on the equatorial plane"
         },
         {
           "label": "C",
-          "text": "Kromosom berada dalam nukleus semula"
+          "text": "Kromosom berada dalam nukleus semula",
+          "textEn": "Chromosomes are relocated in the nucleus"
         },
         {
           "label": "D",
-          "text": "Kromatid kembar berpisah pada sentromer"
+          "text": "Kromatid kembar berpisah pada sentromer",
+          "textEn": "Sister chromatids separate at centromere"
         }
       ],
       "correctAnswer": "D",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 8,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Which of the following will happen during anaphase in cell division?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-10",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "S: Piruvat | T: Oksigen"
+          "text": "S: Piruvat | T: Oksigen",
+          "textEn": "S: Pyruvate | T: Oxygen"
         },
         {
           "label": "B",
-          "text": "S: Maltosa | T: Oksigen"
+          "text": "S: Maltosa | T: Oksigen",
+          "textEn": "S: Maltose | T: Oxygen"
         },
         {
           "label": "C",
-          "text": "S: Piruvat | T: Asid laktik"
+          "text": "S: Piruvat | T: Asid laktik",
+          "textEn": "S: Pyruvate | T: Lactic acid"
         },
         {
           "label": "D",
-          "text": "S: Maltosa | T: Asid laktik"
+          "text": "S: Maltosa | T: Asid laktik",
+          "textEn": "S: Maltose | T: Lactic acid"
         }
       ],
       "correctAnswer": "A",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 10,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Diagram 5: Glucose → (glycolysis process, enzyme) → S → (T) → Carbon dioxide + Water + ATP\n\nWhich of the following are S and T?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-11",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Sel P: Tidak menghasilkan air | Sel Q: Menghasilkan air"
+          "text": "Sel P: Tidak menghasilkan air | Sel Q: Menghasilkan air",
+          "textEn": "Cell P: Does not produce water | Cell Q: Produces water"
         },
         {
           "label": "B",
-          "text": "Sel P: Berlaku dalam sitoplasma | Sel Q: Berlaku dalam mitokondria"
+          "text": "Sel P: Berlaku dalam sitoplasma | Sel Q: Berlaku dalam mitokondria",
+          "textEn": "Cell P: Occurs in cytoplasm | Cell Q: Occurs in mitochondria"
         },
         {
           "label": "C",
-          "text": "Sel P: Menghasilkan asid laktik | Sel Q: Tidak menghasilkan asid laktik"
+          "text": "Sel P: Menghasilkan asid laktik | Sel Q: Tidak menghasilkan asid laktik",
+          "textEn": "Cell P: Produces lactic acid | Cell Q: Does not produce lactic acid"
         },
         {
           "label": "D",
-          "text": "Sel P: Pengoksidaan glukosa yang lengkap | Sel Q: Pengoksidaan glukosa yang tidak lengkap"
+          "text": "Sel P: Pengoksidaan glukosa yang lengkap | Sel Q: Pengoksidaan glukosa yang tidak lengkap",
+          "textEn": "Cell P: Complete oxidation of glucose | Cell Q: Incomplete oxidation of glucose"
         }
       ],
       "correctAnswer": "D",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 11,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "The following information shows two types of cells, Cell P and Cell Q that produce different amounts of energy after undergoing respiration process.\n\nEnergy Cell P: 2 898 kJ\nEnergy Cell Q: 150 kJ\n\nWhich of the following takes place in Cell P and Cell Q?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-14",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.04 mg ml-1"
+          "text": "0.04 mg ml-1",
+          "textEn": "0.04 mg ml-1"
         },
         {
           "label": "B",
-          "text": "0.25 mg ml-1"
+          "text": "0.25 mg ml-1",
+          "textEn": "0.25 mg ml-1"
         },
         {
           "label": "C",
-          "text": "0.40 mg ml-1"
+          "text": "0.40 mg ml-1",
+          "textEn": "0.40 mg ml-1"
         },
         {
           "label": "D",
-          "text": "2.50 mg ml-1"
+          "text": "2.50 mg ml-1",
+          "textEn": "2.50 mg ml-1"
         }
       ],
       "correctAnswer": "C",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 14,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "An experiment has been conducted to investigate the concentration of ascorbic acid in a sample of lime juice. 0.1% ascorbic acid is used to decolourise 1 ml of DCPIP solution. Table 1 shows the results of the experiment.\n\nVolume of solution or juice needed to decolourise DCPIP solution (ml)\nAscorbic acid: 1.0\nLime juice: 2.5\n\nWhat is the concentration of ascorbic acid in the lime juice?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-15",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Suntikan insulin"
+          "text": "Suntikan insulin",
+          "textEn": "Insulin injection"
         },
         {
           "label": "B",
-          "text": "Pemakanan sihat"
+          "text": "Pemakanan sihat",
+          "textEn": "Healthy diet"
         },
         {
           "label": "C",
-          "text": "Pemindahan pankreas"
+          "text": "Pemindahan pankreas",
+          "textEn": "Pancreas transplant"
         },
         {
           "label": "D",
-          "text": "Bersenam dengan kerap"
+          "text": "Bersenam dengan kerap",
+          "textEn": "Exercise regularly"
         }
       ],
       "correctAnswer": "A",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 15,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Diagram 8 shows health infographic.\n\n• Body does not fully respond to insulin produced.\n• Consequences: Diabetes can lead to complications in many parts of the body and increase the risk of dying prematurely.\n\nWhat is the best action should be taken to reduce the complication of the disease in a short period of time?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-19",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Aktiviti S: Memancing | Gerak balas T: Kadar denyutan jantung menurun"
+          "text": "Aktiviti S: Memancing | Gerak balas T: Kadar denyutan jantung menurun",
+          "textEn": "Activity S: Fishing | Response T: Rate of heartbeat decreases"
         },
         {
           "label": "B",
-          "text": "Aktiviti S: Berlari maraton | Gerak balas T: Kadar ventilasi meningkat"
+          "text": "Aktiviti S: Berlari maraton | Gerak balas T: Kadar ventilasi meningkat",
+          "textEn": "Activity S: Running in a marathon | Response T: Rate of ventilation increases"
         },
         {
           "label": "C",
-          "text": "Aktiviti S: Membaca buku | Gerak balas T: Kadar pernafasan meningkat"
+          "text": "Aktiviti S: Membaca buku | Gerak balas T: Kadar pernafasan meningkat",
+          "textEn": "Activity S: Reading a book | Response T: Rate of breathing increases"
         },
         {
           "label": "D",
-          "text": "Aktiviti S: Menyelam di dasar laut | Gerak balas T: Kadar ventilasi menurun"
+          "text": "Aktiviti S: Menyelam di dasar laut | Gerak balas T: Kadar ventilasi menurun",
+          "textEn": "Activity S: Scuba diving | Response T: Rate of ventilation decreases"
         }
       ],
       "correctAnswer": "B",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 19,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "The following information is about the regulation of partial pressure of carbon dioxide in the blood.\n\n• Activity S\n• Cell respiration increases\n• Partial pressure of carbon dioxide increases\n• Chemoreceptor detects change in pH\n• Impulse is sent to the respiration control centre\n• Intercostal muscles, diaphragm and cardiac muscles contract and relax\n• Response T\n\nWhich of the following is the correct match?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-22",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Hipoglisemia"
+          "text": "Hipoglisemia",
+          "textEn": "Hypoglycaemia"
         },
         {
           "label": "B",
-          "text": "Hipertiroidisme"
+          "text": "Hipertiroidisme",
+          "textEn": "Hypertyroidism"
         },
         {
           "label": "C",
-          "text": "Diabetes melitus"
+          "text": "Diabetes melitus",
+          "textEn": "Diabetes mellitus"
         },
         {
           "label": "D",
-          "text": "Diabetes insipidus"
+          "text": "Diabetes insipidus",
+          "textEn": "Diabetes insipidus"
         }
       ],
       "correctAnswer": "C",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 22,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "The following information are the symptoms of a disease related to human endocrine system.\n\n• Urinates frequently\n• Always thirsty\n• Wound heals slowly\n• Feels numbness in the soles of the feet\n\nWhat is the disease?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-23",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Persenyawaan in vitro"
+          "text": "Persenyawaan in vitro",
+          "textEn": "In vitro fertilisation (IVF)"
         },
         {
           "label": "B",
-          "text": "Bank sperma"
+          "text": "Bank sperma",
+          "textEn": "Sperm bank"
         },
         {
           "label": "C",
-          "text": "Rawatan hormon"
+          "text": "Rawatan hormon",
+          "textEn": "Hormonal therapy"
         },
         {
           "label": "D",
-          "text": "Pembedahan"
+          "text": "Pembedahan",
+          "textEn": "Surgery"
         }
       ],
       "correctAnswer": "B",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 23,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "A husband faces an infertility problem which is blocked sperm ducts.\n\nWhich of the following is the best treatment to overcome the problem?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-27",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Glukosa | Proses: Penurunan karbon dioksida"
+          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Glukosa | Proses: Penurunan karbon dioksida",
+          "textEn": "Substrate: Carbon dioxide | Product: Glucose | Process: Reduction of carbon dioxide"
         },
         {
           "label": "B",
-          "text": "Substrat: Air | Hasil tindak balas: Glukosa | Proses: Fotolisis air"
+          "text": "Substrat: Air | Hasil tindak balas: Glukosa | Proses: Fotolisis air",
+          "textEn": "Substrate: Water | Product: Glucose | Process: Photolysis of water"
         },
         {
           "label": "C",
-          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Oksigen | Proses: Penurunan karbon dioksida"
+          "text": "Substrat: Karbon dioksida | Hasil tindak balas: Oksigen | Proses: Penurunan karbon dioksida",
+          "textEn": "Substrate: Carbon dioxide | Product: Oxygen | Process: Reduction of carbon dioxide"
         },
         {
           "label": "D",
-          "text": "Substrat: Air | Hasil tindak balas: Oksigen | Proses: Fotolisis air"
+          "text": "Substrat: Air | Hasil tindak balas: Oksigen | Proses: Fotolisis air",
+          "textEn": "Substrate: Water | Product: Oxygen | Process: Photolysis of water"
         }
       ],
       "correctAnswer": "D",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 27,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Which of the following is correct about photosynthesis?\n\nLight dependent reaction"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-29",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ferum"
+          "text": "Ferum",
+          "textEn": "Iron"
         },
         {
           "label": "B",
-          "text": "Kalsium"
+          "text": "Kalsium",
+          "textEn": "Calcium"
         },
         {
           "label": "C",
-          "text": "Kalium"
+          "text": "Kalium",
+          "textEn": "Potassium"
         },
         {
           "label": "D",
-          "text": "Magnesium"
+          "text": "Magnesium",
+          "textEn": "Magnesium"
         }
       ],
       "correctAnswer": "B",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 29,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Diagram 17 shows the effects of nutrient deficiency of a type of plant with abnormal growth of leaves.\n\nLeaves become distorted and lobed\n\nWhich of the following nutrients is needed to overcome the problem?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-32",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kelas tumbuhan R: Halofit | Habitat: Hutan paya bakau"
+          "text": "Kelas tumbuhan R: Halofit | Habitat: Hutan paya bakau",
+          "textEn": "Class of plant R: Halophyte | Habitat: Mangroove forest"
         },
         {
           "label": "B",
-          "text": "Kelas tumbuhan R: Xerofit | Habitat: Padang pasir"
+          "text": "Kelas tumbuhan R: Xerofit | Habitat: Padang pasir",
+          "textEn": "Class of plant R: Xerophyte | Habitat: Desert"
         },
         {
           "label": "C",
-          "text": "Kelas tumbuhan R: Hidrofit | Habitat: Hutan paya air tawar"
+          "text": "Kelas tumbuhan R: Hidrofit | Habitat: Hutan paya air tawar",
+          "textEn": "Class of plant R: Hydrophyte | Habitat: Freshwater forest"
         },
         {
           "label": "D",
-          "text": "Kelas tumbuhan R: Mesofit | Habitat: Hutan hujan tropika"
+          "text": "Kelas tumbuhan R: Mesofit | Habitat: Hutan hujan tropika",
+          "textEn": "Class of plant R: Mesophyte | Habitat: Tropical rainforest"
         }
       ],
       "correctAnswer": "B",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 32,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "The following statements are the characteristics of a type of plant R in a habitat.\n\n• Thick waxy cuticle layer on stem and leaves\n• Has root that grows widely\n\nWhich of the following is the correct match of classification of plant R based on its habitat?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-33",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1:1"
+          "text": "1:1",
+          "textEn": "1:1"
         },
         {
           "label": "B",
-          "text": "3:1"
+          "text": "3:1",
+          "textEn": "3:1"
         },
         {
           "label": "C",
-          "text": "1:1:1:1"
+          "text": "1:1:1:1",
+          "textEn": "1:1:1:1"
         },
         {
           "label": "D",
-          "text": "9:3:3:1"
+          "text": "9:3:3:1",
+          "textEn": "9:3:3:1"
         }
       ],
       "correctAnswer": "C",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 33,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "A homozygous plant with purple flower and inflated pod is crossed with a homozygous plant with white flower and constricted pod. All F1 generation show phenotype of purple flower and inflated pod. The F1 generation is then crossed with homozygous recessive plant.\n\nWhat is the phenotypic ratio for the cross?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-35",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan III"
+          "text": "I dan III",
+          "textEn": "I and III"
         },
         {
           "label": "C",
-          "text": "II dan IV"
+          "text": "II dan IV",
+          "textEn": "II and IV"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "C",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 35,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Diagram 21 shows a natural disaster occured in an ecosystem.\n\nI Breed the organism of the species in a natural habitat\nII Transfer the organism of the species out from the natural habitat\nIII Carry out tissue culture technique to increase the number of organisms\nIV Replant plantlet in a botanical garden\n\nWhat is the ex situ conservation measures that should be done to ensure the survival of the species?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-37",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "t dan t"
+          "text": "t dan t",
+          "textEn": "t and t"
         },
         {
           "label": "B",
-          "text": "T dan R"
+          "text": "T dan R",
+          "textEn": "T and R"
         },
         {
           "label": "C",
-          "text": "T dan r"
+          "text": "T dan r",
+          "textEn": "T and r"
         },
         {
           "label": "D",
-          "text": "T dan t"
+          "text": "T dan t",
+          "textEn": "T and t"
         }
       ],
       "correctAnswer": "D",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 37,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "The following statement is about allele.\n\nAllele is one of the two alternative forms of a gene located at the same locus on homologous chromosomes.\n\nWhich of the following alleles refers to heterozygote?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-38",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan III"
+          "text": "I dan III",
+          "textEn": "I and III"
         },
         {
           "label": "C",
-          "text": "II dan IV"
+          "text": "II dan IV",
+          "textEn": "II and IV"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "D",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 38,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Diagram 23 shows a bar chart of a type of variation in human.\n\n• Number of samples\n• Types of hair: Straight\n• Types of hair: Curly\n\nWhat are the characteristics of variation shown in Diagram 23?\n\nI Controlled by many pair of alleles\nII Has intermediate characteristics\nIII Not influenced by environmental factor\nIV Controlled by a gene"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-39",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.39 %"
+          "text": "0.39 %",
+          "textEn": "0.39 %"
         },
         {
           "label": "B",
-          "text": "39.40 %"
+          "text": "39.40 %",
+          "textEn": "39.40 %"
         },
         {
           "label": "C",
-          "text": "49.25 %"
+          "text": "49.25 %",
+          "textEn": "49.25 %"
         },
         {
           "label": "D",
-          "text": "80.00 %"
+          "text": "80.00 %",
+          "textEn": "80.00 %"
         }
       ],
       "correctAnswer": "B",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 39,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "A group of students carried out an experiment to investigate the percentage coverage of Pleurococcus sp. on a bark of a tree.\n\nQuadrat number: 1, 2, 3, 4, 5\nQuadrat size: 10 cm × 10 cm\nAerial coverage of Pleurococcus sp.: 65, 38, 43, 0, 51\n\nWhat is the percentage coverage of Pleurococcus sp.?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2021-40",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Hormon insulin"
+          "text": "Hormon insulin",
+          "textEn": "Insulin hormone"
         },
         {
           "label": "B",
-          "text": "Hormon progesteron"
+          "text": "Hormon progesteron",
+          "textEn": "Progesterone hormone"
         },
         {
           "label": "C",
-          "text": "Hormon glukagon"
+          "text": "Hormon glukagon",
+          "textEn": "Glucagon hormone"
         },
         {
           "label": "D",
-          "text": "Hormon estrogen"
+          "text": "Hormon estrogen",
+          "textEn": "Oestrogen hormone"
         }
       ],
       "correctAnswer": "A",
@@ -1063,11 +1200,18 @@
       "sourceRef": {
         "paper": "SPM 2021 Biologi Kertas 1 (4551/1)",
         "questionNo": 40,
-        "file": "01_KSsSPM_Biologi2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Biologi2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Biologi2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-14"
+      },
+      "questionTextEn": "Genetic engineering is a genes manipulation technique.\n\nWhich of the following genetic engineered products uses bacteria to sustain human's health?"
     }
   ],
-  "packVersion": "2.48.0",
+  "packVersion": "2.49.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     1,
