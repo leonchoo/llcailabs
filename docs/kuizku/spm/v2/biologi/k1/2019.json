@@ -134,12 +134,12 @@
           "text": "Tiada perubahan"
         }
       ],
-      "correctAnswer": "B",
-      "explanation": "Sutera ialah gentian protein semula jadi yang mudah rosak apabila terdedah kepada suhu tinggi dan udara yang sangat kering. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dan gentian sutera kehilangan kelembapan semula jadi, menyebabkan warna pakaian menjadi pudar. Fabrik tidak berkedut kerana ia tidak dibasuh atau diperah, tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: B",
+      "correctAnswer": "A",
+      "explanation": "Sutera ialah gentian protein semula jadi yang bertindak balas terhadap persekitaran yang sangat kering dan panas. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dari gentian sutera dan gentian itu mengecut serta hilang kelembutannya, sehingga kain menjadi berkedut. Dalam tempoh 5 jam sahaja warna kain tidak sempat pudar, kain itu tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: A",
       "explanations": {
-        "ms": "Sutera ialah gentian protein semula jadi yang mudah rosak apabila terdedah kepada suhu tinggi dan udara yang sangat kering. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dan gentian sutera kehilangan kelembapan semula jadi, menyebabkan warna pakaian menjadi pudar. Fabrik tidak berkedut kerana ia tidak dibasuh atau diperah, tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: B",
-        "en": "Silk is a natural protein fibre that degrades when exposed to high temperature and very dry air. At 45°C with very low relative humidity water evaporates quickly and the silk loses its natural moisture, so the colour of the clothes fades. The cloth does not crumple because it is neither washed nor wrung, does not become shinier, and certainly does not stay unchanged. Answer: B",
-        "zh": "丝绸是天然的蛋白质纤维，遇上高温和极干燥的空气容易老化。在 45°C、相对湿度极低的情况下水分蒸发很快，丝纤维失去原有水分，颜色就会褪淡（warna pudar）。衣服没有洗也没有拧，不会皱；更不会变得更亮；也不可能是毫无变化。选 B"
+        "ms": "Sutera ialah gentian protein semula jadi yang bertindak balas terhadap persekitaran yang sangat kering dan panas. Pada 45°C dengan kelembapan relatif sangat rendah, air menyejat dengan cepat dari gentian sutera dan gentian itu mengecut serta hilang kelembutannya, sehingga kain menjadi berkedut. Dalam tempoh 5 jam sahaja warna kain tidak sempat pudar, kain itu tidak menjadi lebih berkilat, dan sudah tentu bukan tiada perubahan. Jawapan: A",
+        "en": "Silk is a natural protein fibre that reacts to a very dry, hot environment. At 45°C with very low relative humidity, water evaporates quickly from the silk fibre, which then shrinks and loses its suppleness, so the cloth becomes crumpled. In only 5 hours the colour cannot fade, the cloth does not become shinier, and certainly does not stay unchanged. Answer: A",
+        "zh": "丝绸是天然的蛋白质纤维，对极干燥、高温的环境很敏感。在 45°C、相对湿度极低的情况下，丝纤维中的水分迅速蒸发，纤维收缩、失去柔软度，衣物就会起皱（berkedut）。仅 5 小时的暴晒还不足以让颜色褪淡，也不会变得更亮，更不可能是毫无变化。选 A"
       },
       "explanationLanguages": [
         "ms",
@@ -150,7 +150,7 @@
       "language": "ms",
       "contentOrigin": "SPM_PAST_PAPER",
       "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "self_determined",
+      "answerBasis": "publisher_key",
       "bankKey": {
         "stage": "spm",
         "level": 0,
@@ -1862,7 +1862,10 @@
       }
     }
   ],
-  "packVersion": "2.56.0",
+  "packVersion": "2.57.0",
+  "stemLanguages": [
+    "ms"
+  ],
   "answerBasis": "self_determined",
   "omittedFigureQuestions": [
     1,
