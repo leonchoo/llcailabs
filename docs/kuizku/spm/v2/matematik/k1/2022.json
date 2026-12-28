@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "73/5"
+          "text": "73/5",
+          "textEn": "73/5"
         },
         {
           "label": "B",
-          "text": "356/25"
+          "text": "356/25",
+          "textEn": "356/25"
         },
         {
           "label": "C",
-          "text": "392/25"
+          "text": "392/25",
+          "textEn": "392/25"
         },
         {
           "label": "D",
-          "text": "881/25"
+          "text": "881/25",
+          "textEn": "881/25"
         }
       ],
       "correctAnswer": "D",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 1,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Calculate 7(−15 + 20) + 3/5 ÷ 2.5 ="
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-02",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1, 4, 9, 16, ..."
+          "text": "1, 4, 9, 16, ...",
+          "textEn": "1, 4, 9, 16, ..."
         },
         {
           "label": "B",
-          "text": "2, 4, 6, 8, ..."
+          "text": "2, 4, 6, 8, ...",
+          "textEn": "2, 4, 6, 8, ..."
         },
         {
           "label": "C",
-          "text": "3, 6, 9, 12, ..."
+          "text": "3, 6, 9, 12, ...",
+          "textEn": "3, 6, 9, 12, ..."
         },
         {
           "label": "D",
-          "text": "4, 8, 16, 32, ..."
+          "text": "4, 8, 16, 32, ...",
+          "textEn": "4, 8, 16, 32, ..."
         }
       ],
       "correctAnswer": "D",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 2,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 1 shows a statement about a pattern. Diagram 1: “Multiply 2 to the previous number”. Which of the following number sequences satisfies the pattern?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-03",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "3⁷ × 2"
+          "text": "3⁷ × 2",
+          "textEn": "3⁷ × 2"
         },
         {
           "label": "B",
-          "text": "3⁷ × 2²"
+          "text": "3⁷ × 2²",
+          "textEn": "3⁷ × 2²"
         },
         {
           "label": "C",
-          "text": "3⁹ × 2²"
+          "text": "3⁹ × 2²",
+          "textEn": "3⁹ × 2²"
         },
         {
           "label": "D",
-          "text": "3⁹ × 2⁶"
+          "text": "3⁹ × 2⁶",
+          "textEn": "3⁹ × 2⁶"
         }
       ],
       "correctAnswer": "B",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 3,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Simplify: (3⁸ × 2⁴) ÷ 12"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-04",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bandar raya A — 3.02 juta"
+          "text": "Bandar raya A — 3.02 juta",
+          "textEn": "City A — 3.02 millions"
         },
         {
           "label": "B",
-          "text": "Bandar raya B — 2.90 juta"
+          "text": "Bandar raya B — 2.90 juta",
+          "textEn": "City B — 2.90 millions"
         },
         {
           "label": "C",
-          "text": "Bandar raya C — 4.26 juta"
+          "text": "Bandar raya C — 4.26 juta",
+          "textEn": "City C — 4.26 millions"
         },
         {
           "label": "D",
-          "text": "Bandar raya D — 5.11 juta"
+          "text": "Bandar raya D — 5.11 juta",
+          "textEn": "City D — 5.11 millions"
         }
       ],
       "correctAnswer": "C",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 4,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 1 shows the number of residents of several cities. Table 1: City A — actual number of residents 3 029 016, estimated number of residents 3.02 millions | City B — 2 905 421, 2.90 millions | City C — 4 260 572, 4.26 millions | City D — 5 118 396, 5.11 millions. Which of the number of residents of cities A, B, C or D is rounded off correct to three significant figures?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-05",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "110₂"
+          "text": "110₂",
+          "textEn": "110₂"
         },
         {
           "label": "B",
-          "text": "111₂"
+          "text": "111₂",
+          "textEn": "111₂"
         },
         {
           "label": "C",
-          "text": "1100₂"
+          "text": "1100₂",
+          "textEn": "1100₂"
         },
         {
           "label": "D",
-          "text": "1101₂"
+          "text": "1101₂",
+          "textEn": "1101₂"
         }
       ],
       "correctAnswer": "D",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 5,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Express 1 × 2³ + 1 × 2² + 1 × 2⁰ as a number in base two."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-06",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "423₈"
+          "text": "423₈",
+          "textEn": "423₈"
         },
         {
           "label": "B",
-          "text": "223₈"
+          "text": "223₈",
+          "textEn": "223₈"
         },
         {
           "label": "C",
-          "text": "147₈"
+          "text": "147₈",
+          "textEn": "147₈"
         },
         {
           "label": "D",
-          "text": "103₈"
+          "text": "103₈",
+          "textEn": "103₈"
         }
       ],
       "correctAnswer": "A",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 6,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Shila bought a bottle of perfume for RM245₈ after a discount of 40%. What is the original price of the perfume in base eight?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-07",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM300"
+          "text": "RM300",
+          "textEn": "RM300"
         },
         {
           "label": "B",
-          "text": "RM400"
+          "text": "RM400",
+          "textEn": "RM400"
         },
         {
           "label": "C",
-          "text": "RM500"
+          "text": "RM500",
+          "textEn": "RM500"
         },
         {
           "label": "D",
-          "text": "RM600"
+          "text": "RM600",
+          "textEn": "RM600"
         }
       ],
       "correctAnswer": "C",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 7,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Shahmi wants to buy a car which costs RM63 000. He needs to prepare a down payment as the bank only approves a loan of RM50 000. What is the minimum amount that he needs to save every month for 5 months if his saving at the moment is RM10 500?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-08",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM87.30"
+          "text": "RM87.30",
+          "textEn": "RM87.30"
         },
         {
           "label": "B",
-          "text": "RM349.20"
+          "text": "RM349.20",
+          "textEn": "RM349.20"
         },
         {
           "label": "C",
-          "text": "RM436.50"
+          "text": "RM436.50",
+          "textEn": "RM436.50"
         },
         {
           "label": "D",
-          "text": "RM523.80"
+          "text": "RM523.80",
+          "textEn": "RM523.80"
         }
       ],
       "correctAnswer": "D",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 8,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 2 shows the property assessment tax rate that needs to be paid by the residents in Town S. Table 2: Annual value RM5 820 — property assessment tax rate 6%. If the property assessment tax rate in Town T is 1.5 times higher than the property assessment tax rate in Town S for the same annual value, calculate the amount of property assessment tax that needs to be paid by a resident in Town T."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-09",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM60.75"
+          "text": "RM60.75",
+          "textEn": "RM60.75"
         },
         {
           "label": "B",
-          "text": "RM68.04"
+          "text": "RM68.04",
+          "textEn": "RM68.04"
         },
         {
           "label": "C",
-          "text": "RM74.25"
+          "text": "RM74.25",
+          "textEn": "RM74.25"
         },
         {
           "label": "D",
-          "text": "RM83.16"
+          "text": "RM83.16",
+          "textEn": "RM83.16"
         }
       ],
       "correctAnswer": "D",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 9,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 3 shows a part of premium rate for the motor policy that is used in Malaysia. Table 3: Engine capacity not exceeding 1 650 cc — Peninsular Malaysia RM135.00, Sabah and Sarawak RM75.60 | 2 200 cc — Peninsular Malaysia RM151.20, Sabah and Sarawak RM85.20. Encik Jamil works and lives in Perak. He wants to buy the third party policy for his car with the capacity of 1 800 cc. Encik Jamil's No Claim Discount (NCD) value is 45%. Calculate the gross premium payable by Encik Jamil."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-10",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "3y² − 7xy + 3x²"
+          "text": "3y² − 7xy + 3x²",
+          "textEn": "3y² − 7xy + 3x²"
         },
         {
           "label": "B",
-          "text": "3y² − 10xy + 3x²"
+          "text": "3y² − 10xy + 3x²",
+          "textEn": "3y² − 10xy + 3x²"
         },
         {
           "label": "C",
-          "text": "3y² − 5xy + 3x²"
+          "text": "3y² − 5xy + 3x²",
+          "textEn": "3y² − 5xy + 3x²"
         },
         {
           "label": "D",
-          "text": "3y² − 8xy + 3x²"
+          "text": "3y² − 8xy + 3x²",
+          "textEn": "3y² − 8xy + 3x²"
         }
       ],
       "correctAnswer": "D",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 10,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Expand the product (x + 3y)(y − 3x) ="
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-11",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "r = √(V / πh)"
+          "text": "r = √(V / πh)",
+          "textEn": "r = √(V / πh)"
         },
         {
           "label": "B",
-          "text": "r = √(πh / V)"
+          "text": "r = √(πh / V)",
+          "textEn": "r = √(πh / V)"
         },
         {
           "label": "C",
-          "text": "r = √V / (πh)"
+          "text": "r = √V / (πh)",
+          "textEn": "r = √V / (πh)"
         },
         {
           "label": "D",
-          "text": "r = √(πh) / V"
+          "text": "r = √(πh) / V",
+          "textEn": "r = √(πh) / V"
         }
       ],
       "correctAnswer": "A",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 11,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Given that V = πr²h, express r in terms of h and V."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-12",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "−4/3"
+          "text": "−4/3",
+          "textEn": "−4/3"
         },
         {
           "label": "B",
-          "text": "−3/4"
+          "text": "−3/4",
+          "textEn": "−3/4"
         },
         {
           "label": "C",
-          "text": "3/4"
+          "text": "3/4",
+          "textEn": "3/4"
         },
         {
           "label": "D",
-          "text": "4/3"
+          "text": "4/3",
+          "textEn": "4/3"
         }
       ],
       "correctAnswer": "B",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 12,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 2 shows a straight line RS on a Cartesian plane. Diagram 2: Straight line RS with R on the y-axis and S on the x-axis, with OS = 8 units. It is given that OR = 3/4 OS. Find the gradient of straight line RS."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-16",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "102"
+          "text": "102",
+          "textEn": "102"
         },
         {
           "label": "B",
-          "text": "132"
+          "text": "132",
+          "textEn": "132"
         },
         {
           "label": "C",
-          "text": "162"
+          "text": "162",
+          "textEn": "162"
         },
         {
           "label": "D",
-          "text": "176"
+          "text": "176",
+          "textEn": "176"
         }
       ],
       "correctAnswer": "B",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 16,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 4 shows a speed-time graph of a car in a period of 12 seconds. Diagram 4: Speed increases from 0 to v in 3 seconds, then decreases to 0 at 12 seconds. Given that the rate of change of speed for the last 9 seconds is −14 2/3 m s⁻², find the value of v."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-17",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "y = 1/5 y²"
+          "text": "y = 1/5 y²",
+          "textEn": "y = 1/5 y²"
         },
         {
           "label": "B",
-          "text": "y = 1/10 y²"
+          "text": "y = 1/10 y²",
+          "textEn": "y = 1/10 y²"
         },
         {
           "label": "C",
-          "text": "y = 5/8 y²"
+          "text": "y = 5/8 y²",
+          "textEn": "y = 5/8 y²"
         },
         {
           "label": "D",
-          "text": "y = 8/5 y²"
+          "text": "y = 8/5 y²",
+          "textEn": "y = 8/5 y²"
         }
       ],
       "correctAnswer": "D",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 17,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given that x varies directly as y². If x = 2/5 when y = 1/2, express x in terms of y."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-18",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.20"
+          "text": "0.20",
+          "textEn": "0.20"
         },
         {
           "label": "B",
-          "text": "0.10"
+          "text": "0.10",
+          "textEn": "0.10"
         },
         {
           "label": "C",
-          "text": "0.05"
+          "text": "0.05",
+          "textEn": "0.05"
         },
         {
           "label": "D",
-          "text": "0.025"
+          "text": "0.025",
+          "textEn": "0.025"
         }
       ],
       "correctAnswer": "C",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 18,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "The value of resistance, R ohms of a wire varies inversely as the square of its radius, r cm. Given that R = 0.5 ohms when r = 0.1 cm, find the value of r when R = 2 ohms."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-19",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "5.50"
+          "text": "5.50",
+          "textEn": "5.50"
         },
         {
           "label": "B",
-          "text": "8.64"
+          "text": "8.64",
+          "textEn": "8.64"
         },
         {
           "label": "C",
-          "text": "16.50"
+          "text": "16.50",
+          "textEn": "16.50"
         },
         {
           "label": "D",
-          "text": "30.25"
+          "text": "30.25",
+          "textEn": "30.25"
         }
       ],
       "correctAnswer": "A",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 19,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "The height of a solid varies directly as its volume and inversely as the square of its radius. It is given that the height of the solid is 7 cm when its volume is 269.5 cm³ and its radius is 3.5 cm. Calculate the radius, in cm, of a solid which has the height of 21 cm and the volume of 1996.5 cm³."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-20",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "[13 −16 ; 9 10]"
+          "text": "[13 −16 ; 9 10]",
+          "textEn": "[13 −16 ; 9 10]"
         },
         {
           "label": "B",
-          "text": "[21 −4 ; 3 −20]"
+          "text": "[21 −4 ; 3 −20]",
+          "textEn": "[21 −4 ; 3 −20]"
         },
         {
           "label": "C",
-          "text": "[13 −4 ; 3 0]"
+          "text": "[13 −4 ; 3 0]",
+          "textEn": "[13 −4 ; 3 0]"
         },
         {
           "label": "D",
-          "text": "[21 −16 ; 9 10]"
+          "text": "[21 −16 ; 9 10]",
+          "textEn": "[21 −16 ; 9 10]"
         }
       ],
       "correctAnswer": "A",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 20,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given M + [4 6 ; −3 −15] = [17 −10 ; 6 −5]. Find matrix M."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-21",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "x = 6, y = 2, z = 4"
+          "text": "x = 6, y = 2, z = 4",
+          "textEn": "x = 6, y = 2, z = 4"
         },
         {
           "label": "B",
-          "text": "x = 6, y = 2, z = 8"
+          "text": "x = 6, y = 2, z = 8",
+          "textEn": "x = 6, y = 2, z = 8"
         },
         {
           "label": "C",
-          "text": "x = −6, y = −2, z = −4"
+          "text": "x = −6, y = −2, z = −4",
+          "textEn": "x = −6, y = −2, z = −4"
         },
         {
           "label": "D",
-          "text": "x = −6, y = −2, z = 5"
+          "text": "x = −6, y = −2, z = 5",
+          "textEn": "x = −6, y = −2, z = 5"
         }
       ],
       "correctAnswer": "A",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 21,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given that matrix P = [5 x + y ; x z] and matrix Q = [5 8 ; 6 x − y]. If P = Q, find the value of x, value y and value z."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-22",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "∠QPR"
+          "text": "∠QPR",
+          "textEn": "∠QPR"
         },
         {
           "label": "B",
-          "text": "∠QRP"
+          "text": "∠QRP",
+          "textEn": "∠QRP"
         },
         {
           "label": "C",
-          "text": "∠PRS"
+          "text": "∠PRS",
+          "textEn": "∠PRS"
         },
         {
           "label": "D",
-          "text": "∠RPS"
+          "text": "∠RPS",
+          "textEn": "∠RPS"
         }
       ],
       "correctAnswer": "A",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 22,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 5 shows a hill with the vertical height QR. PQ and SR are horizontal lines. Diagram 5: R is the peak of the hill, QR is the vertical height, P and Q lie on the same horizontal line, S is at the same level as R. Name the angle of elevation of R from P."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-23",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "150 6/7"
+          "text": "150 6/7",
+          "textEn": "150 6/7"
         },
         {
           "label": "B",
-          "text": "122 4/7"
+          "text": "122 4/7",
+          "textEn": "122 4/7"
         },
         {
           "label": "C",
-          "text": "80 1/7"
+          "text": "80 1/7",
+          "textEn": "80 1/7"
         },
         {
           "label": "D",
-          "text": "23 4/7"
+          "text": "23 4/7",
+          "textEn": "23 4/7"
         }
       ],
       "correctAnswer": "B",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 23,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 6 shows a combined solid of a cone and a hemisphere. Diagram 6: Height of the cone is 7 cm and radius of the hemisphere is 3 cm. Using π = 22/7, calculate the volume, in cm³, of the combined solid."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-27",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "m = −n tan 30°"
+          "text": "m = −n tan 30°",
+          "textEn": "m = −n tan 30°"
         },
         {
           "label": "B",
-          "text": "m = −n tan 60°"
+          "text": "m = −n tan 60°",
+          "textEn": "m = −n tan 60°"
         },
         {
           "label": "C",
-          "text": "m = n tan 60°"
+          "text": "m = n tan 60°",
+          "textEn": "m = n tan 60°"
         },
         {
           "label": "D",
-          "text": "m = n tan 30°"
+          "text": "m = n tan 30°",
+          "textEn": "m = n tan 30°"
         }
       ],
       "correctAnswer": "C",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 27,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 10 shows a right angled triangle. Diagram 10: m is the vertical side and n is the horizontal side, x is the angle between the hypotenuse and the side n. It is given that sin x = −√3/2. Express m in terms of n."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-29",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "(a − b)² = a² − b²"
+          "text": "(a − b)² = a² − b²",
+          "textEn": "(a − b)² = a² − b²"
         },
         {
           "label": "B",
-          "text": "m − 7 = 4"
+          "text": "m − 7 = 4",
+          "textEn": "m − 7 = 4"
         },
         {
           "label": "C",
-          "text": "(−2)² = −4"
+          "text": "(−2)² = −4",
+          "textEn": "(−2)² = −4"
         },
         {
           "label": "D",
-          "text": "{3, 6, 9} ∩ {9, 16} = {9}"
+          "text": "{3, 6, 9} ∩ {9, 16} = {9}",
+          "textEn": "{3, 6, 9} ∩ {9, 16} = {9}"
         }
       ],
       "correctAnswer": "D",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 29,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Which of the following is a true statement?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-30",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Jika x + 2 = 5 maka x = 3"
+          "text": "Jika x + 2 = 5 maka x = 3",
+          "textEn": "If x + 2 = 5 then x = 3"
         },
         {
           "label": "B",
-          "text": "Jika x = 3 maka x + 2 = 5"
+          "text": "Jika x = 3 maka x + 2 = 5",
+          "textEn": "If x = 3 then x + 2 = 5"
         },
         {
           "label": "C",
-          "text": "Jika x + 2 ≠ 5 maka x ≠ 3"
+          "text": "Jika x + 2 ≠ 5 maka x ≠ 3",
+          "textEn": "If x + 2 ≠ 5 then x ≠ 3"
         },
         {
           "label": "D",
-          "text": "Jika x ≠ 3 maka x + 2 ≠ 5"
+          "text": "Jika x ≠ 3 maka x + 2 ≠ 5",
+          "textEn": "If x ≠ 3 then x + 2 ≠ 5"
         }
       ],
       "correctAnswer": "B",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 30,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 12 shows an incomplete argument. Diagram 12: Premise 1: ……………………… | Premise 2: x + 2 ≠ 5 | Conclusion: x ≠ 3. Which of the following premises 1 makes the argument a valid deductive argument?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-32",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "25"
+          "text": "25",
+          "textEn": "25"
         },
         {
           "label": "B",
-          "text": "29"
+          "text": "29",
+          "textEn": "29"
         },
         {
           "label": "C",
-          "text": "38"
+          "text": "38",
+          "textEn": "38"
         },
         {
           "label": "D",
-          "text": "43"
+          "text": "43",
+          "textEn": "43"
         }
       ],
       "correctAnswer": "A",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 32,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 13 is a Venn diagram with the universal set ξ = P ∪ Q. Diagram 13: P is a rectangle and Q is a triangle that overlap. Given that n(P) = 34, n(Q) = 54 and n(P ∪ Q) = 63, find n(P ∩ Q)."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-34",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "229°"
+          "text": "229°",
+          "textEn": "229°"
         },
         {
           "label": "B",
-          "text": "206°"
+          "text": "206°",
+          "textEn": "206°"
         },
         {
           "label": "C",
-          "text": "64°"
+          "text": "64°",
+          "textEn": "64°"
         },
         {
           "label": "D",
-          "text": "57°"
+          "text": "57°",
+          "textEn": "57°"
         }
       ],
       "correctAnswer": "A",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 34,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 4 shows the number of population of a country in 2022 according to age. Table 4: Age 0 – 14 years — 9.18 million | 15 – 64 years — 18.42 million | 65 years and above — 1.36 million. If the number of population is represented by a pie chart, find the angle of sector that represents the population aged 15 – 64."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-35",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "3.14"
+          "text": "3.14",
+          "textEn": "3.14"
         },
         {
           "label": "B",
-          "text": "3.55"
+          "text": "3.55",
+          "textEn": "3.55"
         },
         {
           "label": "C",
-          "text": "3.63"
+          "text": "3.63",
+          "textEn": "3.63"
         },
         {
           "label": "D",
-          "text": "4.11"
+          "text": "4.11",
+          "textEn": "4.11"
         }
       ],
       "correctAnswer": "B",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 35,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 5 shows the scores of a group of students in a Science quiz. Table 5: Score 2 — frequency 3 | Score 3 — frequency 5 | Score 4 — frequency 7 | Score 5 — frequency 4. When three new students took the quiz, the mode changes to 3. Calculate the new mean score."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-36",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "13/19"
+          "text": "13/19",
+          "textEn": "13/19"
         },
         {
           "label": "B",
-          "text": "10/19"
+          "text": "10/19",
+          "textEn": "10/19"
         },
         {
           "label": "C",
-          "text": "6/19"
+          "text": "6/19",
+          "textEn": "6/19"
         },
         {
           "label": "D",
-          "text": "4/19"
+          "text": "4/19",
+          "textEn": "4/19"
         }
       ],
       "correctAnswer": "B",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 36,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "A box contains 6 red marbles, 4 blue marbles and 9 green marbles. A marble is chosen at random from the box. Find the probability of choosing a marble that is not green."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-37",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "(Biru, Merah)"
+          "text": "(Biru, Merah)",
+          "textEn": "(Blue, Red)"
         },
         {
           "label": "B",
-          "text": "(Biru, Kuning)"
+          "text": "(Biru, Kuning)",
+          "textEn": "(Blue, Yellow)"
         },
         {
           "label": "C",
-          "text": "(Hijau, Merah)"
+          "text": "(Hijau, Merah)",
+          "textEn": "(Green, Red)"
         },
         {
           "label": "D",
-          "text": "(Hijau, Biru)"
+          "text": "(Hijau, Biru)",
+          "textEn": "(Green, Blue)"
         }
       ],
       "correctAnswer": "D",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 37,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Box P consists of blue balls and green balls. Box Q consists of red balls, yellow balls and green balls. A ball is chosen at random from each box. Which of the following combinations is impossible to obtain?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2022-38",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "4/5"
+          "text": "4/5",
+          "textEn": "4/5"
         },
         {
           "label": "B",
-          "text": "27/40"
+          "text": "27/40",
+          "textEn": "27/40"
         },
         {
           "label": "C",
-          "text": "21/40"
+          "text": "21/40",
+          "textEn": "21/40"
         },
         {
           "label": "D",
-          "text": "1/5"
+          "text": "1/5",
+          "textEn": "1/5"
         }
       ],
       "correctAnswer": "D",
@@ -1540,11 +1740,18 @@
       "sourceRef": {
         "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
         "questionNo": 38,
-        "file": "2022 SPM Matematik.pdf"
-      }
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 15 is a Venn diagram that shows the number of participants in two quizzes. Diagram 15: M only x + 5, M ∩ G is x, G only 2x + 3. It is given the universal set, ξ = M ∪ G, Set M = {participants of Mathematics quiz} and Set G = {participants of Geography quiz}. The total number of participants is 40. If a participant is chosen at random from the universal set, calculate the probability that the participant takes part in both quizzes."
     }
   ],
-  "packVersion": "2.48.0",
+  "packVersion": "2.55.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     13,

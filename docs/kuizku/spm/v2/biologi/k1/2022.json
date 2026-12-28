@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pada minit ke-2, larutan dalam tiub Visking bersifat hipertonik"
+          "text": "Pada minit ke-2, larutan dalam tiub Visking bersifat hipertonik",
+          "textEn": "At the 2nd minute, the solution in Visking tubing is hypertonic"
         },
         {
           "label": "B",
-          "text": "Pada minit ke-4, larutan dalam tiub Visking bersifat hipertonik"
+          "text": "Pada minit ke-4, larutan dalam tiub Visking bersifat hipertonik",
+          "textEn": "At the 4th minute, the solution in Visking tubing is hypertonic"
         },
         {
           "label": "C",
-          "text": "Pada minit ke-8, larutan dalam tiub Visking bersifat isotonik"
+          "text": "Pada minit ke-8, larutan dalam tiub Visking bersifat isotonik",
+          "textEn": "At the 8th minute, the solution in Visking tubing is isotonic"
         },
         {
           "label": "D",
-          "text": "Pada minit ke-10, larutan dalam tiub visking bersifat hipotonik"
+          "text": "Pada minit ke-10, larutan dalam tiub visking bersifat hipotonik",
+          "textEn": "At the 10th minute, the solution in visking tubing is hypotonic"
         }
       ],
       "correctAnswer": "C",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 3,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 3 shows a set of apparatus to study the movement of substances across the Visking tubing.\n\nDiagram 3: Visking tubing in a beaker, connected to a capillary tube; initial level of 5% sucrose solution in the capillary tube = 20 mm.\n\nTable 1 shows the results of the experiment.\n\nTable 1: time (minute) 0 = 20 mm, 2 = 18 mm, 4 = 15 mm, 6 = 11 mm, 8 = 9 mm, 10 = 9 mm (level of 5% sucrose solution).\n\nWhich of the following is correct about the results of the experiment?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-05",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Sel induk mikrospora"
+          "text": "Sel induk mikrospora",
+          "textEn": "Microspore mother cell"
         },
         {
           "label": "B",
-          "text": "Nukleus penjana"
+          "text": "Nukleus penjana",
+          "textEn": "Generative nucleus"
         },
         {
           "label": "C",
-          "text": "Nukleus tiub"
+          "text": "Nukleus tiub",
+          "textEn": "Tube nucleus"
         },
         {
           "label": "D",
-          "text": "Tetrad"
+          "text": "Tetrad",
+          "textEn": "Tetrad"
         }
       ],
       "correctAnswer": "A",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 5,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following cells undergoes cell division by meiosis in the formation of pollen grain?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-07",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan III"
+          "text": "I dan III",
+          "textEn": "I and III"
         },
         {
           "label": "C",
-          "text": "II dan IV"
+          "text": "II dan IV",
+          "textEn": "II and IV"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "D",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 7,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 5 shows a schematic diagram of individual K who suffers from genetic disease.\n\nDiagram 5: individual 44 + XX undergoes meiosis producing two gametes 22 + X and 22 + X; individual 44 + XY undergoes meiosis producing gametes 22 and 22 + XY; fertilisation of these gametes forms individual K.\n\nWhich of the following are correct about the gamete that formed individual K?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-10",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kulit yang licin"
+          "text": "Kulit yang licin",
+          "textEn": "Smooth skin"
         },
         {
           "label": "B",
-          "text": "Kulit berupaya mengembang"
+          "text": "Kulit berupaya mengembang",
+          "textEn": "Skin is able to expand"
         },
         {
           "label": "C",
-          "text": "Kulit kaya dengan kapilari darah"
+          "text": "Kulit kaya dengan kapilari darah",
+          "textEn": "Skin rich in blood capillaries"
         },
         {
           "label": "D",
-          "text": "Kulit yang kenyal"
+          "text": "Kulit yang kenyal",
+          "textEn": "Elastic skin"
         }
       ],
       "correctAnswer": "C",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 10,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the adaptation of the skin of a frog that increases the efficiency of gaseous exchange?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-11",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Nisbah luas permukaan kepada isi padu trakeol yang tinggi | Nisbah luas permukaan kepada isi padu filamen yang rendah"
+          "text": "Nisbah luas permukaan kepada isi padu trakeol yang tinggi | Nisbah luas permukaan kepada isi padu filamen yang rendah",
+          "textEn": "High ratio of total surface area to volume of tracheole | Low ratio of total surface area to volume of filament"
         },
         {
           "label": "B",
-          "text": "Pernafasan dibantu oleh rongga mulut berotot | Pernafasan dibantu oleh toraks dan abdomen"
+          "text": "Pernafasan dibantu oleh rongga mulut berotot | Pernafasan dibantu oleh toraks dan abdomen",
+          "textEn": "Breathing is assisted by a muscular oral cavity | Breathing is assisted by thorax and abdomen"
         },
         {
           "label": "C",
-          "text": "Bernafas melalui spirakel | Bernafas melalui mulut dan operkulum"
+          "text": "Bernafas melalui spirakel | Bernafas melalui mulut dan operkulum",
+          "textEn": "Breathe through spiracle | Breathe through mouth and operculum"
         },
         {
           "label": "D",
-          "text": "Dinding trakeol nipis | Dinding lamela tebal"
+          "text": "Dinding trakeol nipis | Dinding lamela tebal",
+          "textEn": "Thin tracheole wall | Thick lamellae wall"
         }
       ],
       "correctAnswer": "C",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 11,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following statement is about the respiratory structure of two organisms, X and Y.\n\nX: has tracheole | Y: has filament and lamellae\n\nWhich of the following is correct about X and Y?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-12",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Penghasilan hempedu berkurang"
+          "text": "Penghasilan hempedu berkurang",
+          "textEn": "Production of bile decreases"
         },
         {
           "label": "B",
-          "text": "Kuantiti enzim lipase berkurang"
+          "text": "Kuantiti enzim lipase berkurang",
+          "textEn": "Quantity of lipase enzyme decreases"
         },
         {
           "label": "C",
-          "text": "Molekul asid lemak bertambah"
+          "text": "Molekul asid lemak bertambah",
+          "textEn": "Fatty acid molecules increases"
         },
         {
           "label": "D",
-          "text": "Pengemulsian lipid berkurang"
+          "text": "Pengemulsian lipid berkurang",
+          "textEn": "Emulsifying of lipid decreases"
         }
       ],
       "correctAnswer": "D",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 12,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "An individual involved in an accident and caused injury to his gall bladder.\n\nWhat is the effect of the injury to the digestive system?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-13",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Simpanan glikogen meningkat"
+          "text": "Simpanan glikogen meningkat",
+          "textEn": "Storage of glycogen increases"
         },
         {
           "label": "B",
-          "text": "Lebih banyak jus hempedu dihasilkan"
+          "text": "Lebih banyak jus hempedu dihasilkan",
+          "textEn": "More bile juice is produced"
         },
         {
           "label": "C",
-          "text": "Kepekatan urea dalam darah meningkat"
+          "text": "Kepekatan urea dalam darah meningkat",
+          "textEn": "Concentration of urea in blood increases"
         },
         {
           "label": "D",
-          "text": "Peningkatan kepekatan bahan toksik dalam darah"
+          "text": "Peningkatan kepekatan bahan toksik dalam darah",
+          "textEn": "Increase of toxic substance concentration in blood"
         }
       ],
       "correctAnswer": "D",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 13,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A man experiences a chronic alcohol addiction that causes scarred cells formed on organ Z. Organ Z involves in assimilation of digested food.\n\nWhat is the consequence that might happen due to the damage of organ Z?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-16",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Unta"
+          "text": "Unta",
+          "textEn": "Camel"
         },
         {
           "label": "B",
-          "text": "Gajah"
+          "text": "Gajah",
+          "textEn": "Elephant"
         },
         {
           "label": "C",
-          "text": "Zirafah"
+          "text": "Zirafah",
+          "textEn": "Giraffe"
         },
         {
           "label": "D",
-          "text": "Badak sumbu"
+          "text": "Badak sumbu",
+          "textEn": "Rhinoceros"
         }
       ],
       "correctAnswer": "A",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 16,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Different mammals have different structures of kidney depending on their habitat.\n\nWhich of the following animals has the longest loop of Henle?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-17",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Keimunan pasif semula jadi"
+          "text": "Keimunan pasif semula jadi",
+          "textEn": "Natural passive immunity"
         },
         {
           "label": "B",
-          "text": "Keimunan aktif semula jadi"
+          "text": "Keimunan aktif semula jadi",
+          "textEn": "Natural active immunity"
         },
         {
           "label": "C",
-          "text": "Keimunan pasif buatan"
+          "text": "Keimunan pasif buatan",
+          "textEn": "Artificial passive immunity"
         },
         {
           "label": "D",
-          "text": "Keimunan aktif buatan"
+          "text": "Keimunan aktif buatan",
+          "textEn": "Artificial active immunity"
         }
       ],
       "correctAnswer": "D",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 17,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 9 shows a graph of antibody level in the blood of an individual for a type of immunity.\n\nDiagram 9: vertical axis 'Level of antibody in blood' (0-60, with dashed line 'Level of immunity' at 40); horizontal axis 'Time (month)' (0-8). Curve: rises to a small peak below the level of immunity around the 2nd month, falls back, then rises again passing the level of immunity and reaching the highest peak around the 8th month.\n\nWhat is the type of immunity?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-19",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan III"
+          "text": "I dan III",
+          "textEn": "I and III"
         },
         {
           "label": "C",
-          "text": "II dan IV"
+          "text": "II dan IV",
+          "textEn": "II and IV"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "B",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 19,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 11 shows a graph of blood sugar level for a negative feedback mechanism.\n\nDiagram 11: vertical axis 'Blood sugar level' against horizontal axis 'Time'; a horizontal band labelled 'Normal range' is marked. P is the highest point on the curve (above the normal range), Q is a point on the descending curve that is within the normal range, R is the lowest point (below the normal range), S is a point on the ascending curve that is within the normal range.\n\nWhich of the following statements are correct?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-20",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Sendi bebas bergerak | Suture pada kranium tengkorak"
+          "text": "Sendi bebas bergerak | Suture pada kranium tengkorak",
+          "textEn": "Movable joint | Suture at the cranium of skull"
         },
         {
           "label": "B",
-          "text": "Sendi bergerak sedikit | Antara tulang rusuk dan sternum"
+          "text": "Sendi bergerak sedikit | Antara tulang rusuk dan sternum",
+          "textEn": "Slightly movable joint | Between ribs and sternum"
         },
         {
           "label": "C",
-          "text": "Sendi tidak bergerak | Antara femur dan lengkungan pelvis"
+          "text": "Sendi tidak bergerak | Antara femur dan lengkungan pelvis",
+          "textEn": "Immovable joint | Between femur and pelvic girdle"
         },
         {
           "label": "D",
-          "text": "Sendi bebas bergerak | Antara vertebra lumbar dan sakrum"
+          "text": "Sendi bebas bergerak | Antara vertebra lumbar dan sakrum",
+          "textEn": "Movable joint | Between lumbar vertebrae and sacrum"
         }
       ],
       "correctAnswer": "B",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 20,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the correct match?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-21",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Estrogen"
+          "text": "Estrogen",
+          "textEn": "Oestrogen"
         },
         {
           "label": "B",
-          "text": "Progesteron"
+          "text": "Progesteron",
+          "textEn": "Progesterone"
         },
         {
           "label": "C",
-          "text": "Hormone peluteinan"
+          "text": "Hormone peluteinan",
+          "textEn": "Luteinising hormone"
         },
         {
           "label": "D",
-          "text": "Hormon gonadotrofin korion manusia"
+          "text": "Hormon gonadotrofin korion manusia",
+          "textEn": "Human chorionic gonadotropin hormone"
         }
       ],
       "correctAnswer": "D",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 21,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A woman uses a pregnancy test kit to test her urine sample. The test has shown a positive result.\n\nWhich of the following hormones presents in the woman urine sample?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-23",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Dialami oleh ibu hamil | Dialami oleh wanita putus haid"
+          "text": "Dialami oleh ibu hamil | Dialami oleh wanita putus haid",
+          "textEn": "Experienced by pregnant mother | Experienced by menopause women"
         },
         {
           "label": "B",
-          "text": "Tidak dihidapi oleh kanak-kanak | Dihidapi oleh kanak-kanak"
+          "text": "Tidak dihidapi oleh kanak-kanak | Dihidapi oleh kanak-kanak",
+          "textEn": "Not suffered by children | Suffered by children"
         },
         {
           "label": "C",
-          "text": "Tulang menjadi kurang tumpat | Tulang menjadi lembut"
+          "text": "Tulang menjadi kurang tumpat | Tulang menjadi lembut",
+          "textEn": "Bones become less dense | Bones become soft"
         },
         {
           "label": "D",
-          "text": "Tulang belakang membengkok | Tulang kaki membengkok"
+          "text": "Tulang belakang membengkok | Tulang kaki membengkok",
+          "textEn": "Backbone bends | Leg bone bends"
         }
       ],
       "correctAnswer": "A",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 23,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which statements are correct about the following health problems?\n\nTable: Osteomalacia | Osteoporosis\n\nWhich of the following is the correct match?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-27",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.95 cm/minit"
+          "text": "0.95 cm/minit",
+          "textEn": "0.95 cm/minute"
         },
         {
           "label": "B",
-          "text": "1.05 cm/minit"
+          "text": "1.05 cm/minit",
+          "textEn": "1.05 cm/minute"
         },
         {
           "label": "C",
-          "text": "1.15 cm/minit"
+          "text": "1.15 cm/minit",
+          "textEn": "1.15 cm/minute"
         },
         {
           "label": "D",
-          "text": "1.35 cm/minit"
+          "text": "1.35 cm/minit",
+          "textEn": "1.35 cm/minute"
         }
       ],
       "correctAnswer": "C",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 27,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A group of students carried out an experiment to study the effect of light intensity on the rate of transpiration of a plant by using a potometer. Diagram 16 shows the changes in the position of air bubble for high light intensity.\n\nFormula: Rate of transpiration = Distance travelled by air bubble / Time\n\nDiagram 16: ruler 0-15 cm; initial position of air bubble at 0 minute and final position after 10 minutes, with the distance travelled by the air bubble of 11.5 cm.\n\nWhat is the rate of transpiration of the plant?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-28",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Air dan ion kalium keluar dari sel"
+          "text": "Air dan ion kalium keluar dari sel",
+          "textEn": "Water and potassium ion move out from the cells"
         },
         {
           "label": "B",
-          "text": "Air dan ion kalium masuk ke dalam sel"
+          "text": "Air dan ion kalium masuk ke dalam sel",
+          "textEn": "Water and potassium ion move into the cells"
         },
         {
           "label": "C",
-          "text": "Ion kalium masuk ke sel dan air keluar dari sel"
+          "text": "Ion kalium masuk ke sel dan air keluar dari sel",
+          "textEn": "Potassium ion moves into the cells and water moves out from the cells"
         },
         {
           "label": "D",
-          "text": "Air masuk ke dalam sel dan ion kalium keluar dari sel"
+          "text": "Air masuk ke dalam sel dan ion kalium keluar dari sel",
+          "textEn": "Water moves into the cells and potassium ion moves out from the cells"
         }
       ],
       "correctAnswer": "B",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 28,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 17 shows changes that occured in guard cells.\n\nDiagram 17: two guard cells with vacuole pointed by arrows; in the first condition the stoma pore is closed, in the second condition the vacuole enlarges and the guard cells become turgid so that the stoma pore opens.\n\nWhat causes the process to occur?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-30",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Menapis air tercemar"
+          "text": "Menapis air tercemar",
+          "textEn": "Filters polluted water"
         },
         {
           "label": "B",
-          "text": "Menyerap logam berat"
+          "text": "Menyerap logam berat",
+          "textEn": "Absorbs heavy metal"
         },
         {
           "label": "C",
-          "text": "Mengeramkap keladak dalam air"
+          "text": "Mengeramkap keladak dalam air",
+          "textEn": "Traps silts in the water"
         },
         {
           "label": "D",
-          "text": "Meningkatkan tahap B.O.D dalam air"
+          "text": "Meningkatkan tahap B.O.D dalam air",
+          "textEn": "Increases B.O.D level in the water"
         }
       ],
       "correctAnswer": "B",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 30,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A student carried out an experiment to study phytoremediation treatment on samples of water from a pond near an industrial area. Diagram 19 shows the results of the experiment.\n\nDiagram 19: Set Y - polluted water without plants, after 2 weeks no changes. Set Z - polluted water with water lettuce, after 2 weeks the water becomes clear.\n\nWhat is the role of roots of water lettuce in the experiment?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-34",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bilangan organisma dalam setiap kumpulan semakin bertambah"
+          "text": "Bilangan organisma dalam setiap kumpulan semakin bertambah",
+          "textEn": "The number of organisms in each group increases"
         },
         {
           "label": "B",
-          "text": "Hubungan genetik antara organisma dalam setiap kumpulan semakin rapat"
+          "text": "Hubungan genetik antara organisma dalam setiap kumpulan semakin rapat",
+          "textEn": "The genetic link between organisms in each group becomes closer"
         },
         {
           "label": "C",
-          "text": "Struktur homolog organisma dalam setiap kumpulan menjadi semakin berbeza"
+          "text": "Struktur homolog organisma dalam setiap kumpulan menjadi semakin berbeza",
+          "textEn": "Homologous structure of the organisms in each group becomes more different"
         },
         {
           "label": "D",
-          "text": "Kebolehan saling membiak antara organisma dalam setiap kumpulan semakin berkurang"
+          "text": "Kebolehan saling membiak antara organisma dalam setiap kumpulan semakin berkurang",
+          "textEn": "The ability to reproduce each other between organisms in each group decreases"
         }
       ],
       "correctAnswer": "B",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 34,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information is about the taxonomy hierarchy of organisms.\n\nDiagram: a downward arrow with box Y above the 'Kingdom' level, then Kingdom, Phylum, Class, Order, Family, Genus, and box Z below the 'Genus' level.\n\nWhich of the following statements is correct as descending the hierarchy from Y to Z?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-35",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kandungan tenaga organisma bertambah menuruni piramid"
+          "text": "Kandungan tenaga organisma bertambah menuruni piramid",
+          "textEn": "The energy content of organisms increases descending the pyramid"
         },
         {
           "label": "B",
-          "text": "Jisim kering organisma bertambah menaiki piramid"
+          "text": "Jisim kering organisma bertambah menaiki piramid",
+          "textEn": "The dry mass of organisms increases ascending the pyramid"
         },
         {
           "label": "C",
-          "text": "Bilangan organisma berkurang menuruni piramid"
+          "text": "Bilangan organisma berkurang menuruni piramid",
+          "textEn": "The number of organisms decreases descending the pyramid"
         },
         {
           "label": "D",
-          "text": "Saiz organisma berkurang menaiki piramid"
+          "text": "Saiz organisma berkurang menaiki piramid",
+          "textEn": "The size of organisms decreases ascending the pyramid"
         }
       ],
       "correctAnswer": "A",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 35,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 23 shows an ecological pyramid.\n\nDiagram 23: upright pyramid with four levels; from base to top: grass, then deer and rabbit, then a carnivore, and at the top a large carnivore.\n\nWhich of the following statements is correct?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-36",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Proses eutrofikasi berlaku di kawasan P"
+          "text": "Proses eutrofikasi berlaku di kawasan P",
+          "textEn": "Eutrophication process occured at area P"
         },
         {
           "label": "B",
-          "text": "Sampel air di kawasan Q mengandungi bahan organik yang paling tinggi"
+          "text": "Sampel air di kawasan Q mengandungi bahan organik yang paling tinggi",
+          "textEn": "Water sample at area Q contains the highest organic substances"
         },
         {
           "label": "C",
-          "text": "Kandungan oksigen terlarut dalam sampel air di kawasan R adalah paling rendah"
+          "text": "Kandungan oksigen terlarut dalam sampel air di kawasan R adalah paling rendah",
+          "textEn": "The dissolved oxygen content in water sample at area R is the lowest"
         },
         {
           "label": "D",
-          "text": "Tahap keperluan oksigen biokimia (BOD) sampel air di kawasan P adalah paling tinggi"
+          "text": "Tahap keperluan oksigen biokimia (BOD) sampel air di kawasan P adalah paling tinggi",
+          "textEn": "The Biochemical Oxygen Demand (BOD) level of water sample at area P is the highest"
         }
       ],
       "correctAnswer": "C",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 36,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 2 shows the results to determine the level of water pollution for water samples taken from three different areas in a river.\n\nTable 2: time taken to decolourise methylene blue solution (hour) - area P = 12, area Q = 8, area R = 2.\n\nWhich of the following statements is correct?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-37",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Gamet | Persenyawaan"
+          "text": "Gamet | Persenyawaan",
+          "textEn": "Gamete | Fertilisation"
         },
         {
           "label": "B",
-          "text": "Gamet | Meiosis"
+          "text": "Gamet | Meiosis",
+          "textEn": "Gamete | Meiosis"
         },
         {
           "label": "C",
-          "text": "Anak | Persenyawaan"
+          "text": "Anak | Persenyawaan",
+          "textEn": "Offspring | Fertilisation"
         },
         {
           "label": "D",
-          "text": "Anak | Meiosis"
+          "text": "Anak | Meiosis",
+          "textEn": "Offspring | Meiosis"
         }
       ],
       "correctAnswer": "A",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 37,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 24 shows a monohybrid cross.\n\nDiagram 24: parent genotype TT and tt; L is marked on two circles labelled T and t; process M is marked on the arrow leading to offspring Tt.\n\nWhat are represented by L and process M?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-38",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "HHEE, HHee"
+          "text": "HHEE, HHee",
+          "textEn": "HHEE, HHee"
         },
         {
           "label": "B",
-          "text": "HHee, Hhee"
+          "text": "HHee, Hhee",
+          "textEn": "HHee, Hhee"
         },
         {
           "label": "C",
-          "text": "HhEe, hHee"
+          "text": "HhEe, hHEe",
+          "textEn": "HhEe, hHEe"
         },
         {
           "label": "D",
-          "text": "hhee, HHEE"
+          "text": "hhee, HHEE",
+          "textEn": "hhee, HHEE"
         }
       ],
       "correctAnswer": "B",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 38,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 25 shows Punnett square to study dihybrid cross between two heterozygote soybean plants. In the genetic study of soybean plant, high content of oil and four soybean seeds in a pod represented by dominant alleles, H and E.\n\nDiagram 25: Punnett square 4 x 4 with row and column genotype labels HE, He, hE, he.\n\nThe percentage of offspring produced in F2 generation is 56.25%, 18.75% and 6.25%.\n\nWhich of the following genotype is likely to produce 18.75%?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-39",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Air suling | Air kapur"
+          "text": "Air suling | Air kapur",
+          "textEn": "Distilled water | Limewater"
         },
         {
           "label": "B",
-          "text": "Larutan ammonia | Larutan cuka"
+          "text": "Larutan ammonia | Larutan cuka",
+          "textEn": "Ammonium solution | Vinegar solution"
         },
         {
           "label": "C",
-          "text": "Baja foliar | Baja kompos"
+          "text": "Baja foliar | Baja kompos",
+          "textEn": "Foliar fertiliser | Compost fertiliser"
         },
         {
           "label": "D",
-          "text": "Larutan asid hidroklorik | Larutan natrium hidroksida"
+          "text": "Larutan asid hidroklorik | Larutan natrium hidroksida",
+          "textEn": "Hydrochloric acid solution | Sodium hydroxide solution"
         }
       ],
       "correctAnswer": "D",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 39,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 3 shows the environmental factor that influences variation in Hydrangea sp. plant.\n\nTable 3: soil pH value 4 - 5 = blue flower; 8 - 9 = pink flower.\n\nA housewife found that the colour of Hydrangea sp. flower planted by her is white. Which of the following substances need to be added to obtain blue flowers and pink flowers?"
     },
     {
       "canonicalQuestionId": "spm-biologi-k1-2022-40",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Rawatan penstabilan kimia"
+          "text": "Rawatan penstabilan kimia",
+          "textEn": "Chemical stabilisation treatment"
         },
         {
           "label": "B",
-          "text": "Penghalang fizikal"
+          "text": "Penghalang fizikal",
+          "textEn": "Physical barrier"
         },
         {
           "label": "C",
-          "text": "Fitoremediasi"
+          "text": "Fitoremediasi",
+          "textEn": "Phytoremediation"
         },
         {
           "label": "D",
-          "text": "Bioremediasi"
+          "text": "Bioremediasi",
+          "textEn": "Bioremediation"
         }
       ],
       "correctAnswer": "D",
@@ -1222,11 +1380,18 @@
       "sourceRef": {
         "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
         "questionNo": 40,
-        "file": "2022 SPM Biologi K1.pdf"
-      }
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information is about a type of water pollution.\n\nDiagram: Oil spillage in the sea - Cleaning method - Sea becomes clean\n\nWhich method is effective and environmental friendly to treat the oil spillage?"
     }
   ],
-  "packVersion": "2.48.0",
+  "packVersion": "2.55.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     1,

@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Parasetamol: Molekul | Detergen: Ion | Gas belon kaji cuaca: Atom"
+          "text": "Parasetamol: Molekul | Detergen: Ion | Gas belon kaji cuaca: Atom",
+          "textEn": "Paracetamol: Molecule | Detergent: Ion | Weather balloon gas: Atom"
         },
         {
           "label": "B",
-          "text": "Parasetamol: Atom | Detergen: Molekul | Gas belon kaji cuaca: Ion"
+          "text": "Parasetamol: Atom | Detergen: Molekul | Gas belon kaji cuaca: Ion",
+          "textEn": "Paracetamol: Atom | Detergent: Molecule | Weather balloon gas: Ion"
         },
         {
           "label": "C",
-          "text": "Parasetamol: Ion | Detergen: Atom | Gas belon kaji cuaca: Molekul"
+          "text": "Parasetamol: Ion | Detergen: Atom | Gas belon kaji cuaca: Molekul",
+          "textEn": "Paracetamol: Ion | Detergent: Atom | Weather balloon gas: Molecule"
         },
         {
           "label": "D",
-          "text": "Parasetamol: Ion | Detergen: Molekul | Gas belon kaji cuaca: Atom"
+          "text": "Parasetamol: Ion | Detergen: Molekul | Gas belon kaji cuaca: Atom",
+          "textEn": "Paracetamol: Ion | Detergent: Molecule | Weather balloon gas: Atom"
         }
       ],
       "correctAnswer": "A",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 2,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following is the correct match of each substance and its type of particles?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-03",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Tidak boleh mengkonduksikan arus elektrik"
+          "text": "Tidak boleh mengkonduksikan arus elektrik",
+          "textEn": "Cannot conduct electricity"
         },
         {
           "label": "B",
-          "text": "Mempunyai takat lebur dan takat didih yang rendah"
+          "text": "Mempunyai takat lebur dan takat didih yang rendah",
+          "textEn": "Has low melting point and boiling point"
         },
         {
           "label": "C",
-          "text": "Isotop bagi X boleh digunakan untuk mengesan kebocoran paip dalam tanah"
+          "text": "Isotop bagi X boleh digunakan untuk mengesan kebocoran paip dalam tanah",
+          "textEn": "Isotope for X can be used to detect leakage in underground pipes"
         },
         {
           "label": "D",
-          "text": "Digunakan sebagai atom piawai dalam menentukan jisim atom relatif suatu unsur"
+          "text": "Digunakan sebagai atom piawai dalam menentukan jisim atom relatif suatu unsur",
+          "textEn": "Used as a standard atom to determine the relative atomic mass of an element"
         }
       ],
       "correctAnswer": "B",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 3,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 2 shows a use of substance X.\nDiagram 2: A pencil; X is the pencil lead\nWhich of the following statements is correct about X?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-04",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 1 mol kalium nitrat"
+          "text": "1 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 1 mol kalium nitrat",
+          "textEn": "1 mole of potassium iodide reacts with 1 mole of lead(II) nitrate produce 1 mole of lead(II) iodide and 1 mole of potassium nitrate"
         },
         {
           "label": "B",
-          "text": "1 mol kalium iodida bertindak balas dengan 2 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 1 mol kalium nitrat"
+          "text": "1 mol kalium iodida bertindak balas dengan 2 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 1 mol kalium nitrat",
+          "textEn": "1 mole of potassium iodide reacts with 2 moles of lead(II) nitrate produce 2 moles of lead(II) iodide and 1 mole of potassium nitrate"
         },
         {
           "label": "C",
-          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 2 mol kalium nitrat"
+          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 1 mol plumbum(II) iodida dan 2 mol kalium nitrat",
+          "textEn": "2 moles of potassium iodide react with 1 mole of lead(II) nitrate produce 1 mole of lead(II) iodide and 2 moles of potassium nitrate"
         },
         {
           "label": "D",
-          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 2 mol kalium nitrat"
+          "text": "2 mol kalium iodida bertindak balas dengan 1 mol plumbum(II) nitrat menghasilkan 2 mol plumbum(II) iodida dan 2 mol kalium nitrat",
+          "textEn": "2 moles of potassium iodide react with 1 mole of lead(II) nitrate produce 2 moles of lead(II) iodide and 2 moles of potassium nitrate"
         }
       ],
       "correctAnswer": "C",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 4,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "When Ahmad carried out an experiment by adding potassium iodide solution to lead(II) nitrate solution, a yellow precipitate and colourless solution are formed.\nWhich of the following statements is correct to describe the experiment?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-05",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Argon: Digunakan dalam laser untuk merawat retina mata"
+          "text": "Argon: Digunakan dalam laser untuk merawat retina mata",
+          "textEn": "Argon: Used in lasers to treat eye retina"
         },
         {
           "label": "B",
-          "text": "Kripton: Digunakan dalam ubat bius"
+          "text": "Kripton: Digunakan dalam ubat bius",
+          "textEn": "Krypton: Used in anaesthetics"
         },
         {
           "label": "C",
-          "text": "Xenon: Digunakan dalam lampu denyar kilat pada kamera"
+          "text": "Xenon: Digunakan dalam lampu denyar kilat pada kamera",
+          "textEn": "Xenon: Used in flashlight of camera"
         },
         {
           "label": "D",
-          "text": "Radon: Digunakan untuk merawat kanser"
+          "text": "Radon: Digunakan untuk merawat kanser",
+          "textEn": "Radon: Used to treat cancer"
         }
       ],
       "correctAnswer": "D",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 5,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which pair is correctly matched?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-06",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Y boleh mengkonduksikan arus elektrik dalam keadaan leburan manakala X tidak boleh mengkonduksikan arus elektrik dalam semua keadaan"
+          "text": "Y boleh mengkonduksikan arus elektrik dalam keadaan leburan manakala X tidak boleh mengkonduksikan arus elektrik dalam semua keadaan",
+          "textEn": "Y can conduct electric current in molten state while X cannot conduct electric current in all states"
         },
         {
           "label": "B",
-          "text": "Y larut dalam air manakala X tidak larut dalam air"
+          "text": "Y larut dalam air manakala X tidak larut dalam air",
+          "textEn": "Y dissolves in water while X does not dissolve in water"
         },
         {
           "label": "C",
-          "text": "Saiz atom Y lebih kecil daripada X"
+          "text": "Saiz atom Y lebih kecil daripada X",
+          "textEn": "Atomic size of Y is smaller than X"
         },
         {
           "label": "D",
-          "text": "Warna Y lebih gelap daripada X"
+          "text": "Warna Y lebih gelap daripada X",
+          "textEn": "Colour of Y is darker than X"
         }
       ],
       "correctAnswer": "D",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 6,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Table 1 shows the states of matter of two elements in Group 17 at room temperature.\nTable 1: Element X: Gas | Element Y: Solid\nWhich of the following statements is correct about the elements?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-07",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Sebagai bahan dalam bunga api"
+          "text": "Sebagai bahan dalam bunga api",
+          "textEn": "As a substance in fireworks"
         },
         {
           "label": "B",
-          "text": "Sebagai bahan semikonduktor"
+          "text": "Sebagai bahan semikonduktor",
+          "textEn": "As a semiconductor substance"
         },
         {
           "label": "C",
-          "text": "Sebagai bahan dalam racun kulat"
+          "text": "Sebagai bahan dalam racun kulat",
+          "textEn": "As a substance in fungicide"
         },
         {
           "label": "D",
-          "text": "Sebagai bahan dalam pembuatan tin"
+          "text": "Sebagai bahan dalam pembuatan tin",
+          "textEn": "As a substance in making cans"
         }
       ],
       "correctAnswer": "B",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 7,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 3 shows the chemical formulae of oxides of elements of period 3 in the Periodic Table of Elements.\nDiagram 3: Na2O | MgO | Al2O3 | XO2 | P4O10 | SO2 | Cl2O7\nWhat is the use of element X?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-09",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan IV"
+          "text": "I dan IV",
+          "textEn": "I and IV"
         },
         {
           "label": "C",
-          "text": "II dan III"
+          "text": "II dan III",
+          "textEn": "II and III"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "A",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 9,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following particles are formed from a dative bond?\nI  H3O+\nII  NH4+\nIII  NO3-\nIV  CH3COO-"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-10",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "ZnSO4 → ZnO + SO3"
+          "text": "ZnSO4 → ZnO + SO3",
+          "textEn": "ZnSO4 → ZnO + SO3"
         },
         {
           "label": "B",
-          "text": "PbCO3 → PbO + CO2"
+          "text": "PbCO3 → PbO + CO2",
+          "textEn": "PbCO3 → PbO + CO2"
         },
         {
           "label": "C",
-          "text": "NH4Cl → NH3 + HCl"
+          "text": "NH4Cl → NH3 + HCl",
+          "textEn": "NH4Cl → NH3 + HCl"
         },
         {
           "label": "D",
-          "text": "CuCO3 → CuO + CO2"
+          "text": "CuCO3 → CuO + CO2",
+          "textEn": "CuCO3 → CuO + CO2"
         }
       ],
       "correctAnswer": "A",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 10,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 4 shows a reaction that occurs on salt J.\nDiagram 4: Salt J → Heat → Yellow solid when hot, white when cold\nDiagram 4: Colourless gas turns moist blue litmus paper to red and does not rekindle the glowing wooden splinter\nWhich of the following chemical equations is correct to represent the effect of heat on salt J?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-11",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Penambahan isi padu larutan natrium nitrat"
+          "text": "Penambahan isi padu larutan natrium nitrat",
+          "textEn": "Increase of the volume of sodium nitrate solution"
         },
         {
           "label": "B",
-          "text": "Pembentukan plumbum(II) klorida"
+          "text": "Pembentukan plumbum(II) klorida",
+          "textEn": "Formation of lead(II) chloride"
         },
         {
           "label": "C",
-          "text": "Perubahan warna pada campuran"
+          "text": "Perubahan warna pada campuran",
+          "textEn": "Change in colour of the mixture"
         },
         {
           "label": "D",
-          "text": "Pengurangan kepekatan larutan natrium klorida"
+          "text": "Pengurangan kepekatan larutan natrium klorida",
+          "textEn": "Decrease of the concentration of sodium chloride solution"
         }
       ],
       "correctAnswer": "B",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 11,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 5 shows an apparatus set-up of an experiment that has been carried out by Ahmad.\nDiagram 5: Lead(II) nitrate solution added to sodium chloride solution\nWhat is the most suitable change that can be measured by Ahmad to determine the rate of reaction in the experiment?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-12",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan IV"
+          "text": "I dan IV",
+          "textEn": "I and IV"
         },
         {
           "label": "C",
-          "text": "II dan III"
+          "text": "II dan III",
+          "textEn": "II and III"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "D",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 12,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following information is about the uses of substance L.\n• Cutting disc\n• Brake disc\n• Tungsten carbide ring\nWhich of the following characteristics make L suitable to be used?\nI  Low compression strength\nII  Low electrical conductivity\nIII  Higher abrasion\nIV  Chemically inert"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-13",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "NH3: Mengalami pengoksidaan | CuO: Mengalami penurunan"
+          "text": "NH3: Mengalami pengoksidaan | CuO: Mengalami penurunan",
+          "textEn": "NH3: Undergoes oxidation | CuO: Undergoes reduction"
         },
         {
           "label": "B",
-          "text": "NH3: Bertindak sebagai agen pengoksidaan | CuO: Bertindak sebagai agen penurunan"
+          "text": "NH3: Bertindak sebagai agen pengoksidaan | CuO: Bertindak sebagai agen penurunan",
+          "textEn": "NH3: Acts as an oxidising agent | CuO: Acts as a reducing agent"
         },
         {
           "label": "C",
-          "text": "NH3: Mengalami penurunan | CuO: Bertindak sebagai agen pengoksidaan"
+          "text": "NH3: Mengalami penurunan | CuO: Bertindak sebagai agen pengoksidaan",
+          "textEn": "NH3: Undergoes reduction | CuO: Acts as an oxidising agent"
         },
         {
           "label": "D",
-          "text": "NH3: Bertindak sebagai agen penurunan | CuO: Mengalami pengoksidaan"
+          "text": "NH3: Bertindak sebagai agen penurunan | CuO: Mengalami pengoksidaan",
+          "textEn": "NH3: Acts as a reducing agent | CuO: Undergoes oxidation"
         }
       ],
       "correctAnswer": "A",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 13,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents a redox reaction.\n2NH3 + 3CuO → N2 + 3Cu + 3H2O\nWhich of the following pairs of reactants is correctly matched to its reaction?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-14",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Menambahkan air ke dalam X nitrat"
+          "text": "Menambahkan air ke dalam X nitrat",
+          "textEn": "Add water into X nitrate"
         },
         {
           "label": "B",
-          "text": "Menggosok kunci besi dengan kertas pasir"
+          "text": "Menggosok kunci besi dengan kertas pasir",
+          "textEn": "Rub the iron key with sandpaper"
         },
         {
           "label": "C",
-          "text": "Menukarkan kunci besi sebagai katod manakala logam X sebagai anod"
+          "text": "Menukarkan kunci besi sebagai katod manakala logam X sebagai anod",
+          "textEn": "Change iron key as cathode while metal X as anode"
         },
         {
           "label": "D",
-          "text": "Menggantikan logam X dengan logam yang mempunyai nilai E° yang lebih negatif"
+          "text": "Menggantikan logam X dengan logam yang mempunyai nilai E° yang lebih negatif",
+          "textEn": "Replace metal X with a metal that has a more negative E° value"
         }
       ],
       "correctAnswer": "C",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 14,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 6 shows an apparatus set-up of an experiment that is carried out by a group of students to study a process through electrolysis.\nDiagram 6: Metal X | Iron key | X nitrate\nAfter 10 minutes, it is found that there are no changes.\nWhich of the following steps should be taken to overcome the problem?\nGiven that a part of the Standard Electrode Potential Series: Fe2+ + 2e- → Fe (–0.44 V) | 2H+ + 2e- → H2 (0.00 V) | X2+ + 2e- → X (+0.34 V) | O2 + 2H2O + 4e- → 4OH- (+0.40 V)"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-15",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Asid sulfurik"
+          "text": "Asid sulfurik",
+          "textEn": "Sulphuric acid"
         },
         {
           "label": "B",
-          "text": "Asid hidroklorik"
+          "text": "Asid hidroklorik",
+          "textEn": "Hydrochloric acid"
         },
         {
           "label": "C",
-          "text": "Asid karbonik"
+          "text": "Asid karbonik",
+          "textEn": "Carbonic acid"
         },
         {
           "label": "D",
-          "text": "Asid nitrik"
+          "text": "Asid nitrik",
+          "textEn": "Nitric acid"
         }
       ],
       "correctAnswer": "B",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 15,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 7 shows a conversation between a teacher and her student.\nTeacher Nisha: Today, we will be carrying out two experiments to study the electrolysis process of two solutions M that have different concentrations.\nStudent: Yes, teacher.\nWhat is solution M if different products are formed at the anode when the experiment is carried out?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-16",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Larutan X: Argentum nitrat | Larutan Y: Kuprum(II) sulfat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap"
+          "text": "Larutan X: Argentum nitrat | Larutan Y: Kuprum(II) sulfat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap",
+          "textEn": "Solution X: Silver nitrate | Solution Y: Copper(II) sulphate | P: Grey solid is deposited | Q: Brown solid is deposite"
         },
         {
           "label": "B",
-          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap"
+          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap",
+          "textEn": "Solution X: Copper(II) sulphate | Solution Y: Silver nitrate | P: Brown solid is deposite | Q: Grey solid is deposited"
         },
         {
           "label": "C",
-          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Ferum(II) nitrat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap"
+          "text": "Larutan X: Kuprum(II) sulfat | Larutan Y: Ferum(II) nitrat | P: Pepejal kelabu terenap | Q: Pepejal perang terenap",
+          "textEn": "Solution X: Copper(II) sulphate | Solution Y: Iron(II) nitrate | P: Grey solid is deposited | Q: Brown solid is deposited"
         },
         {
           "label": "D",
-          "text": "Larutan X: Ferum(II) nitrat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap"
+          "text": "Larutan X: Ferum(II) nitrat | Larutan Y: Argentum nitrat | P: Pepejal perang terenap | Q: Pepejal kelabu terenap",
+          "textEn": "Solution X: Iron(II) nitrate | Solution Y: Silver nitrate | P: Brown solid is deposited | Q: Grey solid is deposited"
         }
       ],
       "correctAnswer": "B",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 16,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Table 2 shows two sets of apparatus set-up of an experiment to electroplate two types of substances.\nTable 2 — Set P: Copper plate | Iron spoon | Solution X\nTable 2 — Set Q: Silver plate | Iron key | Solution Y\nWhich of the following is the correct match of the type of solution used and the observation at cathode in each set?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-17",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Propanol"
+          "text": "Propanol",
+          "textEn": "Propanol"
         },
         {
           "label": "B",
-          "text": "Asid butanoik"
+          "text": "Asid butanoik",
+          "textEn": "Butanoic acid"
         },
         {
           "label": "C",
-          "text": "Propil butanoat"
+          "text": "Propil butanoat",
+          "textEn": "Propyl butanoate"
         },
         {
           "label": "D",
-          "text": "Butil propanoat"
+          "text": "Butil propanoat",
+          "textEn": "Butyl propanoate"
         }
       ],
       "correctAnswer": "C",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 17,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 8 shows a structural formula of compound X.\nDiagram 8: CH3–CH2–CH2–COOH\nWhat is the product formed when X reacts with alcohol that has 3 carbon atoms per molecule?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-18",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "2-metilbut-3-una"
+          "text": "2-metilbut-3-una",
+          "textEn": "2-methylbut-3-yne"
         },
         {
           "label": "B",
-          "text": "3-metilbut-1-una"
+          "text": "3-metilbut-1-una",
+          "textEn": "3-methylbut-1-yne"
         },
         {
           "label": "C",
-          "text": "1,1-dimetilprop-2-una"
+          "text": "1,1-dimetilprop-2-una",
+          "textEn": "1,1-dimethylprop-2-yne"
         },
         {
           "label": "D",
-          "text": "3,3-dimetilprop-1-una"
+          "text": "3,3-dimetilprop-1-una",
+          "textEn": "3,3-dimethylprop-1-yne"
         }
       ],
       "correctAnswer": "B",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 18,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 9 shows a structural formula of a hydrocarbon Q.\nDiagram 9: HC≡C–CH(CH3)–CH3\nWhat is the name of Q?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-20",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "C3H6: Ikatan ganda dua"
+          "text": "C3H6: Ikatan ganda dua",
+          "textEn": "C3H6: Double bond"
         },
         {
           "label": "B",
-          "text": "C4H6: Ikatan ganda dua"
+          "text": "C4H6: Ikatan ganda dua",
+          "textEn": "C4H6: Double bond"
         },
         {
           "label": "C",
-          "text": "C5H8: Ikatan ganda tiga"
+          "text": "C5H8: Ikatan ganda tiga",
+          "textEn": "C5H8: Triple bond"
         },
         {
           "label": "D",
-          "text": "C6H12: Ikatan ganda tiga"
+          "text": "C6H12: Ikatan ganda tiga",
+          "textEn": "C6H12: Triple bond"
         }
       ],
       "correctAnswer": "C",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 20,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following pairs is correct for the molecular formula and type of bond of alkyne?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-21",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Mangkin: Asid sulfurik pekat | Suhu: 27 °C"
+          "text": "Mangkin: Asid sulfurik pekat | Suhu: 27 °C",
+          "textEn": "Catalyst: Concentrated sulphuric acid | Temperature: 27 °C"
         },
         {
           "label": "B",
-          "text": "Mangkin: Asid fosforik | Suhu: 300 °C"
+          "text": "Mangkin: Asid fosforik | Suhu: 300 °C",
+          "textEn": "Catalyst: Phosphoric acid | Temperature: 300 °C"
         },
         {
           "label": "C",
-          "text": "Mangkin: Nikel | Suhu: 180 °C"
+          "text": "Mangkin: Nikel | Suhu: 180 °C",
+          "textEn": "Catalyst: Nickel | Temperature: 180 °C"
         },
         {
           "label": "D",
-          "text": "Mangkin: Ferum | Suhu: 450 °C"
+          "text": "Mangkin: Ferum | Suhu: 450 °C",
+          "textEn": "Catalyst: Iron | Temperature: 450 °C"
         }
       ],
       "correctAnswer": "B",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 21,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following conditions are used in the hydration process of ethene?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-22",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Tindak balas antara X2 dan Y2 membentuk XY adalah tindak balas eksotermik"
+          "text": "Tindak balas antara X2 dan Y2 membentuk XY adalah tindak balas eksotermik",
+          "textEn": "Reaction between X2 and Y2 form XY is an exothermic reaction"
         },
         {
           "label": "B",
-          "text": "Apabila 1 mol X2 dan 1 mol Y2 bertindak balas membentuk 2 mol XY, sebanyak z kJ tenaga haba dibebaskan"
+          "text": "Apabila 1 mol X2 dan 1 mol Y2 bertindak balas membentuk 2 mol XY, sebanyak z kJ tenaga haba dibebaskan",
+          "textEn": "When 1 mole of X2 and 1 mole of Y2 react to form 2 moles of XY, z kJ of heat energy is released"
         },
         {
           "label": "C",
-          "text": "Jumlah kandungan tenaga bagi X2 dan Y2 lebih tinggi daripada jumlah kandungan tenaga bagi XY"
+          "text": "Jumlah kandungan tenaga bagi X2 dan Y2 lebih tinggi daripada jumlah kandungan tenaga bagi XY",
+          "textEn": "Total energy content for X2 and Y2 is higher than total energy content for XY"
         },
         {
           "label": "D",
-          "text": "Semasa X2 dan Y2 bertindak balas, suhu campuran menurun"
+          "text": "Semasa X2 dan Y2 bertindak balas, suhu campuran menurun",
+          "textEn": "When X2 and Y2 react, the temperature of mixture decreases"
         }
       ],
       "correctAnswer": "D",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 22,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 10 shows the energy level diagram of a chemical reaction.\nDiagram 10: X2 + Y2 → 2XY, ΔH = +z kJ mol-1 (the energy level of 2XY is higher than X2 + Y2)\nWhich of the following statements explains the reaction?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-23",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "M lebih elektropositif daripada N"
+          "text": "M lebih elektropositif daripada N",
+          "textEn": "M is more electropositive than N"
         },
         {
           "label": "B",
-          "text": "N paling elektropositif"
+          "text": "N paling elektropositif",
+          "textEn": "N is the most electropositive"
         },
         {
           "label": "C",
-          "text": "X lebih elektropositif daripada M dan N"
+          "text": "X lebih elektropositif daripada M dan N",
+          "textEn": "X is more electropositive than M and N"
         },
         {
           "label": "D",
-          "text": "X lebih elektropositif daripada N tetapi kurang elektropositif daripada M"
+          "text": "X lebih elektropositif daripada N tetapi kurang elektropositif daripada M",
+          "textEn": "X is more electropositive than N but less electropositive than M"
         }
       ],
       "correctAnswer": "B",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 23,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 11 shows the apparatus set-up of two experiments that had been carried out by Ali.\nDiagram 11 — Set I: Metal M + XSO4 solution → Brown solid deposited\nDiagram 11 — Set II: Metal N + XSO4 solution → Brown solid deposited\nWhich of the following statements is correct about both experiments?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-24",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Asid X: Asid hidroklorik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik"
+          "text": "Asid X: Asid hidroklorik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik",
+          "textEn": "Acid X: Hydrochloric acid | Acid Z: Sulphuric acid | Basicity of acid Z: Diprotic"
         },
         {
           "label": "B",
-          "text": "Asid X: Asid etanoik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik"
+          "text": "Asid X: Asid etanoik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik",
+          "textEn": "Acid X: Ethanoic acid | Acid Z: Hydrochloric acid | Basicity of acid Z: Monoprotic"
         },
         {
           "label": "C",
-          "text": "Asid X: Asid sulfurik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik"
+          "text": "Asid X: Asid sulfurik | Asid Z: Asid hidroklorik | Kebesan asid Z: Monoprotik",
+          "textEn": "Acid X: Sulphuric acid | Acid Z: Hydrochloric acid | Basicity of acid Z: Monoprotic"
         },
         {
           "label": "D",
-          "text": "Asid X: Asid etanoik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik"
+          "text": "Asid X: Asid etanoik | Asid Z: Asid sulfurik | Kebesan asid Z: Diprotik",
+          "textEn": "Acid X: Ethanoic acid | Acid Z: Sulphuric acid | Basicity of acid Z: Diprotic"
         }
       ],
       "correctAnswer": "C",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 24,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The reaction between acid X and sodium hydroxide solution released 114 kJ of heat while the reaction between acid Z and sodium hydroxide solution released 57 kJ of heat.\nWhich of the following pairs are correct about the acids?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-26",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Aspartam"
+          "text": "Aspartam",
+          "textEn": "Aspartame"
         },
         {
           "label": "B",
-          "text": "Pektin"
+          "text": "Pektin",
+          "textEn": "Pectin"
         },
         {
           "label": "C",
-          "text": "Lesitin"
+          "text": "Lesitin",
+          "textEn": "Lecithin"
         },
         {
           "label": "D",
-          "text": "Asid benzoik"
+          "text": "Asid benzoik",
+          "textEn": "Benzoic acid"
         }
       ],
       "correctAnswer": "A",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 26,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 13 shows a conversation between Chef Karim and Chef Osman.\nChef Karim: This food is lack of taste.\nChef Osman: Maybe I forgot to put in an ingredient just now.\nWhich of the following is the ingredient meant by Chef Osman?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-27",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pengemulsi"
+          "text": "Pengemulsi",
+          "textEn": "Emulsifier"
         },
         {
           "label": "B",
-          "text": "Pemekat"
+          "text": "Pemekat",
+          "textEn": "Thickener"
         },
         {
           "label": "C",
-          "text": "Pengawet"
+          "text": "Pengawet",
+          "textEn": "Preservative"
         },
         {
           "label": "D",
-          "text": "Pelembap"
+          "text": "Pelembap",
+          "textEn": "Moisturiser"
         }
       ],
       "correctAnswer": "D",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 27,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 14 shows the situation observed by Suraya when slices of a fruit was left on a table overnight.\nDiagram 14: Cucumber | Light green colour → Brownish colour\nIf Suraya suggests to produce a cosmetic product using the fruit, what is another basic ingredient that should be added by Suraya to overcome that problem?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-29",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Berlian"
+          "text": "Berlian",
+          "textEn": "Diamond"
         },
         {
           "label": "B",
-          "text": "Grafen"
+          "text": "Grafen",
+          "textEn": "Graphene"
         },
         {
           "label": "C",
-          "text": "Grafit"
+          "text": "Grafit",
+          "textEn": "Graphite"
         },
         {
           "label": "D",
-          "text": "Karbon"
+          "text": "Karbon",
+          "textEn": "Carbon"
         }
       ],
       "correctAnswer": "B",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 29,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following information is about substance Q.\n• Has very low electrical resistance\n• Burns at a lower temperature\n• The most reactive carbon allotrope\nWhat is Q?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-30",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "9.90 x 10^22"
+          "text": "9.90 x 10^22",
+          "textEn": "9.90 x 10^22"
         },
         {
           "label": "B",
-          "text": "6.22 x 10^22"
+          "text": "6.22 x 10^22",
+          "textEn": "6.22 x 10^22"
         },
         {
           "label": "C",
-          "text": "4.05 x 10^22"
+          "text": "4.05 x 10^22",
+          "textEn": "4.05 x 10^22"
         },
         {
           "label": "D",
-          "text": "3.61 x 10^22"
+          "text": "3.61 x 10^22",
+          "textEn": "3.61 x 10^22"
         }
       ],
       "correctAnswer": "D",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 30,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "What is the number of magnesium ions that can be found in 8.88 g of magnesium nitrate?\n[Relative atomic mass: N = 14, O = 16, Mg = 24; Avogadro constant = 6.02 x 10^23 mol-1]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-31",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "XO2"
+          "text": "XO2",
+          "textEn": "XO2"
         },
         {
           "label": "B",
-          "text": "X2O"
+          "text": "X2O",
+          "textEn": "X2O"
         },
         {
           "label": "C",
-          "text": "XO4"
+          "text": "XO4",
+          "textEn": "XO4"
         },
         {
           "label": "D",
-          "text": "X4O2"
+          "text": "X4O2",
+          "textEn": "X4O2"
         }
       ],
       "correctAnswer": "A",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 31,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "When 1.50 g of element X is burnt completely, 3.2 g of oxide of X is formed.\nWhat is the empirical formula of the metal oxide?\n[Relative atomic mass: X = 31, O = 16]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-32",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1.51 g"
+          "text": "1.51 g",
+          "textEn": "1.51 g"
         },
         {
           "label": "B",
-          "text": "1.60 g"
+          "text": "1.60 g",
+          "textEn": "1.60 g"
         },
         {
           "label": "C",
-          "text": "5.61 g"
+          "text": "5.61 g",
+          "textEn": "5.61 g"
         },
         {
           "label": "D",
-          "text": "5.96 g"
+          "text": "5.96 g",
+          "textEn": "5.96 g"
         }
       ],
       "correctAnswer": "C",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 32,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 16 shows a pie chart of the percentage of mass composition of fertiliser R.\nDiagram 16 (pie chart): N 26.17 % | H 7.48 % | X 66.35 %\nFertiliser R is produced from the reaction between HX acid and ammonia gas.\nWhat is the mass of ammonia gas needed to produce 17.665 g of fertiliser R?\n[Relative atomic mass: H = 1, N = 14, X = 35.5]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-33",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1"
+          "text": "1",
+          "textEn": "1"
         },
         {
           "label": "B",
-          "text": "2"
+          "text": "2",
+          "textEn": "2"
         },
         {
           "label": "C",
-          "text": "12"
+          "text": "12",
+          "textEn": "12"
         },
         {
           "label": "D",
-          "text": "13"
+          "text": "13",
+          "textEn": "13"
         }
       ],
       "correctAnswer": "A",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 33,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 17 shows a standard solution in a 100 cm3 volumetric flask.\nDiagram 17: 0.1 mol dm-3 of nitric acid\nWhat is the pH value of the solution?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-34",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "5.312 g"
+          "text": "5.312 g",
+          "textEn": "5.312 g"
         },
         {
           "label": "B",
-          "text": "10.625 g"
+          "text": "10.625 g",
+          "textEn": "10.625 g"
         },
         {
           "label": "C",
-          "text": "21.250 g"
+          "text": "21.250 g",
+          "textEn": "21.250 g"
         },
         {
           "label": "D",
-          "text": "47.600 g"
+          "text": "47.600 g",
+          "textEn": "47.600 g"
         }
       ],
       "correctAnswer": "B",
@@ -1540,8 +1740,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 34,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 18 shows two different reactions of a metal.\nDiagram 18 — Reaction I: Lithium + Oxygen → 3.75 g of solid Z\nDiagram 18 — Reaction II: Lithium + Chlorine → Solid Y\nWhat is the mass of solid Y formed when the same mass of lithium is used?\n[Relative atomic mass: Li = 7, O = 16, Cl = 35.5]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-35",
@@ -1550,19 +1753,23 @@
       "options": [
         {
           "label": "A",
-          "text": "+7 kepada +4"
+          "text": "+7 kepada +4",
+          "textEn": "+7 to +4"
         },
         {
           "label": "B",
-          "text": "+7 kepada +2"
+          "text": "+7 kepada +2",
+          "textEn": "+7 to +2"
         },
         {
           "label": "C",
-          "text": "+6 kepada +4"
+          "text": "+6 kepada +4",
+          "textEn": "+6 to +4"
         },
         {
           "label": "D",
-          "text": "+6 kepada +2"
+          "text": "+6 kepada +2",
+          "textEn": "+6 to +2"
         }
       ],
       "correctAnswer": "B",
@@ -1593,8 +1800,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 35,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following ionic equation represents a redox reaction.\n2XO4- + 16H+ + 10Br- → 2X2+ + 8H2O + 5Br2\nWhat is the change of oxidation number of X in the reaction?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-37",
@@ -1603,19 +1813,23 @@
       "options": [
         {
           "label": "A",
-          "text": "55.73 kJ g-1"
+          "text": "55.73 kJ g-1",
+          "textEn": "55.73 kJ g-1"
         },
         {
           "label": "B",
-          "text": "46.93 kJ g-1"
+          "text": "46.93 kJ g-1",
+          "textEn": "46.93 kJ g-1"
         },
         {
           "label": "C",
-          "text": "41.15 kJ g-1"
+          "text": "41.15 kJ g-1",
+          "textEn": "41.15 kJ g-1"
         },
         {
           "label": "D",
-          "text": "36.15 kJ g-1"
+          "text": "36.15 kJ g-1",
+          "textEn": "36.15 kJ g-1"
         }
       ],
       "correctAnswer": "D",
@@ -1646,8 +1860,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 37,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "What is the fuel value for butan-1-ol?\n[Given that heat of combustion of butan-1-ol = -2675 kJ mol-1; Relative atomic mass: H = 1, C = 12, O = 16]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-38",
@@ -1656,19 +1873,23 @@
       "options": [
         {
           "label": "A",
-          "text": "2.55 g"
+          "text": "2.55 g",
+          "textEn": "2.55 g"
         },
         {
           "label": "B",
-          "text": "6.99 g"
+          "text": "6.99 g",
+          "textEn": "6.99 g"
         },
         {
           "label": "C",
-          "text": "10.20 g"
+          "text": "10.20 g",
+          "textEn": "10.20 g"
         },
         {
           "label": "D",
-          "text": "13.98 g"
+          "text": "13.98 g",
+          "textEn": "13.98 g"
         }
       ],
       "correctAnswer": "D",
@@ -1699,8 +1920,11 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 38,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents the reaction of formation of a type of salt.\nBa(NO3)2 + Na2SO4 → BaSO4 + 2NaNO3   ΔH = -42 kJ mol-1\nWhat is the mass of the precipitate formed when 100 cm3 of each solution is added and the temperature of the reaction mixture increases by 3 °C?\n[Specific heat capacity, C = 4.2 J g-1 °C-1; Density of solution = 1 g cm-3; Relative atomic mass: Ba = 137, S = 32, Na = 23, O = 16, N = 14]"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-40",
@@ -1709,19 +1933,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Barium"
+          "text": "Barium",
+          "textEn": "Barium"
         },
         {
           "label": "B",
-          "text": "Magnesium"
+          "text": "Magnesium",
+          "textEn": "Magnesium"
         },
         {
           "label": "C",
-          "text": "Plumbum"
+          "text": "Plumbum",
+          "textEn": "Lead"
         },
         {
           "label": "D",
-          "text": "Zink"
+          "text": "Zink",
+          "textEn": "Zinc"
         }
       ],
       "correctAnswer": "C",
@@ -1752,11 +1980,18 @@
       "sourceRef": {
         "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
         "questionNo": 40,
-        "file": "2022 SPM Kimia.pdf"
-      }
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 21 shows two sets of experiments that were carried out on two types of salts.\nDiagram 21 — Set 1: White solid of compound XCl2 + Water + Heat → Colourless solution → After 5 minutes: White solid\nDiagram 21 — Set 2: White solid of compound XI2 + Water + Heat → Colourless solution → After 5 minutes: Yellow solid\nWhat is X?"
     }
   ],
-  "packVersion": "2.48.0",
+  "packVersion": "2.55.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     1,

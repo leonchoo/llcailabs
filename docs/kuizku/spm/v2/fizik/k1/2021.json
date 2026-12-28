@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kuasa"
+          "text": "Kuasa",
+          "textEn": "Power"
         },
         {
           "label": "B",
-          "text": "Tenaga"
+          "text": "Tenaga",
+          "textEn": "Energy"
         },
         {
           "label": "C",
-          "text": "Arus"
+          "text": "Arus",
+          "textEn": "Current"
         },
         {
           "label": "D",
-          "text": "Beza keupayaan"
+          "text": "Beza keupayaan",
+          "textEn": "Potential difference"
         }
       ],
       "correctAnswer": "C",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 1,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which quantity is a base quantity?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-02",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "daya"
+          "text": "daya",
+          "textEn": "force"
         },
         {
           "label": "B",
-          "text": "inersia"
+          "text": "inersia",
+          "textEn": "inertia"
         },
         {
           "label": "C",
-          "text": "jisim"
+          "text": "jisim",
+          "textEn": "mass"
         },
         {
           "label": "D",
-          "text": "berat"
+          "text": "berat",
+          "textEn": "weight"
         }
       ],
       "correctAnswer": "B",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 2,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The driver and passengers of a car are advised to wear seat belts. Seat belts prevent them from being thrown forward and hurting themselves.\n\nThe purpose of wearing seat belts is to reduce the negative effect of"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-03",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Masa yang diambil untuk kotak sampai ke permukaan, t"
+          "text": "Masa yang diambil untuk kotak sampai ke permukaan, t",
+          "textEn": "Time taken by the box to reach the surface, t"
         },
         {
           "label": "B",
-          "text": "Kekuatan medan graviti, g"
+          "text": "Kekuatan medan graviti, g",
+          "textEn": "Gravitational field strength, g"
         },
         {
           "label": "C",
-          "text": "Berat objek, W"
+          "text": "Berat objek, W",
+          "textEn": "Weight of object, W"
         },
         {
           "label": "D",
-          "text": "Jisim objek, m"
+          "text": "Jisim objek, m",
+          "textEn": "Mass of object, m"
         }
       ],
       "correctAnswer": "A",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 3,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 1(a) shows Abu drops a box off a cliff at a height of 15 m.\n\nDiagram 1(a): Box dropped from a height of 15 m to the Earth surface | Diagram 1(b): The same box dropped from a height of 15 m to the Moon surface\n\nIf Abu does the same activity on the moon using the same box as shown in Diagram 1(b), which quantity will increase?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-05",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "9.90 m s-1"
+          "text": "9.90 m s-1",
+          "textEn": "9.90 m s-1"
         },
         {
           "label": "B",
-          "text": "10.15 m s-1"
+          "text": "10.15 m s-1",
+          "textEn": "10.15 m s-1"
         },
         {
           "label": "C",
-          "text": "11.10 m s-1"
+          "text": "11.10 m s-1",
+          "textEn": "11.10 m s-1"
         },
         {
           "label": "D",
-          "text": "13.94 m s-1"
+          "text": "13.94 m s-1",
+          "textEn": "13.94 m s-1"
         }
       ],
       "correctAnswer": "A",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 5,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 3 shows a durian falls from a branch with a height of 5 m.\n\nDiagram 3: A durian falls from a branch 5 m high\n\nWhat is the velocity of the durian just before it hits the ground?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-06",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Jisim roket"
+          "text": "Jisim roket",
+          "textEn": "Mass of the rocket"
         },
         {
           "label": "B",
-          "text": "Jisim roket dan Bumi"
+          "text": "Jisim roket dan Bumi",
+          "textEn": "Mass of the rocket and the Earth"
         },
         {
           "label": "C",
-          "text": "Jarak objek dari pusat Bumi"
+          "text": "Jarak objek dari pusat Bumi",
+          "textEn": "Distance of the object from the centre of the Earth"
         },
         {
           "label": "D",
-          "text": "Jarak objek dari permukaan Bumi"
+          "text": "Jarak objek dari permukaan Bumi",
+          "textEn": "Distance of the object from the surface of the Earth"
         }
       ],
       "correctAnswer": "C",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 6,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 4 shows a rocket is taking off from the surface of the Earth.\n\nDiagram 4: Rocket taking off from the Earth surface\n\nWhat is the factor that influences the escape velocity of the rocket so that it can take off from the surface of the Earth?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-08",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Arah putarannya sama dengan arah putaran Bumi"
+          "text": "Arah putarannya sama dengan arah putaran Bumi",
+          "textEn": "Direction of rotation is the same as direction of the Earth rotation"
         },
         {
           "label": "B",
-          "text": "Tempoh orbitnya boleh melebihi atau kurang daripada 24 jam"
+          "text": "Tempoh orbitnya boleh melebihi atau kurang daripada 24 jam",
+          "textEn": "Orbit period can be more or less than 24 hours"
         },
         {
           "label": "C",
-          "text": "Digunakan untuk berkomunikasi dengan seluruh dunia"
+          "text": "Digunakan untuk berkomunikasi dengan seluruh dunia",
+          "textEn": "Used to communicate throughout the whole world"
         },
         {
           "label": "D",
-          "text": "Kedudukan satelit berada di atas kedudukan geografi yang sama di permukaan Bumi"
+          "text": "Kedudukan satelit berada di atas kedudukan geografi yang sama di permukaan Bumi",
+          "textEn": "The position of satellite is above the same geographical location on the Earth surface"
         }
       ],
       "correctAnswer": "B",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 8,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the characteristic of non-geostationary satellites?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-09",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "3.84 × 10-27 N"
+          "text": "3.84 × 10-27 N",
+          "textEn": "3.84 × 10-27 N"
         },
         {
           "label": "B",
-          "text": "2.45 × 10-20 N"
+          "text": "2.45 × 10-20 N",
+          "textEn": "2.45 × 10-20 N"
         },
         {
           "label": "C",
-          "text": "5.30 × 102 N"
+          "text": "5.30 × 102 N",
+          "textEn": "5.30 × 102 N"
         },
         {
           "label": "D",
-          "text": "3.38 × 109 N"
+          "text": "3.38 × 109 N",
+          "textEn": "3.38 × 109 N"
         }
       ],
       "correctAnswer": "C",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 9,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A long jump athlete with a mass of 54 kg has reached a distance from a take off point.\n\nWhat is the gravitional force between the athlete and the Earth?\n\n[Gravitational constant, G = 6.67 × 10-11 Nm2kg-2]\n[Mass of the Earth = 5.97 × 1024 kg]\n[Distance between center of the earth and athlete, r = 6.37 × 106 m]"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-10",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kecerunan graf v2 melawan 1/m bersamaan dengan nilai F"
+          "text": "Kecerunan graf v2 melawan 1/m bersamaan dengan nilai F",
+          "textEn": "The gradient of graph v2 against 1/m is equal to the value of F"
         },
         {
           "label": "B",
-          "text": "Halaju batu meningkat apabila jisim batu meningkat"
+          "text": "Halaju batu meningkat apabila jisim batu meningkat",
+          "textEn": "The velocity of stone increases as the mass of the stone increases"
         },
         {
           "label": "C",
-          "text": "Hasil darab F dan D sentiasa tetap bagi jisim batu yang berbeza"
+          "text": "Hasil darab F dan D sentiasa tetap bagi jisim batu yang berbeza",
+          "textEn": "The product of F and D is always constant for different mass of stones"
         },
         {
           "label": "D",
-          "text": "Apabila F bertambah, D bertambah"
+          "text": "Apabila F bertambah, D bertambah",
+          "textEn": "As F increases, D increases"
         }
       ],
       "correctAnswer": "C",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 10,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 5 shows a Y-shaped slingshot used by a student in an experiment to determine the value of v2 of different mass of stones, m. The relationship of the variables in this experiment is given by:\n\nFD = mv2\n\nsuch that\nm = mass\nv = velocity of stone\nF = force of attraction\nD = extension distance\n\nDiagram 5: Force of attraction F, extension distance D, projectile\n\nWhich statement is correct about this experiment?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-11",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "jarak antara molekul udara berkurang"
+          "text": "jarak antara molekul udara berkurang",
+          "textEn": "air molecules distance decreases"
         },
         {
           "label": "B",
-          "text": "tenaga kinetik molekul udara bertambah"
+          "text": "tenaga kinetik molekul udara bertambah",
+          "textEn": "kinetic energy of air molecules increases"
         },
         {
           "label": "C",
-          "text": "kadar pelanggaran antara molekul udara bertambah"
+          "text": "kadar pelanggaran antara molekul udara bertambah",
+          "textEn": "the rate of collision between the air molecules increases"
         },
         {
           "label": "D",
-          "text": "bilangan molekul udara berkurangan"
+          "text": "bilangan molekul udara berkurangan",
+          "textEn": "the number of air molecules decreases"
         }
       ],
       "correctAnswer": "A",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 11,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 6 shows an empty plastic bottle is placed in a refrigerator. After a few minutes of cooling, the plastic bottle dent.\n\nDiagram 6: Empty plastic bottle inside a refrigerator — before a few minutes | after a few minutes the bottle dent\n\nThe decreasing of the temperature will cause"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-14",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Isi padu"
+          "text": "Isi padu",
+          "textEn": "Volume"
         },
         {
           "label": "B",
-          "text": "Frekuensi"
+          "text": "Frekuensi",
+          "textEn": "Frequency"
         },
         {
           "label": "C",
-          "text": "Kedalaman"
+          "text": "Kedalaman",
+          "textEn": "Depth"
         },
         {
           "label": "D",
-          "text": "Ketumpatan"
+          "text": "Ketumpatan",
+          "textEn": "Density"
         }
       ],
       "correctAnswer": "C",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 14,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 8 shows a cross-section of a ripple tank when water wave moves from region A to region B.\n\nDiagram 8: Ripple tank — region A with deeper water | region B with bottom covered by glass plate so the water is shallower\n\nWhat is the variable that causes the wavelength decreases?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-16",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Nyata, sama saiz, songsang"
+          "text": "Nyata, sama saiz, songsang",
+          "textEn": "Real, same size, inverted"
         },
         {
           "label": "B",
-          "text": "Nyata, diperkecil, songsang"
+          "text": "Nyata, diperkecil, songsang",
+          "textEn": "Real, diminished, inverted"
         },
         {
           "label": "C",
-          "text": "Maya, sama saiz, tegak"
+          "text": "Maya, sama saiz, tegak",
+          "textEn": "Virtual, same size, upright"
         },
         {
           "label": "D",
-          "text": "Maya, diperkecil, tegak"
+          "text": "Maya, diperkecil, tegak",
+          "textEn": "Virtual, diminished, upright"
         }
       ],
       "correctAnswer": "A",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 16,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 9 shows an object that is placed 10 cm in front of a concave mirror of focal length, f, 5 cm.\n\nDiagram 9: Object 10 cm in front of a concave mirror, f = 5 cm\n\nWhat are the characteristics of the image formed?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-17",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Jarak objek: Sama | Ketinggian imej: Bertambah"
+          "text": "Jarak objek: Sama | Ketinggian imej: Bertambah",
+          "textEn": "Object distance: Same | Height of image: Increases"
         },
         {
           "label": "B",
-          "text": "Jarak objek: Bertambah | Ketinggian imej: Sama"
+          "text": "Jarak objek: Bertambah | Ketinggian imej: Sama",
+          "textEn": "Object distance: Increases | Height of image: Same"
         },
         {
           "label": "C",
-          "text": "Jarak objek: Berkurang | Ketinggian imej: Berkurang"
+          "text": "Jarak objek: Berkurang | Ketinggian imej: Berkurang",
+          "textEn": "Object distance: Decreases | Height of image: Decreases"
         },
         {
           "label": "D",
-          "text": "Jarak objek: Berkurang | Ketinggian imej: Bertambah"
+          "text": "Jarak objek: Berkurang | Ketinggian imej: Bertambah",
+          "textEn": "Object distance: Decreases | Height of image: Increases"
         }
       ],
       "correctAnswer": "D",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 17,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagrams 10(a) and 10(b) show a ray diagram of convex lens with a same focal length in a camera which produces an image of height, h1 and h2.\n\nDiagram 10(a): Object at a distance from the lens, image of height h1 | Diagram 10(b): Object closer to the lens, image of height h2\n\nWhich relationship is correct?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-18",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Rajah 11(a): u = 2f | Rajah 11(b): f < u < 2f"
+          "text": "Rajah 11(a): u = 2f | Rajah 11(b): f < u < 2f",
+          "textEn": "Diagram 11(a): u = 2f | Diagram 11(b): f < u < 2f"
         },
         {
           "label": "B",
-          "text": "Rajah 11(a): u > 2f | Rajah 11(b): u = 2f"
+          "text": "Rajah 11(a): u > 2f | Rajah 11(b): u = 2f",
+          "textEn": "Diagram 11(a): u > 2f | Diagram 11(b): u = 2f"
         },
         {
           "label": "C",
-          "text": "Rajah 11(a): u > 2f | Rajah 11(b): f < u < 2f"
+          "text": "Rajah 11(a): u > 2f | Rajah 11(b): f < u < 2f",
+          "textEn": "Diagram 11(a): u > 2f | Diagram 11(b): f < u < 2f"
         },
         {
           "label": "D",
-          "text": "Rajah 11(a): f < u < 2f | Rajah 11(b): u > 2f"
+          "text": "Rajah 11(a): f < u < 2f | Rajah 11(b): u > 2f",
+          "textEn": "Diagram 11(a): f < u < 2f | Diagram 11(b): u > 2f"
         }
       ],
       "correctAnswer": "D",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 18,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagrams 11(a) and 11(b) show the images from a camera lens of the same focal length.\n\nDiagram 11(a): Camera image — object appears big and fills most of the frame | Diagram 11(b): Camera image — the same object appears smaller, chairs on the left and right also visible\n\nWhich pair of position of an object is correct?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-19",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "jarak objek"
+          "text": "jarak objek",
+          "textEn": "object distance"
         },
         {
           "label": "B",
-          "text": "panjang fokus"
+          "text": "panjang fokus",
+          "textEn": "focal length"
         },
         {
           "label": "C",
-          "text": "kuasa kanta"
+          "text": "kuasa kanta",
+          "textEn": "power of lens"
         },
         {
           "label": "D",
-          "text": "jarak antara imej dengan objek"
+          "text": "jarak antara imej dengan objek",
+          "textEn": "distance between image and object"
         }
       ],
       "correctAnswer": "B",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 19,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 12 shows a graph of image distance, v against linear magnification, m.\n\nDiagram 12: Straight line graph of v against m, with the intercept on the v-axis marked X\n\nX is represented by"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-20",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "50 N"
+          "text": "50 N",
+          "textEn": "50 N"
         },
         {
           "label": "B",
-          "text": "250 N"
+          "text": "250 N",
+          "textEn": "250 N"
         },
         {
           "label": "C",
-          "text": "433 N"
+          "text": "433 N",
+          "textEn": "433 N"
         },
         {
           "label": "D",
-          "text": "866 N"
+          "text": "866 N",
+          "textEn": "866 N"
         }
       ],
       "correctAnswer": "B",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 20,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 13 shows a construction worker is pushing a trolley with a force of 500 N at an angle of 60° to the floor surface.\n\nDiagram 13: Worker pushing a trolley with a force of 500 N at an angle of 60° to the floor\n\nWhat is the net force exerted to the trolley horizontally?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-21",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Peningkatan jisim beban akan meningkatkan pecutan gerabak"
+          "text": "Peningkatan jisim beban akan meningkatkan pecutan gerabak",
+          "textEn": "The increasing of mass will increase the acceleration of the wagon"
         },
         {
           "label": "B",
-          "text": "Pengurangan halaju akan meningkatkan pecutan gerabak"
+          "text": "Pengurangan halaju akan meningkatkan pecutan gerabak",
+          "textEn": "The decreasing of the velocity will increase the acceleration of the wagon"
         },
         {
           "label": "C",
-          "text": "Peningkatan halaju akan mengurangkan pecutan gerabak"
+          "text": "Peningkatan halaju akan mengurangkan pecutan gerabak",
+          "textEn": "The increasing of velocity will decrease the acceleration of the wagon"
         },
         {
           "label": "D",
-          "text": "Pengurangan jisim beban akan meningkatkan pecutan gerabak"
+          "text": "Pengurangan jisim beban akan meningkatkan pecutan gerabak",
+          "textEn": "The decreasing of the mass will increase the acceleration of the wagon"
         }
       ],
       "correctAnswer": "D",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 21,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 14 shows two wagons, R and S are pulled with the same force, F. In the period of 30 seconds, the distance travelled by R and S are 5 m and 2 m respectively.\n\nDiagram 14: Wagon R pulled with force F | Wagon S pulled with the same force F\n\nWhich of the following statement is correct?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-22",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "200 N"
+          "text": "200 N",
+          "textEn": "200 N"
         },
         {
           "label": "B",
-          "text": "500 N"
+          "text": "500 N",
+          "textEn": "500 N"
         },
         {
           "label": "C",
-          "text": "600 N"
+          "text": "600 N",
+          "textEn": "600 N"
         },
         {
           "label": "D",
-          "text": "1 200 N"
+          "text": "1 200 N",
+          "textEn": "1 200 N"
         }
       ],
       "correctAnswer": "D",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 22,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 15 shows an object of weight 1 000 N is pulled by a force of 850 N through an inclined plane with an angle of 30°. Frictional force acted on the object is 150 N.\n\nDiagram 15: Object on a 30° inclined plane — weight 1 000 N, pulling force 850 N, frictional force 150 N\n\nWhat is the resultant force acted on the object?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-23",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "10 cmHg"
+          "text": "10 cmHg",
+          "textEn": "10 cmHg"
         },
         {
           "label": "B",
-          "text": "85 cmHg"
+          "text": "85 cmHg",
+          "textEn": "85 cmHg"
         },
         {
           "label": "C",
-          "text": "90 cmHg"
+          "text": "90 cmHg",
+          "textEn": "90 cmHg"
         },
         {
           "label": "D",
-          "text": "100 cmHg"
+          "text": "100 cmHg",
+          "textEn": "100 cmHg"
         }
       ],
       "correctAnswer": "C",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 23,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 16 shows a barometer that is placed in an underground mines.\n\nDiagram 16: Mercury barometer — vacuum at the top of the tube, 10 cm vacuum space above the mercury column, mercury column 90 cm, mercury container with depth 5 cm\n\nWhat is the atmospheric pressure in the underground mines?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-24",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "isi padu air"
+          "text": "isi padu air",
+          "textEn": "volume of water"
         },
         {
           "label": "B",
-          "text": "jisim ikan"
+          "text": "jisim ikan",
+          "textEn": "mass of fish"
         },
         {
           "label": "C",
-          "text": "diameter bekas"
+          "text": "diameter bekas",
+          "textEn": "diameter of the container"
         },
         {
           "label": "D",
-          "text": "kedalaman ikan"
+          "text": "kedalaman ikan",
+          "textEn": "depth of fish"
         }
       ],
       "correctAnswer": "D",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 24,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 17 shows two aquariums with different shapes filled with water at the same level.\n\nDiagram 17: Narrow aquarium and wide aquarium — water level the same height, fish at a depth of 12 cm in both aquariums\n\nThe pressure on the fish influenced by"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-25",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "133 N"
+          "text": "133 N",
+          "textEn": "133 N"
         },
         {
           "label": "B",
-          "text": "350 N"
+          "text": "350 N",
+          "textEn": "350 N"
         },
         {
           "label": "C",
-          "text": "7 500 N"
+          "text": "7 500 N",
+          "textEn": "7 500 N"
         },
         {
           "label": "D",
-          "text": "30 000 N"
+          "text": "30 000 N",
+          "textEn": "30 000 N"
         }
       ],
       "correctAnswer": "D",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 25,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 18 shows a hydraulic jack model. The pressure exerted at R is 150 N cm-2.\n\nDiagram 18: Hydraulic jack — small piston at R, large piston with surface area 200 cm2, valve A, valve B, oil tank, handle\n\nWhat is the maximun weight could be lifted by the large piston?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-26",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.4 m s-2"
+          "text": "0.4 m s-2",
+          "textEn": "0.4 m s-2"
         },
         {
           "label": "B",
-          "text": "2.5 m s-2"
+          "text": "2.5 m s-2",
+          "textEn": "2.5 m s-2"
         },
         {
           "label": "C",
-          "text": "8.6 m s-2"
+          "text": "8.6 m s-2",
+          "textEn": "8.6 m s-2"
         },
         {
           "label": "D",
-          "text": "9.6 m s-2"
+          "text": "9.6 m s-2",
+          "textEn": "9.6 m s-2"
         }
       ],
       "correctAnswer": "A",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 26,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 19 shows a hot air balloon with a mass of 250 kg.\n\nDiagram 19: Hot air balloon — bouyant force 2 400 N, weight 2 500 N\n\nWhat is the acceleration of the hot air balloon?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-27",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "panjang benang nilon bertambah"
+          "text": "panjang benang nilon bertambah",
+          "textEn": "the length of nylon thread increases"
         },
         {
           "label": "B",
-          "text": "jisim bola polistirena bertambah"
+          "text": "jisim bola polistirena bertambah",
+          "textEn": "the mass of polystyrene ball increases"
         },
         {
           "label": "C",
-          "text": "jarak antara plat logam bertambah"
+          "text": "jarak antara plat logam bertambah",
+          "textEn": "the distance between metal plates increases"
         },
         {
           "label": "D",
-          "text": "beza keupayaan antara plat logam bertambah"
+          "text": "beza keupayaan antara plat logam bertambah",
+          "textEn": "the potential difference between metal plates increases"
         }
       ],
       "correctAnswer": "D",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 27,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 20 shows the arrangement of apparatus to describe the behaviour of charged object in electric field. Metal coated polystyrene ball is touched to the positive plate.\n\nDiagram 20: Two metal plates connected to an E.H.T supply, metal coated polystyrene ball hung by a nylon thread between the plates\n\nThe frequency of oscillation of the polystyrene ball increases when"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-28",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Semakin bertambah ketebalan dawai, semakin berkurang arus"
+          "text": "Semakin bertambah ketebalan dawai, semakin berkurang arus",
+          "textEn": "The greater the thickness of wire, the lower the current"
         },
         {
           "label": "B",
-          "text": "Semakin bertambah ketebalan dawai, semakin berkurang rintangan"
+          "text": "Semakin bertambah ketebalan dawai, semakin berkurang rintangan",
+          "textEn": "The greater the thickness of wire, the lower the resistance"
         },
         {
           "label": "C",
-          "text": "Semakin berkurang ketebalan dawai, kecerahan mentol bertambah"
+          "text": "Semakin berkurang ketebalan dawai, kecerahan mentol bertambah",
+          "textEn": "The smaller the thickness of wire, the brighter the bulb"
         },
         {
           "label": "D",
-          "text": "Semakin berkurang ketebalan dawai, beza keupayaan merentasi mentol berkurang"
+          "text": "Semakin berkurang ketebalan dawai, beza keupayaan merentasi mentol berkurang",
+          "textEn": "The smaller the thickness of wire, the potential difference across the bulb decreases"
         }
       ],
       "correctAnswer": "B",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 28,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 21 shows two electric circuits, A and B consist of identical dry cells and light bulbs. The connecting wires in both circuits are made of the same materials and same length but of different thickness. The bulb in circuit B lights up brighter.\n\nDiagram 21: Circuit A with a thin connecting wire | Circuit B with a thick connecting wire\n\nWhich relationship is correct?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-29",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "25 W"
+          "text": "25 W",
+          "textEn": "25 W"
         },
         {
           "label": "B",
-          "text": "240 W"
+          "text": "240 W",
+          "textEn": "240 W"
         },
         {
           "label": "C",
-          "text": "2 304 W"
+          "text": "2 304 W",
+          "textEn": "2 304 W"
         },
         {
           "label": "D",
-          "text": "6 000 W"
+          "text": "6 000 W",
+          "textEn": "6 000 W"
         }
       ],
       "correctAnswer": "C",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 29,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 22 shows an electric kettle with voltage of 240 V, 25 Ω resistance and 9.6 A current.\n\nDiagram 22: Electric kettle\n\nHow much power is dissipated by the kettle?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-30",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.17 Ω"
+          "text": "0.17 Ω",
+          "textEn": "0.17 Ω"
         },
         {
           "label": "B",
-          "text": "0.83 Ω"
+          "text": "0.83 Ω",
+          "textEn": "0.83 Ω"
         },
         {
           "label": "C",
-          "text": "1.00 Ω"
+          "text": "1.00 Ω",
+          "textEn": "1.00 Ω"
         },
         {
           "label": "D",
-          "text": "1.20 Ω"
+          "text": "1.20 Ω",
+          "textEn": "1.20 Ω"
         }
       ],
       "correctAnswer": "B",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 30,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 23 shows a graph of potential difference, V against current, I.\n\nDiagram 23: Graph of V against I — V-axis intercept is 3.0 V at I = 0, and V = 0.5 V when I = 3.0 A\n\nWhat is the magnitude of internal resistance, r?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-31",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Maksimum"
+          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Maksimum",
+          "textEn": "Current at R: Direct current (d.c) | Induced current: Maximum"
         },
         {
           "label": "B",
-          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Minimum"
+          "text": "Arus pada R: Arus terus (a.t) | Arus aruhan: Minimum",
+          "textEn": "Current at R: Direct current (d.c) | Induced current: Minimum"
         },
         {
           "label": "C",
-          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Maksimum"
+          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Maksimum",
+          "textEn": "Current at R: Alternating current (a.c) | Induced current: Maximum"
         },
         {
           "label": "D",
-          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Minimum"
+          "text": "Arus pada R: Arus ulang-alik (a.u) | Arus aruhan: Minimum",
+          "textEn": "Current at R: Alternating current (a.c) | Induced current: Minimum"
         }
       ],
       "correctAnswer": "A",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 31,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 24 shows an electric generator.\n\nDiagram 24: Generator — S/S and U/N magnets, rotating coil, split ring, carbon brush, resistor R\n\nWhat is the type of current flowing in resistor R and the magnitude of induced current?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-33",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Transformer X: Menggunakan gegelung dawai kuprum | Transformer Y: Menggunakan gegelung dawai nikrom"
+          "text": "Transformer X: Menggunakan gegelung dawai kuprum | Transformer Y: Menggunakan gegelung dawai nikrom",
+          "textEn": "Transformer X: Use copper wire coil | Transformer Y: Use nichrome wire coil"
         },
         {
           "label": "B",
-          "text": "Transformer X: Menggunakan teras besi berlamina | Transformer Y: Menggunakan teras besi padu"
+          "text": "Transformer X: Menggunakan teras besi berlamina | Transformer Y: Menggunakan teras besi padu",
+          "textEn": "Transformer X: Use laminated iron core | Transformer Y: Use solid iron core"
         },
         {
           "label": "C",
-          "text": "Transformer X: Menggunakan teras besi keluli | Transformer Y: Menggunakan teras besi lembut"
+          "text": "Transformer X: Menggunakan teras besi keluli | Transformer Y: Menggunakan teras besi lembut",
+          "textEn": "Transformer X: Use steel iron core | Transformer Y: Use soft iron core"
         },
         {
           "label": "D",
-          "text": "Transformer X: Menggunakan diameter dawai gegelung lebih besar | Transformer Y: Menggunakan diameter dawai gegelung lebih kecil"
+          "text": "Transformer X: Menggunakan diameter dawai gegelung lebih besar | Transformer Y: Menggunakan diameter dawai gegelung lebih kecil",
+          "textEn": "Transformer X: Use diameter of coil wire is bigger | Transformer Y: Use diameter of coil wire is smaller"
         }
       ],
       "correctAnswer": "C",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 33,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 26 shows two transformers X and Y that have different output voltage. The number of turns of the coil is the same for both transformers.\n\nDiagram 26: Transformer X — input 240 V, output 450 V | Transformer Y — input 240 V, output 480 V\n\nWhich pair of factors is correct?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-37",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Menggunakan lengan robotik"
+          "text": "Menggunakan lengan robotik",
+          "textEn": "Use robotic arms"
         },
         {
           "label": "B",
-          "text": "Menggunakan forsep"
+          "text": "Menggunakan forsep",
+          "textEn": "Use forcep"
         },
         {
           "label": "C",
-          "text": "Memakai lencana simbol radioaktif"
+          "text": "Memakai lencana simbol radioaktif",
+          "textEn": "Wear a radioactive symbol badge"
         },
         {
           "label": "D",
-          "text": "Menyimpan bahan dalam bekas logam"
+          "text": "Menyimpan bahan dalam bekas logam",
+          "textEn": "Keep substance inside metal container"
         }
       ],
       "correctAnswer": "A",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 37,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A strong radioactive substance in a solid state needs to be transferred from an experiment site to a store container.\n\nWhich is the best safety precaution to handle the situation?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-38",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bahagian: Moderator grafit | Fungsi: Menurunkan suhu reaktor"
+          "text": "Bahagian: Moderator grafit | Fungsi: Menurunkan suhu reaktor",
+          "textEn": "Part: Graphite moderator | Function: Lower the temperature of reactor"
         },
         {
           "label": "B",
-          "text": "Bahagian: Rod kawalan boron | Fungsi: Memperlahankan kelajuan neutron"
+          "text": "Bahagian: Rod kawalan boron | Fungsi: Memperlahankan kelajuan neutron",
+          "textEn": "Part: Boron control rod | Function: Slower the speed of neutron"
         },
         {
           "label": "C",
-          "text": "Bahagian: Moderator grafit | Fungsi: Menghalang kebocoran sinar radioaktif"
+          "text": "Bahagian: Moderator grafit | Fungsi: Menghalang kebocoran sinar radioaktif",
+          "textEn": "Part: Graphite moderator | Function: Avoid the leakage of radioactive ray"
         },
         {
           "label": "D",
-          "text": "Bahagian: Rod kawalan boron | Fungsi: Serap neutron berlebihan"
+          "text": "Bahagian: Rod kawalan boron | Fungsi: Serap neutron berlebihan",
+          "textEn": "Part: Boron control rod | Function: Absorb the excessive neutron"
         }
       ],
       "correctAnswer": "D",
@@ -1540,8 +1740,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 38,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 30 shows a nuclear reactor to generate electrical energy.\n\nDiagram 30: Nuclear reactor — uranium rod, boron control rod, graphite moderator, water\n\nWhich of the following is the correct match?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-39",
@@ -1550,19 +1753,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Mengurangkan pemanasan global"
+          "text": "Mengurangkan pemanasan global",
+          "textEn": "Reduces global warming"
         },
         {
           "label": "B",
-          "text": "Tenaga yang boleh diperbaharui"
+          "text": "Tenaga yang boleh diperbaharui",
+          "textEn": "Energy which is renewable"
         },
         {
           "label": "C",
-          "text": "Kurang impak persekitaran"
+          "text": "Kurang impak persekitaran",
+          "textEn": "Less environmental impact"
         },
         {
           "label": "D",
-          "text": "Kos sumber yang tinggi"
+          "text": "Kos sumber yang tinggi",
+          "textEn": "High cost source"
         }
       ],
       "correctAnswer": "C",
@@ -1593,8 +1800,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 39,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the advantage of using nuclear fuel compared to fossil fuels to generate electrical energy?"
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-40",
@@ -1603,19 +1813,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kripton"
+          "text": "Kripton",
+          "textEn": "Krypton"
         },
         {
           "label": "B",
-          "text": "Barium"
+          "text": "Barium",
+          "textEn": "Barium"
         },
         {
           "label": "C",
-          "text": "Hidrogen"
+          "text": "Hidrogen",
+          "textEn": "Hydrogen"
         },
         {
           "label": "D",
-          "text": "Uranium"
+          "text": "Uranium",
+          "textEn": "Uranium"
         }
       ],
       "correctAnswer": "C",
@@ -1646,11 +1860,18 @@
       "sourceRef": {
         "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
         "questionNo": 40,
-        "file": "01_KSsSPM_Fizik2021_K1.pdf"
-      }
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following involves in the nuclear fusion?"
     }
   ],
-  "packVersion": "2.48.0",
+  "packVersion": "2.55.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     4,
