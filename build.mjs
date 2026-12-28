@@ -70,6 +70,38 @@ function productAssets(slug) {
   return res;
 }
 
+/* Word-safe truncation for meta descriptions: never cut mid-word. */
+function clampText(s, max) {
+  const t = String(s).replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const window = t.slice(0, max);
+  const re = /[.!?](?=\s|$)/g;
+  let m;
+  let sentenceEnd = -1;
+  while ((m = re.exec(window)) !== null) {
+    if (m.index + 1 >= max * 0.6) sentenceEnd = m.index + 1;
+  }
+  if (sentenceEnd > 0) return t.slice(0, sentenceEnd).trim();
+  const cut = t.slice(0, max + 1);
+  const sp = cut.lastIndexOf(' ');
+  const body = sp > max * 0.6 ? cut.slice(0, sp) : t.slice(0, max);
+  return `${body.replace(/[\s.,;:—–-]+$/, '')}…`;
+}
+
+/* Screenshots. products.json may pin an explicit ordered list with alt text and
+   intrinsic size; otherwise fall back to whatever shot-* files sit in the folder. */
+function productScreens(p, a) {
+  if (Array.isArray(p.screens) && p.screens.length) {
+    return p.screens.map(s => ({
+      url: `/assets/products/${p.slug}/${s.file}`,
+      alt: s.alt || `${p.name} screenshot`,
+      w: s.w || null,
+      h: s.h || null,
+    }));
+  }
+  return a.shots.map((url, i) => ({ url, alt: `${p.name} screenshot ${i + 1}`, w: null, h: null }));
+}
+
 /* --------------------------------------------------------------- templates */
 const NAV = [
   ['/apps/', 'Apps'],
@@ -88,8 +120,9 @@ const ICON = {
   puzzle: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3.5a1.8 1.8 0 013.6 0V5h2.2A1.8 1.8 0 0114 6.8h1.3a1.8 1.8 0 010 3.6H14v2.4a1.8 1.8 0 01-1.8 1.8H10v1.3a1.8 1.8 0 01-3.6 0V14H4.8A1.8 1.8 0 013 12.2V9.8h1.3a1.8 1.8 0 000-3.6H3V4.8A1.8 1.8 0 014.8 3H7v.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
 };
 
-function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex }) {
+function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt }) {
   const canonical = `${DOMAIN}${canonicalPath}`;
+  const ogImg = ogImage ? `${DOMAIN}${ogImage}` : OG_IMAGE;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -104,14 +137,14 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${ogType}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${OG_IMAGE}">
+  <meta property="og:image" content="${ogImg}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="${esc(ogTitle || title)}">
+  <meta property="og:image:alt" content="${esc(ogImageAlt || ogTitle || title)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(ogTitle || title)}">
   <meta name="twitter:description" content="${esc(description)}">
-  <meta name="twitter:image" content="${OG_IMAGE}">
+  <meta name="twitter:image" content="${ogImg}">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/styles.css">${jsonld ? `\n  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
   <!-- Google tag (gtag.js) — GA4 ${GA_ID} -->
@@ -197,9 +230,10 @@ function storeButton(p, size = '') {
 
 function card(p, { withShot = false } = {}) {
   const a = productAssets(p.slug);
+  const cover = productScreens(p, a)[0];
   const href = `/${p.section}/${p.slug}/`;
-  return `        <article class="card${withShot && a.shots.length ? ' card--media' : ''}">
-${withShot && a.shots.length ? `          <img class="card__shot" src="${a.shots[0]}" alt="Screenshot of ${esc(p.name)}" loading="lazy" decoding="async">` : ''}
+  return `        <article class="card${withShot && cover ? ' card--media' : ''}">
+${withShot && cover ? `          <img class="card__shot" src="${cover.url}" alt="${esc(cover.alt)}"${cover.w ? ` width="${cover.w}" height="${cover.h}"` : ''} loading="lazy" decoding="async">` : ''}
           <div class="card__head">
             <img class="card__icon" src="${a.icon}" alt="${esc(p.name)} app icon" width="54" height="54" loading="lazy" decoding="async">
             <div>
@@ -615,17 +649,19 @@ ${footer()}`);
 function productPage(p) {
   const a = productAssets(p.slug);
   const path_ = `/${p.section}/${p.slug}/`;
+  const screens = productScreens(p, a);
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'SoftwareApplication',
         name: p.name,
-        applicationCategory: p.type === 'Game' ? 'GameApplication' : 'UtilitiesApplication',
+        applicationCategory: p.applicationCategory || (p.type === 'Game' ? 'GameApplication' : 'UtilitiesApplication'),
         operatingSystem: 'Android',
         url: `${DOMAIN}${path_}`,
         image: `${DOMAIN}${a.icon}`,
         description: p.tagline,
+        screenshot: screens.length ? screens.map(s => `${DOMAIN}${s.url}`) : undefined,
         publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       },
@@ -651,10 +687,12 @@ function productPage(p) {
 
   return `${head({
     title: `${p.name} — ${p.type} for Android · ${BRAND}`,
-    description: `${p.tagline} ${p.intro}`.slice(0, 158),
+    description: clampText(`${p.tagline} ${p.intro}`, 158),
     canonicalPath: path_,
     ogTitle: p.name,
     ogType: 'product',
+    ogImage: p.ogImage,
+    ogImageAlt: p.ogImage ? `${p.name} — ${p.tagline}` : undefined,
     jsonld: ld,
   })}
 ${header(`/${p.section}/`)}
@@ -679,12 +717,12 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Ap
         </div>
       </div>
     </section>
-${a.shots.length ? `
+${screens.length ? `
     <section class="section section--tight section--surface">
       <div class="container">
         <h2 class="section__title" style="font-size:1.125rem;">Screenshots</h2>
         <div class="shots">
-${a.shots.map((s, i) => `          <img src="${s}" alt="${esc(p.name)} screenshot ${i + 1}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
+${screens.map((s, i) => `          <img src="${s.url}" alt="${esc(s.alt)}"${s.w ? ` width="${s.w}" height="${s.h}"` : ''} loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
         </div>
       </div>
     </section>

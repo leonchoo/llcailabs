@@ -174,6 +174,40 @@
       "status": "live",
       "tagline": "Scan receipts and track expenses — on your device.",
       "intro": "Photograph a receipt, let SnapLedger pick out the useful details, review them, and save the expense. Core tracking works offline and needs no account.",
+      "applicationCategory": "FinanceApplication",
+      "ogImage": "/assets/og/snapledger.png",
+      "screens": [
+        {
+          "file": "shot-1.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "SnapLedger review screen showing OCR-filled merchant, date, total, category and payment method"
+        },
+        {
+          "file": "shot-2.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "SnapLedger home screen with this month's total spending and category bars"
+        },
+        {
+          "file": "shot-3.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "SnapLedger quick-add sheet for typing an expense without a receipt"
+        },
+        {
+          "file": "shot-4.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "SnapLedger expense list grouped by day with search by merchant or category"
+        },
+        {
+          "file": "shot-5.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "SnapLedger statistics screen with category breakdown, top merchants and a spending calendar"
+        }
+      ],
       "features": [
         "On-device text recognition pulls merchant, date, total, category and payment method from a receipt",
         "You review and edit the extracted fields before anything is saved",
