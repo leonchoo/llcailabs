@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Boleh dibuang ke dalam singki: R, S — Tidak boleh dibuang ke dalam singki: P, Q"
+          "text": "Boleh dibuang ke dalam singki: R, S — Tidak boleh dibuang ke dalam singki: P, Q",
+          "textEn": "Substances that can be disposed of into the sink: R, S — Substances that cannot be disposed of into the sink: P, Q"
         },
         {
           "label": "B",
-          "text": "Boleh dibuang ke dalam singki: P, R — Tidak boleh dibuang ke dalam singki: Q, S"
+          "text": "Boleh dibuang ke dalam singki: P, R — Tidak boleh dibuang ke dalam singki: Q, S",
+          "textEn": "Substances that can be disposed of into the sink: P, R — Substances that cannot be disposed of into the sink: Q, S"
         },
         {
           "label": "C",
-          "text": "Boleh dibuang ke dalam singki: Q, S — Tidak boleh dibuang ke dalam singki: P, R"
+          "text": "Boleh dibuang ke dalam singki: Q, S — Tidak boleh dibuang ke dalam singki: P, R",
+          "textEn": "Substances that can be disposed of into the sink: Q, S — Substances that cannot be disposed of into the sink: P, R"
         },
         {
           "label": "D",
-          "text": "Boleh dibuang ke dalam singki: Q, R — Tidak boleh dibuang ke dalam singki: P, S"
+          "text": "Boleh dibuang ke dalam singki: Q, R — Tidak boleh dibuang ke dalam singki: P, S",
+          "textEn": "Substances that can be disposed of into the sink: Q, R — Substances that cannot be disposed of into the sink: P, S"
         }
       ],
       "correctAnswer": "A",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 1,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 1 shows the waste substances of an experiment: P — hydrogen peroxide, Q — nutrient agar, R — cultured drink, S — limewater.\n\nWhich of the following pairs are correct?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-02",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Cat"
+          "text": "Cat",
+          "textEn": "Paint"
         },
         {
           "label": "B",
-          "text": "Kain"
+          "text": "Kain",
+          "textEn": "Cloth"
         },
         {
           "label": "C",
-          "text": "Minyak masak"
+          "text": "Minyak masak",
+          "textEn": "Cooking oil"
         },
         {
           "label": "D",
-          "text": "Peralatan elektrik"
+          "text": "Peralatan elektrik",
+          "textEn": "Electrical appliances"
         }
       ],
       "correctAnswer": "B",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 2,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 2 shows a type of fire extinguisher labelled AIR / WATER.\n\nWhich of the following substances is suitable to be extinguished by the fire extinguisher?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-03",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Meningkatkan daya pernafasan pada salur pernafasan"
+          "text": "Meningkatkan daya pernafasan pada salur pernafasan",
+          "textEn": "To increase breathing force in the respiratory tract"
         },
         {
           "label": "B",
-          "text": "Meningkatkan diameter salur pernafasan"
+          "text": "Meningkatkan diameter salur pernafasan",
+          "textEn": "To increase the diameter of the respiratory tract"
         },
         {
           "label": "C",
-          "text": "Meningkatkan tekanan di dalam peparu"
+          "text": "Meningkatkan tekanan di dalam peparu",
+          "textEn": "To increase pressure in the lungs"
         },
         {
           "label": "D",
-          "text": "Meningkatkan isi padu udara di dalam peparu"
+          "text": "Meningkatkan isi padu udara di dalam peparu",
+          "textEn": "To increase air volume in the lungs"
         }
       ],
       "correctAnswer": "C",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 3,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "While performing Heimlich Manoeuvre, the area between the navel and below the ribs need to be pressed and jerked upwards with quick force.\n\nWhy is that action taken?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-04",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Lakukan tekanan dada sehingga ayahnya sedar"
+          "text": "Lakukan tekanan dada sehingga ayahnya sedar",
+          "textEn": "Perform chest compression until his father is conscious"
         },
         {
           "label": "B",
-          "text": "Ubah kedudukan badan ayahnya kepada keadaan mengiring"
+          "text": "Ubah kedudukan badan ayahnya kepada keadaan mengiring",
+          "textEn": "Change his father's body position on his side"
         },
         {
           "label": "C",
-          "text": "Dongakkan kepala ayahnya ke belakang dan angkat dagunya"
+          "text": "Dongakkan kepala ayahnya ke belakang dan angkat dagunya",
+          "textEn": "Tilt his father's head back and lift his chin"
         },
         {
           "label": "D",
-          "text": "Bangun dan condongkan badan ayahnya sedikit ke depan"
+          "text": "Bangun dan condongkan badan ayahnya sedikit ke depan",
+          "textEn": "Rise and lean his father's body slightly to the front"
         }
       ],
       "correctAnswer": "B",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 4,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Ali and his father are watching television at home. Suddenly, his father had a heart attack, fainted and could not breathe.\n\nAli has performed Cardiopulmonary Resuscitation (CPR) on his father until he can breathe again but he is still unconscious.\n\nWhat does Ali need to do?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-05",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Hipertensi"
+          "text": "Hipertensi",
+          "textEn": "Hypertension"
         },
         {
           "label": "B",
-          "text": "Keracunan darah"
+          "text": "Keracunan darah",
+          "textEn": "Blood poisoning"
         },
         {
           "label": "C",
-          "text": "Kegagalan dalam sistem pernafasan"
+          "text": "Kegagalan dalam sistem pernafasan",
+          "textEn": "Failure in respiratory system"
         },
         {
           "label": "D",
-          "text": "Kekurangan oksigen dalam darah"
+          "text": "Kekurangan oksigen dalam darah",
+          "textEn": "Lack of oxygen in blood"
         }
       ],
       "correctAnswer": "A",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 5,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 3 shows a blood pressure reading of a patient, which is 150 / 95 mmHg.\n\nWhat will happen to the patient if the reading continues constantly?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-06",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kurang jisim badan"
+          "text": "Kurang jisim badan",
+          "textEn": "Underweight"
         },
         {
           "label": "B",
-          "text": "Jisim badan unggul"
+          "text": "Jisim badan unggul",
+          "textEn": "Desirable weight"
         },
         {
           "label": "C",
-          "text": "Berlebihan jisim badan"
+          "text": "Berlebihan jisim badan",
+          "textEn": "Overweight"
         },
         {
           "label": "D",
-          "text": "Obes"
+          "text": "Obes",
+          "textEn": "Obese"
         }
       ],
       "correctAnswer": "B",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 6,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Ariana has a height of 1.54 m and mass of 55 kg.\n\nBMI = Body mass (kg) ÷ (Height)² (m²)\nBMI categories: < 18.5 — Underweight; 18.5 – 24.9 — Desirable weight; 25.0 – 29.9 — Overweight; ≥ 30.0 — Obese.\n\nWhat is the category of Ariana's Body Mass Index (BMI)?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-07",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Perlombongan"
+          "text": "Perlombongan",
+          "textEn": "Mining"
         },
         {
           "label": "B",
-          "text": "Penyahhutanan"
+          "text": "Penyahhutanan",
+          "textEn": "Deforestation"
         },
         {
           "label": "C",
-          "text": "Pembuangan sisa"
+          "text": "Pembuangan sisa",
+          "textEn": "Waste disposal"
         },
         {
           "label": "D",
-          "text": "Pembakaran terbuka"
+          "text": "Pembakaran terbuka",
+          "textEn": "Open burning"
         }
       ],
       "correctAnswer": "B",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 7,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information shows the effects of human activities: habitat destruction, soil erosion, flash flood.\n\nWhich of the following is the cause of the situations above?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-08",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "22 + X"
+          "text": "22 + X",
+          "textEn": "22 + X"
         },
         {
           "label": "B",
-          "text": "22 + Y"
+          "text": "22 + Y",
+          "textEn": "22 + Y"
         },
         {
           "label": "C",
-          "text": "44 + XX"
+          "text": "44 + XX",
+          "textEn": "44 + XX"
         },
         {
           "label": "D",
-          "text": "44 + XY"
+          "text": "44 + XY",
+          "textEn": "44 + XY"
         }
       ],
       "correctAnswer": "C",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 8,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the chromosome of a child when an ovum is fertilised by sperm which carries 22 + X chromosome?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-09",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Albinisme"
+          "text": "Albinisme",
+          "textEn": "Albinism"
         },
         {
           "label": "B",
-          "text": "Hemofilia"
+          "text": "Hemofilia",
+          "textEn": "Haemophilia"
         },
         {
           "label": "C",
-          "text": "Anemia sel sabit"
+          "text": "Anemia sel sabit",
+          "textEn": "Sickle cell anaemia"
         },
         {
           "label": "D",
-          "text": "Sindrom Turner"
+          "text": "Sindrom Turner",
+          "textEn": "Turner syndrome"
         }
       ],
       "correctAnswer": "D",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 9,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is caused by chromosome mutation?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-10",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1 : 1"
+          "text": "1 : 1",
+          "textEn": "1 : 1"
         },
         {
           "label": "B",
-          "text": "2 : 1"
+          "text": "2 : 1",
+          "textEn": "2 : 1"
         },
         {
           "label": "C",
-          "text": "3 : 1"
+          "text": "3 : 1",
+          "textEn": "3 : 1"
         },
         {
           "label": "D",
-          "text": "1 : 3"
+          "text": "1 : 3",
+          "textEn": "1 : 3"
         }
       ],
       "correctAnswer": "A",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 10,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information shows that Amir who has dimples married to Amira who does not have dimples. Parent : Dd × dd.\n\nWhat is the ratio of the number of children having dimples to the number of children who do not have dimples?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-11",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ketinggian"
+          "text": "Ketinggian",
+          "textEn": "Height"
         },
         {
           "label": "B",
-          "text": "Berat badan"
+          "text": "Berat badan",
+          "textEn": "Body weight"
         },
         {
           "label": "C",
-          "text": "Jenis cap jari"
+          "text": "Jenis cap jari",
+          "textEn": "Type of fingerprint"
         },
         {
           "label": "D",
-          "text": "Saiz tapak kaki"
+          "text": "Saiz tapak kaki",
+          "textEn": "Size of sole of the feet"
         }
       ],
       "correctAnswer": "C",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 11,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 4 shows a bar chart representing a type of variation. The bar chart shows the number of students for four separate and discontinuous categories of traits.\n\nWhich trait is represented by Diagram 4?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-12",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Mengurangkan geseran"
+          "text": "Mengurangkan geseran",
+          "textEn": "Reduces friction"
         },
         {
           "label": "B",
-          "text": "Bertindak sebagai pelincir"
+          "text": "Bertindak sebagai pelincir",
+          "textEn": "Acts as a lubricant"
         },
         {
           "label": "C",
-          "text": "Membekalkan nutrien"
+          "text": "Membekalkan nutrien",
+          "textEn": "Provides nutrients"
         },
         {
           "label": "D",
-          "text": "Memindahkan daya pengecutan otot"
+          "text": "Memindahkan daya pengecutan otot",
+          "textEn": "Transfers muscle contraction force"
         }
       ],
       "correctAnswer": "A",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 12,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 5 shows a cross-section of a joint. The part labelled X is the cartilage that lines the end of the bone at the joint surface.\n\nWhat is the function of the part labelled X?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-13",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Mempunyai rangka dalam"
+          "text": "Mempunyai rangka dalam",
+          "textEn": "Has an internal skeleton"
         },
         {
           "label": "B",
-          "text": "Mempunyai rangka hidrostatik"
+          "text": "Mempunyai rangka hidrostatik",
+          "textEn": "Has hydrostatic skeleton"
         },
         {
           "label": "C",
-          "text": "Lengkung pertumbuhannya adalah berperingkat"
+          "text": "Lengkung pertumbuhannya adalah berperingkat",
+          "textEn": "Its growth curve is in stages"
         },
         {
           "label": "D",
-          "text": "Badannya terdiri daripada lapisan kitin"
+          "text": "Badannya terdiri daripada lapisan kitin",
+          "textEn": "The body is made up of chitin layer"
         }
       ],
       "correctAnswer": "B",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 13,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 6 shows a type of animal, which is a starfish.\n\nWhich of the following statements is correct about the animal?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-14",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pankreas"
+          "text": "Pankreas",
+          "textEn": "Pancreas"
         },
         {
           "label": "B",
-          "text": "Adrenal"
+          "text": "Adrenal",
+          "textEn": "Adrenal"
         },
         {
           "label": "C",
-          "text": "Tiroid"
+          "text": "Tiroid",
+          "textEn": "Thyroid"
         },
         {
           "label": "D",
-          "text": "Ovari"
+          "text": "Ovari",
+          "textEn": "Ovary"
         }
       ],
       "correctAnswer": "A",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 14,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which endocrine gland controls the sugar level in blood?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-15",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Mempercepatkan penuaan"
+          "text": "Mempercepatkan penuaan",
+          "textEn": "Rapid aging"
         },
         {
           "label": "B",
-          "text": "Mengalami kerosakan otak"
+          "text": "Mengalami kerosakan otak",
+          "textEn": "Experiencing brain damage"
         },
         {
           "label": "C",
-          "text": "Menyebabkan penyakit jantung"
+          "text": "Menyebabkan penyakit jantung",
+          "textEn": "Causes heart disease"
         },
         {
           "label": "D",
-          "text": "Menyebabkan penghantaran impuls menjadi lambat"
+          "text": "Menyebabkan penghantaran impuls menjadi lambat",
+          "textEn": "Causes impulse transmission to be slow"
         }
       ],
       "correctAnswer": "D",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 15,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the effect of excessive consumption of alcohol on body coordination?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-16",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Atom, molekul dan ion"
+          "text": "Atom, molekul dan ion",
+          "textEn": "Atom, molecule and ion"
         },
         {
           "label": "B",
-          "text": "Molekul, proton dan neutron"
+          "text": "Molekul, proton dan neutron",
+          "textEn": "Molecule, proton and neutron"
         },
         {
           "label": "C",
-          "text": "Proton, neutron dan elektron"
+          "text": "Proton, neutron dan elektron",
+          "textEn": "Proton, neutron and electron"
         },
         {
           "label": "D",
-          "text": "Elektron, ion dan atom"
+          "text": "Elektron, ion dan atom",
+          "textEn": "Electron, ion and atom"
         }
       ],
       "correctAnswer": "A",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 16,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Matter consists of tiny and discrete particles.\n\nWhat are the three types of particles that form matter?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-17",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kumpulan 1, Kala 2"
+          "text": "Kumpulan 1, Kala 2",
+          "textEn": "Group 1, Period 2"
         },
         {
           "label": "B",
-          "text": "Kumpulan 14, Kala 2"
+          "text": "Kumpulan 14, Kala 2",
+          "textEn": "Group 14, Period 2"
         },
         {
           "label": "C",
-          "text": "Kumpulan 13, Kala 3"
+          "text": "Kumpulan 13, Kala 3",
+          "textEn": "Group 13, Period 3"
         },
         {
           "label": "D",
-          "text": "Kumpulan 16, Kala 3"
+          "text": "Kumpulan 16, Kala 3",
+          "textEn": "Group 16, Period 3"
         }
       ],
       "correctAnswer": "D",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 17,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 7 shows an element X in the Modern Periodic Table of Elements. Element X has a proton number of 16 and a nucleon number of 32.\n\nWhich is the correct location in the Modern Periodic Table of Elements for the element shown in Diagram 7? (The location is stated as group and period.)"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-18",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Iodin-131"
+          "text": "Iodin-131",
+          "textEn": "Iodine-131"
         },
         {
           "label": "B",
-          "text": "Natrium-24"
+          "text": "Natrium-24",
+          "textEn": "Sodium-24"
         },
         {
           "label": "C",
-          "text": "Fosforus-32"
+          "text": "Fosforus-32",
+          "textEn": "Phosphorus-32"
         },
         {
           "label": "D",
-          "text": "Karbon-14"
+          "text": "Karbon-14",
+          "textEn": "Carbon-14"
         }
       ],
       "correctAnswer": "C",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 18,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following isotopes is used to study the rate of absorption of fertiliser in plants?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-19",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Kuat"
+          "text": "Kuat",
+          "textEn": "Strong"
         },
         {
           "label": "B",
-          "text": "Ringan"
+          "text": "Ringan",
+          "textEn": "Light"
         },
         {
           "label": "C",
-          "text": "Berkilat"
+          "text": "Berkilat",
+          "textEn": "Shiny"
         },
         {
           "label": "D",
-          "text": "Keras"
+          "text": "Keras",
+          "textEn": "Hard"
         }
       ],
       "correctAnswer": "C",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 19,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is a characteristic of pewter that makes it suitable to be made as decorative items?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-20",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pengoksidaan"
+          "text": "Pengoksidaan",
+          "textEn": "Oxidation"
         },
         {
           "label": "B",
-          "text": "Peneutralan"
+          "text": "Peneutralan",
+          "textEn": "Neutralisation"
         },
         {
           "label": "C",
-          "text": "Pempolimeran"
+          "text": "Pempolimeran",
+          "textEn": "Polymerisation"
         },
         {
           "label": "D",
-          "text": "Penyahpolimeran"
+          "text": "Penyahpolimeran",
+          "textEn": "Depolymerisation"
         }
       ],
       "correctAnswer": "C",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 20,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 8 shows a process to produce polymer substance, which is monomers join together to form a long chain.\n\nWhat is process R?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-21",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Karbon"
+          "text": "Karbon",
+          "textEn": "Carbon"
         },
         {
           "label": "B",
-          "text": "Naftalena"
+          "text": "Naftalena",
+          "textEn": "Naphthalene"
         },
         {
           "label": "C",
-          "text": "Sulfur"
+          "text": "Sulfur",
+          "textEn": "Sulphur"
         },
         {
           "label": "D",
-          "text": "Alkohol"
+          "text": "Alkohol",
+          "textEn": "Alcohol"
         }
       ],
       "correctAnswer": "C",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 21,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Car tyre made from natural rubber becomes soft and sticky during hot weather. This problem can be solved by heating natural rubber with substance P.\n\nWhat is P?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-22",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pecutan"
+          "text": "Pecutan",
+          "textEn": "Acceleration"
         },
         {
           "label": "B",
-          "text": "Halaju"
+          "text": "Halaju",
+          "textEn": "Velocity"
         },
         {
           "label": "C",
-          "text": "Laju"
+          "text": "Laju",
+          "textEn": "Speed"
         },
         {
           "label": "D",
-          "text": "Sesaran"
+          "text": "Sesaran",
+          "textEn": "Displacement"
         }
       ],
       "correctAnswer": "D",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 22,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the information that can be obtained from the area under a velocity-time graph?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-23",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "4.9 m s⁻¹"
+          "text": "4.9 m s⁻¹",
+          "textEn": "4.9 m s⁻¹"
         },
         {
           "label": "B",
-          "text": "9.8 m s⁻¹"
+          "text": "9.8 m s⁻¹",
+          "textEn": "9.8 m s⁻¹"
         },
         {
           "label": "C",
-          "text": "11.8 m s⁻¹"
+          "text": "11.8 m s⁻¹",
+          "textEn": "11.8 m s⁻¹"
         },
         {
           "label": "D",
-          "text": "19.6 m s⁻¹"
+          "text": "19.6 m s⁻¹",
+          "textEn": "19.6 m s⁻¹"
         }
       ],
       "correctAnswer": "D",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 23,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A durian falls from its tree. The durian takes 2 seconds to reach the ground.\n\nGravitational acceleration = (Final velocity – Initial velocity) ÷ Time\n\nWhat is the final velocity of the fruit if the gravitational acceleration is 9.8 m s⁻²?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-24",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Memutarkan payung basah untuk mengeringkannya"
+          "text": "Memutarkan payung basah untuk mengeringkannya",
+          "textEn": "Spinning wet umbrella to dry it"
         },
         {
           "label": "B",
-          "text": "Kapal terbang mempunyai sayap berbentuk aerofoil"
+          "text": "Kapal terbang mempunyai sayap berbentuk aerofoil",
+          "textEn": "Aeroplane has aerofoil shaped wings"
         },
         {
           "label": "C",
-          "text": "Bumbung rumah terangkat semasa ribut"
+          "text": "Bumbung rumah terangkat semasa ribut",
+          "textEn": "The house roof is lifted during a storm"
         },
         {
           "label": "D",
-          "text": "Pergerakan kapal layar di lautan"
+          "text": "Pergerakan kapal layar di lautan",
+          "textEn": "The movement of a sailing ship in the ocean"
         }
       ],
       "correctAnswer": "A",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 24,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following shows the inertia effect in daily life?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-25",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pelakuran nukleus"
+          "text": "Pelakuran nukleus",
+          "textEn": "Nuclear fusion"
         },
         {
           "label": "B",
-          "text": "Pembelahan nukleus"
+          "text": "Pembelahan nukleus",
+          "textEn": "Nuclear fission"
         },
         {
           "label": "C",
-          "text": "Pereputan radioaktif"
+          "text": "Pereputan radioaktif",
+          "textEn": "Radioactive decay"
         },
         {
           "label": "D",
-          "text": "Pembedilan nukleus"
+          "text": "Pembedilan nukleus",
+          "textEn": "Nuclear bombardment"
         }
       ],
       "correctAnswer": "B",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 25,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 9 shows a process that happens in nuclear reactor: a neutron hits a uranium nucleus, the nucleus splits into two smaller nuclei while releasing new neutrons.\n\nWhat is the process?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-26",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bakteria"
+          "text": "Bakteria",
+          "textEn": "Bacteria"
         },
         {
           "label": "B",
-          "text": "Kulat"
+          "text": "Kulat",
+          "textEn": "Fungi"
         },
         {
           "label": "C",
-          "text": "Alga"
+          "text": "Alga",
+          "textEn": "Algae"
         },
         {
           "label": "D",
-          "text": "Virus"
+          "text": "Virus",
+          "textEn": "Virus"
         }
       ],
       "correctAnswer": "A",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 26,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 10 shows a type of animal, which is a goat.\n\nWhat is the microorganism that helps in its digestive system?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-27",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "7.84 kJ g⁻¹"
+          "text": "7.84 kJ g⁻¹",
+          "textEn": "7.84 kJ g⁻¹"
         },
         {
           "label": "B",
-          "text": "8.12 kJ g⁻¹"
+          "text": "8.12 kJ g⁻¹",
+          "textEn": "8.12 kJ g⁻¹"
         },
         {
           "label": "C",
-          "text": "15.86 kJ g⁻¹"
+          "text": "15.86 kJ g⁻¹",
+          "textEn": "15.86 kJ g⁻¹"
         },
         {
           "label": "D",
-          "text": "15.96 kJ g⁻¹"
+          "text": "15.96 kJ g⁻¹",
+          "textEn": "15.96 kJ g⁻¹"
         }
       ],
       "correctAnswer": "A",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 27,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 1 shows the results of an experiment to determine the calorific value of a food sample: mass of food sample 0.3 g, mass of water 20 g, initial temperature of water 29 °C, final temperature of water 57 °C.\n\nCalorific value = (4.2 J g⁻¹ °C⁻¹ × Mass of water (g) × Change in water temperature (°C)) ÷ (Mass of food sample (g) × 1000)\n\nWhat is the calorific value for the food sample?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-29",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Zink"
+          "text": "Zink",
+          "textEn": "Zinc"
         },
         {
           "label": "B",
-          "text": "Boron"
+          "text": "Boron",
+          "textEn": "Boron"
         },
         {
           "label": "C",
-          "text": "Nitrogen"
+          "text": "Nitrogen",
+          "textEn": "Nitrogen"
         },
         {
           "label": "D",
-          "text": "Mangan"
+          "text": "Mangan",
+          "textEn": "Manganese"
         }
       ],
       "correctAnswer": "C",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 29,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which element is a macronutrient?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-30",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bersifat mesra alam"
+          "text": "Bersifat mesra alam",
+          "textEn": "Environmental friendly"
         },
         {
           "label": "B",
-          "text": "Tidak terbiodegradasi"
+          "text": "Tidak terbiodegradasi",
+          "textEn": "Non-biodegradable"
         },
         {
           "label": "C",
-          "text": "Tidak termusnah oleh haba"
+          "text": "Tidak termusnah oleh haba",
+          "textEn": "Does not destroy by heat"
         },
         {
           "label": "D",
-          "text": "Bertindak balas dengan bahan kimia"
+          "text": "Bertindak balas dengan bahan kimia",
+          "textEn": "React with chemical substance"
         }
       ],
       "correctAnswer": "B",
@@ -1540,8 +1740,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 30,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 12 shows an object, which is a plastic bag.\n\nWhy does this object need to be recycled?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-31",
@@ -1550,19 +1753,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Pencemaran terma"
+          "text": "Pencemaran terma",
+          "textEn": "Thermal pollution"
         },
         {
           "label": "B",
-          "text": "Pencemaran udara"
+          "text": "Pencemaran udara",
+          "textEn": "Air pollution"
         },
         {
           "label": "C",
-          "text": "Pencemaran air"
+          "text": "Pencemaran air",
+          "textEn": "Water pollution"
         },
         {
           "label": "D",
-          "text": "Pencemaran bau"
+          "text": "Pencemaran bau",
+          "textEn": "Smell pollution"
         }
       ],
       "correctAnswer": "C",
@@ -1593,8 +1800,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 31,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A farmer owns a farm near a river. Every evening, he sprays his crops with a type of pesticide to ensure his crops grow healthily.\n\nBased on the situation above, what is the possible type of pollution that might occur if the pesticide is not used correctly?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-32",
@@ -1603,19 +1813,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.25 cm³ s⁻¹"
+          "text": "0.25 cm³ s⁻¹",
+          "textEn": "0.25 cm³ s⁻¹"
         },
         {
           "label": "B",
-          "text": "0.33 cm³ s⁻¹"
+          "text": "0.33 cm³ s⁻¹",
+          "textEn": "0.33 cm³ s⁻¹"
         },
         {
           "label": "C",
-          "text": "0.80 cm³ s⁻¹"
+          "text": "0.80 cm³ s⁻¹",
+          "textEn": "0.80 cm³ s⁻¹"
         },
         {
           "label": "D",
-          "text": "1.68 cm³ s⁻¹"
+          "text": "1.68 cm³ s⁻¹",
+          "textEn": "1.68 cm³ s⁻¹"
         }
       ],
       "correctAnswer": "A",
@@ -1646,8 +1860,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 32,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 2 shows the results of a reaction between metal and water. The volume of gas at 0 s, 15 s, 30 s, 45 s, 60 s, 75 s, 90 s, 105 s and 120 s is 0, 12, 20, 24, 27, 29, 30, 30 and 30 cm³.\n\nAverage rate of reaction for the whole reaction = Total volume of gas ÷ Time taken\n\nBased on Table 2, what is the average rate of reaction for the whole reaction?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-33",
@@ -1656,19 +1873,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ester"
+          "text": "Ester",
+          "textEn": "Ester"
         },
         {
           "label": "B",
-          "text": "Sianida"
+          "text": "Sianida",
+          "textEn": "Cyanide"
         },
         {
           "label": "C",
-          "text": "Kalsium karbonat"
+          "text": "Kalsium karbonat",
+          "textEn": "Calcium carbonate"
         },
         {
           "label": "D",
-          "text": "Karbon dioksida"
+          "text": "Karbon dioksida",
+          "textEn": "Carbon dioxide"
         }
       ],
       "correctAnswer": "A",
@@ -1699,8 +1920,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 33,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is an organic carbon compound?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-34",
@@ -1709,19 +1933,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Menyalakan kayu uji berbara"
+          "text": "Menyalakan kayu uji berbara",
+          "textEn": "Lights up a glowing wooden splinter"
         },
         {
           "label": "B",
-          "text": "Mempunyai takat didih yang tinggi"
+          "text": "Mempunyai takat didih yang tinggi",
+          "textEn": "Has a high boiling point"
         },
         {
           "label": "C",
-          "text": "Menyebabkan air kapur menjadi keruh"
+          "text": "Menyebabkan air kapur menjadi keruh",
+          "textEn": "Causes limewater to turn cloudy"
         },
         {
           "label": "D",
-          "text": "Bertindak balas dengan asid organik untuk menghasilkan ester"
+          "text": "Bertindak balas dengan asid organik untuk menghasilkan ester",
+          "textEn": "Reacts with organic acid to produce ester"
         }
       ],
       "correctAnswer": "D",
@@ -1752,8 +1980,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 34,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 13 shows a word equation of a chemical reaction: glucose + yeast → X + carbon dioxide.\n\nWhat is the characteristic of X?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-35",
@@ -1762,19 +1993,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Anod: Cl⁻ — Katod: Zn²⁺"
+          "text": "Anod: Cl⁻ — Katod: Zn²⁺",
+          "textEn": "Anode: Cl⁻ — Cathode: Zn²⁺"
         },
         {
           "label": "B",
-          "text": "Anod: Zn²⁺ — Katod: Cl⁻"
+          "text": "Anod: Zn²⁺ — Katod: Cl⁻",
+          "textEn": "Anode: Zn²⁺ — Cathode: Cl⁻"
         },
         {
           "label": "C",
-          "text": "Anod: Zn²⁺, H⁺ — Katod: Cl⁻, OH⁻"
+          "text": "Anod: Zn²⁺, H⁺ — Katod: Cl⁻, OH⁻",
+          "textEn": "Anode: Zn²⁺, H⁺ — Cathode: Cl⁻, OH⁻"
         },
         {
           "label": "D",
-          "text": "Anod: Cl⁻, OH⁻ — Katod: Zn²⁺, H⁺"
+          "text": "Anod: Cl⁻, OH⁻ — Katod: Zn²⁺, H⁺",
+          "textEn": "Anode: Cl⁻, OH⁻ — Cathode: Zn²⁺, H⁺"
         }
       ],
       "correctAnswer": "D",
@@ -1805,8 +2040,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 35,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diluted zinc chloride, ZnCl₂ solution is electrolysed using carbon electrodes.\n\nWhich ions are attracted to the anode and the cathode?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-36",
@@ -1815,19 +2053,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Isi padu elektrolit"
+          "text": "Isi padu elektrolit",
+          "textEn": "Volume of electrolyte"
         },
         {
           "label": "B",
-          "text": "Kedudukan logam dalam siri kereaktifan"
+          "text": "Kedudukan logam dalam siri kereaktifan",
+          "textEn": "Position of metal in the reactivity series"
         },
         {
           "label": "C",
-          "text": "Keelektropositifan logam"
+          "text": "Keelektropositifan logam",
+          "textEn": "Electropositivity of metals"
         },
         {
           "label": "D",
-          "text": "Kedudukan ion dalam siri elektrokimia"
+          "text": "Kedudukan ion dalam siri elektrokimia",
+          "textEn": "Position of ion in the electrochemical series"
         }
       ],
       "correctAnswer": "D",
@@ -1858,8 +2100,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 36,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 14 shows the information about electrolysis of an aqueous solution. The factors that affect the electrolysis of an aqueous solution are the concentration of ions in the electrolyte, the type of electrode used and Y.\n\nWhat is Y?"
     },
     {
       "canonicalQuestionId": "spm-sains-k1-2021-39",
@@ -1868,19 +2113,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.0025 N m⁻²"
+          "text": "0.0025 N m⁻²",
+          "textEn": "0.0025 N m⁻²"
         },
         {
           "label": "B",
-          "text": "1 N m⁻²"
+          "text": "1 N m⁻²",
+          "textEn": "1 N m⁻²"
         },
         {
           "label": "C",
-          "text": "40 N m⁻²"
+          "text": "40 N m⁻²",
+          "textEn": "40 N m⁻²"
         },
         {
           "label": "D",
-          "text": "400 N m⁻²"
+          "text": "400 N m⁻²",
+          "textEn": "400 N m⁻²"
         }
       ],
       "correctAnswer": "D",
@@ -1911,11 +2160,18 @@
       "sourceRef": {
         "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
         "questionNo": 39,
-        "file": "01_KSsSPM_SC2021.pdf"
-      }
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 17 shows a hydraulic system. The force applied is 20 N and the surface area of piston X is 0.05 m².\n\nPressure = Force ÷ Surface area\n\nWhat is the pressure produced by piston X?"
     }
   ],
-  "packVersion": "2.51.0",
+  "packVersion": "2.52.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     28,
