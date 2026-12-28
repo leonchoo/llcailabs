@@ -33,12 +33,12 @@ h1 { font-size: 28px; } h2 { margin-top: 32px; }
   </div>
 </header>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 26 September 2026</p>
+<p class="updated">Last updated: 28 December 2026</p>
 
 <p>SnapLedger ("we", "the app") is an offline-first expense tracker that processes receipt images entirely on your device. This policy explains what data we collect and what we do not.</p>
 
 <h2>What we collect</h2>
-<p><b>Nothing leaves your device.</b> SnapLedger does not have a server, does not require an account, and does not upload your receipts, expenses, or personal data to the internet.</p>
+<p><b>SnapLedger has no server and no account of ours.</b> Your receipts, expenses and personal data stay on your device by default. There are only two optional ways data can leave it, and both are under your control: banner ads (see AdMob below) and the optional Google Drive backup described in the next section.</p>
 
 <ul>
 <li><b>Receipt images</b> are stored only in your app's private storage.</li>
@@ -46,17 +46,27 @@ h1 { font-size: 28px; } h2 { margin-top: 32px; }
 <li><b>OCR processing</b> runs on-device via Google ML Kit. Images are not sent to any cloud OCR service.</li>
 </ul>
 
+<h2>Google Drive backup (optional, off by default)</h2>
+<p>If you sign in with your Google account inside SnapLedger, the app can upload a backup archive of your ledger to <b>your own Google Drive</b>. This is optional: the app works fully offline without it, weekly automatic backup stays off until you turn it on, and signing in only links the account.</p>
+<ul>
+<li><b>Where it goes:</b> a folder named "SnapLedger" in your own Google Drive. We never receive a copy — there is no LLC AI LABS server in the middle.</li>
+<li><b>What it contains:</b> your expense records, item lines, categories, recurring bills, settings and receipt images.</li>
+<li><b>Access scope:</b> the app requests only the Google Drive <b>drive.file</b> permission, which limits it to files it creates itself. It cannot see or modify any other file in your Drive.</li>
+<li><b>How long:</b> the five most recent backups are kept and older ones are pruned automatically. You can delete them yourself in Google Drive at any time, or sign out and turn the weekly backup off inside the app.</li>
+<li><b>Restoring:</b> backups are only read back when you explicitly tap "Restore from Drive". The default restore mode merges records and skips duplicates.</li>
+</ul>
+
 <h2>AdMob</h2>
 <p>SnapLedger shows banner ads via Google AdMob. AdMob may collect device identifiers and usage data to serve ads. See Google's privacy policy: https://policies.google.com/technologies/ads</p>
 
 <h2>Data you control</h2>
-<p>You can export your data as CSV or a local backup ZIP at any time from Settings. You can delete the app to remove all data.</p>
+<p>You can export your data as CSV or a local backup ZIP at any time from Settings. Google Drive backup is opt-in and can be switched off at any time; signing out of Google removes the app's access to your Drive. You can delete the app to remove all on-device data.</p>
 
 <h2>Children's privacy</h2>
 <p>SnapLedger is not directed at children under 13 and does not knowingly collect data.</p>
 
 <h2>Contact</h2>
-<p>Questions: llcai labs.</p>
+<p>Questions: llcailabs@gmail.com</p>
 <footer data-site-chrome="footer" style="border-top:1px solid #e4e9f2;background:#f6f8fb;margin-top:36px;">
   <div style="max-width:1200px;margin:0 auto;padding:22px 20px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;font:400 14px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#475569;">
     <span>&copy; 2026 LLC AI LABS. All rights reserved.</span>
