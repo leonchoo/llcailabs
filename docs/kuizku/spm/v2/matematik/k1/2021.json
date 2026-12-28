@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1 050 kilometer = 1.05 × 10⁻³ kilometer"
+          "text": "1 050 kilometer = 1.05 × 10⁻³ kilometer",
+          "textEn": "1 050 kilometre = 1.05 × 10⁻³ kilometre"
         },
         {
           "label": "B",
-          "text": "0.75 teraliter = 7.5 × 10¹ teraliter"
+          "text": "0.75 teraliter = 7.5 × 10¹ teraliter",
+          "textEn": "0.75 teralitre = 7.5 × 10¹ teralitre"
         },
         {
           "label": "C",
-          "text": "0.089 femtometer = 8.9 × 10⁻¹ femtometer"
+          "text": "0.089 femtometer = 8.9 × 10⁻¹ femtometer",
+          "textEn": "0.089 femtometre = 8.9 × 10⁻¹ femtometre"
         },
         {
           "label": "D",
-          "text": "2 160 gigabait = 2.16 × 10³ gigabait"
+          "text": "2 160 gigabait = 2.16 × 10³ gigabait",
+          "textEn": "2 160 gigabyte = 2.16 × 10³ gigabyte"
         }
       ],
       "correctAnswer": "D",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 1,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Which of the following is correct?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-02",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Tidak perlu membawa wang tunai yang banyak"
+          "text": "Tidak perlu membawa wang tunai yang banyak",
+          "textEn": "No need to bring cash in big amount"
         },
         {
           "label": "B",
-          "text": "Memudahkan pembelian secara dalam talian"
+          "text": "Memudahkan pembelian secara dalam talian",
+          "textEn": "Convenient of buying online"
         },
         {
           "label": "C",
-          "text": "Berbelanja lebih daripada sepatutnya"
+          "text": "Berbelanja lebih daripada sepatutnya",
+          "textEn": "Overspending"
         },
         {
           "label": "D",
-          "text": "Memudahkan untuk membuat pembayaran"
+          "text": "Memudahkan untuk membuat pembayaran",
+          "textEn": "Easy to make payment"
         }
       ],
       "correctAnswer": "C",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 2,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "What is the weakness of using credit card?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-03",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM3 394.22"
+          "text": "RM3 394.22",
+          "textEn": "RM3 394.22"
         },
         {
           "label": "B",
-          "text": "RM3 566.06"
+          "text": "RM3 566.06",
+          "textEn": "RM3 566.06"
         },
         {
           "label": "C",
-          "text": "RM3 828.85"
+          "text": "RM3 828.85",
+          "textEn": "RM3 828.85"
         },
         {
           "label": "D",
-          "text": "RM3 840.25"
+          "text": "RM3 840.25",
+          "textEn": "RM3 840.25"
         }
       ],
       "correctAnswer": "D",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 3,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Puan Sarina's total savings at the beginning of the year is RM3 000. The interest rate earned is 5% per annum and compounded twice a year. What is her total savings at the end of the fifth year?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-04",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Aset: Harta — Liabiliti: Pelaburan"
+          "text": "Aset: Harta — Liabiliti: Pelaburan",
+          "textEn": "Asset: Property — Liability: Investment"
         },
         {
           "label": "B",
-          "text": "Aset: Cukai — Liabiliti: Hartanah"
+          "text": "Aset: Cukai — Liabiliti: Hartanah",
+          "textEn": "Asset: Tax — Liability: Real estate"
         },
         {
           "label": "C",
-          "text": "Aset: Hutang — Liabiliti: Baki ansuran"
+          "text": "Aset: Hutang — Liabiliti: Baki ansuran",
+          "textEn": "Asset: Debt — Liability: Instalment balance"
         },
         {
           "label": "D",
-          "text": "Aset: Simpanan — Liabiliti: Pinjaman"
+          "text": "Aset: Simpanan — Liabiliti: Pinjaman",
+          "textEn": "Asset: Saving — Liability: Loan"
         }
       ],
       "correctAnswer": "D",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 4,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Which of the following is the correct example of asset and liability?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-05",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Cukai jalan"
+          "text": "Cukai jalan",
+          "textEn": "Road tax"
         },
         {
           "label": "B",
-          "text": "Cukai pintu"
+          "text": "Cukai pintu",
+          "textEn": "Property assessment rate"
         },
         {
           "label": "C",
-          "text": "Cukai pendapatan"
+          "text": "Cukai pendapatan",
+          "textEn": "Income tax"
         },
         {
           "label": "D",
-          "text": "Cukai jualan dan perkhidmatan"
+          "text": "Cukai jualan dan perkhidmatan",
+          "textEn": "Sale and service tax"
         }
       ],
       "correctAnswer": "D",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 5,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Jelita has a lunch at a fast food restaurant. What is the type of tax imposed on her?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-07",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "21.25"
+          "text": "21.25",
+          "textEn": "21.25"
         },
         {
           "label": "B",
-          "text": "25"
+          "text": "25",
+          "textEn": "25"
         },
         {
           "label": "C",
-          "text": "30"
+          "text": "30",
+          "textEn": "30"
         },
         {
           "label": "D",
-          "text": "31.43"
+          "text": "31.43",
+          "textEn": "31.43"
         }
       ],
       "correctAnswer": "C",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 7,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 1 shows a speed-time graph for the movement of a particle for a period of 10 seconds. Diagram 1: Speed-time graph — at 0 seconds the speed is 10 m s⁻¹, at 2 seconds the speed rises to u and stays at u until 8 seconds, at 10 seconds the speed is 40 m s⁻¹. Given the distance travelled in the first 8 seconds is 220 m, calculate the value of u."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-08",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "R(−8, 0) , S(1, 0)"
+          "text": "R(−8, 0) , S(1, 0)",
+          "textEn": "R(−8, 0) , S(1, 0)"
         },
         {
           "label": "B",
-          "text": "R(−1, 0) , S(8, 0)"
+          "text": "R(−1, 0) , S(8, 0)",
+          "textEn": "R(−1, 0) , S(8, 0)"
         },
         {
           "label": "C",
-          "text": "R(0, −8) , S(0, 1)"
+          "text": "R(0, −8) , S(0, 1)",
+          "textEn": "R(0, −8) , S(0, 1)"
         },
         {
           "label": "D",
-          "text": "R(0, −1) , S(0, 8)"
+          "text": "R(0, −1) , S(0, 8)",
+          "textEn": "R(0, −1) , S(0, 8)"
         }
       ],
       "correctAnswer": "B",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 8,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 2 shows a graph of quadratic function which intersects the x-axis at points R and S respectively. Diagram 2: Graph of f(x) = x² − 7x − 8 intersects the x-axis at point R (left of O) and point S (right of O). Find the coordinates of point R and point S."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-09",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "p = (4/5)√q"
+          "text": "p = (4/5)√q",
+          "textEn": "p = (4/5)√q"
         },
         {
           "label": "B",
-          "text": "p = 20/√q"
+          "text": "p = 20/√q",
+          "textEn": "p = 20/√q"
         },
         {
           "label": "C",
-          "text": "p = 4/(5√q)"
+          "text": "p = 4/(5√q)",
+          "textEn": "p = 4/(5√q)"
         },
         {
           "label": "D",
-          "text": "p = 20√q"
+          "text": "p = 20√q",
+          "textEn": "p = 20√q"
         }
       ],
       "correctAnswer": "B",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 9,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that p varies inversely as the square root of q and p = 4 when q = 25. Express p in terms of q."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-10",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "2"
+          "text": "2",
+          "textEn": "2"
         },
         {
           "label": "B",
-          "text": "1/2"
+          "text": "1/2",
+          "textEn": "1/2"
         },
         {
           "label": "C",
-          "text": "−1/2"
+          "text": "−1/2",
+          "textEn": "−1/2"
         },
         {
           "label": "D",
-          "text": "−2"
+          "text": "−2",
+          "textEn": "−2"
         }
       ],
       "correctAnswer": "B",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 10,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 3 shows a straight line PQ drawn on a Cartesian plane. Diagram 3: Straight line PQ passes through P(−6, 0) and Q(0, 3). Determine the gradient of straight line PQ."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-16",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "{11, 13, 19}"
+          "text": "{11, 13, 19}",
+          "textEn": "{11, 13, 19}"
         },
         {
           "label": "B",
-          "text": "{10, 11, 13, 19, 20}"
+          "text": "{10, 11, 13, 19, 20}",
+          "textEn": "{10, 11, 13, 19, 20}"
         },
         {
           "label": "C",
-          "text": "{12, 14, 15, 16, 17, 18}"
+          "text": "{12, 14, 15, 16, 17, 18}",
+          "textEn": "{12, 14, 15, 16, 17, 18}"
         },
         {
           "label": "D",
-          "text": "{10, 11, 12, 13, 15, 17, 18, 19, 20}"
+          "text": "{10, 11, 12, 13, 15, 17, 18, 19, 20}",
+          "textEn": "{10, 11, 12, 13, 15, 17, 18, 19, 20}"
         }
       ],
       "correctAnswer": "B",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 16,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that the universal set, ξ = {10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20}, set P = {12, 14, 16, 18} and set Q = {14, 15, 16, 17}. Determine the elements of set (P ∪ Q)′."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-17",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "m ÷ 8 = −2"
+          "text": "m ÷ 8 = −2",
+          "textEn": "m ÷ 8 = −2"
         },
         {
           "label": "B",
-          "text": "m ÷ 8 ≠ −2"
+          "text": "m ÷ 8 ≠ −2",
+          "textEn": "m ÷ 8 ≠ −2"
         },
         {
           "label": "C",
-          "text": "Jika m = −6, maka m ÷ 8 = −2"
+          "text": "Jika m = −6, maka m ÷ 8 = −2",
+          "textEn": "If m = −6, then m ÷ 8 = −2"
         },
         {
           "label": "D",
-          "text": "Jika m ≠ −6, maka m ÷ 8 = −2"
+          "text": "Jika m ≠ −6, maka m ÷ 8 = −2",
+          "textEn": "If m ≠ −6, then m ÷ 8 = −2"
         }
       ],
       "correctAnswer": "B",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 17,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 8 shows a form of a deductive argument. Diagram 8: Premise 1 — If m ÷ 8 = −2, then m = −16; Premise 2 — m = 16; Conclusion — ........ What is the conclusion for the deductive argument?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-18",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "23 hingga 27"
+          "text": "23 hingga 27",
+          "textEn": "23 to 27"
         },
         {
           "label": "B",
-          "text": "30 hingga 38"
+          "text": "30 hingga 38",
+          "textEn": "30 to 38"
         },
         {
           "label": "C",
-          "text": "41 hingga 49"
+          "text": "41 hingga 49",
+          "textEn": "41 to 49"
         },
         {
           "label": "D",
-          "text": "50 hingga 55"
+          "text": "50 hingga 55",
+          "textEn": "50 to 55"
         }
       ],
       "correctAnswer": "C",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 18,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 9 shows the stem-and-leaf plot for the age of workers in a company. Diagram 9: Stem 2 — leaves 3, 7 | Stem 3 — leaves 0, 1, 3, 4, 6, 8 | Stem 4 — leaves 1, 2, 4, 4, 4, 5, 6, 9 | Stem 5 — leaves 0, 1, 2, 3, 5. Key: 2 | 3 means 23. Find the range of age that appear most frequent."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-19",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "56.67"
+          "text": "56.67",
+          "textEn": "56.67"
         },
         {
           "label": "B",
-          "text": "57.17"
+          "text": "57.17",
+          "textEn": "57.17"
         },
         {
           "label": "C",
-          "text": "66.67"
+          "text": "66.67",
+          "textEn": "66.67"
         },
         {
           "label": "D",
-          "text": "67.17"
+          "text": "67.17",
+          "textEn": "67.17"
         }
       ],
       "correctAnswer": "B",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 19,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Table 2 shows Mathematics marks for 30 students in a test. Table 2: 1–20 — 2 students | 21–40 — 7 students | 41–60 — 5 students | 61–80 — 11 students | 81–100 — 5 students. Find the mean mark."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-20",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.18"
+          "text": "0.18",
+          "textEn": "0.18"
         },
         {
           "label": "B",
-          "text": "0.28"
+          "text": "0.28",
+          "textEn": "0.28"
         },
         {
           "label": "C",
-          "text": "0.72"
+          "text": "0.72",
+          "textEn": "0.72"
         },
         {
           "label": "D",
-          "text": "0.82"
+          "text": "0.82",
+          "textEn": "0.82"
         }
       ],
       "correctAnswer": "D",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 20,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that the probability Ben passes in Chemistry and Mathematics subject are 0.4 and 0.7 respectively. Calculate the probability that Ben will not fail in both subjects."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-21",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "p⁻⁴"
+          "text": "p⁻⁴",
+          "textEn": "p⁻⁴"
         },
         {
           "label": "B",
-          "text": "p⁻⁸"
+          "text": "p⁻⁸",
+          "textEn": "p⁻⁸"
         },
         {
           "label": "C",
-          "text": "p⁻⁶ q⁶"
+          "text": "p⁻⁶ q⁶",
+          "textEn": "p⁻⁶ q⁶"
         },
         {
           "label": "D",
-          "text": "p⁻¹⁰ q⁶"
+          "text": "p⁻¹⁰ q⁶",
+          "textEn": "p⁻¹⁰ q⁶"
         }
       ],
       "correctAnswer": "A",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 21,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Simplify: (√(p⁻⁴ × q⁴)) / (p × p × q × q)"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-22",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1.44 × 10⁶"
+          "text": "1.44 × 10⁶",
+          "textEn": "1.44 × 10⁶"
         },
         {
           "label": "B",
-          "text": "1.50 × 10⁶"
+          "text": "1.50 × 10⁶",
+          "textEn": "1.50 × 10⁶"
         },
         {
           "label": "C",
-          "text": "5.35 × 10⁶"
+          "text": "5.35 × 10⁶",
+          "textEn": "5.35 × 10⁶"
         },
         {
           "label": "D",
-          "text": "5.54 × 10⁶"
+          "text": "5.54 × 10⁶",
+          "textEn": "5.54 × 10⁶"
         }
       ],
       "correctAnswer": "A",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 22,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 10 shows a right angled triangle PQR. Diagram 10: Triangle PQR with a right angle at Q, PR = 3.36 × 10³ cm (hypotenuse) and QR = 3.24 × 10³ cm. Calculate the area of PQR in cm²."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-23",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1.6"
+          "text": "1.6",
+          "textEn": "1.6"
         },
         {
           "label": "B",
-          "text": "2.0"
+          "text": "2.0",
+          "textEn": "2.0"
         },
         {
           "label": "C",
-          "text": "2.8"
+          "text": "2.8",
+          "textEn": "2.8"
         },
         {
           "label": "D",
-          "text": "3.2"
+          "text": "3.2",
+          "textEn": "3.2"
         }
       ],
       "correctAnswer": "D",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 23,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 11 shows three ropes are tied to support the flag pole such that PQ and RS are parallel. Diagram 11: T is the foot of the flag pole, P and R lie on the horizontal ground to the left of T, Q and S lie on the pole with Q higher than S. The gradient of PQ is 4/3. The horizontal distance of P and the vertical height of S from T are 4.8 m and 2.1 m respectively. Calculate the distance of PR in m."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-24",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "x = −2 , x = 4/3"
+          "text": "x = −2 , x = 4/3",
+          "textEn": "x = −2 , x = 4/3"
         },
         {
           "label": "B",
-          "text": "x = 2 , x = −4/3"
+          "text": "x = 2 , x = −4/3",
+          "textEn": "x = 2 , x = −4/3"
         },
         {
           "label": "C",
-          "text": "x = 4 , x = −2/3"
+          "text": "x = 4 , x = −2/3",
+          "textEn": "x = 4 , x = −2/3"
         },
         {
           "label": "D",
-          "text": "x = 4 , x = 2/3"
+          "text": "x = 4 , x = 2/3",
+          "textEn": "x = 4 , x = 2/3"
         }
       ],
       "correctAnswer": "C",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 24,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Find the roots of the quadractic equation x² − 4x = 4/3 (2 − x/2)."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-26",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "p = (q² + 1)/(q + 1)"
+          "text": "p = (q² + 1)/(q + 1)",
+          "textEn": "p = (q² + 1)/(q + 1)"
         },
         {
           "label": "B",
-          "text": "p = (q² + 1)/(q − 1)"
+          "text": "p = (q² + 1)/(q − 1)",
+          "textEn": "p = (q² + 1)/(q − 1)"
         },
         {
           "label": "C",
-          "text": "p = q + 1"
+          "text": "p = q + 1",
+          "textEn": "p = q + 1"
         },
         {
           "label": "D",
-          "text": "p = q − 1"
+          "text": "p = q − 1",
+          "textEn": "p = q − 1"
         }
       ],
       "correctAnswer": "C",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 26,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that pq + 1 = q² + p. Express p in terms of q."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-27",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "312.5"
+          "text": "312.5",
+          "textEn": "312.5"
         },
         {
           "label": "B",
-          "text": "500"
+          "text": "500",
+          "textEn": "500"
         },
         {
           "label": "C",
-          "text": "750"
+          "text": "750",
+          "textEn": "750"
         },
         {
           "label": "D",
-          "text": "833.3"
+          "text": "833.3",
+          "textEn": "833.3"
         }
       ],
       "correctAnswer": "B",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 27,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "The water level, h in the tank varies inversely as the time, t. After 40 minutes, the water level in the tank is 1 250 cm. Calculate the water level after 5/3 hours in cm."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-28",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "−3"
+          "text": "−3",
+          "textEn": "−3"
         },
         {
           "label": "B",
-          "text": "−1"
+          "text": "−1",
+          "textEn": "−1"
         },
         {
           "label": "C",
-          "text": "1"
+          "text": "1",
+          "textEn": "1"
         },
         {
           "label": "D",
-          "text": "3"
+          "text": "3",
+          "textEn": "3"
         }
       ],
       "correctAnswer": "D",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 28,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that [3 2 ; −5 4]([1 ; −x]) = ([−x ; −17]). Calculate the value of x."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-30",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1/9"
+          "text": "1/9",
+          "textEn": "1/9"
         },
         {
           "label": "B",
-          "text": "1/3"
+          "text": "1/3",
+          "textEn": "1/3"
         },
         {
           "label": "C",
-          "text": "3"
+          "text": "3",
+          "textEn": "3"
         },
         {
           "label": "D",
-          "text": "9"
+          "text": "9",
+          "textEn": "9"
         }
       ],
       "correctAnswer": "C",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 30,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Diagram 14 shows two circles, P and Q drawn with the scale 1 : m. Given the area of circle P and Q is 1 386 cm² and 154 cm² respectively. Calculate the value of m."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-32",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "27"
+          "text": "27",
+          "textEn": "27"
         },
         {
           "label": "B",
-          "text": "21"
+          "text": "21",
+          "textEn": "21"
         },
         {
           "label": "C",
-          "text": "12"
+          "text": "12",
+          "textEn": "12"
         },
         {
           "label": "D",
-          "text": "10"
+          "text": "10",
+          "textEn": "10"
         }
       ],
       "correctAnswer": "D",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 32,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Table 3 shows a survey of favourite sports for 50 students. Table 3: Badminton — 24 responses | Hockey — 26 responses | Badminton and hockey only — 7 | Badminton and swimming only — 3 | Swimming and hockey only — 9 | Badminton, hockey and swimming — 5 | No responses — 2. Calculate the number of students who like swimming only."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-33",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM277"
+          "text": "RM277",
+          "textEn": "RM277"
         },
         {
           "label": "B",
-          "text": "RM284"
+          "text": "RM284",
+          "textEn": "RM284"
         },
         {
           "label": "C",
-          "text": "RM291"
+          "text": "RM291",
+          "textEn": "RM291"
         },
         {
           "label": "D",
-          "text": "RM389"
+          "text": "RM389",
+          "textEn": "RM389"
         }
       ],
       "correctAnswer": "A",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 33,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Pie chart in Diagram 16 shows the number of students attended HOTS workshop organised by a foundation. There are 60 students attended the workshop. Table 4 shows the fee for the related subjects. Each student registered for one subject only. Diagram 16: Science 8 students, Physics 11 students, Biology 10 students, Chemistry 10 students, Additional Mathematics and Mathematics the rest. Table 4: Mathematics RM4 | Additional Mathematics RM6 | Science RM3 | Physics RM5 | Biology RM5 | Chemistry RM5. Given the ratio of the number of students who attended Mathematics workshop to the number of students who attended Additional Mathematics workshop is 2 : 1. Calculate the total fee collection received by the organiser from the students."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-34",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "{GE, GT, ET}"
+          "text": "{GE, GT, ET}",
+          "textEn": "{GE, GT, ET}"
         },
         {
           "label": "B",
-          "text": "{GG, GE, GT, EE, ET, TT}"
+          "text": "{GG, GE, GT, EE, ET, TT}",
+          "textEn": "{GG, GE, GT, EE, ET, TT}"
         },
         {
           "label": "C",
-          "text": "{GE, GT, EG, ET, TG, TE}"
+          "text": "{GE, GT, EG, ET, TG, TE}",
+          "textEn": "{GE, GT, EG, ET, TG, TE}"
         },
         {
           "label": "D",
-          "text": "{GG, GE, GT, EE, EG, ET, TT, TG, TE}"
+          "text": "{GG, GE, GT, EE, EG, ET, TT, TG, TE}",
+          "textEn": "{GG, GE, GT, EE, EG, ET, TT, TG, TE}"
         }
       ],
       "correctAnswer": "C",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 34,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "A box contains three cards labelled with letter G, E and T. Two cards are chosen at random one by one from the box without replacement. Which of the following sample space is correct?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-35",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "RM2 283.33"
+          "text": "RM2 283.33",
+          "textEn": "RM2 283.33"
         },
         {
           "label": "B",
-          "text": "RM2 480"
+          "text": "RM2 480",
+          "textEn": "RM2 480"
         },
         {
           "label": "C",
-          "text": "RM2 880"
+          "text": "RM2 880",
+          "textEn": "RM2 880"
         },
         {
           "label": "D",
-          "text": "RM3 108.33"
+          "text": "RM3 108.33",
+          "textEn": "RM3 108.33"
         }
       ],
       "correctAnswer": "A",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 35,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Samer plans to buy a house with the selling price RM550 000 in 5 years. A deposit of 10% will be paid if he buys the house. Samer's fixed monthly total income is RM7 200. Samer fixed and variable monthly total expenses is RM4 000. If he saves the deposit monthly, what is the balance of Samer monthly income?"
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-37",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "8"
+          "text": "8",
+          "textEn": "8"
         },
         {
           "label": "B",
-          "text": "2"
+          "text": "2",
+          "textEn": "2"
         },
         {
           "label": "C",
-          "text": "1/2"
+          "text": "1/2",
+          "textEn": "1/2"
         },
         {
           "label": "D",
-          "text": "4/3"
+          "text": "4/3",
+          "textEn": "4/3"
         }
       ],
       "correctAnswer": "B",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 37,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "It is given that [5 −2 ; −7 3]([2 ; 3]) = 1/(2x) ([16 ; −20]). Calculate the value of x."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-39",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "50.8"
+          "text": "50.8",
+          "textEn": "50.8"
         },
         {
           "label": "B",
-          "text": "52.0"
+          "text": "52.0",
+          "textEn": "52.0"
         },
         {
           "label": "C",
-          "text": "61.5"
+          "text": "61.5",
+          "textEn": "61.5"
         },
         {
           "label": "D",
-          "text": "62.5"
+          "text": "62.5",
+          "textEn": "62.5"
         }
       ],
       "correctAnswer": "D",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 39,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Table 5 shows a number of visitors to a STEM carnival. Table 5: Monday — 100110₂ | Tuesday — 55₁₀ | Wednesday — 2201₃ | Thursday — 124₈. Calculate the mean number of visitors throughout the four days of carnival."
     },
     {
       "canonicalQuestionId": "spm-matematik-k1-2021-40",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan IV"
+          "text": "I dan IV",
+          "textEn": "I and IV"
         },
         {
           "label": "C",
-          "text": "II dan III"
+          "text": "II dan III",
+          "textEn": "II and III"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "B",
@@ -1540,11 +1740,18 @@
       "sourceRef": {
         "paper": "SPM 2021 Matematik Kertas 1 (1449/1)",
         "questionNo": 40,
-        "file": "01_KSsSPM_MM2021.pdf"
-      }
+        "file": "01_KSsSPM_MM2021.pdf",
+        "fileEn": "01_KSsSPM_MM2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-8 of 36"
+      },
+      "questionTextEn": "Which of the following is the benefits of using a credit card? I  Enjoying a cash rebate reward system and points redeem | II  May spend more than ability | III  Annual fee, finance fee and late payment are charged | IV  Given convenience to buy goods and services through online"
     }
   ],
-  "packVersion": "2.47.0",
+  "packVersion": "2.48.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     6,
