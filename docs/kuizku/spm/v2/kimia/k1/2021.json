@@ -13,19 +13,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Karbon-14"
+          "text": "Karbon-14",
+          "textEn": "Carbon-14"
         },
         {
           "label": "B",
-          "text": "Kobalt-60"
+          "text": "Kobalt-60",
+          "textEn": "Cobalt-60"
         },
         {
           "label": "C",
-          "text": "Fosforus-32"
+          "text": "Fosforus-32",
+          "textEn": "Phosphorus-32"
         },
         {
           "label": "D",
-          "text": "Natrium-24"
+          "text": "Natrium-24",
+          "textEn": "Sodium-24"
         }
       ],
       "correctAnswer": "D",
@@ -56,8 +60,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 3,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "A resident in Kampung Sentosa made a complaint to the Water Department because his water bill increased drastically. The officer of the department found that there was an underground water pipe leakage in the house area by using a detector.\n\nWhat is the substance in the detector used by the officer?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-04",
@@ -66,19 +73,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan III"
+          "text": "I dan III",
+          "textEn": "I and III"
         },
         {
           "label": "C",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         },
         {
           "label": "D",
-          "text": "II dan IV"
+          "text": "II dan IV",
+          "textEn": "II and IV"
         }
       ],
       "correctAnswer": "D",
@@ -109,8 +120,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 4,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following substances equal to 1 mol?\n\n[Avogadro constant, NA = 6.02 × 1023 mol-1]\n\n[Relative atomic mass: Na = 23, Cl = 35.5]\n\n[Molar volume of gas at room conditions = 24 dm3 mol–1]\n\nI Zinc chloride has 6.02 × 1024 formula units\n\nII Sodium chloride has mass of 58.5 g\n\nIII The volume of carbon dioxide gas at room conditions is 2400 cm3\n\nIV Iron has 6.02 × 1023 atoms"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-05",
@@ -119,19 +133,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Stanum"
+          "text": "Stanum",
+          "textEn": "Tin"
         },
         {
           "label": "B",
-          "text": "Ferum"
+          "text": "Ferum",
+          "textEn": "Iron"
         },
         {
           "label": "C",
-          "text": "Zink"
+          "text": "Zink",
+          "textEn": "Zinc"
         },
         {
           "label": "D",
-          "text": "Kuprum"
+          "text": "Kuprum",
+          "textEn": "Copper"
         }
       ],
       "correctAnswer": "C",
@@ -162,8 +180,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 5,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 2 shows the apparatus set-up to determine the empirical formula of a metal oxide.\n\nDiagram 2: Magnesium + Heat\n\nWhich of the following metals uses the same method to determine its empirical formula?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-06",
@@ -172,19 +193,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Saiz atom Y lebih kecil daripada X"
+          "text": "Saiz atom Y lebih kecil daripada X",
+          "textEn": "Atomic size of Y is smaller than X"
         },
         {
           "label": "B",
-          "text": "Takat lebur Y lebih tinggi daripada X"
+          "text": "Takat lebur Y lebih tinggi daripada X",
+          "textEn": "Melting point of Y is higher than X"
         },
         {
           "label": "C",
-          "text": "Daya tarikan antara atom X lebih kuat daripada Y"
+          "text": "Daya tarikan antara atom X lebih kuat daripada Y",
+          "textEn": "Forces of attraction between atoms X are stronger than Y"
         },
         {
           "label": "D",
-          "text": "Bilangan petala berisi elektron bagi atom X lebih banyak daripada Y"
+          "text": "Bilangan petala berisi elektron bagi atom X lebih banyak daripada Y",
+          "textEn": "The number of shells filled with electrons of atom X is more than Y"
         }
       ],
       "correctAnswer": "B",
@@ -215,8 +240,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 6,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Table 1 shows the proton number of two elements in Group 18 of The Periodic Table of Elements.\n\nElement: X | Proton number: 2\n\nElement: Y | Proton number: 18\n\nWhich of the following is the correct statement about X and Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-07",
@@ -225,19 +253,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ferum"
+          "text": "Ferum",
+          "textEn": "Iron"
         },
         {
           "label": "B",
-          "text": "Zink"
+          "text": "Zink",
+          "textEn": "Zinc"
         },
         {
           "label": "C",
-          "text": "Kalsium"
+          "text": "Kalsium",
+          "textEn": "Calcium"
         },
         {
           "label": "D",
-          "text": "Aluminium"
+          "text": "Aluminium",
+          "textEn": "Aluminium"
         }
       ],
       "correctAnswer": "A",
@@ -268,8 +300,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 7,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 3 shows the formulae of two ions of element Y.\n\nDiagram 3: [Y(CN)6]3– and [Y(CN)6]4–\n\nWhich of the following metals is element Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-08",
@@ -278,19 +313,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ion"
+          "text": "Ion",
+          "textEn": "Ionic"
         },
         {
           "label": "B",
-          "text": "Logam"
+          "text": "Logam",
+          "textEn": "Metallic"
         },
         {
           "label": "C",
-          "text": "Datif"
+          "text": "Datif",
+          "textEn": "Dative"
         },
         {
           "label": "D",
-          "text": "Kovalen"
+          "text": "Kovalen",
+          "textEn": "Covalent"
         }
       ],
       "correctAnswer": "D",
@@ -321,8 +360,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 8,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 4 shows an illustration of conversation between atom P and atom Q.\n\nAtom P: I am in Group 14 in the Periodic Table of Elements\n\nAtom Q: I am in Group 17 in the Periodic Table of Elements\n\nWhat is the type of chemical bond that will be formed between atom P and atom Q?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-09",
@@ -331,19 +373,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Magnesium: Terdiri daripada atom-atom | Magnesium oksida: Terdiri daripada ion-ion"
+          "text": "Magnesium: Terdiri daripada atom-atom | Magnesium oksida: Terdiri daripada ion-ion",
+          "textEn": "Magnesium: Made up of atoms | Magnesium oxide: Made up of ions"
         },
         {
           "label": "B",
-          "text": "Magnesium: Mengandungi elektron yang dinyah setempat dalam keadaan pepejal | Magnesium oksida: Mengandungi ion yang bebas bergerak dalam keadaan leburan"
+          "text": "Magnesium: Mengandungi elektron yang dinyah setempat dalam keadaan pepejal | Magnesium oksida: Mengandungi ion yang bebas bergerak dalam keadaan leburan",
+          "textEn": "Magnesium: Contains delocalised electrons in solid state | Magnesium oxide: Contains freely moving ions in molten state"
         },
         {
           "label": "C",
-          "text": "Magnesium: Atom-atom diikat oleh ikatan logam yang kuat | Magnesium oksida: Ion-ion dipegang oleh daya elektrostatik yang kuat"
+          "text": "Magnesium: Atom-atom diikat oleh ikatan logam yang kuat | Magnesium oksida: Ion-ion dipegang oleh daya elektrostatik yang kuat",
+          "textEn": "Magnesium: Atoms are held by strong metallic bond | Magnesium oxide: Ions are held by strong electrostatic force"
         },
         {
           "label": "D",
-          "text": "Magnesium: Mempunyai struktur kekisi yang kuat | Magnesium oksida: Mempunyai struktur kekisi yang lemah"
+          "text": "Magnesium: Mempunyai struktur kekisi yang kuat | Magnesium oksida: Mempunyai struktur kekisi yang lemah",
+          "textEn": "Magnesium: Has strong lattice structure | Magnesium oxide: Has weak lattice structure"
         }
       ],
       "correctAnswer": "B",
@@ -374,8 +420,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 9,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 5 shows a conversation between two students.\n\nStudent 1: Magnesium oxide cannot conduct electricity in the solid state but can conduct electricity in the molten state.\n\nStudent 2: Magnesium conducts electricity in solid and molten states.\n\nWhich of the following explanations are correct?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-12",
@@ -384,19 +433,23 @@
       "options": [
         {
           "label": "A",
-          "text": "MgO"
+          "text": "MgO",
+          "textEn": "MgO"
         },
         {
           "label": "B",
-          "text": "Al2O3"
+          "text": "Al2O3",
+          "textEn": "Al2O3"
         },
         {
           "label": "C",
-          "text": "Cl2O7"
+          "text": "Cl2O7",
+          "textEn": "Cl2O7"
         },
         {
           "label": "D",
-          "text": "P4O10"
+          "text": "P4O10",
+          "textEn": "P4O10"
         }
       ],
       "correctAnswer": "A",
@@ -427,8 +480,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 12,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 8 shows the observations of an experiment when substance X is added into two solutions.\n\nSet I: Substance X + nitric acid → colourless solution\n\nSet II: Substance X + sodium hydroxide solution → Substance X does not dissolve, still solid\n\nWhat is substance X?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-13",
@@ -437,19 +493,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Cu(NO3)2"
+          "text": "Cu(NO3)2",
+          "textEn": "Cu(NO3)2"
         },
         {
           "label": "B",
-          "text": "Ca(NO3)2"
+          "text": "Ca(NO3)2",
+          "textEn": "Ca(NO3)2"
         },
         {
           "label": "C",
-          "text": "Fe(NO3)2"
+          "text": "Fe(NO3)2",
+          "textEn": "Fe(NO3)2"
         },
         {
           "label": "D",
-          "text": "Mg(NO3)2"
+          "text": "Mg(NO3)2",
+          "textEn": "Mg(NO3)2"
         }
       ],
       "correctAnswer": "B",
@@ -480,8 +540,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 13,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 9 shows an experiment to produce salt R.\n\nDiagram 9: Pb(NO3)2 solution + ZnSO4 solution → Salt R (precipitate)\n\nWhat salt solution can be used to replace Pb(NO3)2 solution to produce salt that has the same solubility as salt R?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-16",
@@ -490,19 +553,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Plumbum"
+          "text": "Plumbum",
+          "textEn": "Lead"
         },
         {
           "label": "B",
-          "text": "Stanum"
+          "text": "Stanum",
+          "textEn": "Tin"
         },
         {
           "label": "C",
-          "text": "Argentum"
+          "text": "Argentum",
+          "textEn": "Silver"
         },
         {
           "label": "D",
-          "text": "Karbon"
+          "text": "Karbon",
+          "textEn": "Carbon"
         }
       ],
       "correctAnswer": "B",
@@ -533,8 +600,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 16,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Pewter is a mixture of R, copper and antimony.\n\nWhat is R?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-19",
@@ -543,19 +613,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Penurunan"
+          "text": "Penurunan",
+          "textEn": "Reduction"
         },
         {
           "label": "B",
-          "text": "Pengoksidaan"
+          "text": "Pengoksidaan",
+          "textEn": "Oxidation"
         },
         {
           "label": "C",
-          "text": "Pemendakan"
+          "text": "Pemendakan",
+          "textEn": "Precipitation"
         },
         {
           "label": "D",
-          "text": "Peneutralan"
+          "text": "Peneutralan",
+          "textEn": "Neutralisation"
         }
       ],
       "correctAnswer": "B",
@@ -586,8 +660,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 19,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Metal M reacts with hydrochloric acid to produce salt and hydrogen gas.\n\nWhat is the reaction that occurs on metal M?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-20",
@@ -596,19 +673,23 @@
       "options": [
         {
           "label": "A",
-          "text": "CH4"
+          "text": "CH4",
+          "textEn": "CH4"
         },
         {
           "label": "B",
-          "text": "Cl2"
+          "text": "Cl2",
+          "textEn": "Cl2"
         },
         {
           "label": "C",
-          "text": "CH3Cl"
+          "text": "CH3Cl",
+          "textEn": "CH3Cl"
         },
         {
           "label": "D",
-          "text": "HCl"
+          "text": "HCl",
+          "textEn": "HCl"
         }
       ],
       "correctAnswer": "B",
@@ -639,8 +720,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 20,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "A mixture of methane and chlorine react when it is exposed to sunlight. The following equation represents the reaction.\n\nCH4 + Cl2 → CH3Cl + HCl\n\nWhich substance is reduced in the reaction?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-21",
@@ -649,19 +733,23 @@
       "options": [
         {
           "label": "A",
-          "text": "I dan II"
+          "text": "I dan II",
+          "textEn": "I and II"
         },
         {
           "label": "B",
-          "text": "I dan IV"
+          "text": "I dan IV",
+          "textEn": "I and IV"
         },
         {
           "label": "C",
-          "text": "II dan III"
+          "text": "II dan III",
+          "textEn": "II and III"
         },
         {
           "label": "D",
-          "text": "III dan IV"
+          "text": "III dan IV",
+          "textEn": "III and IV"
         }
       ],
       "correctAnswer": "C",
@@ -692,8 +780,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 21,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following are the isomers for C4H9OH?\n\nI Propan-2-ol\n\nII Butan-1-ol\n\nIII 2-methylpropan-2-ol\n\nIV 2-methylbutan-2-ol"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-22",
@@ -702,19 +793,23 @@
       "options": [
         {
           "label": "A",
-          "text": "X: Nikel | Y: 180"
+          "text": "X: Nikel | Y: 180",
+          "textEn": "X: Nickel | Y: 180"
         },
         {
           "label": "B",
-          "text": "X: Ferum | Y: 450"
+          "text": "X: Ferum | Y: 450",
+          "textEn": "X: Iron | Y: 450"
         },
         {
           "label": "C",
-          "text": "X: Asid fosforik | Y: 300"
+          "text": "X: Asid fosforik | Y: 300",
+          "textEn": "X: Phosphoric acid | Y: 300"
         },
         {
           "label": "D",
-          "text": "X: Asid sulfurik pekat | Y: 180"
+          "text": "X: Asid sulfurik pekat | Y: 180",
+          "textEn": "X: Concentrated sulphuric acid | Y: 180"
         }
       ],
       "correctAnswer": "C",
@@ -745,8 +840,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 22,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents the hydration of ethene to produce ethanol in industry.\n\nEquation: CH2 = CH2 + H2O →(Catalyst X, temperature Y°C, 60 atm) C2H5OH\n\nWhat are X and Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-23",
@@ -755,19 +853,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Asid etanoik"
+          "text": "Asid etanoik",
+          "textEn": "Ethanoic acid"
         },
         {
           "label": "B",
-          "text": "Etanol"
+          "text": "Etanol",
+          "textEn": "Ethanol"
         },
         {
           "label": "C",
-          "text": "Etena"
+          "text": "Etena",
+          "textEn": "Ethene"
         },
         {
           "label": "D",
-          "text": "Etana"
+          "text": "Etana",
+          "textEn": "Ethane"
         }
       ],
       "correctAnswer": "C",
@@ -798,8 +900,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 23,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Compound Q has the following properties.\n\n• Cannot conduct electricity\n\n• Insoluble in water\n\n• Decolourise acidified potassium manganate (VII)\n\nWhat is compound Q?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-24",
@@ -808,19 +913,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2OH"
+          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2OH",
+          "textEn": "Compound X: CH3CH2COOH | Compound Y: CH3CH2OH"
         },
         {
           "label": "B",
-          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2CH2OH"
+          "text": "Sebatian X: CH3CH2COOH | Sebatian Y: CH3CH2CH2OH",
+          "textEn": "Compound X: CH3CH2COOH | Compound Y: CH3CH2CH2OH"
         },
         {
           "label": "C",
-          "text": "Sebatian X: CH3CH2CH2COOH | Sebatian Y: CH3CH2OH"
+          "text": "Sebatian X: CH3CH2CH2COOH | Sebatian Y: CH3CH2OH",
+          "textEn": "Compound X: CH3CH2CH2COOH | Compound Y: CH3CH2OH"
         },
         {
           "label": "D",
-          "text": "Sebatian X: CH3CH2CH2CH2COOH | Sebatian Y: CH3CH2CH2OH"
+          "text": "Sebatian X: CH3CH2CH2CH2COOH | Sebatian Y: CH3CH2CH2OH",
+          "textEn": "Compound X: CH3CH2CH2CH2COOH | Compound Y: CH3CH2CH2OH"
         }
       ],
       "correctAnswer": "B",
@@ -851,8 +960,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 24,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following molecular formula represents a carbon compound formed from the reaction between compounds X and Y.\n\nC2H5COOC3H7\n\nWhat are compounds X and Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-26",
@@ -861,19 +973,23 @@
       "options": [
         {
           "label": "A",
-          "text": "HCl + NaOH → NaCl + H2O"
+          "text": "HCl + NaOH → NaCl + H2O",
+          "textEn": "HCl + NaOH → NaCl + H2O"
         },
         {
           "label": "B",
-          "text": "HCl + NH4OH → NH4Cl + H2O"
+          "text": "HCl + NH4OH → NH4Cl + H2O",
+          "textEn": "HCl + NH4OH → NH4Cl + H2O"
         },
         {
           "label": "C",
-          "text": "H2SO4 + 2NaOH → Na2SO4 + 2H2O"
+          "text": "H2SO4 + 2NaOH → Na2SO4 + 2H2O",
+          "textEn": "H2SO4 + 2NaOH → Na2SO4 + 2H2O"
         },
         {
           "label": "D",
-          "text": "H2SO4 + 2NH4OH → (NH4)2SO4 + 2H2O"
+          "text": "H2SO4 + 2NH4OH → (NH4)2SO4 + 2H2O",
+          "textEn": "H2SO4 + 2NH4OH → (NH4)2SO4 + 2H2O"
         }
       ],
       "correctAnswer": "C",
@@ -904,8 +1020,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 26,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which chemical equation represents the reaction that produces the highest heat?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-27",
@@ -914,19 +1033,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Formula molekul ialah C2H3Cl"
+          "text": "Formula molekul ialah C2H3Cl",
+          "textEn": "Molecular formula is C2H3Cl"
         },
         {
           "label": "B",
-          "text": "Mempunyai ikatan ganda dua antara atom-atom karbon"
+          "text": "Mempunyai ikatan ganda dua antara atom-atom karbon",
+          "textEn": "Have double bond between carbon atoms"
         },
         {
           "label": "C",
-          "text": "Mempunyai atom karbon, atom hidrogen dan atom klorin"
+          "text": "Mempunyai atom karbon, atom hidrogen dan atom klorin",
+          "textEn": "Contain carbon atom, hydrogen atom and chlorine atom"
         },
         {
           "label": "D",
-          "text": "Bilangan atom karbon dalam molekul"
+          "text": "Bilangan atom karbon dalam molekul",
+          "textEn": "Number of carbon atoms in the molecule"
         }
       ],
       "correctAnswer": "C",
@@ -957,8 +1080,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 27,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 14 shows a structural formula of a monomer.\n\nDiagram 14: H2C = CHCl\n\nWhich of the following is the similarity between the monomer and its polymer?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-28",
@@ -967,19 +1093,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Air"
+          "text": "Air",
+          "textEn": "Water"
         },
         {
           "label": "B",
-          "text": "Metanol"
+          "text": "Metanol",
+          "textEn": "Methanol"
         },
         {
           "label": "C",
-          "text": "Larutan ammonia"
+          "text": "Larutan ammonia",
+          "textEn": "Ammonia solution"
         },
         {
           "label": "D",
-          "text": "Asid metanoik"
+          "text": "Asid metanoik",
+          "textEn": "Methanoic acid"
         }
       ],
       "correctAnswer": "D",
@@ -1010,8 +1140,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 28,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which substance speeds up the coagulation of latex?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-29",
@@ -1020,19 +1153,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Bahan tambah makanan: Pengantioksida | Contoh: Asid askorbik"
+          "text": "Bahan tambah makanan: Pengantioksida | Contoh: Asid askorbik",
+          "textEn": "Food additive: Antioxidants | Example: Ascorbic acid"
         },
         {
           "label": "B",
-          "text": "Bahan tambah makanan: Pewarna | Contoh: Aspartam"
+          "text": "Bahan tambah makanan: Pewarna | Contoh: Aspartam",
+          "textEn": "Food additive: Colouring | Example: Aspartame"
         },
         {
           "label": "C",
-          "text": "Bahan tambah makanan: Pengawet | Contoh: Mononatrium glutamat"
+          "text": "Bahan tambah makanan: Pengawet | Contoh: Mononatrium glutamat",
+          "textEn": "Food additive: Preservatives | Example: Monosodium glutamate"
         },
         {
           "label": "D",
-          "text": "Bahan tambah makanan: Pemekat | Contoh: Sebatian azo"
+          "text": "Bahan tambah makanan: Pemekat | Contoh: Sebatian azo",
+          "textEn": "Food additive: Thickeners | Example: Azo compound"
         }
       ],
       "correctAnswer": "A",
@@ -1063,8 +1200,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 29,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which food additives is matched correctly with its example?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-30",
@@ -1073,19 +1213,23 @@
       "options": [
         {
           "label": "A",
-          "text": "X: Pendehidratan | Y: Pensulfatan"
+          "text": "X: Pendehidratan | Y: Pensulfatan",
+          "textEn": "X: Dehydration | Y: Sulphation"
         },
         {
           "label": "B",
-          "text": "X: Pensulfatan | Y: Peneutralan"
+          "text": "X: Pensulfatan | Y: Peneutralan",
+          "textEn": "X: Sulphation | Y: Neutralisation"
         },
         {
           "label": "C",
-          "text": "X: Peneutralan | Y: Saponifikasi"
+          "text": "X: Peneutralan | Y: Saponifikasi",
+          "textEn": "X: Neutralisation | Y: Saponification"
         },
         {
           "label": "D",
-          "text": "X: Saponifikasi | Y: Pendehidratan"
+          "text": "X: Saponifikasi | Y: Pendehidratan",
+          "textEn": "X: Saponification | Y: Dehydration"
         }
       ],
       "correctAnswer": "B",
@@ -1116,8 +1260,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 30,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 15 shows a process in the preparation of a detergent.\n\nDiagram 15:\n\n• Long chain alcohol CH3(CH2)nCH2OH\n\n• --(X, H2SO4)--> CH3(CH2)nCH2–O–S(=O)2–OH (alkyl hydrogen sulphate)\n\n• --(Y, NaOH)--> CH3(CH2)nCH2–O–S(=O)2–ONa\n\nWhat are reactions X and Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-31",
@@ -1126,19 +1273,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Urea, CO(NH2)2"
+          "text": "Urea, CO(NH2)2",
+          "textEn": "Urea, CO(NH2)2"
         },
         {
           "label": "B",
-          "text": "Ammonium nitrat, NH4NO3"
+          "text": "Ammonium nitrat, NH4NO3",
+          "textEn": "Ammonium nitrate, NH4NO3"
         },
         {
           "label": "C",
-          "text": "Ammonium sulfat, (NH4)2SO4"
+          "text": "Ammonium sulfat, (NH4)2SO4",
+          "textEn": "Ammonium sulphate, (NH4)2SO4"
         },
         {
           "label": "D",
-          "text": "Ammonium fosfat, (NH4)3PO4"
+          "text": "Ammonium fosfat, (NH4)3PO4",
+          "textEn": "Ammonium phosphate, (NH4)3PO4"
         }
       ],
       "correctAnswer": "A",
@@ -1169,8 +1320,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 31,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 16 shows four types of fertilisers sold in a shop.\n\nDiagram 16: Urea, CO(NH2)2 | Ammonium nitrate, NH4NO3 | Ammonium sulphate, (NH4)2SO4 | Ammonium phosphate, (NH4)3PO4\n\nAhmad is advised to buy a suitable fertiliser for a better growth of rambutan tree.\n\n[Relative atomic mass : H = 1; N = 14; O = 16; P = 31; S = 32; C = 12]\n\nWhich of the following fertilisers becomes Ahmad’s choice?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-32",
@@ -1179,19 +1333,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.20"
+          "text": "0.20",
+          "textEn": "0.20"
         },
         {
           "label": "B",
-          "text": "0.30"
+          "text": "0.30",
+          "textEn": "0.30"
         },
         {
           "label": "C",
-          "text": "0.40"
+          "text": "0.40",
+          "textEn": "0.40"
         },
         {
           "label": "D",
-          "text": "0.50"
+          "text": "0.50",
+          "textEn": "0.50"
         }
       ],
       "correctAnswer": "C",
@@ -1222,8 +1380,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 32,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 17 shows a conversation between two students.\n\nStudent 1: I want to add 50 cm3 of distilled water into the volumetric flask\n\nStudent 2: This volumetric flask contains 200 cm3 of 0.5 mol dm-3 hydrochloric acid\n\nWhat is the final pH value?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-34",
@@ -1232,19 +1393,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1058 kg"
+          "text": "1058 kg",
+          "textEn": "1058 kg"
         },
         {
           "label": "B",
-          "text": "529 kg"
+          "text": "529 kg",
+          "textEn": "529 kg"
         },
         {
           "label": "C",
-          "text": "264 kg"
+          "text": "264 kg",
+          "textEn": "264 kg"
         },
         {
           "label": "D",
-          "text": "235 kg"
+          "text": "235 kg",
+          "textEn": "235 kg"
         }
       ],
       "correctAnswer": "B",
@@ -1275,8 +1440,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 34,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 19 shows the electrolytic tank used to extract aluminium from its ore, aluminium oxide.\n\nDiagram 19: Carbon electrode | 1 tonne (1000 kg) of aluminium oxide | Molten aluminium\n\nThe following equation represents the reaction in the tank.\n\n2Al2O3 → 4Al + 3O2\n\n[Relative atomic mass: O = 16, Al = 27]\n\nWhat is the mass of aluminium extracted?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-35",
@@ -1285,19 +1453,23 @@
       "options": [
         {
           "label": "A",
-          "text": "2.4 g"
+          "text": "2.4 g",
+          "textEn": "2.4 g"
         },
         {
           "label": "B",
-          "text": "5.6 g"
+          "text": "5.6 g",
+          "textEn": "5.6 g"
         },
         {
           "label": "C",
-          "text": "7.2 g"
+          "text": "7.2 g",
+          "textEn": "7.2 g"
         },
         {
           "label": "D",
-          "text": "16.0 g"
+          "text": "16.0 g",
+          "textEn": "16.0 g"
         }
       ],
       "correctAnswer": "C",
@@ -1328,8 +1500,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 35,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents the reduction of iron (III) oxide by magnesium.\n\n3Mg + Fe2O3 → 3MgO + 2Fe\n\n[Relative atomic mass: Fe = 56, Mg = 24, O = 16]\n\nWhat is the mass of magnesium needed to reduce 16.0 g of iron (III) oxide?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-36",
@@ -1338,19 +1513,23 @@
       "options": [
         {
           "label": "A",
-          "text": "C4H8"
+          "text": "C4H8",
+          "textEn": "C4H8"
         },
         {
           "label": "B",
-          "text": "C4H10"
+          "text": "C4H10",
+          "textEn": "C4H10"
         },
         {
           "label": "C",
-          "text": "C2H4"
+          "text": "C2H4",
+          "textEn": "C2H4"
         },
         {
           "label": "D",
-          "text": "C2H6"
+          "text": "C2H6",
+          "textEn": "C2H6"
         }
       ],
       "correctAnswer": "A",
@@ -1381,8 +1560,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 36,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The empirical formula of a hydrocarbon is CH2.\n\n[Relative atomic mass: C = 12, H = 1; Molar mass of hydrocarbon = 56 g mol-1]\n\nWhat is the molecular formula of the hydrocarbon?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-37",
@@ -1391,19 +1573,23 @@
       "options": [
         {
           "label": "A",
-          "text": "-1.68 kJmol-1"
+          "text": "-1.68 kJmol-1",
+          "textEn": "-1.68 kJmol-1"
         },
         {
           "label": "B",
-          "text": "-18.00 kJmol-1"
+          "text": "-18.00 kJmol-1",
+          "textEn": "-18.00 kJmol-1"
         },
         {
           "label": "C",
-          "text": "-168.00 kJmol-1"
+          "text": "-168.00 kJmol-1",
+          "textEn": "-168.00 kJmol-1"
         },
         {
           "label": "D",
-          "text": "-180.00 kJmol-1"
+          "text": "-180.00 kJmol-1",
+          "textEn": "-180.00 kJmol-1"
         }
       ],
       "correctAnswer": "C",
@@ -1434,8 +1620,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 37,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following information shows the results of an experiment to determine the heat of combustion of fuel X.\n\nMass of fuel X burnt = 18.0 g\n\nVolume of water in the copper container = 250.0 cm3\n\nIncrease in temperature = 16.0 °C\n\n[Molar mass of fuel X = 180 g mol-1; Specific heat capacity of water = 4.2 Jg-1 °C-1; Density of water = 1.0 g cm-3]\n\nWhat is the heat of combustion of fuel X?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-38",
@@ -1444,19 +1633,23 @@
       "options": [
         {
           "label": "A",
-          "text": "1.12 dm3"
+          "text": "1.12 dm3",
+          "textEn": "1.12 dm3"
         },
         {
           "label": "B",
-          "text": "2.24 dm3"
+          "text": "2.24 dm3",
+          "textEn": "2.24 dm3"
         },
         {
           "label": "C",
-          "text": "3.36 dm3"
+          "text": "3.36 dm3",
+          "textEn": "3.36 dm3"
         },
         {
           "label": "D",
-          "text": "4.48 dm3"
+          "text": "4.48 dm3",
+          "textEn": "4.48 dm3"
         }
       ],
       "correctAnswer": "D",
@@ -1487,8 +1680,11 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 38,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents the decomposition reaction of zinc nitrate.\n\n2 Zn(NO3)2 → 2 ZnO + 4 NO2 + O2\n\n[Relative formula mass: Zn(NO3)2 = 189 g mol-1 ; Molar volume of gas at STP = 22.4 dm3mol-1]\n\nWhat is the maximum volume of nitrogen dioxide gas released at standard temperature and pressure (STP) when 18.9 g of zinc nitrate was heated?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-40",
@@ -1497,19 +1693,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Al3+"
+          "text": "Al3+",
+          "textEn": "Al3+"
         },
         {
           "label": "B",
-          "text": "Ca2+"
+          "text": "Ca2+",
+          "textEn": "Ca2+"
         },
         {
           "label": "C",
-          "text": "Mg2+"
+          "text": "Mg2+",
+          "textEn": "Mg2+"
         },
         {
           "label": "D",
-          "text": "Zn2+"
+          "text": "Zn2+",
+          "textEn": "Zn2+"
         }
       ],
       "correctAnswer": "A",
@@ -1540,11 +1740,18 @@
       "sourceRef": {
         "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
         "questionNo": 40,
-        "file": "01_KSsSPM_KIMIA2021.pdf"
-      }
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 21 shows a process to confirm the presence of the cation in salt solution R.\n\nDiagram 21:\n\n• Salt R + a little of sodium hydroxide solution → white precipitate is formed; + excess sodium hydroxide solution → white precipitate is dissolved\n\n• Salt R + a little of ammonia solution → white precipitate is formed; + excess ammonia solution → white precipitate is not dissolved\n\nWhich of the following cations is present in salt solution R?"
     }
   ],
-  "packVersion": "2.49.0",
+  "packVersion": "2.50.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     1,
