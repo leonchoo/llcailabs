@@ -4,7 +4,7 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2019,
-  "questionCount": 44,
+  "questionCount": 50,
   "questions": [
     {
       "canonicalQuestionId": "spm-kimia-k1-2019-01",
@@ -787,6 +787,66 @@
       "questionTextEn": "Which of the following is correct about saponification?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2019-14",
+      "questionNo": 14,
+      "questionText": "Rajah 1 menunjukkan seorang wanita yang menghidapi sejenis penyakit.\nRajah 1: Lukisan profil sisi seorang wanita yang bahagian hadapan lehernya membengkak besar dan menonjol di bawah dagu\nAntara yang berikut, yang manakah digunakan untuk merawat penyakit tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kobalt-60",
+          "textEn": "Cobalt-60"
+        },
+        {
+          "label": "B",
+          "text": "Iodin-131",
+          "textEn": "Iodine-131"
+        },
+        {
+          "label": "C",
+          "text": "Karbon-12",
+          "textEn": "Carbon-12"
+        },
+        {
+          "label": "D",
+          "text": "Uranium-236",
+          "textEn": "Uranium-236"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bahagian hadapan leher wanita itu membengkak besar di bawah dagu, iaitu penyakit goiter yang berpunca daripada kekurangan iodin dalam badan. Iodin-131 ialah isotop iodin yang digunakan untuk merawat penyakit tiroid seperti goiter; kobalt-60 digunakan dalam rawatan kanser, karbon-12 bukan radioisotop dan uranium-236 tidak digunakan dalam perubatan. Jawapan: B",
+      "explanations": {
+        "ms": "Bahagian hadapan leher wanita itu membengkak besar di bawah dagu, iaitu penyakit goiter yang berpunca daripada kekurangan iodin dalam badan. Iodin-131 ialah isotop iodin yang digunakan untuk merawat penyakit tiroid seperti goiter; kobalt-60 digunakan dalam rawatan kanser, karbon-12 bukan radioisotop dan uranium-236 tidak digunakan dalam perubatan. Jawapan: B",
+        "en": "The front of the woman's neck is greatly swollen below the chin, which is goitre caused by a lack of iodine in the body. Iodine-131 is the iodine isotope used to treat thyroid diseases such as goitre; cobalt-60 is used in cancer treatment, carbon-12 is not a radioisotope and uranium-236 is not used in medicine. Answer: B",
+        "zh": "图中妇女颈前下方明显肿大鼓起，这是缺碘引起的 goiter（甲状腺肿）。Iodin-131（碘-131）就是用来治疗甲状腺疾病（如 goiter）的碘同位素；Kobalt-60 用于癌症放疗，Karbon-12 不是放射性同位素，Uranium-236 不用于医疗。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 14,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 1 shows a woman suffering from a disease.\nDiagram 1: Side profile drawing of a woman whose front neck is greatly swollen and bulges below the chin\nWhich of the following is used to treat the disease?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2019-15",
       "questionNo": 15,
       "questionText": "Soalan 15 dan 16 adalah berdasarkan kepada persamaan kimia di bawah.\nPersamaan berikut menunjukkan perubahan bauksit kepada leburan Y.\nBauksit --(Proses X)--> Leburan Y + O2\nApakah komposisi utama bagi bauksit?",
@@ -1387,6 +1447,66 @@
       "questionTextEn": "Diagram 5 shows a group of elements in the Periodic Table of Elements.\nDiagram 5: F with proton number 9 and nucleon number 19 | Cl with proton number 17 and nucleon number 35 | Br with proton number 35 and nucleon number 80 | I with proton number 53 and nucleon number 127\nWhich of the following is correct about the elements from iodine to fluorine?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2019-25",
+      "questionNo": 25,
+      "questionText": "Jadual 1 menunjukkan keputusan satu eksperimen untuk mengkaji kekonduksian elektrik suatu bahan.\nJadual 1: Pepejal | jarum ammeter pada angka 0, tiada pesongan | Leburan | jarum ammeter juga pada angka 0, tiada pesongan (skala 0 hingga 3)\nAntara yang berikut, yang manakah menerangkan keputusan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air tidak ditambahkan kepada bahan itu",
+          "textEn": "Water is not added to the substance"
+        },
+        {
+          "label": "B",
+          "text": "Bahan itu terdiri daripada molekul",
+          "textEn": "The substance consists of molecules"
+        },
+        {
+          "label": "C",
+          "text": "Takat lebur bahan itu adalah rendah",
+          "textEn": "The melting point of the substance is low"
+        },
+        {
+          "label": "D",
+          "text": "Bahan itu terdiri daripada ion dalam kedudukan yang tetap",
+          "textEn": "The substance consists of ions in a fixed position"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jarum ammeter tidak menyimpang dalam kedua-dua keadaan, iaitu bahan itu tidak mengkonduksi elektrik sama ada sebagai pepejal mahupun sebagai leburan. Bahan molekul (kovalen) terdiri daripada molekul neutral tanpa ion, jadi kedua-dua keadaan tidak mengkonduksi. Bahan ion sebaliknya akan mengkonduksi apabila lebur kerana ionnya bebas bergerak. Jawapan: B",
+      "explanations": {
+        "ms": "Jarum ammeter tidak menyimpang dalam kedua-dua keadaan, iaitu bahan itu tidak mengkonduksi elektrik sama ada sebagai pepejal mahupun sebagai leburan. Bahan molekul (kovalen) terdiri daripada molekul neutral tanpa ion, jadi kedua-dua keadaan tidak mengkonduksi. Bahan ion sebaliknya akan mengkonduksi apabila lebur kerana ionnya bebas bergerak. Jawapan: B",
+        "en": "The ammeter needle does not deflect in either state, so the substance conducts no electricity as a solid or as a melt. A molecular (covalent) substance is made of neutral molecules with no ions, so neither state conducts. An ionic substance, by contrast, conducts when molten because its ions are free to move. Answer: B",
+        "zh": "固态与熔融两态下 ammeter 指针都停在 0、没有偏转，说明该物质无论是 pepejal 还是 leburan 都不导电。由分子（共价）组成的物质里没有离子，所以两态都不导电；若是离子化合物，熔融时离子可自由移动就会导电，与表中结果不符。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Table 1 shows the result from an experiment to study the electrical conductivity of a substance.\nTable 1: Solid | ammeter needle at the figure 0, no deflection | Molten | ammeter needle also at the figure 0, no deflection (scale 0 to 3)\nWhich of the following explains the result?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2019-26",
       "questionNo": 26,
       "questionText": "Rajah 6 menunjukkan suatu pemerhatian apabila larutan yang mengandungi kation X ditambah ke dalam tiga bahan yang berbeza.\nRajah 6: Kation X + larutan ammonia -> mendakan putih terbentuk | Kation X + larutan natrium sulfat -> mendakan putih terbentuk | Kation X + asid hidroklorik -> mendakan putih terbentuk\nApakah X?",
@@ -1445,6 +1565,66 @@
         "pagesEn": "p01-p12 (Kertas 1)"
       },
       "questionTextEn": "Diagram 6 shows an observation when a solution containing cation X is added into three different substances.\nDiagram 6: Cation X + ammonia solution -> white precipitate formed | Cation X + sodium sulphate solution -> white precipitate formed | Cation X + hydrochloric acid -> white precipitate formed\nWhat is X?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2019-27",
+      "questionNo": 27,
+      "questionText": "Rajah 7 menunjukkan susunan radas bagi satu sel elektrolisis.\nRajah 7: Bikar I berisi larutan magnesium klorida 1.0 mol dm-3 dengan elektrod karbon | Bikar II berisi larutan kuprum(II) sulfat 1.0 mol dm-3 dengan elektrod kuprum | Kedua-dua bikar disambung secara bersiri kepada satu bateri dan satu ammeter\nApakah hasil yang terbentuk pada anod dalam Bikar I dan Bikar II?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gas hidrogen | Gas oksigen",
+          "textEn": "Hydrogen gas | Oxygen gas"
+        },
+        {
+          "label": "B",
+          "text": "Gas oksigen | Atom kuprum",
+          "textEn": "Oxygen gas | Copper atom"
+        },
+        {
+          "label": "C",
+          "text": "Atom magnesium | Gas hidrogen",
+          "textEn": "Magnesium atom | Hydrogen gas"
+        },
+        {
+          "label": "D",
+          "text": "Gas klorin | Ion kuprum(II)",
+          "textEn": "Chlorine gas | Copper(II) ions"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam Bikar I, elektrod karbon ialah elektrod lengai dan larutan magnesium klorida 1.0 mol dm-3 bukan larutan pekat, jadi ion hidroksida daripada air dinyahcas di anod dan menghasilkan gas oksigen. Dalam Bikar II, elektrod kuprum ialah elektrod aktif, jadi kuprum di anod melarut menjadi ion kuprum(II) dan jisim elektrod itu berkurang; pilihan yang sepadan menulis atom kuprum. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam Bikar I, elektrod karbon ialah elektrod lengai dan larutan magnesium klorida 1.0 mol dm-3 bukan larutan pekat, jadi ion hidroksida daripada air dinyahcas di anod dan menghasilkan gas oksigen. Dalam Bikar II, elektrod kuprum ialah elektrod aktif, jadi kuprum di anod melarut menjadi ion kuprum(II) dan jisim elektrod itu berkurang; pilihan yang sepadan menulis atom kuprum. Jawapan: B",
+        "en": "In Beaker I the carbon electrodes are inert and the 1.0 mol dm-3 magnesium chloride solution is not concentrated, so hydroxide ions from water are discharged at the anode to give oxygen gas. In Beaker II the copper electrode is an active electrode, so copper at the anode dissolves into copper(II) ions and the electrode loses mass; the matching option writes copper atom. Answer: B",
+        "zh": "Bikar I 用惰性的 karbon（石墨）电极，1.0 mol dm-3 的 magnesium klorida 不属于浓溶液，阳极由水中的 OH⁻ 放电，生成氧气。Bikar II 的 kuprum 是活性电极，阳极铜溶解成 Cu²⁺，电极质量减少，对应选项写作“铜原子”。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 7 shows the apparatus set-up of an electrolytic cell.\nDiagram 7: Beaker I holds 1.0 mol dm-3 magnesium chloride solution with carbon electrodes | Beaker II holds 1.0 mol dm-3 copper(II) sulphate solution with copper electrodes | Both beakers are connected in series to one battery and one ammeter\nWhat are the products formed at the anode in Beaker I and Beaker II?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2019-28",
@@ -2047,6 +2227,126 @@
       "questionTextEn": "Diagram 12 shows a gas cartridge of a Bunsen burner.\nDiagram 12: A cartridge labelled Butane, 2.75 kg\nWhat is the number of moles of the gas?\n[Relative atomic mass: H = 1, C = 12]"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2019-38",
+      "questionNo": 38,
+      "questionText": "Rajah 13 menunjukkan formula struktur suatu sebatian organik.\nRajah 13: CH3 - CH2 - CH2 - C(=O) - O - CH2 - CH2 - CH3, iaitu setiap atom karbon mengikat atom hidrogen seperti tercetak dan atom karbon karbonil mengikat atom oksigen dengan dua ikatan\nApakah nama sebatian organik itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propil propanoat",
+          "textEn": "Propyl propanoate"
+        },
+        {
+          "label": "B",
+          "text": "Propil butanoat",
+          "textEn": "Propyl butanoate"
+        },
+        {
+          "label": "C",
+          "text": "Butil propanoat",
+          "textEn": "Butyl propanoate"
+        },
+        {
+          "label": "D",
+          "text": "Butil butanoat",
+          "textEn": "Butyl butanoate"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Formula struktur itu mempunyai 4 atom karbon pada bahagian asid karboksilik, iaitu CH3CH2CH2C(=O)-, dan 3 atom karbon pada bahagian alkohol, iaitu -OCH2CH2CH3. Bahagian asid 4 karbon ialah butanoat dan bahagian alkohol 3 karbon ialah propil, jadi nama sebatian itu ialah propil butanoat. Jawapan: B",
+      "explanations": {
+        "ms": "Formula struktur itu mempunyai 4 atom karbon pada bahagian asid karboksilik, iaitu CH3CH2CH2C(=O)-, dan 3 atom karbon pada bahagian alkohol, iaitu -OCH2CH2CH3. Bahagian asid 4 karbon ialah butanoat dan bahagian alkohol 3 karbon ialah propil, jadi nama sebatian itu ialah propil butanoat. Jawapan: B",
+        "en": "The structural formula has 4 carbon atoms in the carboxylic acid part, CH3CH2CH2C(=O)-, and 3 carbon atoms in the alcohol part, -OCH2CH2CH3. The 4-carbon acid part is butanoate and the 3-carbon alcohol part is propyl, so the compound is propyl butanoate. Answer: B",
+        "zh": "结构式左边羧酸部分有 4 个碳（CH3CH2CH2C(=O)-），右边醇部分有 3 个碳（-OCH2CH2CH3）。4 个碳的酸部分是 butanoat，3 个碳的醇部分是 propil，所以名称是 propil butanoat（丁酸丙酯）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 38,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 13 shows the structural formula of an organic compound.\nDiagram 13: CH3 - CH2 - CH2 - C(=O) - O - CH2 - CH2 - CH3, where every carbon atom is bonded to hydrogen atoms as printed and the carbonyl carbon atom is bonded to an oxygen atom by two bonds\nWhat is the name of the organic compound?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2019-39",
+      "questionNo": 39,
+      "questionText": "Rajah 14 menunjukkan satu mentol berisi gas Y.\nRajah 14: Satu mentol kaca dengan filamen, berlabel 48 dm3 gas Y\nBerapakah bilangan atom bagi gas Y?\n[Isi padu molar gas pada suhu bilik = 24 dm3 mol-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 × 6.02 × 10^23",
+          "textEn": "0.5 × 6.02 × 10^23"
+        },
+        {
+          "label": "B",
+          "text": "1.0 × 6.02 × 10^23",
+          "textEn": "1.0 × 6.02 × 10^23"
+        },
+        {
+          "label": "C",
+          "text": "1.2 × 6.02 × 10^23",
+          "textEn": "1.2 × 6.02 × 10^23"
+        },
+        {
+          "label": "D",
+          "text": "2.0 × 6.02 × 10^23",
+          "textEn": "2.0 × 6.02 × 10^23"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bilangan mol gas Y = 48 dm3 / 24 dm3 mol-1 = 2 mol. Gas Y mengisi mentol, jadi gas itu gas monoatom seperti argon atau helium, iaitu setiap molekul mengandungi satu atom. Bilangan atom = 2 mol x 6.02 x 10^23 = 2.0 x 6.02 x 10^23. Jawapan: D",
+      "explanations": {
+        "ms": "Bilangan mol gas Y = 48 dm3 / 24 dm3 mol-1 = 2 mol. Gas Y mengisi mentol, jadi gas itu gas monoatom seperti argon atau helium, iaitu setiap molekul mengandungi satu atom. Bilangan atom = 2 mol x 6.02 x 10^23 = 2.0 x 6.02 x 10^23. Jawapan: D",
+        "en": "Number of moles of gas Y = 48 dm3 / 24 dm3 mol-1 = 2 mol. Gas Y fills a bulb, so it is a monatomic gas such as argon or helium, with one atom per molecule. Number of atoms = 2 mol x 6.02 x 10^23 = 2.0 x 6.02 x 10^23. Answer: D",
+        "zh": "气体物质的量 = 48 dm3 ÷ 24 dm3 mol-1 = 2 mol。能充入灯泡的是单原子气体（如 argon、helium），每个分子只有 1 个原子，所以原子数 = 2 mol × 6.02 × 10^23 = 2.0 × 6.02 × 10^23，对应选项 D。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 39,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 14 shows a bulb filled with gas Y.\nDiagram 14: A glass bulb with a filament inside it, labelled 48 dm3 of gas Y\nWhat is the number of atoms for gas Y?\n[Molar volume of gas at room temperature = 24 dm3 mol-1]"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2019-40",
       "questionNo": 40,
       "questionText": "Apabila 9.0 g bahan api X dibakar, ia menaikkan suhu 100 cm3 air sebanyak 30°C.\nHitung haba pembakaran bagi bahan api X.\n[Jisim molar X = 180 g mol-1, muatan haba tentu air = 4.2 J g-1°C-1, ketumpatan air = 1 g cm-3]",
@@ -2285,6 +2585,66 @@
         "pagesEn": "p01-p12 (Kertas 1)"
       },
       "questionTextEn": "Which equation represents a redox reaction?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2019-44",
+      "questionNo": 44,
+      "questionText": "Rajah 16 menunjukkan susunan radas untuk mengkaji tindak balas dua unsur Kumpulan 1 yang berturutan dalam Jadual Berkala dengan gas oksigen.\nRajah 16: Dua balang gas; dalam balang kiri, unsur X terbakar dengan nyalaan besar yang berbilang lidah; dalam balang kanan, unsur Y terbakar dengan nyalaan kecil yang satu lidah\nApakah yang dapat diperhatikan apabila unsur-unsur itu dimasukkan ke dalam besen berisi air secara berasingan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghasilkan bunyi hiss | Menghasilkan bunyi pop",
+          "textEn": "Produce hiss sound | Produce pop sound"
+        },
+        {
+          "label": "B",
+          "text": "Bergerak perlahan di atas permukaan air | Bergerak cergas di atas permukaan air",
+          "textEn": "Moves slowly on the surface of water | Moves vigorously on the surface of water"
+        },
+        {
+          "label": "C",
+          "text": "Terbakar di atas permukaan air dengan nyalaan ungu | Terbakar di atas permukaan air dengan nyalaan kuning",
+          "textEn": "Burns on the surface of water with purple flame | Burns on the surface of water with yellow flame"
+        },
+        {
+          "label": "D",
+          "text": "Menukarkan penunjuk semesta kepada biru bila dicelupkan ke dalam larutan | Menukarkan penunjuk semesta kepada merah bila dicelupkan ke dalam larutan",
+          "textEn": "Turns universal indicator blue when dipped into the solution | Turns universal indicator red when dipped into the solution"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nyalaan X lebih besar dan berbilang lidah, menandakan X unsur yang lebih reaktif antara dua unsur Kumpulan 1 itu, iaitu kalium, manakala Y ialah natrium. Apabila dimasukkan ke dalam air, kalium terbakar di atas permukaan air dengan nyalaan ungu (lilac) dan natrium dengan nyalaan kuning; kedua-duanya bergerak cergas di atas permukaan air. Jawapan: C",
+      "explanations": {
+        "ms": "Nyalaan X lebih besar dan berbilang lidah, menandakan X unsur yang lebih reaktif antara dua unsur Kumpulan 1 itu, iaitu kalium, manakala Y ialah natrium. Apabila dimasukkan ke dalam air, kalium terbakar di atas permukaan air dengan nyalaan ungu (lilac) dan natrium dengan nyalaan kuning; kedua-duanya bergerak cergas di atas permukaan air. Jawapan: C",
+        "en": "The flame of X is larger and has many tongues, which marks X as the more reactive of the two Group 1 elements, potassium, and Y as sodium. When put into water, potassium burns on the surface with a purple (lilac) flame and sodium with a yellow flame; both move vigorously on the surface. Answer: C",
+        "zh": "图中 X 的火焰更大、分成多股火舌，说明 X 是这两个 Kumpulan 1 元素中更活泼的那个，即 kalium（钾），Y 则是 natrium（钠）。放入水中时，钾在水面上燃烧呈紫色（lilac）火焰，钠呈黄色火焰；两者都剧烈在水面游动。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Kimia Kertas 1 (4541/1)",
+        "questionNo": 44,
+        "file": "SPM - CHEMISTRY 2019.pdf",
+        "fileEn": "SPM - CHEMISTRY 2019.pdf",
+        "pagesEn": "p01-p12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 16 shows the apparatus set-up to study the reaction of two consecutive Group 1 elements in the Periodic Table with oxygen.\nDiagram 16: Two gas jars; in the left jar element X burns with a large flame that has many tongues; in the right jar element Y burns with a small flame that has one tongue\nWhat can be observed when the elements are put into basins containing water separately?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2019-45",
@@ -2647,21 +3007,14 @@
       "questionTextEn": "Suhailah received a letter from her best friend, Aisyah. The letter is white in colour without any writing on it. There is a note enclosed as a guide.\nNote: Dear friend, ink that was used: potassium iodide, formula: KI. To read this letter, spray a solution that will produce yellow writing.\nWhich solution should be sprayed to enable Suhailah to read the letter?"
     }
   ],
-  "packVersion": "2.69.1",
+  "packVersion": "2.70.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    14,
-    25,
-    27,
-    38,
-    39,
-    44
-  ],
-  "omittedNote": "Soalan 14, 25, 27, 38, 39 dan 44 tidak dimasukkan ke dalam pek teks ini kerana jawapannya hanya boleh ditentukan dengan membaca lukisan, jarum meter atau formula struktur yang tercetak: Q14 memerlukan lukisan pesakit untuk mengenal pasti penyakitnya, Q25 memerlukan jarum meter pada Jadual 1, Q27 memerlukan keadaan sel elektrolisis dalam Rajah 7, Q38 memerlukan formula struktur dalam Rajah 13, Q39 memerlukan susunan pilihan jawapan yang cetakannya tidak selaras dengan data 48 dm3 (48 dm3 / 24 dm3 mol-1 = 2 mol, iaitu pilihan D, bukan C seperti dalam buku jawapan), dan Q44 memerlukan dua lukisan nyalaan dalam Rajah 16. Q27 juga mempunyai percanggahan antara kunci penerbit (B: gas oksigen dan atom kuprum) dengan kimia arus perdana bagi kedua-dua sel (D: gas klorin dan ion kuprum(II)), jadi soalan itu ditinggalkan dan bukan dipilih. Semua 50 jawapan rasmi penerbit disimpan dalam ANSWER_ALL untuk rujukan. / Items 14, 25, 27, 38, 39 and 44 are left out of this text pack because their answer needs a reading of a printed drawing, meter needle or structural formula: Q14 needs the patient drawing to name the disease, Q25 needs the meter needles of Table 1, Q27 needs the electrolytic-cell set-up of Diagram 7, Q38 needs the structural formula of Diagram 13, Q39 has options that do not agree with its own data (48 dm3 / 24 dm3 mol-1 = 2 mol, i.e. option D, not the booklet's C), and Q44 needs the two flame drawings of Diagram 16. Q27 also pits the publisher key (B: oxygen gas and copper atom) against mainstream electrolysis chemistry for both cells (D: chlorine gas and copper(II) ions), so the item is left out rather than guessed. All 50 publisher answers are kept in ANSWER_ALL for reference.",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada soalan ditinggalkan dalam pek ini: kesemua 50 soalan Kertas 1 2019 diterbitkan, termasuk enam soalan yang pada mulanya bergantung kepada lukisan atau bacaan meter dan kini membawa rajah yang diperihalkan sebagai teks. Q14 (Rajah 1): profil sisi seorang wanita dengan bahagian hadapan leher membengkak, iaitu penyakit goiter kerana kekurangan iodin. Q25 (Jadual 1): jarum ammeter pada angka 0 dalam kedua-dua keadaan, tiada pesongan. Q27 (Rajah 7): dua bikar elektrolisis bersiri, Bikar I elektrod karbon dalam magnesium klorida 1.0 mol dm-3 dan Bikar II elektrod kuprum dalam kuprum(II) sulfat 1.0 mol dm-3. Q38 (Rajah 13): formula struktur C7H14O2, iaitu propil butanoat. Q39 (Rajah 14): mentol berisi 48 dm3 gas Y. Q44 (Rajah 16): dua balang nyalaan, X lebih besar berbilang lidah dan Y lebih kecil satu lidah. Cetakan asal 2019 ialah imbasan hitam-putih, jadi warna nyalaan Q44 tidak dapat diperiksa pada imbasan; X diambil sebagai kalium seperti dalam kunci penerbit (C). Q39: data 48 dm3 / 24 dm3 mol-1 = 2 mol menyokong pilihan D, bukan C dalam buku jawapan, jadi D diambil dan dicatat dalam ANSWER_DEVIATIONS. Q27: kunci penerbit B diambil kerana larutan 1.0 mol dm-3 bukan larutan pekat, jadi anod Bikar I membebaskan gas oksigen, manakala anod kuprum Bikar II melarut (pilihan B menulis atom kuprum bagi kuprum elektrod yang melarut itu). Semua 50 jawapan rasmi penerbit disimpan dalam ANSWER_ALL untuk rujukan. / No item is left out of this pack: all 50 Kertas 1 2019 items are published, including the six that used to depend on a drawing or a meter reading and now carry a figure line written out as text. Q14 (Diagram 1): side profile of a woman whose front neck is swollen, i.e. goitre from iodine deficiency. Q25 (Table 1): the ammeter needle sits at 0 in both states, no deflection. Q27 (Diagram 7): two electrolytic cells in series, Beaker I with carbon electrodes in 1.0 mol dm-3 magnesium chloride and Beaker II with copper electrodes in 1.0 mol dm-3 copper(II) sulphate. Q38 (Diagram 13): the structural formula C7H14O2, i.e. propyl butanoate. Q39 (Diagram 14): a bulb filled with 48 dm3 of gas Y. Q44 (Diagram 16): two flame jars, X larger with many tongues and Y smaller with one tongue. The 2019 original is a black-and-white scan, so the flame colours of Q44 cannot be checked on the scan; X is taken as potassium as the publisher key (C) implies. Q39: the data 48 dm3 / 24 dm3 mol-1 = 2 mol support option D, not the booklet's C, so D is adopted and recorded in ANSWER_DEVIATIONS. Q27: the publisher key B is adopted because a 1.0 mol dm-3 solution is not concentrated, so the anode of Beaker I gives oxygen gas, while the copper anode of Beaker II dissolves (option B writes copper atom for that dissolving electrode copper). All 50 publisher answers are kept in ANSWER_ALL for reference.",
   "explanations": {
     "languages": [
       "ms",
