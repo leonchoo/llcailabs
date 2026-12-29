@@ -4,8 +4,68 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2022,
-  "questionCount": 33,
+  "questionCount": 40,
   "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan satu lengkung perubahan keadaan jirim bagi pepejal X.\nRajah 1: graf suhu melawan masa bagi pepejal X; suhu menaik dari P ke Q, kekal mendatar dari Q ke R pada suhu Y, kemudian menaik semula dari R ke S\nApakah keadaan fizik X dan takat Y dari Q ke R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keadaan fizik X: Pepejal | Takat Y: Lebur",
+          "textEn": "Physical state of X: Solid | Point Y: Melting"
+        },
+        {
+          "label": "B",
+          "text": "Keadaan fizik X: Cecair | Takat Y: Beku",
+          "textEn": "Physical state of X: Liquid | Point Y: Freezing"
+        },
+        {
+          "label": "C",
+          "text": "Keadaan fizik X: Pepejal dan cecair | Takat Y: Lebur",
+          "textEn": "Physical state of X: Solid and liquid | Point Y: Melting"
+        },
+        {
+          "label": "D",
+          "text": "Keadaan fizik X: Pepejal dan cecair | Takat Y: Beku",
+          "textEn": "Physical state of X: Solid and liquid | Point Y: Freezing"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lengkung menaik dari P ke Q menunjukkan pepejal X dipanaskan; bahagian mendatar Q ke R ialah suhu malar semasa perubahan keadaan, iaitu lebur, jadi X wujud sebagai pepejal dan cecair; suhu Y pada aras mendatar itu ialah takat lebur. Jawapan: C",
+      "explanations": {
+        "ms": "Lengkung menaik dari P ke Q menunjukkan pepejal X dipanaskan; bahagian mendatar Q ke R ialah suhu malar semasa perubahan keadaan, iaitu lebur, jadi X wujud sebagai pepejal dan cecair; suhu Y pada aras mendatar itu ialah takat lebur. Jawapan: C",
+        "en": "The rising part from P to Q shows solid X being heated; the flat section from Q to R is a constant temperature during the change of state, that is melting, so X exists as solid and liquid; temperature Y at that flat level is the melting point. Answer: C",
+        "zh": "从 P 到 Q 温度上升，说明 pepejal X 被加热；Q 到 R 这一段温度保持不变，是状态改变时的恒定温度，即 lebur（熔化），所以此时 X 同时以 pepejal（固体）和 cecair（液体）存在；水平段对应的温度 Y 就是 takat lebur（熔点）。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 1,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 1 shows a curve of change in the state of matter for solid X.\nDiagram 1: temperature against time for solid X; the temperature rises from P to Q, stays flat from Q to R at temperature Y, then rises again from R to S\nWhat is the physical state of X and point Y from Q to R?"
+    },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-02",
       "questionNo": 2,
@@ -365,6 +425,66 @@
         "pagesEn": "Kertas 1, pages 2-10"
       },
       "questionTextEn": "Diagram 3 shows the chemical formulae of oxides of elements of period 3 in the Periodic Table of Elements.\nDiagram 3: Na2O | MgO | Al2O3 | XO2 | P4O10 | SO2 | Cl2O7\nWhat is the use of element X?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-08",
+      "questionNo": 8,
+      "questionText": "Antara yang berikut, ilustrasi manakah yang menunjukkan pembentukan ikatan hidrogen antara molekul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ilustrasi A: dua molekul HCl, garis putus-putus antara H satu molekul dengan Cl molekul lain",
+          "textEn": "Illustration A: two HCl molecules, dashed line between H of one molecule and Cl of the other"
+        },
+        {
+          "label": "B",
+          "text": "Ilustrasi B: dua molekul H2O, garis putus-putus antara H satu molekul dengan O molekul lain",
+          "textEn": "Illustration B: two H2O molecules, dashed line between H of one molecule and O of the other"
+        },
+        {
+          "label": "C",
+          "text": "Ilustrasi C: dua molekul CH4, garis putus-putus antara H kedua-dua molekul",
+          "textEn": "Illustration C: two CH4 molecules, dashed line between the H of both molecules"
+        },
+        {
+          "label": "D",
+          "text": "Ilustrasi D: dua molekul metanol, garis putus-putus dari H kumpulan O-H ke H yang terikat pada C molekul lain",
+          "textEn": "Illustration D: two methanol molecules, dashed line from the H of the O-H group to the H attached to C of the other molecule"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ikatan hidrogen terbentuk antara atom H yang terikat pada atom sangat elektronegatif (N, O, F) satu molekul dengan pasangan elektron bebas atom elektronegatif molekul lain. Ilustrasi B menunjukkan H molekul air terikat pada O molekul air yang lain. A salah kerana Cl tidak cukup elektronegatif, C salah kerana CH4 tiada atom N, O atau F, D salah kerana ikatan hidrogen ditunjukkan ke H yang terikat pada C. Jawapan: B",
+      "explanations": {
+        "ms": "Ikatan hidrogen terbentuk antara atom H yang terikat pada atom sangat elektronegatif (N, O, F) satu molekul dengan pasangan elektron bebas atom elektronegatif molekul lain. Ilustrasi B menunjukkan H molekul air terikat pada O molekul air yang lain. A salah kerana Cl tidak cukup elektronegatif, C salah kerana CH4 tiada atom N, O atau F, D salah kerana ikatan hidrogen ditunjukkan ke H yang terikat pada C. Jawapan: B",
+        "en": "A hydrogen bond forms between the H atom attached to a very electronegative atom (N, O, F) of one molecule and the lone pair of an electronegative atom of another molecule. Illustration B shows the H of a water molecule bonded to the O of another water molecule. A is wrong because Cl is not electronegative enough, C is wrong because CH4 has no N, O or F atom, D is wrong because the hydrogen bond is drawn towards an H attached to C. Answer: B",
+        "zh": "ikatan hidrogen 形成于一个分子中与高电负性原子（N、O、F）相连的 H，和另一个分子的高电负性原子的孤对电子之间。Ilustrasi B 画出水分子中的 H 与另一个水分子的 O 相连。A 错在 Cl 的电负性不够；C 错在 CH4 没有 N、O、F；D 错在把 ikatan hidrogen 指向了连在 C 上的 H。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 8,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following illustrations shows the formation of hydrogen bond between molecules?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-09",
@@ -967,6 +1087,66 @@
       "questionTextEn": "Diagram 9 shows a structural formula of a hydrocarbon Q.\nDiagram 9: HC≡C–CH(CH3)–CH3\nWhat is the name of Q?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2022-19",
+      "questionNo": 19,
+      "questionText": "Persamaan berikut mewakili satu proses untuk menghasilkan C2H4 dan J.\nC7H16 --(Al2O3 / SiO2)--> C2H4 + J\nApakah formula struktur bagi J?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH3-C≡C-CH2-CH2-CH3 (rantai 6 karbon dengan satu ikatan ganda tiga)",
+          "textEn": "CH3-C≡C-CH2-CH2-CH3 (a 6-carbon chain with one triple bond)"
+        },
+        {
+          "label": "B",
+          "text": "CH3-CH2-CH2-CH=CH2 (rantai 5 karbon dengan satu ikatan ganda dua di hujung)",
+          "textEn": "CH3-CH2-CH2-CH=CH2 (a 5-carbon chain with one double bond at the end)"
+        },
+        {
+          "label": "C",
+          "text": "CH3-CH2-CH2-CH2-CH3 (rantai lurus 5 karbon, semua ikatan tunggal)",
+          "textEn": "CH3-CH2-CH2-CH2-CH3 (a straight 5-carbon chain, all single bonds)"
+        },
+        {
+          "label": "D",
+          "text": "CH3-C(CH3)2-CH3 (rantai 5 karbon bercabang, semua ikatan tunggal)",
+          "textEn": "CH3-C(CH3)2-CH3 (a branched 5-carbon chain, all single bonds)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persamaan C7H16 --(Al2O3 / SiO2)--> C2H4 + J ialah tindak balas peretakan, jadi jumlah atom mesti seimbang: C7H16 (7C, 16H) menolak C2H4 (2C, 4H) meninggalkan C5H12, iaitu pentana dengan rantai lurus dan semua ikatan tunggal. A mempunyai 6 karbon, B mempunyai ikatan ganda dua (C5H10), D bercabang walaupun C5H12. Jawapan: C",
+      "explanations": {
+        "ms": "Persamaan C7H16 --(Al2O3 / SiO2)--> C2H4 + J ialah tindak balas peretakan, jadi jumlah atom mesti seimbang: C7H16 (7C, 16H) menolak C2H4 (2C, 4H) meninggalkan C5H12, iaitu pentana dengan rantai lurus dan semua ikatan tunggal. A mempunyai 6 karbon, B mempunyai ikatan ganda dua (C5H10), D bercabang walaupun C5H12. Jawapan: C",
+        "en": "The equation C7H16 --(Al2O3 / SiO2)--> C2H4 + J is a cracking reaction, so the atoms must balance: C7H16 (7C, 16H) minus C2H4 (2C, 4H) leaves C5H12, that is pentane with a straight chain and all single bonds. A has 6 carbons, B has a double bond (C5H10), D is branched although it is C5H12. Answer: C",
+        "zh": "式子 C7H16 --(Al2O3 / SiO2)--> C2H4 + J 是 peretakan（裂解）反应，原子必须守恒：C7H16（7 个 C、16 个 H）扣掉 C2H4（2 个 C、4 个 H）后剩下 C5H12，即直链、全单键的 pentana（戊烷）。A 有 6 个碳；B 含一个 ikatan ganda dua（双键），是 C5H10；D 虽是 C5H12 但为支链。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 19,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents a process to produce C2H4 and J.\nC7H16 --(Al2O3 / SiO2)--> C2H4 + J\nWhat is the structural formula of J?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2022-20",
       "questionNo": 20,
       "questionText": "Antara yang berikut, pasangan manakah yang betul bagi formula molekul dan jenis ikatan bagi alkuna?",
@@ -1267,6 +1447,66 @@
       "questionTextEn": "The reaction between acid X and sodium hydroxide solution released 114 kJ of heat while the reaction between acid Z and sodium hydroxide solution released 57 kJ of heat.\nWhich of the following pairs are correct about the acids?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2022-25",
+      "questionNo": 25,
+      "questionText": "Rajah 12 menunjukkan susunan radas bagi menentukan kekenyalan untuk dua jenis bahan.\nRajah 12: Getah P dan Getah Q, setiap satu panjang asal X cm, digantung dengan pemberat 50 g pada satu neraca\nDidapati Q memanjang manakala P tidak memanjang selepas pemberat itu dikeluarkan.\nApakah Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Poliisoprena",
+          "textEn": "Polyisoprene"
+        },
+        {
+          "label": "B",
+          "text": "Polikloroprena",
+          "textEn": "Polychloroprene"
+        },
+        {
+          "label": "C",
+          "text": "Getah silikon",
+          "textEn": "Silicone rubber"
+        },
+        {
+          "label": "D",
+          "text": "Getah nitril",
+          "textEn": "Nitrile rubber"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rajah 12 menguji kekenyalan: jalur getah yang kenyal kembali ke panjang asal apabila pemberat dikeluarkan, manakala jalur yang tidak kenyal kekal memanjang. Getah Q kekal memanjang, jadi Q bukan getah kenyal seperti poliisoprena, getah silikon atau getah nitril; polikloroprena ialah getah sintetik yang tidak menunjukkan kekenyalan dalam susunan radas ini. Jawapan: B",
+      "explanations": {
+        "ms": "Rajah 12 menguji kekenyalan: jalur getah yang kenyal kembali ke panjang asal apabila pemberat dikeluarkan, manakala jalur yang tidak kenyal kekal memanjang. Getah Q kekal memanjang, jadi Q bukan getah kenyal seperti poliisoprena, getah silikon atau getah nitril; polikloroprena ialah getah sintetik yang tidak menunjukkan kekenyalan dalam susunan radas ini. Jawapan: B",
+        "en": "Diagram 12 tests elasticity: an elastic rubber strip returns to its original length when the weight is removed, while a non-elastic strip stays elongated. Rubber Q stays elongated, so Q is not an elastic rubber such as polyisoprene, silicone rubber or nitrile rubber; polychloroprene is the synthetic rubber that does not show elasticity in this set-up. Answer: B",
+        "zh": "Rajah 12 测的是 kekenyalan（弹性）：有弹性的胶条在取下重物后会回到原来的长度，没有弹性的胶条则会一直保持伸长。Getah Q 取下重物后仍然伸长，所以 Q 不是 poliisoprena、getah silikon、getah nitril 这类有弹性的橡胶；polikloroprena 在这套装置中不表现 kekenyalan。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 12 shows the apparatus set-up to determine the elasticity for two types of substances.\nDiagram 12: Rubber P and Rubber Q, each X cm long at the start, hung with a 50 g weight on a balance\nIt was found that Q elongated while P did not after the weight was removed.\nWhat is Q?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2022-26",
       "questionNo": 26,
       "questionText": "Rajah 13 menunjukkan perbualan antara Cef Karim dan Cef Osman.\nCef Karim: Makanan ini kekurangan rasa.\nCef Osman: Mungkin saya terlupa memasukkan sesuatu bahan tadi.\nAntara yang berikut, bahan manakah yang dimaksudkan oleh Cef Osman?",
@@ -1385,6 +1625,66 @@
         "pagesEn": "Kertas 1, pages 2-10"
       },
       "questionTextEn": "Diagram 14 shows the situation observed by Suraya when slices of a fruit was left on a table overnight.\nDiagram 14: Cucumber | Light green colour → Brownish colour\nIf Suraya suggests to produce a cosmetic product using the fruit, what is another basic ingredient that should be added by Suraya to overcome that problem?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2022-28",
+      "questionNo": 28,
+      "questionText": "Rajah 15 menunjukkan sejenis produk daripada sebuah kilang.\nRajah 15: sehelai pakaian wanita berlengan panjang bermotif yang dihasilkan oleh kilang\nAntara yang berikut, pernyataan manakah yang paling baik menerangkan bagaimana aplikasi teknologi nano dapat meningkatkan kualiti produk tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjadikan produk bersifat anti kedut",
+          "textEn": "Make a product with anti wrinkles property"
+        },
+        {
+          "label": "B",
+          "text": "Memastikan produk yang mudah meregang",
+          "textEn": "Ensure a product that is easily stretchable"
+        },
+        {
+          "label": "C",
+          "text": "Menghasilkan produk yang lebih kemas jahitannya",
+          "textEn": "Manufacture a product that has more neat stitching"
+        },
+        {
+          "label": "D",
+          "text": "Mengeluarkan produk dengan pelbagai warna yang lebih menarik",
+          "textEn": "Produce a product with variety of more attractive colours"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Teknologi nano menghasilkan zarah bersaiz nanometer yang boleh disalut atau dimasukkan ke dalam gentian kain, menjadikan permukaan kain tahan kedut dan mudah dijaga. Sifat mudah meregang, jahitan kemas dan warna menarik tidak bergantung pada saiz nano zarah. Jawapan: A",
+      "explanations": {
+        "ms": "Teknologi nano menghasilkan zarah bersaiz nanometer yang boleh disalut atau dimasukkan ke dalam gentian kain, menjadikan permukaan kain tahan kedut dan mudah dijaga. Sifat mudah meregang, jahitan kemas dan warna menarik tidak bergantung pada saiz nano zarah. Jawapan: A",
+        "en": "Nano technology produces nanometre-sized particles that can coat or be embedded in fabric fibres, making the surface of the cloth wrinkle-resistant and easy to care for. Being easily stretchable, having neat stitching and having attractive colours do not depend on the nano size of the particles. Answer: A",
+        "zh": "teknologi nano（纳米技术）产生纳米级粒子，可以镀在或嵌进织物纤维里，使布料表面抗皱、好打理。容易拉伸、缝线整齐、颜色多样都与粒子是否为纳米尺寸无关。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 28,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 15 shows a type of product from a factory.\nDiagram 15: a patterned long-sleeved woman's dress produced by a factory\nWhich of the following statements best explains how the application of nano technology can enhance the quality of the product?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2022-29",
@@ -1807,6 +2107,66 @@
       "questionTextEn": "The following ionic equation represents a redox reaction.\n2XO4- + 16H+ + 10Br- → 2X2+ + 8H2O + 5Br2\nWhat is the change of oxidation number of X in the reaction?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2022-36",
+      "questionNo": 36,
+      "questionText": "Rajah 19 menunjukkan gambar rajah pemutusan dan pembentukan ikatan dalam suatu tindak balas.\nRajah 19: bahan tindak balas X2 + Y2 berada pada aras tenaga yang lebih rendah, hasil 2XY berada pada aras tenaga yang lebih tinggi, anak panah tenaga pengaktifan dari aras bahan tindak balas ke puncak, dan Z ialah beza tenaga antara aras 2XY dengan aras bahan tindak balas\nJadual 3 menunjukkan tenaga ikatan kimia bagi tiga ikatan.\nJadual 3: Ikatan X-X: 160 kJ mol-1 | Ikatan X-Y: 201 kJ mol-1 | Ikatan Y-Y: 204 kJ mol-1\nApakah nilai Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-38 kJ mol-1",
+          "textEn": "-38 kJ mol-1"
+        },
+        {
+          "label": "B",
+          "text": "+38 kJ mol-1",
+          "textEn": "+38 kJ mol-1"
+        },
+        {
+          "label": "C",
+          "text": "-163 kJ mol-1",
+          "textEn": "-163 kJ mol-1"
+        },
+        {
+          "label": "D",
+          "text": "+163 kJ mol-1",
+          "textEn": "+163 kJ mol-1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Z ialah beza tenaga antara aras hasil 2XY dan aras bahan tindak balas X2 + Y2. Tenaga dua ikatan X-Y yang terbentuk ialah 2 x 201 = 402 kJ mol-1, manakala tenaga ikatan X-X dan Y-Y yang terputus ialah 160 + 204 = 364 kJ mol-1. Bezanya 402 - 364 = 38 kJ mol-1 dan aras hasil lebih tinggi daripada aras bahan tindak balas, jadi Z = +38 kJ mol-1. Jawapan: B",
+      "explanations": {
+        "ms": "Z ialah beza tenaga antara aras hasil 2XY dan aras bahan tindak balas X2 + Y2. Tenaga dua ikatan X-Y yang terbentuk ialah 2 x 201 = 402 kJ mol-1, manakala tenaga ikatan X-X dan Y-Y yang terputus ialah 160 + 204 = 364 kJ mol-1. Bezanya 402 - 364 = 38 kJ mol-1 dan aras hasil lebih tinggi daripada aras bahan tindak balas, jadi Z = +38 kJ mol-1. Jawapan: B",
+        "en": "Z is the energy difference between the product level 2XY and the reactant level X2 + Y2. The energy of the two X-Y bonds formed is 2 x 201 = 402 kJ mol-1, while the energy of the X-X and Y-Y bonds broken is 160 + 204 = 364 kJ mol-1. The difference is 402 - 364 = 38 kJ mol-1, and the product level is higher than the reactant level, so Z = +38 kJ mol-1. Answer: B",
+        "zh": "Z 是产物 2XY 的能级与反应物 X2 + Y2 能级之差。形成两条 X-Y 键的能量是 2 × 201 = 402 kJ mol-1，断开 X-X 与 Y-Y 键的能量是 160 + 204 = 364 kJ mol-1，两者相差 402 − 364 = 38 kJ mol-1；图上产物能级比反应物能级高，所以 Z = +38 kJ mol-1。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 36,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 19 shows the diagram of the breakage and formation of bonds in a reaction.\nDiagram 19: the reactants X2 + Y2 sit at a lower energy level, the products 2XY sit at a higher energy level, the activation energy arrow runs from the reactant level to the peak, and Z is the energy difference between the 2XY level and the reactant level\nTable 3 shows the chemical bond energy for three bonds.\nTable 3: Bond X-X: 160 kJ mol-1 | Bond X-Y: 201 kJ mol-1 | Bond Y-Y: 204 kJ mol-1\nWhat is the value of Z?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2022-37",
       "questionNo": 37,
       "questionText": "Apakah nilai bahan api bagi butan-1-ol?\n[Diberi haba pembakaran butan-1-ol = -2675 kJ mol-1;\nJisim atom relatif: H = 1, C = 12, O = 16]",
@@ -1927,6 +2287,66 @@
       "questionTextEn": "The following equation represents the reaction of formation of a type of salt.\nBa(NO3)2 + Na2SO4 → BaSO4 + 2NaNO3   ΔH = -42 kJ mol-1\nWhat is the mass of the precipitate formed when 100 cm3 of each solution is added and the temperature of the reaction mixture increases by 3 °C?\n[Specific heat capacity, C = 4.2 J g-1 °C-1; Density of solution = 1 g cm-3; Relative atomic mass: Ba = 137, S = 32, Na = 23, O = 16, N = 14]"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2022-39",
+      "questionNo": 39,
+      "questionText": "Rajah 20 menunjukkan susunan radas dan pemerhatian bagi dua eksperimen yang telah dijalankan di makmal.\nRajah 20: Eksperimen I menggunakan HCl X mol dm-3 dengan pepejal Q pada suhu 30 darjah C; Eksperimen II menggunakan HCl Y mol dm-3 dengan pepejal Q pada suhu 30 darjah C; kedua-dua eksperimen merekodkan bacaan jam randik untuk mengumpul 50 cm3 gas R\nEksperimen III dijalankan dengan mengulangi eksperimen I dengan pepejal Q yang dihancurkan dan suhu ditingkatkan sebanyak dua kali ganda.\nAntara yang berikut, lakaran graf manakah yang mewakili ketiga-tiga eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A: ketiga-tiga lengkung sampai ke aras isi padu yang sama, dengan III paling curam, diikuti II, kemudian I",
+          "textEn": "Graph A: all three curves reach the same volume level, with III steepest, then II, then I"
+        },
+        {
+          "label": "B",
+          "text": "Graf B: III dan I sampai ke aras isi padu tertinggi yang sama dengan III lebih curam, manakala II sampai ke aras yang lebih rendah",
+          "textEn": "Graph B: III and I reach the same highest volume level with III steeper, while II reaches a lower level"
+        },
+        {
+          "label": "C",
+          "text": "Graf C: ketiga-tiga lengkung hampir sama curam tetapi aras berbeza, III tertinggi, I sederhana dan II terendah",
+          "textEn": "Graph C: all three curves are nearly equally steep but at different levels, III highest, I middle and II lowest"
+        },
+        {
+          "label": "D",
+          "text": "Graf D: III paling curam tetapi aras akhirnya lebih rendah daripada I, manakala II paling perlahan dan paling rendah",
+          "textEn": "Graph D: III is steepest but its final level is lower than I, while II is the slowest and the lowest"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Eksperimen I dan II menggunakan kepekatan HCl yang berbeza (X dan Y mol dm-3) pada suhu yang sama, jadi kadar dan isi padu akhir gas R berbeza. Eksperimen III mengulang eksperimen I tetapi pepejal Q dihancurkan (luas permukaan lebih besar) dan suhu dinaikkan dua kali ganda, jadi kadar tindak balas paling tinggi dan lengkungnya paling curam. Graf D menunjukkan lengkung III paling curam, lengkung I di tengah, dan lengkung II paling perlahan dengan aras paling rendah. Jawapan: D",
+      "explanations": {
+        "ms": "Eksperimen I dan II menggunakan kepekatan HCl yang berbeza (X dan Y mol dm-3) pada suhu yang sama, jadi kadar dan isi padu akhir gas R berbeza. Eksperimen III mengulang eksperimen I tetapi pepejal Q dihancurkan (luas permukaan lebih besar) dan suhu dinaikkan dua kali ganda, jadi kadar tindak balas paling tinggi dan lengkungnya paling curam. Graf D menunjukkan lengkung III paling curam, lengkung I di tengah, dan lengkung II paling perlahan dengan aras paling rendah. Jawapan: D",
+        "en": "Experiments I and II use different HCl concentrations (X and Y mol dm-3) at the same temperature, so the rate and the final volume of gas R differ. Experiment III repeats experiment I but with crushed solid Q (larger surface area) and the temperature doubled, so its rate is the highest and its curve the steepest. Graph D shows curve III steepest, curve I in between, and curve II the slowest with the lowest level. Answer: D",
+        "zh": "Eksperimen I 与 II 用不同浓度的 HCl（X 与 Y mol dm-3），温度相同，所以速率和最终气体体积都不同。Eksperimen III 重做实验 I，但把 pepejal Q 敲碎（表面积更大）并且温度加倍，所以速率最高、曲线最陡。Graf D 上 III 最陡，I 居中，II 最慢而且最终体积最低。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Kimia Kertas 1 (4541/1)",
+        "questionNo": 39,
+        "file": "2022 SPM Kimia.pdf",
+        "fileEn": "2022 SPM Kimia.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 20 shows the apparatus set-up and the observations of two experiments that had been carried out in a laboratory.\nDiagram 20: Experiment I uses HCl X mol dm-3 with solid Q at 30 degrees C; Experiment II uses HCl Y mol dm-3 with solid Q at 30 degrees C; both experiments record the stopwatch reading to collect 50 cm3 of gas R\nExperiment III is carried out by repeating the experiment I with solid Q that is crushed and the temperature is doubled.\nWhich of the following graph sketches represents the three experiments?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2022-40",
       "questionNo": 40,
       "questionText": "Rajah 21 menunjukkan dua set eksperimen yang telah dijalankan ke atas dua jenis garam.\nRajah 21 — Set 1: Pepejal putih sebatian XCl2 + Air + Panaskan → Larutan tidak berwarna → Selepas 5 minit: Pepejal putih\nRajah 21 — Set 2: Pepejal putih sebatian XI2 + Air + Panaskan → Larutan tidak berwarna → Selepas 5 minit: Pepejal kuning\nApakah X?",
@@ -1987,22 +2407,14 @@
       "questionTextEn": "Diagram 21 shows two sets of experiments that were carried out on two types of salts.\nDiagram 21 — Set 1: White solid of compound XCl2 + Water + Heat → Colourless solution → After 5 minutes: White solid\nDiagram 21 — Set 2: White solid of compound XI2 + Water + Heat → Colourless solution → After 5 minutes: Yellow solid\nWhat is X?"
     }
   ],
-  "packVersion": "2.72.0",
+  "packVersion": "2.73.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    1,
-    8,
-    19,
-    25,
-    28,
-    36,
-    39
-  ],
-  "omittedNote": "Soalan 1, 8, 19, 25, 28, 36 dan 39 dikecualikan kerana jawapannya hanya boleh ditentukan dengan membaca lukisan/foto/graf asal: Q1 lengkung perubahan keadaan jirim, Q8 empat ilustrasi ikatan hidrogen, Q19 empat formula struktur sebagai pilihan, Q25 tiada label bahan pada rajah kekenyalan, Q28 foto produk tanpa label, Q36 gambar rajah pemutusan/pembentukan ikatan dengan takuk Z, Q39 foto radas + lakaran graf sebagai pilihan.",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada soalan dikecualikan daripada Kertas 1 2022: kesemua 40 soalan dimasukkan. Rajah, jadual dan formula struktur yang diperlukan untuk menjawab dibentangkan semula sebagai teks (baris \"Rajah N: ...\" / \"Jadual N: ...\"), supaya soalan boleh dijawab tanpa imej asal. No question is excluded from the 2022 Paper 1: all 40 items are included, and every diagram, table and structural formula needed to answer is flattened into text (\"Rajah N: ...\" / \"Jadual N: ...\" lines) so the items stay answerable without the original artwork.",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
