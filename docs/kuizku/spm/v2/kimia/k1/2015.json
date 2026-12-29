@@ -1,0 +1,3027 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "kimia",
+  "paperCode": "k1",
+  "year": 2015,
+  "questionCount": 50,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-01",
+      "questionNo": 1,
+      "questionText": "Atom manakah yang membentuk kation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Klorin",
+          "textEn": "Chlorine"
+        },
+        {
+          "label": "B",
+          "text": "Hidrogen",
+          "textEn": "Hydrogen"
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "textEn": "Nitrogen"
+        },
+        {
+          "label": "D",
+          "text": "Oksigen",
+          "textEn": "Oxygen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ion positif (kation) terbentuk apabila atom menderma elektron. Hidrogen mempunyai satu elektron valens, jadi atom hidrogen boleh menderma elektron itu dan membentuk ion H+. Klorin, nitrogen dan oksigen pula menerima elektron dan membentuk anion. Jawapan: B",
+      "explanations": {
+        "ms": "Ion positif (kation) terbentuk apabila atom menderma elektron. Hidrogen mempunyai satu elektron valens, jadi atom hidrogen boleh menderma elektron itu dan membentuk ion H+. Klorin, nitrogen dan oksigen pula menerima elektron dan membentuk anion. Jawapan: B",
+        "en": "A positive ion (cation) is formed when an atom donates electrons. Hydrogen has one valence electron, so a hydrogen atom can donate that electron and form the H+ ion. Chlorine, nitrogen and oxygen accept electrons instead and form anions. Answer: B",
+        "zh": "阳离子（kation）由原子失去电子形成。Hidrogen（氢）只有一个价电子，失去后成为 H+；Klorin、Nitrogen、Oksigen 都是得电子形成阴离子（anion），不会成为 kation。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 1,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which atom forms a cation?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-02",
+      "questionNo": 2,
+      "questionText": "Apakah yang dimaksudkan dengan pemalar Avogadro?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jisim bagi satu mol bahan",
+          "textEn": "Mass of one mole of a substance"
+        },
+        {
+          "label": "B",
+          "text": "Tekanan bagi satu mol bahan",
+          "textEn": "Pressure of one mole of a substance"
+        },
+        {
+          "label": "C",
+          "text": "Isi padu yang dipenuhi oleh satu mol gas",
+          "textEn": "Volume occupied by one mole of gas"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan zarah dalam satu mol bahan",
+          "textEn": "Number of particles in one mole of a substance"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pemalar Avogadro ialah bilangan zarah, iaitu 6.02 × 10^23 zarah, yang terdapat dalam satu mol sebarang bahan. Ia bukan jisim, bukan tekanan dan bukan isi padu satu mol bahan. Jawapan: D",
+      "explanations": {
+        "ms": "Pemalar Avogadro ialah bilangan zarah, iaitu 6.02 × 10^23 zarah, yang terdapat dalam satu mol sebarang bahan. Ia bukan jisim, bukan tekanan dan bukan isi padu satu mol bahan. Jawapan: D",
+        "en": "The Avogadro constant is the number of particles, that is 6.02 × 10^23 particles, present in one mole of any substance. It is not the mass, the pressure or the volume of one mole of a substance. Answer: D",
+        "zh": "Pemalar Avogadro（阿伏加德罗常数）指 1 mol 任何物质中所含的粒子数，约 6.02 × 10^23 个，它是「数目」，不是 jisim（质量）、tekanan（压力）或 isi padu（体积）。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 2,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the meaning of Avogadro constant?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-03",
+      "questionNo": 3,
+      "questionText": "Sel kimia manakah yang tidak boleh dicas semula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sel merkuri",
+          "textEn": "Mercury cell"
+        },
+        {
+          "label": "B",
+          "text": "Sel ion litium",
+          "textEn": "Lithium-ion cell"
+        },
+        {
+          "label": "C",
+          "text": "Sel nikel-kadmium",
+          "textEn": "Nickel-cadmium cell"
+        },
+        {
+          "label": "D",
+          "text": "Sel nikel logam hidrida",
+          "textEn": "Nickel-metal hydride cell"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sel merkuri ialah sel primer, iaitu tindak balas kimianya tidak boleh diterbalikkan, jadi sel ini tidak boleh dicas semula dan dibuang selepas habis. Sel ion litium, sel nikel-kadmium dan sel nikel logam hidrida ialah sel sekunder yang boleh dicas semula. Jawapan: A",
+      "explanations": {
+        "ms": "Sel merkuri ialah sel primer, iaitu tindak balas kimianya tidak boleh diterbalikkan, jadi sel ini tidak boleh dicas semula dan dibuang selepas habis. Sel ion litium, sel nikel-kadmium dan sel nikel logam hidrida ialah sel sekunder yang boleh dicas semula. Jawapan: A",
+        "en": "The mercury cell is a primary cell; its chemical reaction cannot be reversed, so it cannot be recharged and is discarded once flat. Lithium-ion cells, nickel-cadmium cells and nickel-metal hydride cells are secondary cells that can be recharged. Answer: A",
+        "zh": "Sel merkuri（水银电池）属于 sel primer（一次电池），反应不可逆，用完即弃，不能充电；sel ion litium、sel nikel-kadmium、sel nikel logam hidrida 都是可充电的 sel sekunder（二次电池）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 3,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which chemical cell is not rechargeable?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-04",
+      "questionNo": 4,
+      "questionText": "Apakah jenis ubat bagi parasetamol?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stimulan",
+          "textEn": "Stimulant"
+        },
+        {
+          "label": "B",
+          "text": "Analgesik",
+          "textEn": "Analgesics"
+        },
+        {
+          "label": "C",
+          "text": "Antibiotik",
+          "textEn": "Antibiotics"
+        },
+        {
+          "label": "D",
+          "text": "Antidepresan",
+          "textEn": "Antidepressant"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Parasetamol ialah ubat penahan sakit dan penurun demam, jadi ia tergolong dalam kumpulan analgesik. Stimulan menaikkan kadar denyutan jantung, antibiotik membunuh bakteria, dan antidepresan mengubah suasana hati pesakit. Jawapan: B",
+      "explanations": {
+        "ms": "Parasetamol ialah ubat penahan sakit dan penurun demam, jadi ia tergolong dalam kumpulan analgesik. Stimulan menaikkan kadar denyutan jantung, antibiotik membunuh bakteria, dan antidepresan mengubah suasana hati pesakit. Jawapan: B",
+        "en": "Paracetamol is a pain reliever and fever reducer, so it belongs to the analgesics group. Stimulants raise the heart rate, antibiotics kill bacteria, and antidepressants change the mood of a patient. Answer: B",
+        "zh": "Parasetamol（扑热息痛）是止痛退烧药，属于 analgesik（镇痛药）类。Stimulan 会提高心率，Antibiotik 用于杀细菌，Antidepresan 用于调节情绪，都与止痛无关。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 4,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the type of medicine for paracetamol?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-05",
+      "questionNo": 5,
+      "questionText": "Apakah kegunaan asid sulfurik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembuatan cat",
+          "textEn": "Manufacture of paint"
+        },
+        {
+          "label": "B",
+          "text": "Pembuatan kaca",
+          "textEn": "Manufacture of glass"
+        },
+        {
+          "label": "C",
+          "text": "Pembuatan seramik",
+          "textEn": "Manufacture of ceramic"
+        },
+        {
+          "label": "D",
+          "text": "Pembuatan paip air",
+          "textEn": "Manufacture of water pipe"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Asid sulfurik banyak digunakan dalam pembuatan cat kerana ia membantu melarutkan bahan mentah dan membentuk pigmen cat. Kegunaan utamanya yang lain ialah membuat detergen, baja dan bateri kereta, bukan membuat kaca, seramik atau paip air. Jawapan: A",
+      "explanations": {
+        "ms": "Asid sulfurik banyak digunakan dalam pembuatan cat kerana ia membantu melarutkan bahan mentah dan membentuk pigmen cat. Kegunaan utamanya yang lain ialah membuat detergen, baja dan bateri kereta, bukan membuat kaca, seramik atau paip air. Jawapan: A",
+        "en": "Sulphuric acid is widely used in paint manufacture because it helps dissolve raw materials and form the paint pigment. Its other main uses are detergent, fertiliser and car batteries, not glass, ceramic or water pipes. Answer: A",
+        "zh": "Asid sulfurik（硫酸）在 pembuatan cat（涂料制造）中用来溶解原料、生成颜料，是其主要用途之一；它更常见的用途还有 detergen、baja、电池，而不是制造 kaca（玻璃）、seramik（陶瓷）或 paip air（水管）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 5,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the use of sulphuric acid?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-06",
+      "questionNo": 6,
+      "questionText": "Bahan manakah yang digunakan untuk membezakan antara butana dan butena?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air kapur",
+          "textEn": "Lime water"
+        },
+        {
+          "label": "B",
+          "text": "Air bromin",
+          "textEn": "Bromine water"
+        },
+        {
+          "label": "C",
+          "text": "Asid fosforik",
+          "textEn": "Phosphoric acid"
+        },
+        {
+          "label": "D",
+          "text": "Natrium hidroksida",
+          "textEn": "Sodium hydroxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Butena ialah alkena yang mempunyai ikatan ganda dua C=C, jadi ia boleh menambah bromin dan melunturkan warna perang air bromin. Butana ialah alkana yang hanya mempunyai ikatan tunggal, jadi air bromin kekal berwarna. Jawapan: B",
+      "explanations": {
+        "ms": "Butena ialah alkena yang mempunyai ikatan ganda dua C=C, jadi ia boleh menambah bromin dan melunturkan warna perang air bromin. Butana ialah alkana yang hanya mempunyai ikatan tunggal, jadi air bromin kekal berwarna. Jawapan: B",
+        "en": "Butene is an alkene with a C=C double bond, so it can add bromine and decolourise the brown bromine water. Butane is an alkane with single bonds only, so the bromine water stays brown. Answer: B",
+        "zh": "Butena（丁烯）是 alkena，含 C=C 双键，能与溴发生加成，使 air bromin（溴水）褪色；Butana（丁烷）是 alkana，只有单键，不能使溴水褪色。空气 kapur 用来检验 CO2，不能区分这两者。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 6,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which substance is used to differentiate between butane and butene?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-07",
+      "questionNo": 7,
+      "questionText": "Rajah 1 menunjukkan susunan radas untuk menentukan formula empirik magnesium oksida.\nRajah 1: Mangkuk pijar dengan penutup | Pita magnesium di dalam mangkuk pijar | Haba dipanaskan dari bawah mangkuk pijar\nLangkah manakah yang betul untuk memastikan pita magnesium itu terbakar dengan lengkap?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Buka penutup mangkuk pijar sekali-sekala semasa pemanasan",
+          "textEn": "Raise the crucible lid once in a while during heating"
+        },
+        {
+          "label": "B",
+          "text": "Panaskan pita magnesium itu dengan kuat dalam mangkuk pijar tanpa penutupnya",
+          "textEn": "Heat the magnesium ribbon strongly in the crucible without its lid"
+        },
+        {
+          "label": "C",
+          "text": "Tutup mangkuk pijar dengan penutupnya sebaik sahaja pita magnesium itu mula terbakar",
+          "textEn": "Cover the crucible with its lid as soon as the magnesium ribbon starts burning"
+        },
+        {
+          "label": "D",
+          "text": "Ulang proses pemanasan, penyejukan dan penimbangan sehingga jisim tetap diperoleh",
+          "textEn": "Repeat the process of heating, cooling and weighing until a constant mass is obtained"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Untuk memastikan pita magnesium terbakar lengkap, susunan radas dipanaskan, disejukkan dan ditimbang berulang kali sehingga jisim mangkuk pijar bersama kandungannya tidak berubah lagi. Membuka penutup atau membiarkannya terbuka membolehkan magnesium oksida putih tertebas keluar. Jawapan: D",
+      "explanations": {
+        "ms": "Untuk memastikan pita magnesium terbakar lengkap, susunan radas dipanaskan, disejukkan dan ditimbang berulang kali sehingga jisim mangkuk pijar bersama kandungannya tidak berubah lagi. Membuka penutup atau membiarkannya terbuka membolehkan magnesium oksida putih tertebas keluar. Jawapan: D",
+        "en": "To make sure the magnesium ribbon burns completely, the set-up is heated, cooled and weighed repeatedly until the mass of the crucible and its contents no longer changes. Opening the lid or leaving it off lets white magnesium oxide escape. Answer: D",
+        "zh": "要确保 magnesium 完全燃烧，必须反覆「加热—冷却—称重」，直到 mangkuk pijar 连同内容物的 jisim（质量）不再变化，即达到 jisim tetap（恒重）。打开或移开 penutup 会让白色的 magnesium oksida逸出，导致结果偏低。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 7,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 1 shows the apparatus set-up to determine the empirical formula of magnesium oxide.\nDiagram 1: Crucible with lid | Magnesium ribbon inside the crucible | Heat applied from below the crucible\nWhich step is correct to ensure the magnesium ribbon burnt completely?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-08",
+      "questionNo": 8,
+      "questionText": "Antara yang berikut, yang manakah betul mengenai perubahan sifat unsur merentasi kala dalam Jadual Berkala Unsur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jejari atom meningkat",
+          "textEn": "The atomic radius increases"
+        },
+        {
+          "label": "B",
+          "text": "Jisim atom relatif berkurang",
+          "textEn": "The relative atomic mass decreases"
+        },
+        {
+          "label": "C",
+          "text": "Bilangan proton dalam setiap atom meningkat",
+          "textEn": "The number of proton in each atom increases"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan elektron valens dalam setiap atom berkurang",
+          "textEn": "The number of valence electrons in each atom decreases"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Merentasi kala dari kiri ke kanan, nombor proton bertambah satu bagi setiap unsur, jadi bilangan proton dalam setiap atom meningkat. Jejari atom mengecil, jisim atom relatif bertambah dan bilangan elektron valens bertambah. Jawapan: C",
+      "explanations": {
+        "ms": "Merentasi kala dari kiri ke kanan, nombor proton bertambah satu bagi setiap unsur, jadi bilangan proton dalam setiap atom meningkat. Jejari atom mengecil, jisim atom relatif bertambah dan bilangan elektron valens bertambah. Jawapan: C",
+        "en": "Across a period from left to right the proton number increases by one for each element, so the number of protons in each atom increases. The atomic radius decreases while the relative atomic mass and the number of valence electrons increase. Answer: C",
+        "zh": "在同一 kala（周期）从左到右，nombor proton 每个元素递增 1，所以每个原子的质子数增加；同时 jejari atom（原子半径）变小，jisim atom relatif 与 elektron valens 数目都增加。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 8,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which of the following is the correct change in property of elements across the period in the Periodic Table of Elements?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-09",
+      "questionNo": 9,
+      "questionText": "Antara yang berikut, yang manakah sifat ammonium sulfat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tak larut dalam air",
+          "textEn": "Insoluble in water"
+        },
+        {
+          "label": "B",
+          "text": "Larut dalam pelarut organik",
+          "textEn": "Soluble in organic solvent"
+        },
+        {
+          "label": "C",
+          "text": "Takat lebur dan takat didih yang tinggi",
+          "textEn": "High melting and boiling point"
+        },
+        {
+          "label": "D",
+          "text": "Tidak mengkonduksi elektrik dalam keadaan pepejal dan akueus",
+          "textEn": "Does not conduct electricity in the solid and aqueous state"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ammonium sulfat ialah sebatian ion yang terbentuk daripada ion ammonium dan ion sulfat, jadi ia mempunyai takat lebur dan takat didih yang tinggi, larut dalam air dan mengkonduksi elektrik dalam keadaan lebur atau akueus. Jawapan: C",
+      "explanations": {
+        "ms": "Ammonium sulfat ialah sebatian ion yang terbentuk daripada ion ammonium dan ion sulfat, jadi ia mempunyai takat lebur dan takat didih yang tinggi, larut dalam air dan mengkonduksi elektrik dalam keadaan lebur atau akueus. Jawapan: C",
+        "en": "Ammonium sulphate is an ionic compound made of ammonium ions and sulphate ions, so it has high melting and boiling points, dissolves in water and conducts electricity when molten or aqueous. Answer: C",
+        "zh": "Ammonium sulfat（硫酸铵）是离子化合物，由 ammonium 离子与 sulfat 离子构成，因此 takat lebur（熔点）与 takat didih 高、可溶于水，在熔融或 akueus（水溶液）状态下导电。它在水中可溶，所以 A 错；它不是有机溶剂可溶物，B 错。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 9,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which of the following is the property of ammonium sulphate?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-10",
+      "questionNo": 10,
+      "questionText": "Bahan manakah adalah suatu alkali?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zink oksida",
+          "textEn": "Zinc oxide"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium oksida",
+          "textEn": "Magnesium oxide"
+        },
+        {
+          "label": "C",
+          "text": "Kalium hidroksida",
+          "textEn": "Potassium hydroxide"
+        },
+        {
+          "label": "D",
+          "text": "Aluminium hidroksida",
+          "textEn": "Aluminium hydroxide"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Alkali ialah bes yang larut dalam air dan menghasilkan ion hidroksida, OH-. Kalium hidroksida larut dalam air, manakala zink oksida, magnesium oksida dan aluminium hidroksida tidak larut dalam air. Jawapan: C",
+      "explanations": {
+        "ms": "Alkali ialah bes yang larut dalam air dan menghasilkan ion hidroksida, OH-. Kalium hidroksida larut dalam air, manakala zink oksida, magnesium oksida dan aluminium hidroksida tidak larut dalam air. Jawapan: C",
+        "en": "An alkali is a base that dissolves in water and produces hydroxide ions, OH-. Potassium hydroxide dissolves in water, whereas zinc oxide, magnesium oxide and aluminium hydroxide do not dissolve in water. Answer: C",
+        "zh": "Alkali（碱）是能溶于水并产生 OH- 的 bes（碱）。Kalium hidroksida 可溶于水，属于 alkali；Zink oksida、Magnesium oksida、Aluminium hidroksida 都不溶于水，只是 bes 而非 alkali。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 10,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which substance is an alkali?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-11",
+      "questionNo": 11,
+      "questionText": "Pasangan manakah yang betul menunjukkan perbezaan antara sel elektrolisis dengan sel voltan?\nJadual: Sel elektrolisis | Sel voltan",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sel elektrolisis mengandungi elektrolit | Sel voltan tidak mengandungi elektrolit",
+          "textEn": "The electrolytic cell contains electrolyte | The voltaic cell does not contain electrolyte"
+        },
+        {
+          "label": "B",
+          "text": "Elektron mengalir dari terminal negatif ke terminal positif dalam sel elektrolisis | Elektron mengalir dari terminal positif ke terminal negatif dalam sel voltan",
+          "textEn": "Electrons flow from the negative terminal to the positive terminal in the electrolytic cell | Electrons flow from the positive terminal to the negative terminal in the voltaic cell"
+        },
+        {
+          "label": "C",
+          "text": "Dua jenis logam berbeza digunakan sebagai elektrod dalam sel elektrolisis | Logam yang sama jenis digunakan sebagai elektrod dalam sel voltan",
+          "textEn": "Two different types of metals are used as electrodes in the electrolytic cell | The same type of metal is used as electrodes in the voltaic cell"
+        },
+        {
+          "label": "D",
+          "text": "Sel elektrolisis menukarkan tenaga elektrik kepada tenaga kimia | Sel voltan menukarkan tenaga kimia kepada tenaga elektrik",
+          "textEn": "The electrolytic cell converts electrical energy to chemical energy | The voltaic cell converts chemical energy to electrical energy"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sel elektrolisis menggunakan arus elektrik untuk memaksa tindak balas kimia, jadi ia menukar tenaga elektrik kepada tenaga kimia. Sel voltan menghasilkan arus elektrik daripada tindak balas kimia, jadi ia menukar tenaga kimia kepada tenaga elektrik. Jawapan: D",
+      "explanations": {
+        "ms": "Sel elektrolisis menggunakan arus elektrik untuk memaksa tindak balas kimia, jadi ia menukar tenaga elektrik kepada tenaga kimia. Sel voltan menghasilkan arus elektrik daripada tindak balas kimia, jadi ia menukar tenaga kimia kepada tenaga elektrik. Jawapan: D",
+        "en": "An electrolytic cell uses electric current to drive a chemical reaction, so it converts electrical energy into chemical energy. A voltaic cell produces electric current from a chemical reaction, so it converts chemical energy into electrical energy. Answer: D",
+        "zh": "Sel elektrolisis（电解池）靠外加电流迫使化学反应发生，是电能→化学能；sel voltan（原电池）靠自发化学反应产生电流，是化学能→电能。两者的 elektrod 都可以用同种或异种金属，所以 C 不是区别要点。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 11,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which pair correctly shows the differences between an electrolytic cell and a voltaic cell?\nTable: Electrolytic cell | Voltaic cell"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-12",
+      "questionNo": 12,
+      "questionText": "Rajah 2 menunjukkan susunan radas untuk mengkaji kereaktifan unsur dalam Kumpulan 1 Jadual Berkala Unsur bertindak balas dengan oksigen.\nRajah 2: Gas oksigen | Unsur Kumpulan 1\nJadual 1: Unsur X terbakar sangat cergas dengan nyalaan ungu | Unsur Y terbakar perlahan dengan nyalaan merah | Unsur Z terbakar sangat cergas dengan nyalaan kuning\nAntara yang berikut, yang manakah tertib secara menurun yang betul bagi kereaktifan unsur ini dengan oksigen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X, Y, Z",
+          "textEn": "X, Y, Z"
+        },
+        {
+          "label": "B",
+          "text": "X, Z, Y",
+          "textEn": "X, Z, Y"
+        },
+        {
+          "label": "C",
+          "text": "Y, Z, X",
+          "textEn": "Y, Z, X"
+        },
+        {
+          "label": "D",
+          "text": "Z, Y, X",
+          "textEn": "Z, Y, X"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kereaktifan unsur Kumpulan 1 bertambah dari atas ke bawah kumpulan kerana elektron valens semakin jauh dari nukleus dan lebih mudah dilepaskan. Unsur X menyala ungu (kalium) paling reaktif, diikuti unsur Z menyala kuning (natrium), dan unsur Y menyala merah (litium) paling kurang reaktif. Jawapan: B",
+      "explanations": {
+        "ms": "Kereaktifan unsur Kumpulan 1 bertambah dari atas ke bawah kumpulan kerana elektron valens semakin jauh dari nukleus dan lebih mudah dilepaskan. Unsur X menyala ungu (kalium) paling reaktif, diikuti unsur Z menyala kuning (natrium), dan unsur Y menyala merah (litium) paling kurang reaktif. Jawapan: B",
+        "en": "The reactivity of Group 1 elements increases down the group because the valence electron is further from the nucleus and is lost more easily. Element X with the purple flame (potassium) is the most reactive, then element Z with the yellow flame (sodium), and element Y with the red flame (lithium) the least. Answer: B",
+        "zh": "第 1 族金属的 kereaktifan 自上而下增强，因为价电子离核更远、更易失去。紫色焰的 X 是 Kalium（最活泼），黄色焰的 Z 是 Natrium，红色焰的 Y 是 Litium（最不活泼），所以由强到弱为 X、Z、Y。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 12,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 2 shows the apparatus set-up to study the reactivity of Group 1 elements of the Periodic Table of Elements in reaction with oxygen.\nDiagram 2: Oxygen gas | Group 1 element\nTable 1: Element X burns vigorously with purple flame | Element Y burns slowly with red flame | Element Z burns vigorously with yellow flame\nWhich of the following is the correct descending order of reactivity of these elements with oxygen?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-13",
+      "questionNo": 13,
+      "questionText": "Antara yang berikut, yang manakah urutan yang betul dalam penyediaan satu larutan melalui kaedah pencairan?\nI Pindahkan larutan ke dalam kelalang volumetri\nII Kira isi padu larutan yang hendak dicairkan\nIII Guna pipet untuk memperoleh isi padu larutan yang diperlukan\nIV Tambah air suling kepada isi padu larutan yang dikehendaki",
+      "options": [
+        {
+          "label": "A",
+          "text": "II, I, III, IV",
+          "textEn": "II, I, III, IV"
+        },
+        {
+          "label": "B",
+          "text": "II, I, IV, III",
+          "textEn": "II, I, IV, III"
+        },
+        {
+          "label": "C",
+          "text": "II, III, I, IV",
+          "textEn": "II, III, I, IV"
+        },
+        {
+          "label": "D",
+          "text": "II, III, IV, I",
+          "textEn": "II, III, IV, I"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pencairan bermula dengan mengira isi padu larutan yang hendak dicairkan, kemudian menggunakan pipet untuk mengambil isi padu tepat itu, memindahkannya ke dalam kelalang volumetri, dan akhirnya menambah air suling sehingga tanda isi padu. Jawapan: C",
+      "explanations": {
+        "ms": "Pencairan bermula dengan mengira isi padu larutan yang hendak dicairkan, kemudian menggunakan pipet untuk mengambil isi padu tepat itu, memindahkannya ke dalam kelalang volumetri, dan akhirnya menambah air suling sehingga tanda isi padu. Jawapan: C",
+        "en": "Dilution starts by calculating the volume of solution to be diluted, then using a pipette to take that exact volume, transferring it into a volumetric flask, and finally adding distilled water up to the volume mark. Answer: C",
+        "zh": "Pencairan（稀释）的次序是先算出要取用的 larutan 体积，用 pipet 准确量取，转入 kelalang volumetri（容量瓶），最后加 air suling 至刻度。所以 III 必须在 I 之前，IV 在最后。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 13,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which of the following is the correct sequence in the preparation of a solution by the dilution method?\nI Transfer the solution into a volumetric flask\nII Calculate the volume of solution to be diluted\nIII Use a pipette to obtain the volume of solution needed\nIV Add distilled water to the required volume of solution"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-14",
+      "questionNo": 14,
+      "questionText": "Rajah 3 menunjukkan susunan radas untuk menguji suatu jenis gas.\nRajah 3: Asid hidroklorik pekat di dalam tabung uji | Rod kaca | Wul kaca direndam dalam larutan ammonia pekat\nPemerhatian manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wasap putih terhasil",
+          "textEn": "White fumes produced"
+        },
+        {
+          "label": "B",
+          "text": "Gas tak berwarna terbebas",
+          "textEn": "Colourless gas released"
+        },
+        {
+          "label": "C",
+          "text": "Gas kuning kehijauan terbebas",
+          "textEn": "Greenish-yellow gas released"
+        },
+        {
+          "label": "D",
+          "text": "Titisan cecair tak berwarna terbentuk",
+          "textEn": "Droplets of colourless liquid formed"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Asid hidroklorik pekat mengeluarkan gas hidrogen klorida yang meruap, manakala larutan ammonia pekat mengeluarkan gas ammonia. Kedua-dua gas ini bertemu di dalam tabung uji dan bertindak balas membentuk hablur ammonium klorida yang kelihatan sebagai wasap putih. Jawapan: A",
+      "explanations": {
+        "ms": "Asid hidroklorik pekat mengeluarkan gas hidrogen klorida yang meruap, manakala larutan ammonia pekat mengeluarkan gas ammonia. Kedua-dua gas ini bertemu di dalam tabung uji dan bertindak balas membentuk hablur ammonium klorida yang kelihatan sebagai wasap putih. Jawapan: A",
+        "en": "Concentrated hydrochloric acid releases volatile hydrogen chloride gas, while concentrated ammonia solution releases ammonia gas. The two gases meet inside the test tube and react to form ammonium chloride crystals, seen as white fumes. Answer: A",
+        "zh": "Asid hidroklorik pekat 挥发出 HCl 气体，larutan ammonia pekat 挥发出 NH3 气体；两种气体在试管内相遇，生成 ammonium klorida 白色固体小粒，看起来是 wasap putih（白烟）。没有气体被「放出」，所以 B、C 错。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 14,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 3 shows the apparatus set-up to test a type of gas.\nDiagram 3: Concentrated hydrochloric acid in a test tube | Glass rod | Glass wool soaked in concentrated ammonia solution\nWhich observation is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-15",
+      "questionNo": 15,
+      "questionText": "Antara yang berikut, yang manakah sifat yang betul bagi getah tervulkan dan getah tak tervulkan?\nJadual: Getah tervulkan | Getah tak tervulkan\nI: Kurang elastik | Lebih elastik\nII: Keras | Lembut\nIII: Menjadi lebih melekit apabila dipanaskan | Tidak melekit apabila dipanaskan\nIV: Tidak mudah teroksida | Mudah teroksida",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II",
+          "textEn": "I and II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III",
+          "textEn": "I and III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV",
+          "textEn": "II and IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV",
+          "textEn": "III and IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Getah tervulkan lebih keras dan tidak mudah teroksida kerana atom sulfur membentuk silang antara rantai getah. Getah tak tervulkan lebih lembut dan mudah teroksida oleh udara. Sifat menjadi lebih melekit apabila dipanaskan ialah sifat getah tak tervulkan, bukan tervulkan. Jawapan: C",
+      "explanations": {
+        "ms": "Getah tervulkan lebih keras dan tidak mudah teroksida kerana atom sulfur membentuk silang antara rantai getah. Getah tak tervulkan lebih lembut dan mudah teroksida oleh udara. Sifat menjadi lebih melekit apabila dipanaskan ialah sifat getah tak tervulkan, bukan tervulkan. Jawapan: C",
+        "en": "Vulcanised rubber is harder and not easily oxidised because sulphur atoms form cross-links between the rubber chains. Unvulcanised rubber is softer and is easily oxidised by air. Becoming sticky when heated is a property of unvulcanised rubber, not vulcanised rubber. Answer: C",
+        "zh": "Getah tervulkan（硫化橡胶）因硫原子在分子链间形成交联而更硬、不易被氧化；未硫化橡胶更软、易被空气氧化。遇热变粘是未硫化橡胶的性质，所以 I、III 的方向错。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 15,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which of the following are the correct properties for vulcanized and unvulcanized rubber?\nTable: Vulcanized rubber | Unvulcanized rubber\nI: Less elastic | More elastic\nII: Hard | Soft\nIII: Become more sticky when heated | Not sticky when heated\nIV: Not easily oxidized | Easily oxidized"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-16",
+      "questionNo": 16,
+      "questionText": "Bahan manakah yang digunakan untuk menukarkan ion ferum(III) kepada ion ferum(II)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air bromin",
+          "textEn": "Bromine water"
+        },
+        {
+          "label": "B",
+          "text": "Larutan kalium iodida",
+          "textEn": "Potassium iodide solution"
+        },
+        {
+          "label": "C",
+          "text": "Larutan kalium dikromat(VI)",
+          "textEn": "Potassium dichromate(VI) solution"
+        },
+        {
+          "label": "D",
+          "text": "Larutan kalium manganat(VII) berasid",
+          "textEn": "Acidified potassium manganate(VII) solution"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ion ferum(III) perlu menerima satu elektron untuk menjadi ion ferum(II), jadi agen penurunan diperlukan. Larutan kalium iodida mengandungi ion iodida yang boleh menderma elektron dan menurunkan Fe3+ kepada Fe2+. Air bromin, kalium dikromat(VI) dan kalium manganat(VII) berasid pula mengoksidakan Fe2+ kepada Fe3+. Jawapan: B",
+      "explanations": {
+        "ms": "Ion ferum(III) perlu menerima satu elektron untuk menjadi ion ferum(II), jadi agen penurunan diperlukan. Larutan kalium iodida mengandungi ion iodida yang boleh menderma elektron dan menurunkan Fe3+ kepada Fe2+. Air bromin, kalium dikromat(VI) dan kalium manganat(VII) berasid pula mengoksidakan Fe2+ kepada Fe3+. Jawapan: B",
+        "en": "Iron(III) ion must accept one electron to become iron(II) ion, so a reducing agent is needed. Potassium iodide solution contains iodide ions that can donate electrons and reduce Fe3+ to Fe2+. Bromine water, potassium dichromate(VI) and acidified potassium manganate(VII) oxidise Fe2+ to Fe3+ instead. Answer: B",
+        "zh": "Fe3+ 要变成 Fe2+ 必须得到 1 个电子，因此需要 agen penurunan（还原剂）。Kalium iodida 中的 I-能给出电子，把 Fe3+ 还原为 Fe2+；Air bromin、kalium dikromat(VI)、kalium manganat(VII) 都是氧化剂，会把 Fe2+ 氧化成 Fe3+。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 16,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which substance is used to change iron(III) ion to iron(II) ion?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-17",
+      "questionNo": 17,
+      "questionText": "Seorang ibu ingin membakar sebiji kek yang manis dan menarik warnanya. Bahan yang manakah perlu ditambah ke dalam kek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Aspartam dan tartrazina",
+          "textEn": "Aspartame and tartrazine"
+        },
+        {
+          "label": "B",
+          "text": "Aspartam dan asid benzoik",
+          "textEn": "Aspartame and benzoic acid"
+        },
+        {
+          "label": "C",
+          "text": "Mononatrium glutamat dan tartrazina",
+          "textEn": "Monosodium glutamate and tartrazine"
+        },
+        {
+          "label": "D",
+          "text": "Mononatrium glutamat dan asid benzoik",
+          "textEn": "Monosodium glutamate and benzoic acid"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kek yang manis memerlukan pemanis, iaitu aspartam, manakala warna menarik disediakan oleh bahan pewarna seperti tartrazina. Asid benzoik dan mononatrium glutamat bukan pemanis atau pewarna; asid benzoik ialah pengawet dan mononatrium glutamat ialah penambah perisa. Jawapan: A",
+      "explanations": {
+        "ms": "Kek yang manis memerlukan pemanis, iaitu aspartam, manakala warna menarik disediakan oleh bahan pewarna seperti tartrazina. Asid benzoik dan mononatrium glutamat bukan pemanis atau pewarna; asid benzoik ialah pengawet dan mononatrium glutamat ialah penambah perisa. Jawapan: A",
+        "en": "A sweet cake needs a sweetener, which is aspartame, while the attractive colour comes from a colouring such as tartrazine. Benzoic acid and monosodium glutamate are neither sweetener nor colouring; benzoic acid is a preservative and monosodium glutamate a flavour enhancer. Answer: A",
+        "zh": "要甜就要 pemanis（甜味剂）aspartam，要颜色就要 pewarna（色素）tartrazina。Asid benzoik 是 pengawet（防腐剂），mononatrium glutamat 是 penambah perisa（增味剂），既不能增甜也不能上色。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A mother wants to bake a cake which is sweet and attractive in colour.\nWhich substance should be added into the cake?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-18",
+      "questionNo": 18,
+      "questionText": "Rajah 4 menunjukkan aras tenaga bagi satu tindak balas.\nRajah 4: Aras H+ + OH- lebih tinggi daripada aras H2O | ΔH = -57.3 kJ mol-1\nApakah jenis tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Endotermik",
+          "textEn": "Endothermic"
+        },
+        {
+          "label": "B",
+          "text": "Eksotermik",
+          "textEn": "Exothermic"
+        },
+        {
+          "label": "C",
+          "text": "Pengoksidaan",
+          "textEn": "Oxidation"
+        },
+        {
+          "label": "D",
+          "text": "Penurunan",
+          "textEn": "Reduction"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam Rajah 4, aras tenaga hasil H2O lebih rendah daripada aras tenaga bahan tindak balas H+ dan OH-, dan ΔH mempunyai nilai negatif. Tenaga dilepaskan kepada persekitaran, jadi tindak balas ini ialah tindak balas eksotermik. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam Rajah 4, aras tenaga hasil H2O lebih rendah daripada aras tenaga bahan tindak balas H+ dan OH-, dan ΔH mempunyai nilai negatif. Tenaga dilepaskan kepada persekitaran, jadi tindak balas ini ialah tindak balas eksotermik. Jawapan: B",
+        "en": "In Diagram 4 the energy level of the product H2O is lower than the energy level of the reactants H+ and OH-, and ΔH is negative. Energy is released to the surroundings, so the reaction is exothermic. Answer: B",
+        "zh": "图中生成物 H2O 的 aras tenaga 低于反应物 H+ 与 OH- 的 aras tenaga，且 ΔH 为负值，表示能量释放到环境，属于 eksotermik（放热反应）。Endotermik 则是吸热、ΔH 为正。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 18,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 4 shows an energy level of a reaction.\nDiagram 4: The level of H+ + OH- is higher than the level of H2O | ΔH = -57.3 kJ mol-1\nWhat is the type of the reaction?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-19",
+      "questionNo": 19,
+      "questionText": "Kadar resapan bergantung kepada jisim zarah-zarah gas. Gas manakah mempunyai kadar resapan paling tinggi?\n[Jisim molar: CH4 = 16 g mol-1, NH3 = 17 g mol-1, CO = 28 g mol-1, SO2 = 64 g mol-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "CO",
+          "textEn": "CO"
+        },
+        {
+          "label": "B",
+          "text": "SO2",
+          "textEn": "SO2"
+        },
+        {
+          "label": "C",
+          "text": "NH3",
+          "textEn": "NH3"
+        },
+        {
+          "label": "D",
+          "text": "CH4",
+          "textEn": "CH4"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pada suhu yang sama, gas yang lebih ringan bergerak lebih cepat dan meresap lebih cepat, kerana kadar resapan berkadar songsang dengan punca kuasa dua jisim molar. CH4 mempunyai jisim molar terkecil, 16 g mol-1, jadi kadar resapannya paling tinggi. Jawapan: D",
+      "explanations": {
+        "ms": "Pada suhu yang sama, gas yang lebih ringan bergerak lebih cepat dan meresap lebih cepat, kerana kadar resapan berkadar songsang dengan punca kuasa dua jisim molar. CH4 mempunyai jisim molar terkecil, 16 g mol-1, jadi kadar resapannya paling tinggi. Jawapan: D",
+        "en": "At the same temperature a lighter gas moves faster and diffuses faster, because the rate of diffusion is inversely proportional to the square root of the molar mass. CH4 has the smallest molar mass, 16 g mol-1, so its rate of diffusion is the highest. Answer: D",
+        "zh": "同温下越轻的气体运动越快、扩散越快，kadar resapan 与 jisim molar 的平方根成反比。CH4 的 jisim molar 最小（16 g mol-1），所以扩散最快；SO2（64 g mol-1）最慢。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 19,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Rate of diffusion depends on the mass of the gas particles.\nWhich gas has the highest rate of diffusion?\n[Molar mass: CH4 = 16 g mol-1, NH3 = 17 g mol-1, CO = 28 g mol-1, SO2 = 64 g mol-1]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-20",
+      "questionNo": 20,
+      "questionText": "Apakah kesan pengaloian emas tulen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjadi kurang keras",
+          "textEn": "Become less hard"
+        },
+        {
+          "label": "B",
+          "text": "Lebih mudah dibentuk",
+          "textEn": "Easier to be shaped"
+        },
+        {
+          "label": "C",
+          "text": "Lebih mudah melebur",
+          "textEn": "Easier to melt"
+        },
+        {
+          "label": "D",
+          "text": "Tidak terkakis",
+          "textEn": "Does not corrode"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Emas tulen terlalu lembut untuk membuat barang kemas, jadi ia dialoikan dengan logam lain seperti kuprum atau perak. Pengaloian menjadikan emas lebih keras dan tidak mudah terkakis, bukan lebih lembut, lebih mudah dibentuk atau lebih mudah melebur. Jawapan: D",
+      "explanations": {
+        "ms": "Emas tulen terlalu lembut untuk membuat barang kemas, jadi ia dialoikan dengan logam lain seperti kuprum atau perak. Pengaloian menjadikan emas lebih keras dan tidak mudah terkakis, bukan lebih lembut, lebih mudah dibentuk atau lebih mudah melebur. Jawapan: D",
+        "en": "Pure gold is too soft for jewellery, so it is alloyed with other metals such as copper or silver. Alloying makes gold harder and resistant to corrosion, not softer, easier to shape or easier to melt. Answer: D",
+        "zh": "纯金太软不适合做首饰，所以加入 kuprum、perak 等金属制成 pengaloian（合金）。合金化让金更硬、不易被腐蚀（tidak terkakis），而不是更软、更易成型或更易熔化。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 20,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the effect of alloying pure gold?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-21",
+      "questionNo": 21,
+      "questionText": "Rajah 5 menunjukkan susunan elektron bagi satu sebatian dengan formula ZY2.\nRajah 5: Ion Z mempunyai susunan elektron 2.8 dan cas 2+ | Ion Y mempunyai susunan elektron 2.8.8 dan cas 1-\nApakah nombor proton bagi atom Z dan atom Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atom Z: 8 | Atom Y: 19",
+          "textEn": "Atom Z: 8 | Atom Y: 19"
+        },
+        {
+          "label": "B",
+          "text": "Atom Z: 10 | Atom Y: 18",
+          "textEn": "Atom Z: 10 | Atom Y: 18"
+        },
+        {
+          "label": "C",
+          "text": "Atom Z: 11 | Atom Y: 16",
+          "textEn": "Atom Z: 11 | Atom Y: 16"
+        },
+        {
+          "label": "D",
+          "text": "Atom Z: 12 | Atom Y: 17",
+          "textEn": "Atom Z: 12 | Atom Y: 17"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ion Z mempunyai susunan elektron 2.8 dan cas 2+, jadi atom Z pada asalnya mempunyai 2 + 8 + 2 = 12 proton, iaitu magnesium. Ion Y mempunyai susunan elektron 2.8.8 dan cas 1-, jadi atom Y mempunyai 2 + 8 + 8 + 1 = 17 proton, iaitu klorin. Jawapan: D",
+      "explanations": {
+        "ms": "Ion Z mempunyai susunan elektron 2.8 dan cas 2+, jadi atom Z pada asalnya mempunyai 2 + 8 + 2 = 12 proton, iaitu magnesium. Ion Y mempunyai susunan elektron 2.8.8 dan cas 1-, jadi atom Y mempunyai 2 + 8 + 8 + 1 = 17 proton, iaitu klorin. Jawapan: D",
+        "en": "Ion Z has an electron arrangement of 2.8 and a charge of 2+, so atom Z originally has 2 + 8 + 2 = 12 protons, which is magnesium. Ion Y has an electron arrangement of 2.8.8 and a charge of 1-, so atom Y has 2 + 8 + 8 + 1 = 17 protons, which is chlorine. Answer: D",
+        "zh": "Ion Z 电子排布 2.8、带 2+ 电荷，说明原子 Z 原有 2 + 8 + 2 = 12 个质子（Magnesium）；Ion Y 电子排布 2.8.8、带 1- 电荷，说明原子 Y 有 2 + 8 + 8 + 1 = 17 个质子（Klorin）。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 21,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 5 shows the electron arrangement of a compound with a formula ZY2.\nDiagram 5: Ion Z has an electron arrangement of 2.8 and a charge of 2+ | Ion Y has an electron arrangement of 2.8.8 and a charge of 1-\nWhat are the proton number of atoms Z and Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-22",
+      "questionNo": 22,
+      "questionText": "Persamaan ion berikut mewakili satu tindak balas redoks.\nAl + 3Ag+ -> Al3+ + 3Ag\nPenyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ion argentum dioksidakan",
+          "textEn": "Silver ion is oxidized"
+        },
+        {
+          "label": "B",
+          "text": "Ion argentum adalah satu agen penurunan",
+          "textEn": "Silver ion is a reducing agent"
+        },
+        {
+          "label": "C",
+          "text": "Atom aluminium mengalami pengoksidaan",
+          "textEn": "Aluminium atom undergoes oxidation"
+        },
+        {
+          "label": "D",
+          "text": "Atom aluminium menerima elektron",
+          "textEn": "Aluminium atom receives electrons"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam persamaan ini, nombor pengoksidaan aluminium naik daripada 0 kepada +3, jadi atom aluminium kehilangan elektron dan mengalami pengoksidaan. Ion argentum pula turun daripada +1 kepada 0, jadi ia mengalami penurunan dan bertindak sebagai agen pengoksidaan. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam persamaan ini, nombor pengoksidaan aluminium naik daripada 0 kepada +3, jadi atom aluminium kehilangan elektron dan mengalami pengoksidaan. Ion argentum pula turun daripada +1 kepada 0, jadi ia mengalami penurunan dan bertindak sebagai agen pengoksidaan. Jawapan: C",
+        "en": "In this equation the oxidation number of aluminium rises from 0 to +3, so the aluminium atom loses electrons and undergoes oxidation. The silver ion falls from +1 to 0, so it is reduced and acts as the oxidising agent. Answer: C",
+        "zh": "方程式中 Al 的 nombor pengoksidaan 由 0 升到 +3，失去电子被氧化（pengoksidaan）；Ag+ 由 +1 降到 0，得到电子被还原，是 agen pengoksidaan（氧化剂），不是 agen penurunan。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 22,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "The following ionic equation represents a redox reaction.\nAl + 3Ag+ -> Al3+ + 3Ag\nWhich statement is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-23",
+      "questionNo": 23,
+      "questionText": "Rajah 6 menunjukkan formula kimia bagi satu sebatian.\nRajah 6: Cu2O\nApakah nama IUPAC dan nombor pengoksidaan bagi unsur kuprum dalam sebatian itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuprum(I) oksida | +1",
+          "textEn": "Copper(I) oxide | +1"
+        },
+        {
+          "label": "B",
+          "text": "Kuprum(I) oksida | +2",
+          "textEn": "Copper(I) oxide | +2"
+        },
+        {
+          "label": "C",
+          "text": "Kuprum(II) oksida | +1",
+          "textEn": "Copper(II) oxide | +1"
+        },
+        {
+          "label": "D",
+          "text": "Kuprum(II) oksida | +2",
+          "textEn": "Copper(II) oxide | +2"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam Cu2O, nombor pengoksidaan oksigen ialah -2, jadi jumlah bagi dua atom kuprum mesti +2, iaitu setiap kuprum +1. Nama IUPAC bagi sebatian ini ialah kuprum(I) oksida kerana kuprum berada dalam keadaan pengoksidaan +1. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam Cu2O, nombor pengoksidaan oksigen ialah -2, jadi jumlah bagi dua atom kuprum mesti +2, iaitu setiap kuprum +1. Nama IUPAC bagi sebatian ini ialah kuprum(I) oksida kerana kuprum berada dalam keadaan pengoksidaan +1. Jawapan: A",
+        "en": "In Cu2O the oxidation number of oxygen is -2, so the total for the two copper atoms must be +2, which means each copper is +1. The IUPAC name is copper(I) oxide because copper is in the +1 oxidation state. Answer: A",
+        "zh": "Cu2O 中 O 为 -2，两个 Cu 合计 +2，所以每个 Cu 为 +1；因此 IUPAC 名称是 kuprum(I) oksida（氧化亚铜）。若写成 kuprum(II) oksida 则化学式应为 CuO，与题给 Cu2O 不符。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 23,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 6 shows the chemical formula of a compound.\nDiagram 6: Cu2O\nWhat is the IUPAC name and oxidation number of the copper element in that compound?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-24",
+      "questionNo": 24,
+      "questionText": "Rajah 7 menunjukkan susunan radas bagi dua sel ringkas.\nRajah 7: Dua sel ringkas, setiap satu dengan logam Q dan logam P dalam larutan kuprum(II) sulfat 0.5 mol dm-3 | Selepas 2 jam, logam P diliputi mendakan kuprum dan menjadi lebih tebal manakala logam Q menipis\nBerdasarkan Rajah 7, penyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Logam P adalah terminal positif",
+          "textEn": "Metal P is a positive terminal"
+        },
+        {
+          "label": "B",
+          "text": "Elektron mengalir dari logam P ke logam Q",
+          "textEn": "Electrons flow from metal P to metal Q"
+        },
+        {
+          "label": "C",
+          "text": "P boleh menyesarkan Q daripada larutan garamnya",
+          "textEn": "P can displace Q from its salt solution"
+        },
+        {
+          "label": "D",
+          "text": "Kedudukan logam P lebih tinggi berbanding logam Q dalam siri elektrokimia",
+          "textEn": "Position of metal P is higher than metal Q in electrochemical series"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Selepas dua jam, logam P diliputi mendakan kuprum dan menjadi lebih tebal, bermakna ion kuprum(II) menerima elektron di permukaan P. Jadi P ialah katod dan terminal positif sel itu, manakala logam Q melarut dan menjadi terminal negatif. Jawapan: A",
+      "explanations": {
+        "ms": "Selepas dua jam, logam P diliputi mendakan kuprum dan menjadi lebih tebal, bermakna ion kuprum(II) menerima elektron di permukaan P. Jadi P ialah katod dan terminal positif sel itu, manakala logam Q melarut dan menjadi terminal negatif. Jawapan: A",
+        "en": "After two hours metal P is covered with a copper deposit and becomes thicker, meaning copper(II) ions accept electrons at the surface of P. So P is the cathode and the positive terminal of the cell, while metal Q dissolves and is the negative terminal. Answer: A",
+        "zh": "两小时后 P 表面被 kuprum 覆盖并变粗，说明 Cu2+ 在 P 上得电子，P 是 katod、也是 sel 的terminal positif（正极）；Q 溶解变细，是负极。电子由 Q 流向 P，所以 B 错。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 24,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 7 shows the apparatus set-up for two simple cells.\nDiagram 7: Two simple cells, each with metal Q and metal P in 0.5 mol dm-3 copper(II) sulphate solution | After 2 hours, metal P is covered with a copper deposit and becomes thicker while metal Q becomes thinner\nBased on Diagram 7, which statement is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-25",
+      "questionNo": 25,
+      "questionText": "Rajah 8 menunjukkan gambar rajah profil tenaga bagi suatu tindak balas.\nRajah 8: Bahan tindak balas W + X pada aras tenaga yang rendah | Hasil Y + Z pada aras tenaga yang lebih rendah | Lengkungan I mempunyai tenaga pengaktifan yang lebih tinggi daripada lengkungan II\nBerdasarkan Teori Perlanggaran, penyataan manakah menerangkan perubahan lengkungan I kepada lengkungan II?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jumlah luas permukaan pepejal bahan tindak balas meningkat",
+          "textEn": "The total surface area of the solid reactants increases"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga kinetik zarah-zarah bahan tindak balas berkurangan",
+          "textEn": "The kinetic energy of the particles of reactant decreases"
+        },
+        {
+          "label": "C",
+          "text": "Bilangan mol per unit isi padu zarah-zarah meningkat",
+          "textEn": "The number of mole per unit volume of particles increases"
+        },
+        {
+          "label": "D",
+          "text": "Tenaga pengaktifan tindak balas berkurangan",
+          "textEn": "The activation energy of the reaction decreases"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Lengkung I mempunyai tenaga pengaktifan yang lebih tinggi daripada lengkung II, sedangkan aras tenaga bahan tindak balas dan hasil tidak berubah. Perubahan ini berlaku apabila mangkin ditambah, kerana mangkin menyediakan laluan tindak balas alternatif dengan tenaga pengaktifan yang lebih rendah. Jawapan: D",
+      "explanations": {
+        "ms": "Lengkung I mempunyai tenaga pengaktifan yang lebih tinggi daripada lengkung II, sedangkan aras tenaga bahan tindak balas dan hasil tidak berubah. Perubahan ini berlaku apabila mangkin ditambah, kerana mangkin menyediakan laluan tindak balas alternatif dengan tenaga pengaktifan yang lebih rendah. Jawapan: D",
+        "en": "Curve I has a higher activation energy than curve II, while the energy levels of the reactants and products stay the same. This change happens when a catalyst is added, because a catalyst provides an alternative reaction path of lower activation energy. Answer: D",
+        "zh": "图中只有 lengkung 的峰值下降，反应物与生成物的 aras tenaga 不变，说明 tenaga pengaktifan（活化能）降低，这正是加入 mangkin（催化剂）的效果。增大表面积或提高浓度只会改变反应速率，不会降低活化能。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 8 shows the energy profile diagram of a reaction.\nDiagram 8: Reactants W + X at a low energy level | Products Y + Z at a lower energy level | Curve I has a higher activation energy than curve II\nBased on the Collision Theory, which statement explains the changing of curve I to curve II?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-26",
+      "questionNo": 26,
+      "questionText": "Apakah hasil yang terbentuk apabila hidrogen dan propena dilalukan ke atas mangkin nikel pada suhu 180 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propana",
+          "textEn": "Propane"
+        },
+        {
+          "label": "B",
+          "text": "Propanol",
+          "textEn": "Propanol"
+        },
+        {
+          "label": "C",
+          "text": "Asid propanoik",
+          "textEn": "Propanoic acid"
+        },
+        {
+          "label": "D",
+          "text": "Propil propanoat",
+          "textEn": "Propyl propanoate"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Propena ialah alkena dengan ikatan ganda dua C=C. Apabila dicampur dengan hidrogen dan dilalukan ke atas mangkin nikel pada 180 °C, atom hidrogen ditambah pada ikatan ganda dua itu dan propena menjadi propana, iaitu proses penghidrogenan. Jawapan: A",
+      "explanations": {
+        "ms": "Propena ialah alkena dengan ikatan ganda dua C=C. Apabila dicampur dengan hidrogen dan dilalukan ke atas mangkin nikel pada 180 °C, atom hidrogen ditambah pada ikatan ganda dua itu dan propena menjadi propana, iaitu proses penghidrogenan. Jawapan: A",
+        "en": "Propene is an alkene with a C=C double bond. When mixed with hydrogen and passed over a nickel catalyst at 180 °C, hydrogen atoms add across that double bond and propene becomes propane, which is hydrogenation. Answer: A",
+        "zh": "Propena 含 C=C 双键，与 hidrogen 混合后在 180 °C 通过 nikel 催化剂，氢原子加成到双键上，生成 propana，这个过程叫 penghidrogenan（加氢）。Propanol、asid propanoik 需要氧参与，不是加氢产物。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 26,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the product formed when hydrogen and propene are passed over a nickel catalyst at temperature 180 °C?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-27",
+      "questionNo": 27,
+      "questionText": "Semasa elektrolisis larutan kuprum(II) klorida dengan menggunakan elektrod karbon, warna elektrolit bertukar daripada biru menjadi biru muda.\nPenyataan manakah yang paling baik untuk menerangkan pemerhatian itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuprum terhasil di katod",
+          "textEn": "Copper is produced at cathode"
+        },
+        {
+          "label": "B",
+          "text": "Kepekatan ion kuprum(II) berkurangan",
+          "textEn": "Concentration of copper(II) ions decreases"
+        },
+        {
+          "label": "C",
+          "text": "Semakin banyak ion klorida dinyahcas di anod",
+          "textEn": "More chloride ions are discharged at anode"
+        },
+        {
+          "label": "D",
+          "text": "Gas klorin yang terhasil melunturkan warna elektrolit",
+          "textEn": "Chlorine gas produced decolourises the colour of the electrolyte"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Warna biru larutan datang daripada ion kuprum(II). Semasa elektrolisis, ion kuprum(II) dinyahcas di katod menjadi logam kuprum, jadi bilangan ion kuprum(II) dalam larutan berkurang dan warna biru menjadi biru muda. Jawapan: B",
+      "explanations": {
+        "ms": "Warna biru larutan datang daripada ion kuprum(II). Semasa elektrolisis, ion kuprum(II) dinyahcas di katod menjadi logam kuprum, jadi bilangan ion kuprum(II) dalam larutan berkurang dan warna biru menjadi biru muda. Jawapan: B",
+        "en": "The blue colour of the solution comes from copper(II) ions. During electrolysis copper(II) ions are discharged at the cathode and become copper metal, so the number of copper(II) ions in the solution decreases and the blue colour becomes light blue. Answer: B",
+        "zh": "溶液的蓝色来自 Cu2+。电解时 Cu2+ 在 katod 放电变成 kuprum 金属，溶液中 Cu2+ 数量减少，蓝色因此变浅。C 说的是 anod 的氯离子放电，与颜色变化无关；D 的氯气「漂白」说法也不成立。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "During electrolysis of copper(II) chloride solution using carbon electrodes, the colour of the electrolyte turn from blue to light blue.\nWhich statement best explains the observation?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-28",
+      "questionNo": 28,
+      "questionText": "Apakah mendakan kuning yang terbentuk apabila larutan natrium tiosulfat, Na2S2O3 bertindak balas dengan asid sulfurik, H2SO4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sulfur",
+          "textEn": "Sulphur"
+        },
+        {
+          "label": "B",
+          "text": "Sulfur dioksida",
+          "textEn": "Sulphur dioxide"
+        },
+        {
+          "label": "C",
+          "text": "Sulfur trioksida",
+          "textEn": "Sulphur trioxide"
+        },
+        {
+          "label": "D",
+          "text": "Natrium sulfat",
+          "textEn": "Sodium sulphate"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Natrium tiosulfat bertindak balas dengan asid sulfurik menghasilkan sulfur dioksida, air dan sulfur. Sulfur tidak larut dalam air, jadi ia muncul sebagai mendakan kuning yang menjadikan larutan keruh. Jawapan: A",
+      "explanations": {
+        "ms": "Natrium tiosulfat bertindak balas dengan asid sulfurik menghasilkan sulfur dioksida, air dan sulfur. Sulfur tidak larut dalam air, jadi ia muncul sebagai mendakan kuning yang menjadikan larutan keruh. Jawapan: A",
+        "en": "Sodium thiosulphate reacts with sulphuric acid to produce sulphur dioxide, water and sulphur. Sulphur is insoluble in water, so it appears as a yellow precipitate that makes the solution cloudy. Answer: A",
+        "zh": "Na2S2O3 与 H2SO4 反应生成 SO2、H2O 和 sulfur。Sulfur 不溶于水，所以以 mendakan kuning（黄色沉淀）出现，使溶液变浊，这是速率实验用来计时观察的现象。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 28,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the yellow precipitate formed when sodium thiosulphate, Na2S2O3 solution reacts with sulphuric acid, H2SO4?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-29",
+      "questionNo": 29,
+      "questionText": "Penyataan manakah yang paling baik menerangkan tentang pembentukan ikatan kovalen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atom logam berkongsi elektron dengan atom bukan logam",
+          "textEn": "Metal atoms share electrons with non-metal atoms"
+        },
+        {
+          "label": "B",
+          "text": "Atom bukan logam berkongsi elektron dengan atom bukan logam",
+          "textEn": "Non-metal atoms share electrons with non-metal atoms"
+        },
+        {
+          "label": "C",
+          "text": "Atom logam menderma elektron manakala atom bukan logam menerima elektron",
+          "textEn": "Metal atoms donate electrons while non-metal atoms accept electrons"
+        },
+        {
+          "label": "D",
+          "text": "Atom bukan logam menderma elektron manakala atom logam menerima elektron",
+          "textEn": "Non-metal atoms donate electrons while metal atoms accept electrons"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ikatan kovalen terbentuk apabila dua atom bukan logam berkongsi pasangan elektron supaya setiap atom mencapai susunan elektron yang stabil. Ikatan ion terbentuk apabila atom logam menderma elektron kepada atom bukan logam. Jawapan: B",
+      "explanations": {
+        "ms": "Ikatan kovalen terbentuk apabila dua atom bukan logam berkongsi pasangan elektron supaya setiap atom mencapai susunan elektron yang stabil. Ikatan ion terbentuk apabila atom logam menderma elektron kepada atom bukan logam. Jawapan: B",
+        "en": "A covalent bond is formed when two non-metal atoms share a pair of electrons so that each atom reaches a stable electron arrangement. An ionic bond is formed when a metal atom donates electrons to a non-metal atom. Answer: B",
+        "zh": "Ikatan kovalen（共价键）由两个非金属原子共享一对电子形成，双方都达到稳定电子排布；金属给电子、非金属得电子形成的是 ikatan ion（离子键）。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 29,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Which statement best explains the formation of a covalent bond?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-30",
+      "questionNo": 30,
+      "questionText": "Unsur Y terletak dalam kumpulan yang sama dengan klorin dalam Jadual Berkala Unsur. Antara yang berikut, yang manakah betul tentang Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membentuk ion Y+",
+          "textEn": "Forms Y+ ion"
+        },
+        {
+          "label": "B",
+          "text": "Membentuk oksida bes",
+          "textEn": "Forms basic oxide"
+        },
+        {
+          "label": "C",
+          "text": "Wujud sebagai monoatom",
+          "textEn": "Exists as monoatom"
+        },
+        {
+          "label": "D",
+          "text": "Mempunyai tujuh elektron valens",
+          "textEn": "Has seven valence electrons"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Klorin berada dalam Kumpulan 17 Jadual Berkala Unsur, jadi unsur Y juga berada dalam Kumpulan 17. Semua unsur Kumpulan 17 mempunyai tujuh elektron valens, menerima satu elektron membentuk ion Y-, dan membentuk oksida berasid. Jawapan: D",
+      "explanations": {
+        "ms": "Klorin berada dalam Kumpulan 17 Jadual Berkala Unsur, jadi unsur Y juga berada dalam Kumpulan 17. Semua unsur Kumpulan 17 mempunyai tujuh elektron valens, menerima satu elektron membentuk ion Y-, dan membentuk oksida berasid. Jawapan: D",
+        "en": "Chlorine is in Group 17 of the Periodic Table of Elements, so element Y is also in Group 17. All Group 17 elements have seven valence electrons, accept one electron to form a Y- ion, and form acidic oxides. Answer: D",
+        "zh": "Klorin 属第 17 族，所以 Y 也在第 17 族：最外层 7 个 elektron valens，得 1 个电子形成 Y-，氧化物为 asidik。它不会形成 Y+，也不以单原子存在。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 30,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Element Y is located in the same group as chlorine in the Periodic Table of Elements.\nWhich of the following is correct about Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-31",
+      "questionNo": 31,
+      "questionText": "Jadual 2 menunjukkan nilai pH bagi dua larutan dengan kepekatan yang sama.\nJadual 2: Larutan Q pH = 2 | Larutan R pH = 6\nPenyataan manakah yang menerangkan perbezaan antara nilai pH itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q mengion separa manakala R mengion lengkap",
+          "textEn": "Q ionizes partially whereas R ionizes completely"
+        },
+        {
+          "label": "B",
+          "text": "Kepekatan ion hidrogen dalam Q adalah lebih rendah daripada R",
+          "textEn": "The concentration of hydrogen ions in Q is lower than R"
+        },
+        {
+          "label": "C",
+          "text": "Bilangan mol ion hidrogen dalam Q adalah kurang daripada R",
+          "textEn": "The number of mole of hydrogen ions in Q is less than R"
+        },
+        {
+          "label": "D",
+          "text": "Darjah pengionan Q adalah lebih tinggi daripada R",
+          "textEn": "The degree of ionization of Q is higher than R"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kedua-dua larutan mempunyai kepekatan yang sama, tetapi Q mempunyai pH 2 dan R mempunyai pH 6. Ini bermakna Q mengion lebih lengkap daripada R, jadi darjah pengionan Q lebih tinggi dan kepekatan ion hidrogennya juga lebih tinggi. Jawapan: D",
+      "explanations": {
+        "ms": "Kedua-dua larutan mempunyai kepekatan yang sama, tetapi Q mempunyai pH 2 dan R mempunyai pH 6. Ini bermakna Q mengion lebih lengkap daripada R, jadi darjah pengionan Q lebih tinggi dan kepekatan ion hidrogennya juga lebih tinggi. Jawapan: D",
+        "en": "Both solutions have the same concentration, yet Q has pH 2 and R has pH 6. This means Q ionises more completely than R, so the degree of ionisation of Q is higher and its hydrogen ion concentration is also higher. Answer: D",
+        "zh": "两者 kepekatan 相同，但 Q 的 pH 为 2、R 为 6，说明 Q 电离得更完全，darjah pengionan（电离度）更高，H+ 浓度也更大。所以 B、C 说 Q 的 H+ 更少正好相反。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 31,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Table 2 shows the pH values of two solutions with the same concentration.\nTable 2: Solution Q pH = 2 | Solution R pH = 6\nWhich statement explains the differences in the pH values?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-32",
+      "questionNo": 32,
+      "questionText": "Seorang pelajar dikehendaki mengesahkan kehadiran ion nitrat dalam larutan X. Apakah reagen yang sesuai dan pemerhatian yang dijangkakan dalam ujian itu?\nJadual: Reagen | Pemerhatian",
+      "options": [
+        {
+          "label": "A",
+          "text": "Asid hidroklorik cair | Gas yang terbebas mengeruhkan air kapur",
+          "textEn": "Dilute hydrochloric acid | Gas released turns lime water chalky"
+        },
+        {
+          "label": "B",
+          "text": "Asid nitrik cair dan larutan argentum nitrat | Mendakan putih terbentuk",
+          "textEn": "Dilute nitric acid and silver nitrate solution | White precipitate is formed"
+        },
+        {
+          "label": "C",
+          "text": "Asid hidroklorik cair dan larutan barium klorida | Mendakan putih terbentuk",
+          "textEn": "Dilute hydrochloric acid and barium chloride solution | White precipitate is formed"
+        },
+        {
+          "label": "D",
+          "text": "Asid sulfurik cair, ferum(II) sulfat dan asid sulfurik pekat | Cincin perang terbentuk",
+          "textEn": "Dilute sulphuric acid, iron(II) sulphate solution and concentrated sulphuric acid | A brown ring is formed"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ujian cincin perang digunakan untuk mengesan ion nitrat. Larutan X dicampur dengan asid sulfurik cair dan ferum(II) sulfat, kemudian asid sulfurik pekat dituang perlahan-lahan di dinding tabung uji, dan cincin perang terbentuk di sempadan dua lapisan itu. Jawapan: D",
+      "explanations": {
+        "ms": "Ujian cincin perang digunakan untuk mengesan ion nitrat. Larutan X dicampur dengan asid sulfurik cair dan ferum(II) sulfat, kemudian asid sulfurik pekat dituang perlahan-lahan di dinding tabung uji, dan cincin perang terbentuk di sempadan dua lapisan itu. Jawapan: D",
+        "en": "The brown ring test is used to detect nitrate ions. Solution X is mixed with dilute sulphuric acid and iron(II) sulphate, then concentrated sulphuric acid is poured slowly down the side of the test tube, and a brown ring forms at the boundary of the two layers. Answer: D",
+        "zh": "检验 ion nitrat 用 ujian cincin perang（棕色环试验）：先加 asid sulfurik cair 与 ferum(II) sulfat，再沿管壁缓慢加入 asid sulfurik pekat，在两层交界处出现 cincin perang。加 AgNO3 或 BaCl2 会生成白色沉淀，那是检验 chloride 与 sulfate 的方法。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 32,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A student is required to confirm the presence of nitrate ion in solution X.\nWhat is the suitable reagent and the expected observation in the test?\nTable: Reagent | Observation"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-33",
+      "questionNo": 33,
+      "questionText": "Suatu bahan mempunyai ciri-ciri berikut.\n- Menukar kertas litmus biru lembap ke merah\n- Rasa masam\n- Gelembung gas terbebas apabila bertindak balas dengan magnesium\nApakah formula molekul bagi bahan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C2H6",
+          "textEn": "C2H6"
+        },
+        {
+          "label": "B",
+          "text": "C2H5OH",
+          "textEn": "C2H5OH"
+        },
+        {
+          "label": "C",
+          "text": "C2H5COOH",
+          "textEn": "C2H5COOH"
+        },
+        {
+          "label": "D",
+          "text": "C2H5COOC2H5",
+          "textEn": "C2H5COOC2H5"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bahan itu menukar kertas litmus biru lembap ke merah, berasa masam dan menghasilkan gelembung gas dengan magnesium, jadi ia ialah asid karboksilik. Antara pilihan, hanya C2H5COOH yang merupakan asid; C2H6, C2H5OH dan C2H5COOC2H5 bukan asid. Jawapan: C",
+      "explanations": {
+        "ms": "Bahan itu menukar kertas litmus biru lembap ke merah, berasa masam dan menghasilkan gelembung gas dengan magnesium, jadi ia ialah asid karboksilik. Antara pilihan, hanya C2H5COOH yang merupakan asid; C2H6, C2H5OH dan C2H5COOC2H5 bukan asid. Jawapan: C",
+        "en": "The substance turns moist blue litmus paper red, tastes sour and produces gas bubbles with magnesium, so it is a carboxylic acid. Among the options only C2H5COOH is an acid; C2H6, C2H5OH and C2H5COOC2H5 are not acids. Answer: C",
+        "zh": "能令湿蓝 litmus 变红、味酸、与 magnesium 放出气体，都是 asid 的特征，所以这是一种 asid karboksilik（羧酸）。四个选项中只有 C2H5COOH 是酸；C2H6 是 alkana，C2H5OH 是 alkohol，C2H5COOC2H5 是 ester。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 33,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A substance has the following characteristics.\n- Turns moist blue litmus paper to red\n- Sour taste\n- Gas bubbles released when reacts with magnesium\nWhat is the molecular formula of the substance?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-34",
+      "questionNo": 34,
+      "questionText": "Jadual 3 menunjukkan perubahan suhu apabila larutan argentum nitrat bertindak balas dengan larutan klorida yang berlainan.\nJadual 3: 50 cm3 larutan argentum nitrat 1.0 mol dm-3 + 50 cm3 larutan natrium klorida 1.0 mol dm-3, perubahan suhu θ | 50 cm3 larutan argentum nitrat 1.0 mol dm-3 + 50 cm3 larutan kalium klorida 1.0 mol dm-3, perubahan suhu x\nApakah x?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2 θ",
+          "textEn": "1/2 θ"
+        },
+        {
+          "label": "B",
+          "text": "θ",
+          "textEn": "θ"
+        },
+        {
+          "label": "C",
+          "text": "20",
+          "textEn": "20"
+        },
+        {
+          "label": "D",
+          "text": "40",
+          "textEn": "40"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kedua-dua tindak balas menghasilkan mendakan argentum klorida yang sama, Ag+ + Cl- -> AgCl, dan jumlah ion yang bertindak balas juga sama, iaitu 0.05 mol bagi setiap satu. Ion natrium dan ion kalium hanya ion penonton, jadi haba yang dilepaskan adalah sama dan x = θ. Jawapan: B",
+      "explanations": {
+        "ms": "Kedua-dua tindak balas menghasilkan mendakan argentum klorida yang sama, Ag+ + Cl- -> AgCl, dan jumlah ion yang bertindak balas juga sama, iaitu 0.05 mol bagi setiap satu. Ion natrium dan ion kalium hanya ion penonton, jadi haba yang dilepaskan adalah sama dan x = θ. Jawapan: B",
+        "en": "Both reactions produce the same silver chloride precipitate, Ag+ + Cl- -> AgCl, and the same amount of ions reacts, that is 0.05 mol of each. Sodium and potassium ions are only spectator ions, so the heat released is the same and x = θ. Answer: B",
+        "zh": "两个反应都生成同一种 AgCl 沉淀（Ag+ + Cl- → AgCl），且参与反应的离子物质的量相同（各 0.05 mol）；Na+ 与 K+ 只是 ion penonton（旁观离子），不影响放热，所以放出的 haba 相同，x = θ。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 34,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Table 3 shows the temperature change when silver nitrate solution reacts with different chloride solutions.\nTable 3: 50 cm3 of 1.0 mol dm-3 silver nitrate solution + 50 cm3 of 1.0 mol dm-3 sodium chloride solution, temperature change θ | 50 cm3 of 1.0 mol dm-3 silver nitrate solution + 50 cm3 of 1.0 mol dm-3 potassium chloride solution, temperature change x\nWhat is x?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-35",
+      "questionNo": 35,
+      "questionText": "8 atom unsur X mempunyai jisim yang sama dengan 2 atom Telurium, Te.\nBerapakah jisim atom relatif X?\n[Jisim atom relatif: Te = 128]",
+      "options": [
+        {
+          "label": "A",
+          "text": "8",
+          "textEn": "8"
+        },
+        {
+          "label": "B",
+          "text": "16",
+          "textEn": "16"
+        },
+        {
+          "label": "C",
+          "text": "32",
+          "textEn": "32"
+        },
+        {
+          "label": "D",
+          "text": "64",
+          "textEn": "64"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lapan atom X mempunyai jisim yang sama dengan dua atom telurium, jadi 8 × jisim atom relatif X = 2 × 128. Maka jisim atom relatif X ialah 256/8 = 32. Jawapan: C",
+      "explanations": {
+        "ms": "Lapan atom X mempunyai jisim yang sama dengan dua atom telurium, jadi 8 × jisim atom relatif X = 2 × 128. Maka jisim atom relatif X ialah 256/8 = 32. Jawapan: C",
+        "en": "8 atoms of X have the same mass as 2 atoms of tellurium, so 8 × relative atomic mass of X = 2 × 128. Therefore the relative atomic mass of X is 256/8 = 32. Answer: C",
+        "zh": "8 个 X 原子与 2 个 Te 原子质量相等，即 8 × Ar(X) = 2 × 128 = 256，所以 Ar(X) = 32。选项中 64 是只除以 4 的错误结果。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 35,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "8 atoms of element X have the same mass as 2 atoms of tellurium, Te.\nWhat is the relative atomic mass of X?\n[Relative atomic mass: Te = 128]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-36",
+      "questionNo": 36,
+      "questionText": "Berapakah peratus komposisi jisim bagi air dalam ferum(II) sulfat terhidrat, FeSO4.7H2O?\n[Jisim atom relatif: H = 1, O = 16, S = 32, Fe = 56]",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.00%",
+          "textEn": "9.00%"
+        },
+        {
+          "label": "B",
+          "text": "14.12%",
+          "textEn": "14.12%"
+        },
+        {
+          "label": "C",
+          "text": "45.32%",
+          "textEn": "45.32%"
+        },
+        {
+          "label": "D",
+          "text": "71.20%",
+          "textEn": "71.20%"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jisim formula relatif FeSO4.7H2O ialah 56 + 32 + 4(16) + 7(18) = 278, manakala jisim air dalam satu formula unit ialah 7 × 18 = 126. Jadi peratus air ialah 126/278 × 100% = 45.32%. Jawapan: C",
+      "explanations": {
+        "ms": "Jisim formula relatif FeSO4.7H2O ialah 56 + 32 + 4(16) + 7(18) = 278, manakala jisim air dalam satu formula unit ialah 7 × 18 = 126. Jadi peratus air ialah 126/278 × 100% = 45.32%. Jawapan: C",
+        "en": "The relative formula mass of FeSO4.7H2O is 56 + 32 + 4(16) + 7(18) = 278, while the mass of water in one formula unit is 7 × 18 = 126. So the percentage of water is 126/278 × 100% = 45.32%. Answer: C",
+        "zh": "FeSO4.7H2O 的 jisim formula relatif = 56 + 32 + 64 + 126 = 278，其中水的质量为 7 × 18 = 126，所以水的质量分数 = 126/278 = 45.32%。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 36,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "What is the percentage composition by mass of water in hydrated iron(II) sulphate, FeSO4.7H2O?\n[Relative atomic mass: H = 1, O = 16, S = 32, Fe = 56]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-37",
+      "questionNo": 37,
+      "questionText": "Penguraian plumbum(II) nitrat menghasilkan plumbum(II) oksida, nitrogen dioksida dan oksigen. Antara yang berikut, yang manakah persamaan kimia seimbang bagi tindak balas tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pb(NO3)2 -> PbO2 + 2NO + O2",
+          "textEn": "Pb(NO3)2 -> PbO2 + 2NO + O2"
+        },
+        {
+          "label": "B",
+          "text": "Pb(NO3)2 -> PbO + 2NO + O3",
+          "textEn": "Pb(NO3)2 -> PbO + 2NO + O3"
+        },
+        {
+          "label": "C",
+          "text": "2Pb(NO3)2 -> 2PbO + 4NO2 + O2",
+          "textEn": "2Pb(NO3)2 -> 2PbO + 4NO2 + O2"
+        },
+        {
+          "label": "D",
+          "text": "3Pb(NO3)2 -> 3PbO2 + 6NO2 + O3",
+          "textEn": "3Pb(NO3)2 -> 3PbO2 + 6NO2 + O3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persamaan yang betul ialah 2Pb(NO3)2 -> 2PbO + 4NO2 + O2. Ini kerana plumbum(II) nitrat terurai kepada plumbum(II) oksida, nitrogen dioksida dan oksigen, dan bilangan setiap atom adalah sama di kedua-dua belah persamaan. Jawapan: C",
+      "explanations": {
+        "ms": "Persamaan yang betul ialah 2Pb(NO3)2 -> 2PbO + 4NO2 + O2. Ini kerana plumbum(II) nitrat terurai kepada plumbum(II) oksida, nitrogen dioksida dan oksigen, dan bilangan setiap atom adalah sama di kedua-dua belah persamaan. Jawapan: C",
+        "en": "The correct equation is 2Pb(NO3)2 -> 2PbO + 4NO2 + O2. Lead(II) nitrate decomposes into lead(II) oxide, nitrogen dioxide and oxygen, and the number of each atom is the same on both sides of the equation. Answer: C",
+        "zh": "正确方程式是 2Pb(NO3)2 → 2PbO + 4NO2 + O2：产物必须是 PbO（不是 PbO2）、NO2（不是 NO）与 O2，且两边每种原子数目相等。A、B 的产物错误，D 的系数与产物式都不平衡。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 37,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "The decomposition of lead(II) nitrate produces lead(II) oxide, nitrogen dioxide and oxygen.\nWhich of the following is the balanced chemical equation for the reaction?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-38",
+      "questionNo": 38,
+      "questionText": "Rajah 9 menunjukkan graf isi padu gas yang terbebas melawan masa bagi tindak balas antara kalsium karbonat, CaCO3 dan asid hidroklorik, HCl.\nRajah 9: Graf isi padu gas yang terbebas melawan masa, nilai maksimum 48 cm3\nBerapakah jisim kalsium karbonat yang digunakan dalam tindak balas itu?\n[Isi padu molar gas = 24 dm3 mol-1 pada keadaan bilik; Jisim atom relatif: C = 12, O = 16, Ca = 40]",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.14 g",
+          "textEn": "0.14 g"
+        },
+        {
+          "label": "B",
+          "text": "0.20 g",
+          "textEn": "0.20 g"
+        },
+        {
+          "label": "C",
+          "text": "0.40 g",
+          "textEn": "0.40 g"
+        },
+        {
+          "label": "D",
+          "text": "2.00 g",
+          "textEn": "2.00 g"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Graf menunjukkan isi padu maksimum gas ialah 48 cm3, iaitu 0.048 dm3. Pada keadaan bilik, bilangan mol gas ialah 0.048/24 = 0.002 mol. Persamaan CaCO3 + 2HCl -> CaCl2 + H2O + CO2 menunjukkan nisbah 1:1, jadi 0.002 mol CaCO3 digunakan, iaitu jisim 0.002 × 100 = 0.20 g. Jawapan: B",
+      "explanations": {
+        "ms": "Graf menunjukkan isi padu maksimum gas ialah 48 cm3, iaitu 0.048 dm3. Pada keadaan bilik, bilangan mol gas ialah 0.048/24 = 0.002 mol. Persamaan CaCO3 + 2HCl -> CaCl2 + H2O + CO2 menunjukkan nisbah 1:1, jadi 0.002 mol CaCO3 digunakan, iaitu jisim 0.002 × 100 = 0.20 g. Jawapan: B",
+        "en": "The graph shows the maximum gas volume is 48 cm3, that is 0.048 dm3. At room conditions the number of moles of gas is 0.048/24 = 0.002 mol. The equation CaCO3 + 2HCl -> CaCl2 + H2O + CO2 shows a 1:1 ratio, so 0.002 mol of CaCO3 was used, which is a mass of 0.002 × 100 = 0.20 g. Answer: B",
+        "zh": "图中最大气体体积是 48 cm3 = 0.048 dm3，在室温下为 0.048/24 = 0.002 mol CO2；由 1:1 的方程式比例可知用了 0.002 mol CaCO3，其 jisim = 0.002 × 100 = 0.20 g。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 38,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 9 shows a graph of the volume of gas released against time for a reaction between calcium carbonate, CaCO3 and hydrochloric acid, HCl.\nDiagram 9: Graph of the volume of gas released against time, maximum value 48 cm3\nWhat is the mass of calcium carbonate used in the reaction?\n[Molar volume of gas = 24 dm3 mol-1 at room conditions; Relative atomic mass: C = 12, O = 16, Ca = 40]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-39",
+      "questionNo": 39,
+      "questionText": "Seorang ahli teknologi makanan ingin memusnahkan bakteria yang merosakkan ubi kentang dengan menggunakan radioisotop. Antara yang berikut, yang manakah sesuai digunakan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karbon-14",
+          "textEn": "Carbon-14"
+        },
+        {
+          "label": "B",
+          "text": "Kobalt-60",
+          "textEn": "Cobalt-60"
+        },
+        {
+          "label": "C",
+          "text": "Fosforus-32",
+          "textEn": "Phosphorus-32"
+        },
+        {
+          "label": "D",
+          "text": "Natrium-24",
+          "textEn": "Sodium-24"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kobalt-60 ialah radioisotop yang memancarkan sinar gama berenergi tinggi dan digunakan untuk menyinari makanan supaya bakteria serta mikroorganisma yang merosakkan ubi kentang dimusnahkan. Karbon-14 digunakan untuk pentarikhan, fosforus-32 untuk kajian baja, natrium-24 untuk mengesan kebocoran paip. Jawapan: B",
+      "explanations": {
+        "ms": "Kobalt-60 ialah radioisotop yang memancarkan sinar gama berenergi tinggi dan digunakan untuk menyinari makanan supaya bakteria serta mikroorganisma yang merosakkan ubi kentang dimusnahkan. Karbon-14 digunakan untuk pentarikhan, fosforus-32 untuk kajian baja, natrium-24 untuk mengesan kebocoran paip. Jawapan: B",
+        "en": "Cobalt-60 is a radioisotope that emits high-energy gamma rays and is used to irradiate food so that bacteria and microorganisms spoiling the potatoes are destroyed. Carbon-14 is used for dating, phosphorus-32 for fertiliser studies and sodium-24 for tracing pipe leaks. Answer: B",
+        "zh": "Kobalt-60 放出高能 sinar gama，用于食品辐照，可杀死使马铃薯腐败的细菌与微生物。Karbon-14 用于年代测定，Fosforus-32 用于肥料研究，Natrium-24 用于探测管道渗漏。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 39,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A food technologist intends to destroy bacteria that cause potatoes to rot using radioisotope.\nWhich of the following is suitable to be used?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-40",
+      "questionNo": 40,
+      "questionText": "'Barium meal' adalah garam barium sulfat yang diberikan kepada pesakit yang mengalami sakit perut. Bahan manakah tidak boleh digunakan untuk menghasilkan garam ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Barium klorida dan natrium sulfat",
+          "textEn": "Barium chloride and sodium sulphate"
+        },
+        {
+          "label": "B",
+          "text": "Barium hidroksida dan kalium sulfat",
+          "textEn": "Barium hydroxide and potassium sulphate"
+        },
+        {
+          "label": "C",
+          "text": "Barium karbonat dan natrium sulfat",
+          "textEn": "Barium carbonate and sodium sulphate"
+        },
+        {
+          "label": "D",
+          "text": "Barium nitrat dan kalium sulfat",
+          "textEn": "Barium nitrate and potassium sulphate"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Barium sulfat mesti dihasilkan melalui tindak balas pemendakan antara larutan yang mengandungi ion barium dan larutan yang mengandungi ion sulfat. Barium karbonat tidak larut dalam air, jadi ia tidak dapat membekalkan ion barium dalam larutan dan tidak boleh digunakan untuk menghasilkan garam ini. Jawapan: C",
+      "explanations": {
+        "ms": "Barium sulfat mesti dihasilkan melalui tindak balas pemendakan antara larutan yang mengandungi ion barium dan larutan yang mengandungi ion sulfat. Barium karbonat tidak larut dalam air, jadi ia tidak dapat membekalkan ion barium dalam larutan dan tidak boleh digunakan untuk menghasilkan garam ini. Jawapan: C",
+        "en": "Barium sulphate must be produced by a precipitation reaction between a solution containing barium ions and a solution containing sulphate ions. Barium carbonate is insoluble in water, so it cannot supply barium ions in solution and cannot be used to produce this salt. Answer: C",
+        "zh": "BaSO4 必须由含 Ba2+ 的溶液与含 SO4^2- 的溶液发生 pemendakan（沉淀）反应制得。Barium karbonat不溶于水，无法提供溶液中的 Ba2+，因此不能用来制取这种盐；其余三个都是可溶的 barium 盐。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 40,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "'Barium meal' is a barium sulphate salt which is given to a patient that suffer stomach ache.\nWhich substances cannot be used to produce this salt?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-41",
+      "questionNo": 41,
+      "questionText": "Rajah 10 menunjukkan sebuah akuarium yang diisi dengan air tawar. Nilai pH air dalam akuarium itu perlu dikekalkan untuk menjadikannya sesuai untuk hidupan akuatik. Nilai pH air didapati terlalu rendah dan tidak sesuai untuk kebanyakan hidupan akuatik.\nKaedah manakah yang paling sesuai untuk meningkatkan aras pH air dalam akuarium itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Larutkan serbuk penaik ke dalam air",
+          "textEn": "Dissolve baking soda powder into the water"
+        },
+        {
+          "label": "B",
+          "text": "Alirkan gas karbon dioksida ke dalam air",
+          "textEn": "Flow carbon dioxide gas into the water"
+        },
+        {
+          "label": "C",
+          "text": "Larutkan garam ke dalam air",
+          "textEn": "Dissolve table salts into the water"
+        },
+        {
+          "label": "D",
+          "text": "Tambahkan cuka ke dalam air",
+          "textEn": "Add vinegar into the water"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "pH air yang terlalu rendah bermakna air itu terlalu berasid, jadi ia perlu dineutralkan dengan bahan berbes. Serbuk penai mengandungi natrium bikarbonat yang bersifat bes lemah, jadi ia menaikkan pH air tanpa merosakkan hidupan akuatik. Menambah karbon dioksida atau cuka pula menurunkan pH. Jawapan: A",
+      "explanations": {
+        "ms": "pH air yang terlalu rendah bermakna air itu terlalu berasid, jadi ia perlu dineutralkan dengan bahan berbes. Serbuk penai mengandungi natrium bikarbonat yang bersifat bes lemah, jadi ia menaikkan pH air tanpa merosakkan hidupan akuatik. Menambah karbon dioksida atau cuka pula menurunkan pH. Jawapan: A",
+        "en": "A pH that is too low means the water is too acidic, so it has to be neutralised with a basic substance. Baking powder contains sodium bicarbonate, a weak base, so it raises the pH of the water without harming the aquatic life. Adding carbon dioxide or vinegar lowers the pH instead. Answer: A",
+        "zh": "pH 过低表示水太酸，需要用 bersifat bes（碱性）的物质中和。Serbuk penai（baking powder）含natrium bikarbonat，是弱碱，可提高 pH 而不伤害水中生物；通入 CO2 或加 cuka（醋）反而使 pH 更低。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 41,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 10 shows an aquarium filled with freshwater. The pH value of water in the aquarium has to be maintained to make it suitable for the aquatic life.\nThe pH value of the water is found to be too low and unsuitable for many aquatic lives.\nWhich method is the most suitable to raise the pH level of water in the aquarium?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-42",
+      "questionNo": 42,
+      "questionText": "Rajah 11 menunjukkan perbualan antara dua orang murid semasa menjalankan satu eksperimen.\nRajah 11: 'Kenapa mentol ini tidak menyala?' | 'Mungkin ada masalah pada sambungan wayar.' | Elektrod karbon, serbuk sabun, bateri, mentol\nApakah yang boleh dilakukan oleh murid itu untuk mengatasi masalah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gantikan elektrod karbon dengan elektrod kuprum",
+          "textEn": "Replace carbon electrodes with copper electrodes"
+        },
+        {
+          "label": "B",
+          "text": "Tuangkan etanol ke dalam serbuk sabun",
+          "textEn": "Pour ethanol into soap powder"
+        },
+        {
+          "label": "C",
+          "text": "Tuangkan air ke dalam serbuk sabun",
+          "textEn": "Pour water into soap powder"
+        },
+        {
+          "label": "D",
+          "text": "Gantikan serbuk sabun dengan serbuk detergen",
+          "textEn": "Replace soap powder with detergent powder"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Mentol tidak menyala kerana serbuk sabun dalam keadaan kering ialah pepejal yang tidak mengandungi ion bebas, jadi ia tidak mengkonduksi elektrik. Apabila air dituang ke dalam serbuk sabun, sabun larut dan terion, ion-ion bebas itu mengkonduksi arus dan mentol menyala. Jawapan: C",
+      "explanations": {
+        "ms": "Mentol tidak menyala kerana serbuk sabun dalam keadaan kering ialah pepejal yang tidak mengandungi ion bebas, jadi ia tidak mengkonduksi elektrik. Apabila air dituang ke dalam serbuk sabun, sabun larut dan terion, ion-ion bebas itu mengkonduksi arus dan mentol menyala. Jawapan: C",
+        "en": "The bulb does not light because dry soap powder is a solid without free ions, so it does not conduct electricity. When water is poured into the soap powder, the soap dissolves and ionises, those free ions conduct current and the bulb lights. Answer: C",
+        "zh": "灯泡不亮是因为干的 serbuk sabun 中没有自由移动的离子，不导电。加入水后 sabun 溶解并电离，产生自由离子即可导电，灯泡发光；换成 kuprum 电极、加 etanol 或换 detergen 粉都不能解决「缺电解质溶液」这个问题。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 42,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 11 shows the conversation between two students while carrying out an experiment.\nDiagram 11: 'Why this bulb is not light up?' | 'Maybe there is a problem with the wire connection.' | Carbon electrodes, soap powder, battery, bulb\nWhat can the students do to overcome the problem?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-43",
+      "questionNo": 43,
+      "questionText": "Sekumpulan pelajar melawat estet getah. Mereka hendak membawa pulang lateks untuk menjalankan eksperimen di dalam makmal sekolah. Bahan manakah boleh mengelakkan penggumpalan lateks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Etanol",
+          "textEn": "Ethanol"
+        },
+        {
+          "label": "B",
+          "text": "Asid metanoik",
+          "textEn": "Methanoic acid"
+        },
+        {
+          "label": "C",
+          "text": "Natrium klorida",
+          "textEn": "Sodium chloride"
+        },
+        {
+          "label": "D",
+          "text": "Ammonium hidroksida",
+          "textEn": "Ammonium hydroxide"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Lateks segar mengandungi zarah getah yang tersebar dalam air dan boleh menggumpal apabila asid ditambah atau apabila terdedah lama kepada udara. Ammonium hidroksida ialah alkali lemah yang mengekalkan lateks dalam keadaan beralkali, jadi zarah getah kekal tersebar dan tidak menggumpal. Jawapan: D",
+      "explanations": {
+        "ms": "Lateks segar mengandungi zarah getah yang tersebar dalam air dan boleh menggumpal apabila asid ditambah atau apabila terdedah lama kepada udara. Ammonium hidroksida ialah alkali lemah yang mengekalkan lateks dalam keadaan beralkali, jadi zarah getah kekal tersebar dan tidak menggumpal. Jawapan: D",
+        "en": "Fresh latex contains rubber particles dispersed in water and can coagulate when an acid is added or when exposed to air for a long time. Ammonium hydroxide is a weak alkali that keeps the latex alkaline, so the rubber particles stay dispersed and do not coagulate. Answer: D",
+        "zh": "新鲜 lateks 中的橡胶粒子分散在水中，遇酸或长时间接触空气会凝结（penggumpalan）。Ammonium hidroksida 是弱碱，能让 lateks 保持碱性，粒子继续分散而不凝结；Etanol、asid metanoik与 natrium klorida 都会促使凝结。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 43,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A group of students visit a rubber estate. They want to bring back the latex for conducting their experiment in the school laboratory.\nWhich substance can prevent coagulation of latex?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-44",
+      "questionNo": 44,
+      "questionText": "Persamaan berikut mewakili tindak balas antara 100 cm3 asid sulfurik 1.0 mol dm-3 dan natrium karbonat berlebihan.\nNa2CO3 + H2SO4 -> Na2SO4 + H2O + CO2\nBerapakah isi padu karbon dioksida yang terbebas pada suhu dan tekanan piawai?\n[Isi padu molar gas pada suhu dan tekanan piawai = 22.4 dm3 mol-1]",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.12 dm3",
+          "textEn": "1.12 dm3"
+        },
+        {
+          "label": "B",
+          "text": "2.24 dm3",
+          "textEn": "2.24 dm3"
+        },
+        {
+          "label": "C",
+          "text": "4.48 dm3",
+          "textEn": "4.48 dm3"
+        },
+        {
+          "label": "D",
+          "text": "22.4 dm3",
+          "textEn": "22.4 dm3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bilangan mol asid sulfurik ialah 0.100 dm3 × 1.0 mol dm-3 = 0.1 mol. Persamaan menunjukkan nisbah 1:1 antara H2SO4 dan CO2, jadi 0.1 mol karbon dioksida terhasil. Pada suhu dan tekanan piawai isi padunya ialah 0.1 × 22.4 = 2.24 dm3. Jawapan: B",
+      "explanations": {
+        "ms": "Bilangan mol asid sulfurik ialah 0.100 dm3 × 1.0 mol dm-3 = 0.1 mol. Persamaan menunjukkan nisbah 1:1 antara H2SO4 dan CO2, jadi 0.1 mol karbon dioksida terhasil. Pada suhu dan tekanan piawai isi padunya ialah 0.1 × 22.4 = 2.24 dm3. Jawapan: B",
+        "en": "The number of moles of sulphuric acid is 0.100 dm3 × 1.0 mol dm-3 = 0.1 mol. The equation shows a 1:1 ratio between H2SO4 and CO2, so 0.1 mol of carbon dioxide is produced. At standard temperature and pressure its volume is 0.1 × 22.4 = 2.24 dm3. Answer: B",
+        "zh": "H2SO4 的物质的量 = 0.100 dm3 × 1.0 mol dm-3 = 0.1 mol；方程式比例为 1:1，故 CO2 也是 0.1 mol，标准状况下体积 = 0.1 × 22.4 = 2.24 dm3。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 44,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "The following equation represents the reaction between 100 cm3 of 1.0 mol dm-3 sulphuric acid and excess sodium carbonate.\nNa2CO3 + H2SO4 -> Na2SO4 + H2O + CO2\nWhat is the volume of carbon dioxide released at standard temperature and pressure?\n[Molar volume of gas at standard temperature and pressure = 22.4 dm3 mol-1]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-45",
+      "questionNo": 45,
+      "questionText": "Tindak balas antara kalsium karbonat berlebihan dan asid hidroklorik menghasilkan 20 cm3 karbon dioksida dalam 10 s. Tindak balas adalah lengkap dalam 1 minit dan isi padu maksimum karbon dioksida yang diperoleh ialah 40 cm3.\nApakah kadar tindak balas purata pada 10 s?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.0 cm3 s-1",
+          "textEn": "4.0 cm3 s-1"
+        },
+        {
+          "label": "B",
+          "text": "2.0 cm3 s-1",
+          "textEn": "2.0 cm3 s-1"
+        },
+        {
+          "label": "C",
+          "text": "0.7 cm3 s-1",
+          "textEn": "0.7 cm3 s-1"
+        },
+        {
+          "label": "D",
+          "text": "0.3 cm3 s-1",
+          "textEn": "0.3 cm3 s-1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kadar tindak balas purata pada 10 s dikira daripada isi padu gas yang terhasil dalam tempoh itu, iaitu 20 cm3 dibahagi 10 s, jadi kadarnya 2.0 cm3 s-1. Angka 40 cm3 dan 1 minit ialah isi padu maksimum dan masa lengkap, bukan nilai pada 10 s. Jawapan: B",
+      "explanations": {
+        "ms": "Kadar tindak balas purata pada 10 s dikira daripada isi padu gas yang terhasil dalam tempoh itu, iaitu 20 cm3 dibahagi 10 s, jadi kadarnya 2.0 cm3 s-1. Angka 40 cm3 dan 1 minit ialah isi padu maksimum dan masa lengkap, bukan nilai pada 10 s. Jawapan: B",
+        "en": "The average rate of reaction at 10 s is calculated from the gas volume produced in that interval, that is 20 cm3 divided by 10 s, giving 2.0 cm3 s-1. The figures 40 cm3 and 1 minute are the maximum volume and the total time, not the value at 10 s. Answer: B",
+        "zh": "10 s 时的平均速率用这段时间生成的气体体积计算：20 cm3 ÷ 10 s = 2.0 cm3 s-1。题中的 40 cm3 与 1 minit分别是最大体积与总反应时间，不能用来算 10 s 的瞬时/平均速率。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 45,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "The reaction between excess calcium carbonate and hydrochloric acid produces 20 cm3 of carbon dioxide in 10 s. The reaction is completed in 1 minute and the maximum volume of carbon dioxide obtained is 40 cm3.\nWhat is the average rate of reaction at 10 s?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-46",
+      "questionNo": 46,
+      "questionText": "Persamaan termokimia mewakili tindak balas antara asid nitrik dan larutan kalium hidroksida.\nHNO3 + KOH -> KNO3 + H2O   ΔH = -57 kJ mol-1\nBerapakah haba yang terbebas apabila 50 cm3 asid nitrik 2.0 mol dm-3 ditambahkan kepada 25 cm3 larutan kalium hidroksida 2.0 mol dm-3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.85 kJ",
+          "textEn": "2.85 kJ"
+        },
+        {
+          "label": "B",
+          "text": "5.70 kJ",
+          "textEn": "5.70 kJ"
+        },
+        {
+          "label": "C",
+          "text": "11.40 kJ",
+          "textEn": "11.40 kJ"
+        },
+        {
+          "label": "D",
+          "text": "57.00 kJ",
+          "textEn": "57.00 kJ"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bilangan mol asid nitrik ialah 0.050 dm3 × 2.0 mol dm-3 = 0.1 mol, manakala bilangan mol kalium hidroksida ialah 0.025 dm3 × 2.0 mol dm-3 = 0.05 mol. KOH ialah bahan pengehad, jadi hanya 0.05 mol air terbentuk dan haba yang tertebas ialah 0.05 × 57 = 2.85 kJ. Jawapan: A",
+      "explanations": {
+        "ms": "Bilangan mol asid nitrik ialah 0.050 dm3 × 2.0 mol dm-3 = 0.1 mol, manakala bilangan mol kalium hidroksida ialah 0.025 dm3 × 2.0 mol dm-3 = 0.05 mol. KOH ialah bahan pengehad, jadi hanya 0.05 mol air terbentuk dan haba yang tertebas ialah 0.05 × 57 = 2.85 kJ. Jawapan: A",
+        "en": "The number of moles of nitric acid is 0.050 dm3 × 2.0 mol dm-3 = 0.1 mol, while the number of moles of potassium hydroxide is 0.025 dm3 × 2.0 mol dm-3 = 0.05 mol. KOH is the limiting reactant, so only 0.05 mol of water forms and the heat released is 0.05 × 57 = 2.85 kJ. Answer: A",
+        "zh": "HNO3 为 0.050 dm3 × 2.0 = 0.1 mol，KOH 为 0.025 dm3 × 2.0 = 0.05 mol；KOH 是 bahan pengehad（限量反应物），只生成 0.05 mol 水，放热 = 0.05 × 57 = 2.85 kJ。用 0.1 mol 会算出 5.70 kJ，那是忽略限量反应物的错误。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 46,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "The thermochemical equation represents the reaction between nitric acid and potassium hydroxide solution.\nHNO3 + KOH -> KNO3 + H2O   ΔH = -57 kJ mol-1\nWhat is the heat released when 50 cm3 of 2.0 mol dm-3 nitric acid is added to 25 cm3 of 2.0 mol dm-3 potassium hydroxide solution?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-47",
+      "questionNo": 47,
+      "questionText": "Rajah 12 menunjukkan bacaan termometer apabila serbuk magnesium berlebihan ditambah kepada 50 cm3 larutan kuprum(II) klorida 0.5 mol dm-3 dalam cawan polistirena.\nRajah 12: Sebelum eksperimen suhu 29.0 °C | Selepas eksperimen suhu 56.0 °C\nBerapakah haba penyesaran bagi tindak balas itu?\n[Muatan haba tentu air = 4.2 J g-1 °C-1; Ketumpatan air = 1.0 g cm-3]",
+      "options": [
+        {
+          "label": "A",
+          "text": "-226.8 kJ mol-1",
+          "textEn": "-226.8 kJ mol-1"
+        },
+        {
+          "label": "B",
+          "text": "-243.6 kJ mol-1",
+          "textEn": "-243.6 kJ mol-1"
+        },
+        {
+          "label": "C",
+          "text": "-470.4 kJ mol-1",
+          "textEn": "-470.4 kJ mol-1"
+        },
+        {
+          "label": "D",
+          "text": "-5670.0 kJ mol-1",
+          "textEn": "-5670.0 kJ mol-1"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Haba yang dilepaskan oleh larutan ialah mcθ = 50 × 4.2 × (56.0 - 29.0) = 5670 J, iaitu 5.67 kJ. Bilangan mol ion kuprum(II) ialah 0.050 dm3 × 0.5 mol dm-3 = 0.025 mol, jadi haba penyesaran ialah -5.67/0.025 = -226.8 kJ mol-1. Nilai negatif kerana tindak balas ini eksotermik. Jawapan: A",
+      "explanations": {
+        "ms": "Haba yang dilepaskan oleh larutan ialah mcθ = 50 × 4.2 × (56.0 - 29.0) = 5670 J, iaitu 5.67 kJ. Bilangan mol ion kuprum(II) ialah 0.050 dm3 × 0.5 mol dm-3 = 0.025 mol, jadi haba penyesaran ialah -5.67/0.025 = -226.8 kJ mol-1. Nilai negatif kerana tindak balas ini eksotermik. Jawapan: A",
+        "en": "The heat released by the solution is mcθ = 50 × 4.2 × (56.0 - 29.0) = 5670 J, which is 5.67 kJ. The number of moles of copper(II) ions is 0.050 dm3 × 0.5 mol dm-3 = 0.025 mol, so the heat of displacement is -5.67/0.025 = -226.8 kJ mol-1. The value is negative because the reaction is exothermic. Answer: A",
+        "zh": "溶液吸热 = mcθ = 50 × 4.2 × (56.0 − 29.0) = 5670 J = 5.67 kJ；Cu2+ 的物质的量 = 0.050 dm3 × 0.5 = 0.025 mol，故 haba penyesaran = −5.67/0.025 = −226.8 kJ mol-1。负号表示 eksotermik（放热）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 47,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 12 shows the thermometer readings when excess magnesium powder is added to 50 cm3 of 0.5 mol dm-3 copper(II) chloride solution in a polystyrene cup.\nDiagram 12: Before experiment 29.0 °C | After experiment 56.0 °C\nWhat is the heat of displacement for the reaction?\n[Specific heat capacity of water = 4.2 J g-1 °C-1; Density of water = 1.0 g cm-3]"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-48",
+      "questionNo": 48,
+      "questionText": "Cara mengawal pengaratan saluran paip besi bawah tanah adalah melalui perlindungan korban. Antara yang berikut, yang manakah adalah logam korban?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuprum",
+          "textEn": "Copper"
+        },
+        {
+          "label": "B",
+          "text": "Plumbum",
+          "textEn": "Lead"
+        },
+        {
+          "label": "C",
+          "text": "Stanum",
+          "textEn": "Tin"
+        },
+        {
+          "label": "D",
+          "text": "Zink",
+          "textEn": "Zinc"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Perlindungan korban menggunakan logam yang lebih elektropositif daripada besi, supaya logam itu teroksida dahulu dan besi tidak berkarat. Zink berada di atas besi dalam siri elektrokimia, jadi zink bertindak sebagai logam korban. Kuprum, plumbum dan stanum berada di bawah besi dan tidak melindunginya. Jawapan: D",
+      "explanations": {
+        "ms": "Perlindungan korban menggunakan logam yang lebih elektropositif daripada besi, supaya logam itu teroksida dahulu dan besi tidak berkarat. Zink berada di atas besi dalam siri elektrokimia, jadi zink bertindak sebagai logam korban. Kuprum, plumbum dan stanum berada di bawah besi dan tidak melindunginya. Jawapan: D",
+        "en": "Sacrificial protection uses a metal that is more electropositive than iron, so that metal is oxidised first and the iron does not rust. Zinc sits above iron in the electrochemical series, so zinc acts as the sacrificial metal. Copper, lead and tin sit below iron and do not protect it. Answer: D",
+        "zh": "Perlindungan korban（牺牲阳极保护）要用比铁更活泼的金属先被氧化，铁才不生锈。Zink 在 siri elektrokimia中位于铁之上，故可作 logam korban；Kuprum、Plumbum、Stanum 都在铁之下，不能保护铁。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 48,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A method to control the rusting of underground iron pipelines is through sacrificial protection.\nWhich of the following is the sacrificial metal?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-49",
+      "questionNo": 49,
+      "questionText": "Kaki Pak Abu terseliuh ketika sedang menggemburkan tanah di kebunnya. Pak Abu meminta anaknya untuk mengambil bahan X dari stor dan mencampurkannya ke dalam beg plastik yang mengandungi air. Anaknya menggoncangkan beg plastik itu dan menekap ke atas bahagian yang terseliuh.\nApakah bahan X itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammonium nitrat",
+          "textEn": "Ammonium nitrate"
+        },
+        {
+          "label": "B",
+          "text": "Kalsium klorida",
+          "textEn": "Calcium chloride"
+        },
+        {
+          "label": "C",
+          "text": "Kalsium oksida",
+          "textEn": "Calcium oxide"
+        },
+        {
+          "label": "D",
+          "text": "Asid formik",
+          "textEn": "Formic acid"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rawatan awal terseliuh ialah menyejukkan bahagian yang cedera untuk mengurangkan bengkak dan sakit. Ammonium nitrat larut dalam air dengan menyerap haba (tindak balas endotermik), jadi campuran itu menjadi sejuk dan sesuai sebagai pekapur sejuk. Kalsium klorida dan kalsium oksida pula melepaskan haba. Jawapan: A",
+      "explanations": {
+        "ms": "Rawatan awal terseliuh ialah menyejukkan bahagian yang cedera untuk mengurangkan bengkak dan sakit. Ammonium nitrat larut dalam air dengan menyerap haba (tindak balas endotermik), jadi campuran itu menjadi sejuk dan sesuai sebagai pekapur sejuk. Kalsium klorida dan kalsium oksida pula melepaskan haba. Jawapan: A",
+        "en": "First aid for a sprain is to cool the injured part to reduce swelling and pain. Ammonium nitrate dissolves in water while absorbing heat (endothermic reaction), so the mixture becomes cold and works as a cold pack. Calcium chloride and calcium oxide release heat instead. Answer: A",
+        "zh": "扭伤首先要冷敷受伤部位以消肿止痛。Ammonium nitrat 溶于水时吸热（endotermik），混合物变冷，适合作 pekapur sejuk（冷敷包）；Kalsium klorida 与 Kalsium oksida 溶水放热，会烫伤皮肤。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 49,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "Pak Abu's leg was injured during loosening the soil in his farm. Pak Abu asked his son to take substance X from the store and mix it into a plastic bag containing water. His son shook the plastic bag and pressed it onto the injured part.\nWhat is substance X?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2015-50",
+      "questionNo": 50,
+      "questionText": "Sekumpulan pengakap pergi berkhemah di tepi pantai. Mereka perlu menggunakan air laut untuk semua kerja pencucian. Bahan manakah yang sesuai untuk mencuci pakaian mereka dengan berkesan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sabun",
+          "textEn": "Soap"
+        },
+        {
+          "label": "B",
+          "text": "Peluntur",
+          "textEn": "Bleach"
+        },
+        {
+          "label": "C",
+          "text": "Detergen",
+          "textEn": "Detergent"
+        },
+        {
+          "label": "D",
+          "text": "Antiseptik",
+          "textEn": "Antiseptic"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Air laut ialah air liat yang mengandungi banyak ion kalsium dan magnesium. Sabun bertindak balas dengan ion-ion itu membentuk buih sisa yang tidak larut, jadi sabun kurang berkesan dan pakaian tidak bersih. Detergen tidak membentuk buih sisa dengan ion kalsium dan magnesium, jadi ia boleh mencuci dengan berkesan dalam air liat. Jawapan: C",
+      "explanations": {
+        "ms": "Air laut ialah air liat yang mengandungi banyak ion kalsium dan magnesium. Sabun bertindak balas dengan ion-ion itu membentuk buih sisa yang tidak larut, jadi sabun kurang berkesan dan pakaian tidak bersih. Detergen tidak membentuk buih sisa dengan ion kalsium dan magnesium, jadi ia boleh mencuci dengan berkesan dalam air liat. Jawapan: C",
+        "en": "Sea water is hard water containing many calcium and magnesium ions. Soap reacts with those ions to form insoluble scum, so soap is less effective and the clothes are not clean. Detergent does not form scum with calcium and magnesium ions, so it can wash effectively in hard water. Answer: C",
+        "zh": "海水是 air liat（硬水），含大量 Ca2+ 与 Mg2+。Sabun 会与这些离子生成不溶的 buih sisa（浮渣），洗涤效果差；Detergen 不会与 Ca2+、Mg2+ 生成浮渣，所以在硬水中仍能有效去污。Peluntur 与Antiseptik 不是洗涤剂。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Kimia Kertas 1 (4541/1)",
+        "questionNo": 50,
+        "file": "SPM - CHEMISTRY 2015.pdf",
+        "fileEn": "SPM - CHEMISTRY 2015.pdf",
+        "pagesEn": "p01-p10 (Kertas 1)"
+      },
+      "questionTextEn": "A group of scouts go camping by the seashore. They have to do all their washings using sea water.\nWhat is the suitable substance for them to wash their clothes effectively?"
+    }
+  ],
+  "packVersion": "2.68.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada soalan yang ditinggalkan bagi kertas ini. Semua 50 soalan Kertas 1 diterbitkan; setiap rajah dan jadual cetakan asal ditulis semula sebagai teks (susunan elektron, bacaan termometer, label radas, nilai jadual) supaya jawapan masih boleh ditentukan melalui pengetahuan kimia tanpa melihat lukisan. / No item is left out for this paper. All 50 Kertas 1 items are published; every drawing and table of the printed paper is written out as text (electron arrangements, thermometer readings, apparatus labels, table values) so each answer is still settled by chemistry knowledge rather than by reading a picture.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "out/r3_keys_2015_2019.json (keys.kimia.2015, 50/50) read from SPM - CHEMISTRY (ANSWER) 2015-2019.pdf — third-party answer booklet, not the Lembaga Peperiksaan official answer sheet."
+}
