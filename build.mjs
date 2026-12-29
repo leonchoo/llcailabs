@@ -120,7 +120,7 @@ const ICON = {
   puzzle: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3.5a1.8 1.8 0 013.6 0V5h2.2A1.8 1.8 0 0114 6.8h1.3a1.8 1.8 0 010 3.6H14v2.4a1.8 1.8 0 01-1.8 1.8H10v1.3a1.8 1.8 0 01-3.6 0V14H4.8A1.8 1.8 0 013 12.2V9.8h1.3a1.8 1.8 0 000-3.6H3V4.8A1.8 1.8 0 014.8 3H7v.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
 };
 
-function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt }) {
+function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt, ogImageWidth = 1200, ogImageHeight = 630 }) {
   const canonical = `${DOMAIN}${canonicalPath}`;
   const ogImg = ogImage ? `${DOMAIN}${ogImage}` : OG_IMAGE;
   return `<!DOCTYPE html>
@@ -138,8 +138,8 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
   <meta property="og:type" content="${ogType}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${ogImg}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="${ogImageWidth}">
+  <meta property="og:image:height" content="${ogImageHeight}">
   <meta property="og:image:alt" content="${esc(ogImageAlt || ogTitle || title)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(ogTitle || title)}">
@@ -693,6 +693,8 @@ function productPage(p) {
     ogType: 'product',
     ogImage: p.ogImage,
     ogImageAlt: p.ogImage ? `${p.name} — ${p.tagline}` : undefined,
+    ogImageWidth: p.ogImageWidth || undefined,
+    ogImageHeight: p.ogImageHeight || undefined,
     jsonld: ld,
   })}
 ${header(`/${p.section}/`)}
@@ -717,7 +719,13 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Ap
         </div>
       </div>
     </section>
-${screens.length ? `
+${p.banner ? `
+    <section class="section section--tight product-banner-wrap">
+      <div class="container">
+        <img class="product-banner" src="${p.banner}" alt="${esc(p.name)} — ${esc(p.tagline)}" width="${p.bannerWidth || 1600}" height="${p.bannerHeight || 900}" fetchpriority="high" decoding="async">
+      </div>
+    </section>
+` : ''}${screens.length ? `
     <section class="section section--tight section--surface">
       <div class="container">
         <h2 class="section__title" style="font-size:1.125rem;">Screenshots</h2>

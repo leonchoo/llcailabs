@@ -214,7 +214,8 @@
         "Receipt images are stored locally on your device",
         "Spending overview by total, recent expenses, category, merchant and month",
         "Core expense tracking works offline",
-        "No account required"
+        "No account required",
+        "Optional Google Drive backup: back up on demand or on a weekly schedule to your own Drive, and restore with a duplicate-skipping merge. Off by default"
       ],
       "privacyUrl": "/SnapLedger/privacy-policy.html",
       "supportUrl": "/support/",
@@ -223,6 +224,10 @@
         {
           "q": "Does SnapLedger need an internet connection?",
           "a": "Core expense tracking is designed to work offline. Receipt images stay on your device."
+        },
+        {
+          "q": "Can I back up my ledger to the cloud?",
+          "a": "Yes, if you want to. Sign in with your Google account and the app can save a backup archive to a \"SnapLedger\" folder in your own Google Drive — either manually or on a weekly schedule. It is off by default and you can turn it off or sign out at any time. The app only asks for the drive.file permission, which limits it to files it created itself."
         },
         {
           "q": "Can I correct a receipt that was read wrong?",
@@ -244,14 +249,31 @@
       "playUrl": "https://play.google.com/store/apps/details?id=com.llcailabs.mobilepos",
       "status": "live",
       "tagline": "Offline-first point of sale for small shops, stalls and mobile sellers.",
-      "intro": "Run products, stock, checkout and receipts from an Android device. Everyday POS operations work without an account or an internet connection.",
+      "intro": "Run products, stock, checkout, receipts and daily sales reports from an Android phone or tablet. On first launch you pick a demo catalogue — drinks, snacks, fruit, vegetables or cooked food — or start with an empty shop, so you can try a full sale in under a minute. Everyday POS operations work without an account or an internet connection.",
+      "banner": "/assets/products/mpos/banner-mpos.jpg",
+      "ogImage": "/assets/products/mpos/banner-mpos.jpg",
+      "ogImageWidth": 1600,
+      "ogImageHeight": 900,
       "features": [
+        "Demo catalogues on first launch: drinks, snacks, fruit, vegetables or cooked food — or start empty",
         "Products with names, prices, categories, SKUs, stock quantities and low-stock thresholds",
         "Fast checkout: tap products into a cart, adjust quantities and complete the sale",
+        "Cash, e-wallet, card, bank transfer or other payment recorded on every order",
         "5-sen cash rounding option for Malaysian pricing",
         "Temporary price override at checkout without changing the saved product price",
         "Sales history by date, with per-order item and receipt details",
+        "Daily report dashboard: sales, order count, items sold, profit and top products",
         "Receipt printing to compatible Bluetooth ESC/POS thermal printers (58 mm and 80 mm), plus reprints"
+      ],
+      "screens": [
+        { "file": "shot-1.jpg", "alt": "First launch: choose a demo catalogue or skip", "w": 720, "h": 1395 },
+        { "file": "shot-2.jpg", "alt": "Selling screen with product tiles, categories and order summary", "w": 720, "h": 1395 },
+        { "file": "shot-3.jpg", "alt": "Cart drawer with quantities, payment method and total", "w": 720, "h": 1395 },
+        { "file": "shot-4.jpg", "alt": "Payment method menu: cash, e-wallet, card, bank, other", "w": 720, "h": 1395 },
+        { "file": "shot-5.jpg", "alt": "Checkout successful confirmation with the order total", "w": 720, "h": 1260 },
+        { "file": "shot-6.jpg", "alt": "Sales history list with dates, items and totals", "w": 720, "h": 1270 },
+        { "file": "shot-7.jpg", "alt": "Daily report dashboard with sales, orders, profit and top products", "w": 720, "h": 1270 },
+        { "file": "shot-8.jpg", "alt": "Settings: language, screen layout, theme, receipt printer, feedback", "w": 720, "h": 1260 }
       ],
       "privacyUrl": "/mpos/privacy-policy.html",
       "supportUrl": "/support/",
@@ -260,6 +282,10 @@
         {
           "q": "Does mPOS need an account?",
           "a": "No. Everyday POS operations run without an account."
+        },
+        {
+          "q": "What are the demo catalogues?",
+          "a": "On first launch you can load a ready-made demo catalogue — drinks, snacks, fruit, vegetables or cooked food — to try the app end to end. You can also start with an empty shop and add your own products."
         },
         {
           "q": "Does it need internet?",

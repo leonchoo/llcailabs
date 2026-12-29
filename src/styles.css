@@ -501,6 +501,18 @@ body:has(.prose) .page-header__lead { max-width: none; }
   min-width: 210px;
 }
 
+/* --------------------------------------------------------- product banner */
+.product-banner-wrap { padding-top: 8px; }
+.product-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow-md);
+  background: #3F6FD1;
+}
+
 /* -------------------------------------------------------------- shots strip */
 .shots {
   display: grid;
