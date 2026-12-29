@@ -1,0 +1,1729 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2023,
+  "questionCount": 32,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-01",
+      "questionNo": 1,
+      "questionText": "Maklumat di bawah menunjukkan laju dan arah sebuah kapal terbang.\nSebuah kapal terbang bergerak dengan kelajuan tetap 600 km j-1 ke arah barat.\nAntara kombinasi kuantiti berikut, yang manakah terdapat dalam pernyataan di atas?\nP: Kuantiti asas   R: Kuantiti skalar\nQ: Kuantiti terbitan   S: Kuantiti vektor",
+      "options": [
+        {
+          "label": "A",
+          "text": "P, R"
+        },
+        {
+          "label": "B",
+          "text": "Q, R"
+        },
+        {
+          "label": "C",
+          "text": "P, S"
+        },
+        {
+          "label": "D",
+          "text": "Q, S"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "600 km j-1 ialah laju, iaitu kuantiti terbitan kerana diperoleh daripada jarak dibahagi masa; arah barat menjadikannya kuantiti vektor. Jadi pernyataan itu mengandungi kuantiti terbitan (Q) dan kuantiti vektor (S). Jawapan: D",
+      "explanations": {
+        "ms": "600 km j-1 ialah laju, iaitu kuantiti terbitan kerana diperoleh daripada jarak dibahagi masa; arah barat menjadikannya kuantiti vektor. Jadi pernyataan itu mengandungi kuantiti terbitan (Q) dan kuantiti vektor (S). Jawapan: D",
+        "en": "600 km h-1 is a speed, which is a derived quantity because it comes from distance divided by time; the westward direction makes it a vector quantity. The statement therefore contains a derived quantity (Q) and a vector quantity (S). Answer: D",
+        "zh": "600 km j-1 是 laju，由 jarak 除以 masa 得出，属 kuantiti terbitan；再加上「ke arah barat」的方向，它就同时是 kuantiti vektor。所以选 Q 与 S 的组合。P（asas）与 R（skalar）都不符合这句话。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan seorang lelaki sedang berlari mengelilingi suatu laluan berbentuk bulatan yang mempunyai perimeter 400 m dan berjejari 63.6 m.\nRajah 1: Laluan bulatan berjejari 63.6 m — lelaki bermula di titik paling atas; selepas 10 minit dia berada pada separuh bulatan laluan itu\nSelepas 10 minit, dia berada pada separuh bulatan laluan tersebut. Berapakah sesaran lelaki tersebut pada masa itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 m"
+        },
+        {
+          "label": "B",
+          "text": "127.2 m"
+        },
+        {
+          "label": "C",
+          "text": "200.0 m"
+        },
+        {
+          "label": "D",
+          "text": "400.0 m"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Laluan berbentuk bulatan, jadi selepas separuh bulatan kedudukan akhir berada bertentangan dengan titik mula. Sesaran ialah garis lurus dari titik mula ke titik akhir, iaitu diameter = 2 × 63.6 m = 127.2 m. Jawapan: B",
+      "explanations": {
+        "ms": "Laluan berbentuk bulatan, jadi selepas separuh bulatan kedudukan akhir berada bertentangan dengan titik mula. Sesaran ialah garis lurus dari titik mula ke titik akhir, iaitu diameter = 2 × 63.6 m = 127.2 m. Jawapan: B",
+        "en": "The path is a circle, so after half a round the final position is opposite the starting point. Displacement is the straight line from start to finish, that is the diameter = 2 × 63.6 m = 127.2 m. Answer: B",
+        "zh": "跑半圈后终点在起点正对面，sesaran 取起点到终点的直线距离，也就是直径 2 × 63.6 m = 127.2 m。200.0 m 是半圈弧长，400.0 m 是整圈周长，0 m 是距离而非位移。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-03",
+      "questionNo": 3,
+      "questionText": "Rajah 2 menunjukkan seorang penerjun sedang bersedia untuk mendarat.\nRajah 2: Penerjun dengan payung terjun di udara, daratan di bawahnya\nAntara yang berikut, manakah kaedah pendaratan yang lebih selamat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mendepangkan tangan untuk meningkatkan kestabilan"
+        },
+        {
+          "label": "B",
+          "text": "Membengkokkan lutut untuk mengurangkan daya impuls"
+        },
+        {
+          "label": "C",
+          "text": "Mengangkangkan kaki untuk mengurangkan inersia"
+        },
+        {
+          "label": "D",
+          "text": "Merebahkan badan untuk mengurangkan tekanan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Membengkokkan lutut memanjangkan masa hentaman. Daya impuls F = mv/t, jadi masa t yang lebih panjang mengurangkan daya impuls yang dikenakan pada badan dan mengurangkan risiko kecederaan. Jawapan: B",
+      "explanations": {
+        "ms": "Membengkokkan lutut memanjangkan masa hentaman. Daya impuls F = mv/t, jadi masa t yang lebih panjang mengurangkan daya impuls yang dikenakan pada badan dan mengurangkan risiko kecederaan. Jawapan: B",
+        "en": "Bending the knees lengthens the impact time. Since the impulsive force is F = mv/t, a longer time t reduces the impulsive force on the body and lowers the risk of injury. Answer: B",
+        "zh": "屈膝会把撞击时间拉长；由 daya impuls F = mv/t 可知，t 越长，作用在身上的力越小，受伤风险越低。张开手不影响动量变化，张开腿改变不了 inersia，趴下也不减少冲量。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-04",
+      "questionNo": 4,
+      "questionText": "Rajah 3 menunjukkan dua orang pemain rugbi sedang berlari ke arah satu sama lain. Pemain X dan pemain Y berlari dengan kelajuan masing-masing 8 m s-1 dan 10 m s-1. Kedua-dua pemain mempunyai jisim yang sama.\nRajah 3: Pemain X berlari pada 8 m s-1, pemain Y berlari pada 10 m s-1, kedua-dua pemain berjisim sama dan menuju antara satu sama lain\nAntara yang berikut, manakah yang betul apabila kedua-dua pemain tersebut berlanggar antara satu sama lain dan jatuh bersama-sama?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Momentum pemain Y sama dengan momentum pemain X"
+        },
+        {
+          "label": "B",
+          "text": "Perlanggaran yang berlaku adalah perlanggaran kenyal"
+        },
+        {
+          "label": "C",
+          "text": "Perlanggaran yang berlaku adalah perlanggaran tak kenyal"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah momentum selepas perlanggaran adalah lebih besar daripada jumlah momentum sebelum perlanggaran"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Selepas berlanggar kedua-dua pemain jatuh bersama dengan halaju sepunya, iaitu perlanggaran tak kenyal. Jumlah momentum tetap terabadikan, jadi pilihan yang mengatakan momentum selepas lebih besar adalah salah. Jawapan: C",
+      "explanations": {
+        "ms": "Selepas berlanggar kedua-dua pemain jatuh bersama dengan halaju sepunya, iaitu perlanggaran tak kenyal. Jumlah momentum tetap terabadikan, jadi pilihan yang mengatakan momentum selepas lebih besar adalah salah. Jawapan: C",
+        "en": "After the collision both players fall together with a common velocity, which is an inelastic collision. Total momentum is still conserved, so the option claiming a larger total momentum afterwards is wrong. Answer: C",
+        "zh": "两人相撞后一起倒下、共用同一速度，属 perlanggaran tak kenyal。动量仍然守恒，所以「撞后总动量更大」不成立；两人动量本来就不同（8m 与 10m），也不可能相等。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-06",
+      "questionNo": 6,
+      "questionText": "Sebatang sudu logam telah diletakkan ke dalam air kopi panas.\nAntara pernyataan yang berikut, yang manakah betul tentang pengaliran haba?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Haba hanya mengalir dari air kopi ke sudu"
+        },
+        {
+          "label": "B",
+          "text": "Haba bersih mengalir dari sudu ke air kopi"
+        },
+        {
+          "label": "C",
+          "text": "Tiada haba mengalir dari kedua-dua air kopi dan sudu pada keseimbangan terma"
+        },
+        {
+          "label": "D",
+          "text": "Kadar haba mengalir dari air kopi ke sudu adalah lebih tinggi daripada sudu ke air kopi"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila sudu logam dimasukkan ke dalam air kopi panas, haba mengalir dari air kopi ke sudu dan juga dari sudu ke air kopi, tetapi kadar aliran dari air kopi lebih tinggi. Kadar bersih menjadi sifar hanya selepas keseimbangan terma dicapai. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila sudu logam dimasukkan ke dalam air kopi panas, haba mengalir dari air kopi ke sudu dan juga dari sudu ke air kopi, tetapi kadar aliran dari air kopi lebih tinggi. Kadar bersih menjadi sifar hanya selepas keseimbangan terma dicapai. Jawapan: D",
+        "en": "When the metal spoon is placed in hot coffee, heat flows from the coffee to the spoon and also from the spoon to the coffee, but the rate from the coffee is higher. The net rate only becomes zero after thermal equilibrium is reached. Answer: D",
+        "zh": "金属汤匙放进热咖啡后，热同时双向流动，只是从咖啡流向汤匙的速率更高；净流动为零要等到 keseimbangan terma 之后。说「只从咖啡流向汤匙」或「净流向汤匙」都不准确。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-07",
+      "questionNo": 7,
+      "questionText": "Rajah 4 menunjukkan sekeping keju diletakkan di atas sekeping roti dan dibakar di dalam oven. Apabila dikeluarkan dari oven dalam beberapa minit, didapati keju yang cair masih lagi lebih panas berbanding roti.\nRajah 4: Roti di bawah, keju di atasnya\nAntara pernyataan berikut, yang manakah betul?\nI  Keju menyerap haba dengan banyak\nII  Keju mempunyai muatan haba tentu yang tinggi\nIII Keju dan roti mempunyai muatan haba tentu yang sama\nIV  Muatan haba tentu keju lebih rendah berbanding roti",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Keju masih lebih panas daripada roti selepas dikeluarkan dari oven, jadi keju menyerap lebih banyak haba dan muatan haba tentunya lebih tinggi. Pernyataan III dan IV salah kerana bertentangan dengan pemerhatian itu. Jawapan: A",
+      "explanations": {
+        "ms": "Keju masih lebih panas daripada roti selepas dikeluarkan dari oven, jadi keju menyerap lebih banyak haba dan muatan haba tentunya lebih tinggi. Pernyataan III dan IV salah kerana bertentangan dengan pemerhatian itu. Jawapan: A",
+        "en": "The cheese is still hotter than the bread after leaving the oven, so the cheese absorbed more heat and its specific heat capacity is higher. Statements III and IV are wrong because they contradict that observation. Answer: A",
+        "zh": "出炉后 keju 仍比 roti 热，说明它吸热更多、muatan haba tentu 更高；III 说两者相同、IV 说 keju 更低，都与现象相反。所以只有 I 与 II 正确。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-09",
+      "questionNo": 9,
+      "questionText": "Rajah 5 menunjukkan sebuah roket dilancarkan dengan halaju yang tinggi dan mengatasi daya graviti Bumi.\nRajah 5: Roket bergerak meninggalkan Bumi mengikut satu laluan, Bumi di tengah\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Halaju roket = halaju lepas"
+        },
+        {
+          "label": "B",
+          "text": "Halaju roket = laju linear"
+        },
+        {
+          "label": "C",
+          "text": "Halaju roket < halaju lepas"
+        },
+        {
+          "label": "D",
+          "text": "Halaju roket < laju linear"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Halaju lepas ialah halaju minimum yang diperlukan oleh jasad di permukaan Bumi untuk mengatasi daya graviti Bumi dan terlepas ke angkasa. Roket yang berjaya mengatasi graviti bergerak dengan halaju paling kurang sama dengan halaju lepas, bukan halaju linear biasa. Jawapan: A",
+      "explanations": {
+        "ms": "Halaju lepas ialah halaju minimum yang diperlukan oleh jasad di permukaan Bumi untuk mengatasi daya graviti Bumi dan terlepas ke angkasa. Roket yang berjaya mengatasi graviti bergerak dengan halaju paling kurang sama dengan halaju lepas, bukan halaju linear biasa. Jawapan: A",
+        "en": "Escape velocity is the minimum velocity a body at Earth's surface needs to overcome Earth's gravitational force and escape into space. A rocket that does overcome gravity moves at no less than the escape velocity, not at some ordinary linear speed. Answer: A",
+        "zh": "halaju lepas 是地面上物体脱离地球引力所需的最小速度。火箭能克服引力飞出，速度至少要达到 halaju lepas；< 的选项和与 laju linear 比较的选项都不成立。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-10",
+      "questionNo": 10,
+      "questionText": "Rajah 6 menunjukkan graf sesaran-masa bagi gelombang.\nRajah 6: Sesaran (cm) melawan Masa (s) — sesaran 5 cm pada 0.25 s, 0 cm pada 0.50 s, −5 cm pada 0.75 s, 0 cm pada 1.00 s, 5 cm pada 1.25 s dan 0 cm pada 1.50 s\nAntara yang berikut, kuantiti fizik manakah yang boleh didapati daripada graf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tempoh dan laju gelombang"
+        },
+        {
+          "label": "B",
+          "text": "Amplitud dan tempoh"
+        },
+        {
+          "label": "C",
+          "text": "Amplitud dan laju gelombang"
+        },
+        {
+          "label": "D",
+          "text": "Panjang gelombang dan laju gelombang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Graf sesaran-masa menunjukkan sesaran maksimum 5 cm, iaitu amplitud, dan satu ayunan lengkap mengambil masa 1.00 s, iaitu tempoh. Laju dan panjang gelombang tidak boleh dibaca terus daripada graf sesaran-masa. Jawapan: B",
+      "explanations": {
+        "ms": "Graf sesaran-masa menunjukkan sesaran maksimum 5 cm, iaitu amplitud, dan satu ayunan lengkap mengambil masa 1.00 s, iaitu tempoh. Laju dan panjang gelombang tidak boleh dibaca terus daripada graf sesaran-masa. Jawapan: B",
+        "en": "The displacement-time graph shows a maximum displacement of 5 cm, which is the amplitude, and one complete oscillation takes 1.00 s, which is the period. Speed and wavelength cannot be read directly from a displacement-time graph. Answer: B",
+        "zh": "从 graf sesaran-masa 只能读出最大位移 5 cm（amplitud）和完成一次振动的时间 1.00 s（tempoh）；laju 与 panjang gelombang 需要距离-时间或空间资料，读不出来。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-11",
+      "questionNo": 11,
+      "questionText": "Rajah 7 menunjukkan sebuah bandul ringkas yang disediakan dalam makmal.\nRajah 7: Bandul ringkas — bola bandul digantung dengan tali pada satu kaki retot\nAntara yang berikut, manakah faktor yang mengurangkan frekuensi ayunan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan panjang tali"
+        },
+        {
+          "label": "B",
+          "text": "Mengurangkan panjang tali"
+        },
+        {
+          "label": "C",
+          "text": "Menambah jisim bandul"
+        },
+        {
+          "label": "D",
+          "text": "Mengurangkan jisim bandul"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tempoh ayunan bandul ringkas T = 2π√(l/g), jadi tempoh bertambah apabila tali dipanjangkan dan frekuensi f = 1/T berkurang. Jisim bandul tidak mempengaruhi frekuensi bandul ringkas. Jawapan: A",
+      "explanations": {
+        "ms": "Tempoh ayunan bandul ringkas T = 2π√(l/g), jadi tempoh bertambah apabila tali dipanjangkan dan frekuensi f = 1/T berkurang. Jisim bandul tidak mempengaruhi frekuensi bandul ringkas. Jawapan: A",
+        "en": "The period of a simple pendulum is T = 2π√(l/g), so lengthening the thread increases the period and the frequency f = 1/T decreases. The mass of the bob does not affect the frequency of a simple pendulum. Answer: A",
+        "zh": "bandul ringkas 的 tempoh 为 T = 2π√(l/g)，tali 越长 tempoh 越大、frekuensi f = 1/T 越小；加减小球质量对周期没有影响。所以要降低频率只能加长 tali。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-12",
+      "questionNo": 12,
+      "questionText": "Rajah 8 menunjukkan pinggir-pinggir cahaya kuning yang terbentuk semasa eksperimen dwicelah Young.\nRajah 8: Pinggir-pinggir cahaya kuning yang terbentuk pada skrin\nJarak antara pinggir-pinggir boleh dikurangkan dengan",
+      "options": [
+        {
+          "label": "A",
+          "text": "menggantikan cahaya kuning kepada cahaya merah"
+        },
+        {
+          "label": "B",
+          "text": "menggantikan cahaya kuning kepada cahaya biru"
+        },
+        {
+          "label": "C",
+          "text": "mengurangkan jarak antara dwicelah"
+        },
+        {
+          "label": "D",
+          "text": "menambahkan jarak antara dwicelah dengan skrin"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jarak antara pinggir x = λD/a. Cahaya biru mempunyai panjang gelombang lebih pendek daripada cahaya kuning, jadi x mengecil. Menambah D akan menambah x, dan mengurangkan a juga menambah x. Jawapan: B",
+      "explanations": {
+        "ms": "Jarak antara pinggir x = λD/a. Cahaya biru mempunyai panjang gelombang lebih pendek daripada cahaya kuning, jadi x mengecil. Menambah D akan menambah x, dan mengurangkan a juga menambah x. Jawapan: B",
+        "en": "Fringe spacing is x = λD/a. Blue light has a shorter wavelength than yellow light, so x becomes smaller. Increasing D enlarges x, and reducing a also enlarges x. Answer: B",
+        "zh": "相邻亮纹间距 x = λD/a；蓝光波长比黄光短，换成蓝光 x 就变小。换成红光会变大，增大屏距 D 会变大，缩小双缝间距 a 也会变大。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-14",
+      "questionNo": 14,
+      "questionText": "Jadual 1 menunjukkan sebahagian daripada spektrum gelombang elektromagnet.\nJadual 1: Q | Infra merah | Cahaya nampak | R | Sinar-X\nAntara yang berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q: Gelombang mikro | R: Ultra ungu"
+        },
+        {
+          "label": "B",
+          "text": "Q: Gelombang radio | R: Gelombang mikro"
+        },
+        {
+          "label": "C",
+          "text": "Q: Sinar gama | R: Gelombang radio"
+        },
+        {
+          "label": "D",
+          "text": "Q: Ultra ungu | R: Sinar gama"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Spektrum gelombang elektromagnet mengikut frekuensi menaik ialah gelombang radio, gelombang mikro, inframerah, cahaya nampak, ultra ungu, sinar-X dan sinar gama. Jadi Q sebelum inframerah ialah gelombang mikro dan R selepas cahaya nampak ialah ultra ungu. Jawapan: A",
+      "explanations": {
+        "ms": "Spektrum gelombang elektromagnet mengikut frekuensi menaik ialah gelombang radio, gelombang mikro, inframerah, cahaya nampak, ultra ungu, sinar-X dan sinar gama. Jadi Q sebelum inframerah ialah gelombang mikro dan R selepas cahaya nampak ialah ultra ungu. Jawapan: A",
+        "en": "The electromagnetic spectrum in order of increasing frequency is radio wave, microwave, infrared, visible light, ultraviolet, X-ray and gamma ray. Hence Q, which comes before infrared, is microwave, and R, which comes after visible light, is ultraviolet. Answer: A",
+        "zh": "电磁波按频率递增为 gelombang radio、gelombang mikro、infra merah、cahaya nampak、ultra ungu、sinar-X、sinar gama。所以 infra merah 前的 Q 是 gelombang mikro，cahaya nampak 后的 R 是 ultra ungu。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-15",
+      "questionNo": 15,
+      "questionText": "Rajah 10 menunjukkan suatu imej yang terbentuk oleh satu kanta cembung.\nRajah 10: Objek diletakkan antara kanta dan titik fokus F; imej yang terbentuk adalah maya, tegak dan diperbesarkan, terletak pada sebelah yang sama dengan objek\nAntara yang berikut, alat manakah yang menghasilkan imej seperti di atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kanta pembesar"
+        },
+        {
+          "label": "B",
+          "text": "Mikroskop"
+        },
+        {
+          "label": "C",
+          "text": "Teleskop"
+        },
+        {
+          "label": "D",
+          "text": "Kamera"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Objek berada antara kanta cembung dengan titik fokus, jadi imej yang terbentuk adalah maya, tegak dan diperbesarkan. Alat yang menggunakan imej seperti ini untuk melihat objek kecil ialah kanta pembesar. Jawapan: A",
+      "explanations": {
+        "ms": "Objek berada antara kanta cembung dengan titik fokus, jadi imej yang terbentuk adalah maya, tegak dan diperbesarkan. Alat yang menggunakan imej seperti ini untuk melihat objek kecil ialah kanta pembesar. Jawapan: A",
+        "en": "The object lies between the convex lens and its focal point, so the image formed is virtual, upright and magnified. The instrument that uses such an image to view small objects is the magnifying lens. Answer: A",
+        "zh": "物体位于 kanta cembung 与焦点之间，成像为 maya、tegak、diperbesarkan；利用这种放大虚像来观察小物件的器具就是 kanta pembesar。mikroskop 与 teleskop 是两组透镜，kamera 成实像。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-17",
+      "questionNo": 17,
+      "questionText": "Suatu imej dengan ketinggian 20 cm terbentuk pada skrin dengan jarak 15 cm daripada kanta cembung. Jarak objek ialah 7.5 cm.\nApakah ketinggian objek tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2 cm"
+        },
+        {
+          "label": "B",
+          "text": "5.0 cm"
+        },
+        {
+          "label": "C",
+          "text": "5.6 cm"
+        },
+        {
+          "label": "D",
+          "text": "10.0 cm"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pembesaran linear m = v/u = 15 cm ÷ 7.5 cm = 2. Imej 20 cm adalah dua kali ketinggian objek, jadi ketinggian objek = 20 ÷ 2 = 10.0 cm. Jawapan: D",
+      "explanations": {
+        "ms": "Pembesaran linear m = v/u = 15 cm ÷ 7.5 cm = 2. Imej 20 cm adalah dua kali ketinggian objek, jadi ketinggian objek = 20 ÷ 2 = 10.0 cm. Jawapan: D",
+        "en": "Linear magnification m = v/u = 15 cm ÷ 7.5 cm = 2. The 20 cm image is twice the object height, so the object height is 20 ÷ 2 = 10.0 cm. Answer: D",
+        "zh": "放大率 m = v/u = 15 cm ÷ 7.5 cm = 2，像高是物高的两倍，物高 = 20 ÷ 2 = 10.0 cm。5.0 cm 把比例弄反，0.2 cm 是错误换算单位。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-18",
+      "questionNo": 18,
+      "questionText": "Rajah 12 menunjukkan imej Ali dalam sebuah cermin apabila dia berdiri pada jarak kurang daripada panjang fokus cermin itu.\nRajah 12: Ali berdiri di hadapan cermin; imej di dalam cermin adalah tegak dan lebih kecil daripada Ali\nAntara yang berikut, manakah jenis cermin yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cermin satah"
+        },
+        {
+          "label": "B",
+          "text": "Cermin cembung"
+        },
+        {
+          "label": "C",
+          "text": "Cermin cekung"
+        },
+        {
+          "label": "D",
+          "text": "Cermin permukaan tidak rata"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Imej yang tegak dan lebih kecil daripada objek hanya terbentuk pada cermin cembung, dan imej itu maya serta terletak di belakang cermin. Cermin cekung menghasilkan imej diperbesarkan atau terbalik pada jarak itu. Jawapan: B",
+      "explanations": {
+        "ms": "Imej yang tegak dan lebih kecil daripada objek hanya terbentuk pada cermin cembung, dan imej itu maya serta terletak di belakang cermin. Cermin cekung menghasilkan imej diperbesarkan atau terbalik pada jarak itu. Jawapan: B",
+        "en": "An upright image smaller than the object is only formed by a convex mirror, and that image is virtual and lies behind the mirror. A concave mirror gives a magnified or inverted image at that distance. Answer: B",
+        "zh": "成 tegak 且比物体小的像只有 cermin cembung 会出现，像是 maya、在镜后；cermin cekung 在这个距离上会成放大或倒立的像，cermin satah 的像与原物一样大。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-19",
+      "questionNo": 19,
+      "questionText": "Antara yang berikut, situasi yang manakah menunjukkan daya dalam keseimbangan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sebuah kapal terbang terbang pada halaju malar"
+        },
+        {
+          "label": "B",
+          "text": "Seorang budak lelaki menyepak bola"
+        },
+        {
+          "label": "C",
+          "text": "Seorang lelaki dalam pertandingan berbasikal"
+        },
+        {
+          "label": "D",
+          "text": "Seorang lelaki mengangkat beban berat"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya dalam keseimbangan bermaksud daya paduan sifar dan objek bergerak dengan halaju malar atau berada dalam keadaan pegun. Kapal terbang yang terbang pada halaju malar memenuhi keadaan itu. Menyepak bola, berbasikal dalam pertandingan dan mengangkat beban melibatkan daya paduan tidak sifar. Jawapan: A",
+      "explanations": {
+        "ms": "Daya dalam keseimbangan bermaksud daya paduan sifar dan objek bergerak dengan halaju malar atau berada dalam keadaan pegun. Kapal terbang yang terbang pada halaju malar memenuhi keadaan itu. Menyepak bola, berbasikal dalam pertandingan dan mengangkat beban melibatkan daya paduan tidak sifar. Jawapan: A",
+        "en": "Forces in equilibrium mean the resultant force is zero and the object moves at a constant velocity or stays at rest. An aeroplane flying at constant velocity satisfies this. Kicking a ball, racing and lifting a weight all involve a non-zero resultant force. Answer: A",
+        "zh": "daya dalam keseimbangan 指合力为零、物体等速运动或静止。等速飞行的飞机符合；踢球、比赛骑车、举重时合力都不为零。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-20",
+      "questionNo": 20,
+      "questionText": "Rajah 13 menunjukkan Aina dan Aiza sedang berebutkan anak patung beruang.\nRajah 13: Aina menarik anak patung dengan daya 15 N, Aiza menarik anak patung dengan daya 10 N, kedua-duanya mengarah ke arah bertentangan\nApakah daya paduan yang terhasil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 N ke arah Aina"
+        },
+        {
+          "label": "B",
+          "text": "5 N ke arah Aiza"
+        },
+        {
+          "label": "C",
+          "text": "25 N ke arah Aina"
+        },
+        {
+          "label": "D",
+          "text": "25 N ke arah Aiza"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kedua-dua daya bertindak pada arah bertentangan, jadi daya paduan ialah beza kedua-duanya: 15 N − 10 N = 5 N, dan arahnya mengikut daya yang lebih besar, iaitu ke arah Aina. Jawapan: A",
+      "explanations": {
+        "ms": "Kedua-dua daya bertindak pada arah bertentangan, jadi daya paduan ialah beza kedua-duanya: 15 N − 10 N = 5 N, dan arahnya mengikut daya yang lebih besar, iaitu ke arah Aina. Jawapan: A",
+        "en": "The two forces act in opposite directions, so the resultant force is their difference: 15 N − 10 N = 5 N, pointing the way of the larger force, that is towards Aina. Answer: A",
+        "zh": "两力方向相反，合力取差值 15 N − 10 N = 5 N，方向跟随较大的力，即朝 Aina。25 N 是把两力相加，方向也相反，两个错误都出现了。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-24",
+      "questionNo": 24,
+      "questionText": "Suatu gas berjisim tetap pada suhu seragam dalam belon kajicuaca mempunyai tekanan 4000 Pa dan isi padu 2.0 m3.\nBerapakah tekanan dalam belon kajicuaca itu apabila isi padunya ialah 2.5 m3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "800 Pa"
+        },
+        {
+          "label": "B",
+          "text": "3200 Pa"
+        },
+        {
+          "label": "C",
+          "text": "5000 Pa"
+        },
+        {
+          "label": "D",
+          "text": "20 000 Pa"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gas berjisim tetap pada suhu seragam, jadi p1V1 = p2V2. Maka p2 = (4000 Pa × 2.0 m3) ÷ 2.5 m3 = 3200 Pa. Jawapan: B",
+      "explanations": {
+        "ms": "Gas berjisim tetap pada suhu seragam, jadi p1V1 = p2V2. Maka p2 = (4000 Pa × 2.0 m3) ÷ 2.5 m3 = 3200 Pa. Jawapan: B",
+        "en": "The gas has fixed mass at uniform temperature, so p1V1 = p2V2 and p2 = (4000 Pa × 2.0 m3) ÷ 2.5 m3 = 3200 Pa. Answer: B",
+        "zh": "质量与温度不变，用 p1V1 = p2V2：p2 = 4000 Pa × 2.0 m3 ÷ 2.5 m3 = 3200 Pa。5000 Pa 是比例弄反，800 Pa 是把体积当压强处理。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-25",
+      "questionNo": 25,
+      "questionText": "Masalah kehilangan tenaga berlaku semasa penghantaran elektrik dari stesen penjana kuasa kepada pengguna.\nAntara yang berikut, tindakan manakah yang perlu dilakukan bagi menyelesaikan masalah tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meningkatkan arus dalam kabel"
+        },
+        {
+          "label": "B",
+          "text": "Menghantar tenaga elektrik pada voltan rendah"
+        },
+        {
+          "label": "C",
+          "text": "Meningkatkan voltan output dari stesen penjana kuasa"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan kabel yang berdiameter kecil"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kehilangan tenaga dalam kabel ialah I²R, jadi arus yang lebih kecil mengurangkan haba yang hilang. Menghantar kuasa pada voltan tinggi bermaksud arus kecil untuk kuasa yang sama, jadi voltan output stesen penjana perlu dinaikkan sebelum penghantaran. Jawapan: C",
+      "explanations": {
+        "ms": "Kehilangan tenaga dalam kabel ialah I²R, jadi arus yang lebih kecil mengurangkan haba yang hilang. Menghantar kuasa pada voltan tinggi bermaksud arus kecil untuk kuasa yang sama, jadi voltan output stesen penjana perlu dinaikkan sebelum penghantaran. Jawapan: C",
+        "en": "Energy loss in the cable is I²R, so a smaller current reduces the heat lost. Transmitting at high voltage means a small current for the same power, so the output voltage of the power station must be raised before transmission. Answer: C",
+        "zh": "电缆损耗为 I²R，电流越小损耗越少；同一功率下提高输电电压就能降低电流，因此要提高发电站输出的电压。增大电流、低压输电、用细电缆都会加大损耗。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-26",
+      "questionNo": 26,
+      "questionText": "Rajah 17 menunjukkan bola ping pong bersalut dengan cat logam digantung antara dua plat logam oleh tali nilon. Bola ping pong berayun apabila dua plat logam disambungkan dengan voltan lampau tinggi (VLT).\nRajah 17: Bola ping pong bersalut cat logam tergantung antara plat logam X dan plat logam Y; kedua-dua plat disambungkan kepada sumber VLT\nPerubahan manakah yang akan meningkatkan laju ayunan bola ping pong tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan panjang tali nilon"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan jarak antara dua plat logam"
+        },
+        {
+          "label": "C",
+          "text": "Menambahkan beza keupayaan voltan lampau tinggi (VLT)"
+        },
+        {
+          "label": "D",
+          "text": "Menambahkan ketebalan plat logam"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bola ping pong dicas dan ditolak oleh plat, kemudian berayun antara dua plat. Menambahkan beza keupayaan VLT menambahkan cas dan daya pada bola, jadi pecutan dan laju ayunannya bertambah. Jawapan: C",
+      "explanations": {
+        "ms": "Bola ping pong dicas dan ditolak oleh plat, kemudian berayun antara dua plat. Menambahkan beza keupayaan VLT menambahkan cas dan daya pada bola, jadi pecutan dan laju ayunannya bertambah. Jawapan: C",
+        "en": "The coated ball becomes charged and is repelled by the plate, then swings between the two plates. Raising the EHT potential difference increases the charge and the force on the ball, so its acceleration and oscillation speed increase. Answer: C",
+        "zh": "带金属漆的球被极板充电后受斥力在两板之间摆动；提高 VLT 电压会增加球上的电荷与受力，摆动加速度和速率随之变大。加长细绳、拉开两板、加厚极板都不会加快摆动。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-27",
+      "questionNo": 27,
+      "questionText": "Rajah 18 menunjukkan suatu litar elektrik.\nRajah 18: Bateri 3 V; perintang 1 Ω disambung bersiri; dua perintang 2 Ω disambung selari antara satu sama lain; ammeter disambung pada cabang utama litar\nBerapakah bacaan ammeter dalam litar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.6 A"
+        },
+        {
+          "label": "B",
+          "text": "0.9 A"
+        },
+        {
+          "label": "C",
+          "text": "1.0 A"
+        },
+        {
+          "label": "D",
+          "text": "1.5 A"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dua perintang 2 Ω selari memberi rintangan setara 1 Ω. Jumlah rintangan litar ialah 1 Ω + 1 Ω = 2 Ω, jadi arus utama I = V/R = 3 V ÷ 2 Ω = 1.5 A, dan itulah bacaan ammeter pada cabang utama. Jawapan: D",
+      "explanations": {
+        "ms": "Dua perintang 2 Ω selari memberi rintangan setara 1 Ω. Jumlah rintangan litar ialah 1 Ω + 1 Ω = 2 Ω, jadi arus utama I = V/R = 3 V ÷ 2 Ω = 1.5 A, dan itulah bacaan ammeter pada cabang utama. Jawapan: D",
+        "en": "The two 2 Ω resistors in parallel give an equivalent resistance of 1 Ω. Total circuit resistance is 1 Ω + 1 Ω = 2 Ω, so the main current is I = V/R = 3 V ÷ 2 Ω = 1.5 A, which is the ammeter reading in the main branch. Answer: D",
+        "zh": "两个 2 Ω 并联得等效电阻 1 Ω，总电阻 1 Ω + 1 Ω = 2 Ω，主路电流 I = 3 V ÷ 2 Ω = 1.5 A，这就是主路电流表的读数。0.6 A 与 1.0 A 是只算部分支路。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-28",
+      "questionNo": 28,
+      "questionText": "Rajah 19 menunjukkan suatu litar elektrik.\nRajah 19: Sel kering dengan d.g.e. ε dan rintangan dalam r = 0.5 Ω; ammeter membaca 1.2 A; perintang R = 4.5 Ω dan sebuah perintang boleh ubah dalam litar\nApakah daya gerak elektrik (d.g.e) sel kering dalam litar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.6 V"
+        },
+        {
+          "label": "B",
+          "text": "4.8 V"
+        },
+        {
+          "label": "C",
+          "text": "5.4 V"
+        },
+        {
+          "label": "D",
+          "text": "6.0 V"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "D.g.e. sel kering membekalkan tenaga untuk kedua-dua perintang luar dan rintangan dalam, jadi ε = I(R + r) = 1.2 A × (4.5 Ω + 0.5 Ω) = 1.2 × 5.0 = 6.0 V. Jawapan: D",
+      "explanations": {
+        "ms": "D.g.e. sel kering membekalkan tenaga untuk kedua-dua perintang luar dan rintangan dalam, jadi ε = I(R + r) = 1.2 A × (4.5 Ω + 0.5 Ω) = 1.2 × 5.0 = 6.0 V. Jawapan: D",
+        "en": "The e.m.f. of the dry cell supplies both the external resistor and the internal resistance, so ε = I(R + r) = 1.2 A × (4.5 Ω + 0.5 Ω) = 1.2 × 5.0 = 6.0 V. Answer: D",
+        "zh": "干电池的 d.g.e 同时驱动外电阻与内阻，ε = I(R + r) = 1.2 A × (4.5 Ω + 0.5 Ω) = 6.0 V。5.4 V 漏了 r，4.8 V 只算 R×I。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-29",
+      "questionNo": 29,
+      "questionText": "Rajah 20 menunjukkan susunan radas untuk mengkaji kesan medan magnet ke atas konduktor pembawa arus.\nRajah 20: Konduktor terletak di antara kutub magnet S dan kutub magnet U; satu anak panah menunjukkan arah gerakan konduktor\nArah gerakan konduktor boleh ditentukan oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peraturan Tangan Kanan Fleming"
+        },
+        {
+          "label": "B",
+          "text": "Peraturan Tangan Kiri Fleming"
+        },
+        {
+          "label": "C",
+          "text": "Hukum Faraday"
+        },
+        {
+          "label": "D",
+          "text": "Hukum Lenz"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Konduktor pembawa arus dalam medan magnet mengalami daya dan bergerak. Arah daya (dan gerakan konduktor) ditentukan oleh Peraturan Tangan Kiri Fleming, dengan ibu jari menunjuk arah daya apabila jari menunjuk arus dan medan. Jawapan: B",
+      "explanations": {
+        "ms": "Konduktor pembawa arus dalam medan magnet mengalami daya dan bergerak. Arah daya (dan gerakan konduktor) ditentukan oleh Peraturan Tangan Kiri Fleming, dengan ibu jari menunjuk arah daya apabila jari menunjuk arus dan medan. Jawapan: B",
+        "en": "A current-carrying conductor in a magnetic field experiences a force and moves. The direction of that force, and hence of the conductor's motion, is given by Fleming's Left Hand Rule, with the thumb showing the force when the fingers show current and field. Answer: B",
+        "zh": "载流导体在磁场中受力而运动，方向由 Peraturan Tangan Kiri Fleming 决定：食指指磁场、中指指电流、拇指就是力的方向。右手定则用于发电机感应电流，Faraday 与 Lenz 定律谈感应电动势。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-30",
+      "questionNo": 30,
+      "questionText": "Rajah 21 menunjukkan susunan radas bagi mengkaji arus aruhan. Gerakan magnet keluar dan masuk dalam solenoid akan menyebabkan jarum galvanometer terpesong ke kiri dan ke kanan.\nRajah 21: Magnet bar dengan kutub S dan U digerakkan masuk dan keluar sebuah solenoid; solenoid disambung kepada sebuah galvanometer\nAntara yang berikut, manakah yang menyebabkan perubahan pesongan jarum galvanometer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perubahan arah arus aruhan"
+        },
+        {
+          "label": "B",
+          "text": "Perubahan magnitud arus aruhan"
+        },
+        {
+          "label": "C",
+          "text": "Perubahan laju gerakan magnet"
+        },
+        {
+          "label": "D",
+          "text": "Perubahan bilangan lilitan solenoid yang memotong fluks magnet"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jarum galvanometer terpesong ke kiri dan ke kanan kerana arah arus aruhan berubah apabila magnet bergerak masuk dan keluar. Perubahan magnitud arus hanya mengubah besar pesongan, bukan arahnya. Jawapan: A",
+      "explanations": {
+        "ms": "Jarum galvanometer terpesong ke kiri dan ke kanan kerana arah arus aruhan berubah apabila magnet bergerak masuk dan keluar. Perubahan magnitud arus hanya mengubah besar pesongan, bukan arahnya. Jawapan: A",
+        "en": "The galvanometer needle deflects left and right because the direction of the induced current reverses as the magnet moves in and out. A change in the magnitude of the induced current changes only the size of the deflection, not its direction. Answer: A",
+        "zh": "磁铁进出方向相反，感应电流方向随之改变，指针才会左右两边摆；只改变电流大小只会让摆幅变大变小，不会换个方向。磁铁速率与线圈匝数影响的也是大小。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-31",
+      "questionNo": 31,
+      "questionText": "Rajah 22 menunjukkan pesongan penunjuk sebuah ammeter gegelung bergerak.\nRajah 22: Penunjuk pada skala ammeter; gegelung kuprum di antara kutub magnet kekal U dan S; spring pengawal di bawah gegelung\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pasangan daya magnet yang bertentangan arah memutar gegelung kuprum berarus"
+        },
+        {
+          "label": "B",
+          "text": "Pasangan daya magnet yang bertentangan arah memutar spring pengawal"
+        },
+        {
+          "label": "C",
+          "text": "Magnet kekal memutar gegelung kuprum berarus"
+        },
+        {
+          "label": "D",
+          "text": "Magnet kekal memutar spring pengawal"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Gegelung kuprum berarus berada dalam medan magnet kekal U-S, jadi sisi kiri dan sisi kanan gegelung mengalami daya magnet yang sama besar tetapi bertentangan arah. Pasangan daya itu menghasilkan tork yang memutar gegelung. Jawapan: A",
+      "explanations": {
+        "ms": "Gegelung kuprum berarus berada dalam medan magnet kekal U-S, jadi sisi kiri dan sisi kanan gegelung mengalami daya magnet yang sama besar tetapi bertentangan arah. Pasangan daya itu menghasilkan tork yang memutar gegelung. Jawapan: A",
+        "en": "The current-carrying copper coil sits in the field of the permanent U-S magnet, so the left and right sides of the coil feel equal magnetic forces in opposite directions. That pair of forces produces the torque that rotates the coil. Answer: A",
+        "zh": "载流铜线圈处在 U-S 永久磁铁的磁场中，线圈两侧受到大小相同、方向相反的磁力，这对力形成转矩使线圈转动；弹簧只是提供回复力，磁铁本身不会转动。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-33",
+      "questionNo": 33,
+      "questionText": "Rajah 24.1 dan Rajah 24.2 menunjukkan struktur sebuah transistor dan simbolnya.\nRajah 24.1: Struktur transistor tiga lapisan n-p-n; X ialah terminal di bahagian atas, Y ialah terminal di bahagian tengah, Z ialah terminal di bahagian bawah\nRajah 24.2: Simbol transistor dengan anak panah menghala keluar pada terminal Z\nAntara yang berikut, manakah yang betul bagi X, Y dan Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Tapak | Y: Pengumpul | Z: Pengeluar"
+        },
+        {
+          "label": "B",
+          "text": "X: Pengumpul | Y: Tapak | Z: Pengeluar"
+        },
+        {
+          "label": "C",
+          "text": "X: Pengeluar | Y: Tapak | Z: Pengumpul"
+        },
+        {
+          "label": "D",
+          "text": "X: Pengumpul | Y: Pengeluar | Z: Tapak"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Transistor n-p-n mempunyai tiga terminal: pengumpul di bahagian atas, tapak di bahagian tengah dan pengeluar di bahagian bawah tempat anak panah menghala keluar. Jadi X ialah pengumpul, Y ialah tapak dan Z ialah pengeluar. Jawapan: B",
+      "explanations": {
+        "ms": "Transistor n-p-n mempunyai tiga terminal: pengumpul di bahagian atas, tapak di bahagian tengah dan pengeluar di bahagian bawah tempat anak panah menghala keluar. Jadi X ialah pengumpul, Y ialah tapak dan Z ialah pengeluar. Jawapan: B",
+        "en": "An n-p-n transistor has three terminals: the collector at the top, the base in the middle and the emitter at the bottom where the arrow points outwards. So X is the collector, Y is the base and Z is the emitter. Answer: B",
+        "zh": "n-p-n 晶体管三个端子：上方集电极、中间基极、下方带向外箭头的发射极。所以 X 是 pengumpul、Y 是 tapak、Z 是 pengeluar。箭头朝内才是 p-n-p，这里朝外就不适用。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-34",
+      "questionNo": 34,
+      "questionText": "Rajah 25 menunjukkan suatu litar suis kawalan cahaya.\nRajah 25: Litar menggunakan transistor — perintang tetap R dan perintang peka cahaya (PPC) pada bahagian tapak transistor; mentol M dan ammeter Ic pada bahagian pemungut; ammeter Ib pada bahagian tapak\nAntara yang berikut, kombinasi manakah yang betul untuk menyalakan mentol M pada waktu malam?\nJadual: Ic | Ib",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ic: Meningkat | Ib: Meningkat"
+        },
+        {
+          "label": "B",
+          "text": "Ic: Meningkat | Ib: Berkurang"
+        },
+        {
+          "label": "C",
+          "text": "Ic: Berkurang | Ib: Meningkat"
+        },
+        {
+          "label": "D",
+          "text": "Ic: Berkurang | Ib: Berkurang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pada waktu malam keamatan cahaya berkurang, jadi rintangan perintang peka cahaya (PPC) bertambah dan voltan pada tapak transistor meningkat. Arus tapak Ib meningkat, transistor diaktifkan, arus pemungut Ic yang lebih besar mengalir dan menyalakan mentol M. Jawapan: A",
+      "explanations": {
+        "ms": "Pada waktu malam keamatan cahaya berkurang, jadi rintangan perintang peka cahaya (PPC) bertambah dan voltan pada tapak transistor meningkat. Arus tapak Ib meningkat, transistor diaktifkan, arus pemungut Ic yang lebih besar mengalir dan menyalakan mentol M. Jawapan: A",
+        "en": "At night the light intensity falls, so the resistance of the light dependent resistor increases and the voltage at the transistor base rises. The base current Ib increases, the transistor conducts, a larger collector current Ic flows and bulb M lights up. Answer: A",
+        "zh": "夜里光照减弱，PPC（光敏电阻）阻值变大，基极电压升高；基极电流 Ib 增大，晶体管导通，集电极电流 Ic 随之增大，点亮灯泡 M。所以两者都 increase。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-35",
+      "questionNo": 35,
+      "questionText": "Antara pernyataan berikut, yang manakah menerangkan kegunaan teras grafit dalam reaktor nuklear?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyingkirkan haba tindak balas"
+        },
+        {
+          "label": "B",
+          "text": "Memperlahankan gerakan neutron"
+        },
+        {
+          "label": "C",
+          "text": "Menyerap sebahagian neutron sekunder"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan kadar tindak balas pelakuran"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Teras grafit dalam reaktor nuklear berfungsi sebagai moderator: neutron pantas hasil pembelahan diperlahankan supaya kebarangkalian pembelahan seterusnya meningkat. Ia tidak menyingkirkan haba dan tidak menyerap neutron. Jawapan: B",
+      "explanations": {
+        "ms": "Teras grafit dalam reaktor nuklear berfungsi sebagai moderator: neutron pantas hasil pembelahan diperlahankan supaya kebarangkalian pembelahan seterusnya meningkat. Ia tidak menyingkirkan haba dan tidak menyerap neutron. Jawapan: B",
+        "en": "The graphite core in a nuclear reactor acts as a moderator: fast neutrons from fission are slowed down so that the chance of further fission rises. It does not remove heat and does not absorb neutrons. Answer: B",
+        "zh": "石墨堆芯是 moderator，把裂变产生的快中子减速，让后续裂变更容易发生；它不负责排热，也不吸收中子。排热靠冷却剂，控制棒才是吸收中子。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-36",
+      "questionNo": 36,
+      "questionText": "Antara yang berikut, radioisotop manakah yang sesuai digunakan untuk mengesan kebocoran paip bawah tanah?\nJadual: Radioisotop | Separuh hayat — P: 60 saat | Q: 12 jam | R: 6 hari | S: 12 bulan",
+      "options": [
+        {
+          "label": "A",
+          "text": "P"
+        },
+        {
+          "label": "B",
+          "text": "Q"
+        },
+        {
+          "label": "C",
+          "text": "R"
+        },
+        {
+          "label": "D",
+          "text": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Radioisotop untuk mengesan kebocoran paip bawah tanah perlu separuh hayat yang cukup panjang untuk pengesan Geiger-Muller mengesan lokasi kebocoran, tetapi cukup pendek supaya sumber tidak berada lama di dalam air. Pilihan 12 jam memenuhi kedua-dua syarat. Jawapan: B",
+      "explanations": {
+        "ms": "Radioisotop untuk mengesan kebocoran paip bawah tanah perlu separuh hayat yang cukup panjang untuk pengesan Geiger-Muller mengesan lokasi kebocoran, tetapi cukup pendek supaya sumber tidak berada lama di dalam air. Pilihan 12 jam memenuhi kedua-dua syarat. Jawapan: B",
+        "en": "A radioisotope for tracing underground pipe leaks needs a half-life long enough for the Geiger-Muller detector to locate the leak, yet short enough that the source does not stay long in the water. The 12 hour option meets both conditions. Answer: B",
+        "zh": "探漏用的 radioisotop 半衰期要长到让 Geiger-Muller 计数器找得到位置，又要短到放射源不会长期留在水里；12 小时正好符合。60 秒太快，6 天与 12 个月太久。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-37",
+      "questionNo": 37,
+      "questionText": "Persamaan di bawah menunjukkan suatu reputan radioaktif.\n⁹⁰₃₈Sr → ⁹⁰₃₉Y + Q + tenaga\nAntara yang berikut, yang manakah mewakili Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zarah-α"
+        },
+        {
+          "label": "B",
+          "text": "Zarah-β"
+        },
+        {
+          "label": "C",
+          "text": "Sinar-γ"
+        },
+        {
+          "label": "D",
+          "text": "Neutron, n"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Nombor jisim kekal 90 manakala nombor atom naik dari 38 ke 39, iaitu pertambahan satu cas positif. Perubahan seperti ini berlaku apabila nukleus memancarkan zarah beta (elektron), jadi Q ialah zarah-β. Jawapan: B",
+      "explanations": {
+        "ms": "Nombor jisim kekal 90 manakala nombor atom naik dari 38 ke 39, iaitu pertambahan satu cas positif. Perubahan seperti ini berlaku apabila nukleus memancarkan zarah beta (elektron), jadi Q ialah zarah-β. Jawapan: B",
+        "en": "The mass number stays 90 while the atomic number rises from 38 to 39, a gain of one positive charge. This happens when the nucleus emits a beta particle (an electron), so Q is a β-particle. Answer: B",
+        "zh": "质量数 90 不变，原子序数由 38 升到 39，相当于核内多了一个正电荷，这是放出 zarah-β（电子）的特征。α 粒子会使质量数减 4，γ 不改变两者，中子不带电。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-38",
+      "questionNo": 38,
+      "questionText": "Antara yang berikut, yang manakah unit bagi jisim atom dan zarah subatom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Miligram"
+        },
+        {
+          "label": "B",
+          "text": "Becquerel"
+        },
+        {
+          "label": "C",
+          "text": "Nombor proton"
+        },
+        {
+          "label": "D",
+          "text": "Unit jisim atom"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jisim atom dan zarah subatom terlalu kecil untuk diukur dalam gram, jadi unit khas digunakan: unit jisim atom. Miligram ialah unit jisim SI, becquerel unit keradioaktifan dan nombor proton bukan unit. Jawapan: D",
+      "explanations": {
+        "ms": "Jisim atom dan zarah subatom terlalu kecil untuk diukur dalam gram, jadi unit khas digunakan: unit jisim atom. Miligram ialah unit jisim SI, becquerel unit keradioaktifan dan nombor proton bukan unit. Jawapan: D",
+        "en": "The mass of an atom or a subatomic particle is far too small to be quoted in grams, so a special unit is used: the atomic mass unit. The milligram is an SI mass unit, the becquerel measures radioactivity and proton number is not a unit. Answer: D",
+        "zh": "原子和亚原子粒子的质量太小，用克表示不方便，因此采用 unit jisim atom。miligram 是质量的 SI 单位，becquerel 是放射性活度单位，nombor proton 不是单位。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-39",
+      "questionNo": 39,
+      "questionText": "Rajah 26 menunjukkan sekeping logam litium disinari dengan cahaya, tiada fotoelektron dipancarkan.\nRajah 26: Logam litium sebagai katod, anod di hadapannya, bateri dan miliammeter disambung; cahaya ditujukan ke permukaan logam litium\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keamatan cahaya tidak mencukupi untuk mengeluarkan fotoelektron"
+        },
+        {
+          "label": "B",
+          "text": "Masa plat logam litium didedahkan kepada cahaya adalah singkat"
+        },
+        {
+          "label": "C",
+          "text": "Fungsi kerja logam litium lebih rendah daripada tenaga satu foton cahaya"
+        },
+        {
+          "label": "D",
+          "text": "Frekuensi cahaya lebih rendah daripada frekuensi ambang logam litium"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tiada fotoelektron dipancarkan walaupun cahaya ditujukan pada logam litium, jadi tenaga setiap foton belum cukup besar untuk melepasi fungsi kerja. Ini berlaku kerana frekuensi cahaya lebih rendah daripada frekuensi ambang logam litium; menambah keamatan tidak membantu. Jawapan: D",
+      "explanations": {
+        "ms": "Tiada fotoelektron dipancarkan walaupun cahaya ditujukan pada logam litium, jadi tenaga setiap foton belum cukup besar untuk melepasi fungsi kerja. Ini berlaku kerana frekuensi cahaya lebih rendah daripada frekuensi ambang logam litium; menambah keamatan tidak membantu. Jawapan: D",
+        "en": "No photoelectrons are emitted although light strikes the lithium metal, so the energy of each photon is still below the work function. That happens because the frequency of the light is lower than the threshold frequency of lithium; raising the intensity does not help. Answer: D",
+        "zh": "光照射到锂金属却没有光电子逸出，说明每个光子的能量还不足以越过 fungsi kerja，原因是光的频率低于锂的 frekuensi ambang；加大光强没有用。C 的说法正好相反。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-40",
+      "questionNo": 40,
+      "questionText": "Antara pernyataan yang berikut manakah menyatakan Teori Kuantum Max Plank dan Albert Einstein?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tenaga foton berkadar songsang dengan frekuensi"
+        },
+        {
+          "label": "B",
+          "text": "Paket tenaga yang diskrit dan bukan tenaga selanjar"
+        },
+        {
+          "label": "C",
+          "text": "Foton ialah kuantum tenaga cahaya yang tidak boleh dipindahkan"
+        },
+        {
+          "label": "D",
+          "text": "Foton ialah tenaga cahaya wujud dalam bentuk paket tenaga"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Teori kuantum Max Planck dan Albert Einstein menyatakan bahawa cahaya dipancarkan dan diserap dalam paket tenaga diskrit yang disebut foton, bukan sebagai tenaga selanjar. Tenaga foton berkadar terus dengan frekuensi, bukan songsang. Jawapan: D",
+      "explanations": {
+        "ms": "Teori kuantum Max Planck dan Albert Einstein menyatakan bahawa cahaya dipancarkan dan diserap dalam paket tenaga diskrit yang disebut foton, bukan sebagai tenaga selanjar. Tenaga foton berkadar terus dengan frekuensi, bukan songsang. Jawapan: D",
+        "en": "The quantum theory of Max Planck and Albert Einstein states that light is emitted and absorbed in discrete packets of energy called photons, not as continuous energy. Photon energy is directly proportional to frequency, not inversely. Answer: D",
+        "zh": "Planck 与 Einstein 的量子理论说：光的发射与吸收是一份份不连续的 paket tenaga，称为 foton，而不是连续能量；foton 能量与频率成正比，不是成反比。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "2023 SPM Fizik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    5,
+    8,
+    13,
+    16,
+    21,
+    22,
+    23,
+    32
+  ],
+  "omittedNote": "8 soalan tidak dimasukkan: Q5, Q8 dan Q22 hanya mencetak tiga pilihan jawapan (A, B, C) manakala aplikasi ini memerlukan empat; Q13 dan Q21 menggunakan graf sebagai pilihan jawapan; Q32 menggunakan gambar komponen elektronik sebagai pilihan jawapan; Q16 memerlukan kedudukan sinar dalam Rajah 11; Q23 memerlukan bacaan ketinggian dalam Rajah 16. / 8 questions are omitted: 5, 8 and 22 print only three options (A, B, C) while this app requires four; 13 and 21 offer graphs as the options; 32 offers pictures of electronic components as the options; 16 depends on the position of the ray in Diagram 11; 23 depends on reading the heights in Diagram 16. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Fizik (soalan+jawapan), section SPM 2023 Kertas 1 (J28–J40) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}

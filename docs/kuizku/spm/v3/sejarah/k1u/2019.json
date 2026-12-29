@@ -1,0 +1,2139 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "sejarah",
+  "paperCode": "k1u",
+  "year": 2019,
+  "questionCount": 40,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-01",
+      "questionNo": 1,
+      "questionText": "Menurut pandangan Barat, konsep tamadun menerangkan pembangunan",
+      "options": [
+        {
+          "label": "A",
+          "text": "bandar"
+        },
+        {
+          "label": "B",
+          "text": "tatasusila"
+        },
+        {
+          "label": "C",
+          "text": "kesopanan"
+        },
+        {
+          "label": "D",
+          "text": "moral"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pandangan Barat tentang tamadun menekankan pembangunan lahiriah, iaitu kewujudan bandar atau kota sebagai tanda kehidupan bertamadun. Jadi konsep tamadun menerangkan pembangunan bandar, bukan tatasusila, kesopanan atau moral yang bersifat rohaniah.",
+      "explanations": {
+        "ms": "Pandangan Barat tentang tamadun menekankan pembangunan lahiriah, iaitu kewujudan bandar atau kota sebagai tanda kehidupan bertamadun. Jadi konsep tamadun menerangkan pembangunan bandar, bukan tatasusila, kesopanan atau moral yang bersifat rohaniah.",
+        "en": "The Western view of tamadun stresses outward development, namely the existence of a city as the mark of civilised life. Hence the concept describes the development of a bandar, not the inward qualities of tatasusila, kesopanan or moral.",
+        "zh": "西方观点看 tamadun（文明）着重外在建设，以出现城市作为文明生活的标志。所以这个概念讲的是 bandar（城市）的发展，不是 tatasusila、kesopanan、moral 这类内在品德。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 1,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-02",
+      "questionNo": 2,
+      "questionText": "Gambar 1 menunjukkan tinggalan bandar Mohenjo-Daro dalam tamadun Indus. Gambar 1 Mengapakah masyarakat dalam tamadun Indus mampu membina bandar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Negara kota bersatu padu"
+        },
+        {
+          "label": "B",
+          "text": "Wilayah pemerintahan meluas"
+        },
+        {
+          "label": "C",
+          "text": "Kemasukan unsur tamadun luar"
+        },
+        {
+          "label": "D",
+          "text": "Kegiatan pertanian berkembang"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bandar Mohenjo-Daro dibina secara terancang dengan sistem saliran, bata bakar dan susun atur grid. Kemahiran dan teknologi ini masuk melalui kemasukan unsur tamadun luar, dan itulah yang membolehkan masyarakat tamadun Indus membina bandar sebesar itu.",
+      "explanations": {
+        "ms": "Bandar Mohenjo-Daro dibina secara terancang dengan sistem saliran, bata bakar dan susun atur grid. Kemahiran dan teknologi ini masuk melalui kemasukan unsur tamadun luar, dan itulah yang membolehkan masyarakat tamadun Indus membina bandar sebesar itu.",
+        "en": "Mohenjo-Daro was laid out on a grid with drains and fired bricks. Those skills came in with the kemasukan unsur tamadun luar, and that is what let the Indus people build a city of that scale.",
+        "zh": "Mohenjo-Daro 是按网格规划、有排水系统和烧砖的城市。这些技术是随 kemasukan unsur tamadun luar（外来文明元素）带进来的，才让 Indus 社会有能力建这种规模的城市。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 2,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-03",
+      "questionNo": 3,
+      "questionText": "Athens mengamalkan sistem pemerintahan demokrasi. Bagaimanakah sistem tersebut diamalkan di Athens?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rakyat biasa dilantik menjadi pemerintah"
+        },
+        {
+          "label": "B",
+          "text": "Golongan bangsawan memerintah wilayah"
+        },
+        {
+          "label": "C",
+          "text": "Kaum wanita diberi hak menyertai Ahli Majlis"
+        },
+        {
+          "label": "D",
+          "text": "Warga lelaki menjadi ahli Dewan perhimpunan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Demokrasi Athens diamalkan melalui Dewan Perhimpunan (Ekklesia) yang dianggotai warga lelaki bebas. Kaum wanita, hamba dan pendatang tidak dibenarkan menyertainya, jadi hak politik tertumpu pada warga lelaki.",
+      "explanations": {
+        "ms": "Demokrasi Athens diamalkan melalui Dewan Perhimpunan (Ekklesia) yang dianggotai warga lelaki bebas. Kaum wanita, hamba dan pendatang tidak dibenarkan menyertainya, jadi hak politik tertumpu pada warga lelaki.",
+        "en": "Athenian democracy ran through the Dewan perhimpunan (Ekklesia), open to free male citizens. Women, slaves and foreigners were excluded, so political rights sat with male citizens.",
+        "zh": "雅典的民主是通过 Dewan perhimpunan（公民大会）运作的，成员是自由男性公民；女性、奴隶与外邦人都被排除在外，所以政治权利只落在男性公民身上。选项 A、B、C 描述的是僭主或贵族统治，与雅典民主的实际做法不符。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 3,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-04",
+      "questionNo": 4,
+      "questionText": "Maklumat berikut berkaitan dengan peringkat pendidikan dalam tamadun China. Peringkat Pendidikan Skop Pembelajaran Rendah Menghafal tulisan ideorgam Menengah Menulis karangan dan sastera Tinggi X Apakah X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menulis karya sejarah"
+        },
+        {
+          "label": "B",
+          "text": "Menterjemah buku suci"
+        },
+        {
+          "label": "C",
+          "text": "Mencatat sejarah kerajaan"
+        },
+        {
+          "label": "D",
+          "text": "Mengarang undang-undang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pendidikan tamadun China terbahagi tiga peringkat: rendah menghafal tulisan ideogram, menengah menulis karangan dan sastera, manakala peringkat tinggi menumpukan penterjemahan buku suci seperti karya Confucius.",
+      "explanations": {
+        "ms": "Pendidikan tamadun China terbahagi tiga peringkat: rendah menghafal tulisan ideogram, menengah menulis karangan dan sastera, manakala peringkat tinggi menumpukan penterjemahan buku suci seperti karya Confucius.",
+        "en": "Chinese education had three tiers: at the rendah level pupils memorised ideograms, at menengah they wrote essays and literature, and the tinggi level centred on translating the buku suci such as the Confucian classics.",
+        "zh": "中国教育分三级：rendah（初）背 ideogram 文字，menengah（中）写文章与文学，tinggi（高）则以翻译 buku suci（经典）为主，例如儒家典籍。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 4,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-05",
+      "questionNo": 5,
+      "questionText": "Raja Indravarman I telah membina baray di Angkor. Mengapakah baray tersebut dibina?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjamin bekalan makanan berterusan"
+        },
+        {
+          "label": "B",
+          "text": "Mengawal suhu kawasan persekitaran"
+        },
+        {
+          "label": "C",
+          "text": "Mengelakkan serangan pihak musuh"
+        },
+        {
+          "label": "D",
+          "text": "Menanda sempadan sesebuah wilayah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Baray ialah kolam atau takungan air buatan bersaiz besar di Angkor. Fungsinya menyimpan air hujan dan mengalirkannya ke sawah, jadi tanaman padi dapat ditanam sepanjang tahun dan bekalan makanan terjamin.",
+      "explanations": {
+        "ms": "Baray ialah kolam atau takungan air buatan bersaiz besar di Angkor. Fungsinya menyimpan air hujan dan mengalirkannya ke sawah, jadi tanaman padi dapat ditanam sepanjang tahun dan bekalan makanan terjamin.",
+        "en": "The baray was a huge man-made reservoir at Angkor. It stored monsoon water and fed the rice fields, so planting could go on all year and the food supply stayed secure.",
+        "zh": "baray 是吴哥时代修建的大型人工蓄水池，用来收集雨季雨水，再把水引到周边的稻田，使稻作可以全年进行、粮食供应稳定。选项 B 的调节气温、C 的防御外敌、D 的划界都不是 baray 的主要作用。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 5,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-06",
+      "questionNo": 6,
+      "questionText": "Kerajaan berikut berkembang di Asia Tenggara antara tahun 5 Masihi hingga tahun 13 Masihi. • Kedah Tua - 5 Masihi hingga 13 Masihi • Srivijaya - 7 Masihi hinga 13 Masihi Apakah persamaan kedua-dua kerajaan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pusat perluasan kuasa"
+        },
+        {
+          "label": "B",
+          "text": "Pusat pengajian agama"
+        },
+        {
+          "label": "C",
+          "text": "Pusat tanaman makanan"
+        },
+        {
+          "label": "D",
+          "text": "Pusat perdagangan entrepot"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kedah Tua dan Srivijaya sama-sama terletak di laluan laut timur-barat dan menjadi pelabuhan tempat pedagang dari China, India dan Arab bertemu. Persamaan itu menjadikan kedua-duanya pusat perdagangan entrepot.",
+      "explanations": {
+        "ms": "Kedah Tua dan Srivijaya sama-sama terletak di laluan laut timur-barat dan menjadi pelabuhan tempat pedagang dari China, India dan Arab bertemu. Persamaan itu menjadikan kedua-duanya pusat perdagangan entrepot.",
+        "en": "Kedah Tua and Srivijaya both sat on the east-west sea route and served as ports where Chinese, Indian and Arab traders met. That common role made both of them pusat perdagangan entrepot.",
+        "zh": "Kedah Tua 与 Srivijaya 都位于东西方航线上，是中国、印度、阿拉伯商人汇合的港口，这个共同点让两者都成为 pusat perdagangan entrepot（转口贸易中心）。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 6,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-07",
+      "questionNo": 7,
+      "questionText": "Nabi Muhammad SAW menerima wahyu yang pertama pada 6 Ogos tahun 610 Masihi. Apakah kesan peristiwa tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semangat assabiah diperkukuh"
+        },
+        {
+          "label": "B",
+          "text": "Ketua kabilah hilang kuasa"
+        },
+        {
+          "label": "C",
+          "text": "Negara bangsa dibentuk"
+        },
+        {
+          "label": "D",
+          "text": "Zaman jahiliah berakhir"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Wahyu pertama pada 6 Ogos 610 Masihi menandakan bermulanya kerasulan Nabi Muhammad SAW. Peristiwa itu menamatkan zaman jahiliah dan membuka zaman Islam di Semenanjung Tanah Arab.",
+      "explanations": {
+        "ms": "Wahyu pertama pada 6 Ogos 610 Masihi menandakan bermulanya kerasulan Nabi Muhammad SAW. Peristiwa itu menamatkan zaman jahiliah dan membuka zaman Islam di Semenanjung Tanah Arab.",
+        "en": "The first revelation on 6 August 610 marked the start of the Prophet's mission. It closed the zaman jahiliah and opened the Islamic era in the Arabian Peninsula.",
+        "zh": "公元 610 年 8 月 6 日第一次降示，标志先知穆罕默德开始受命传教，也正式结束阿拉伯半岛的 zaman jahiliah（蒙昧时代），开启伊斯兰时期。选项 A、B、C 都是后来才出现的社会变化，并非这次事件本身的直接后果。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 7,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-08",
+      "questionNo": 8,
+      "questionText": "Setelah menerima wahyu yang kedua Nabi Muhammad SAW mula merancang untuk menyebarkan Islam. Apakah strategi yang digunakan oleh baginda untuk menyebarkan ajaran Islam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memperbaiki sistem pemerintahan"
+        },
+        {
+          "label": "B",
+          "text": "Membetulkan akidah masyarakat"
+        },
+        {
+          "label": "C",
+          "text": "Meningkatkan ekonomi ummah"
+        },
+        {
+          "label": "D",
+          "text": "Memperkasa sistem kabilah"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas wahyu kedua, Nabi Muhammad SAW berdakwah secara senyap dengan menumpukan pembetulan akidah masyarakat, iaitu mengajak mereka meninggalkan penyembahan berhala dan mengesakan Allah, sebelum beralih kepada dakwah terbuka.",
+      "explanations": {
+        "ms": "Selepas wahyu kedua, Nabi Muhammad SAW berdakwah secara senyap dengan menumpukan pembetulan akidah masyarakat, iaitu mengajak mereka meninggalkan penyembahan berhala dan mengesakan Allah, sebelum beralih kepada dakwah terbuka.",
+        "en": "After the second revelation the Prophet preached quietly, concentrating on correcting the community's akidah by turning them from idol worship to the oneness of Allah, before moving to open preaching.",
+        "zh": "第二次降示之后，先知先以低调方式传教，重点在纠正社会的 akidah（信仰），劝人放弃偶像崇拜、归信独一的真主；等信众稳固后才转为公开宣教。选项 A、C、D 属于后来在麦地那时期的施政措施。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 8,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-09",
+      "questionNo": 9,
+      "questionText": "Bagaimanakah Nabi Muhammad SAW memperkukuh Islam di Madinah selepas Perjanjian Aqabah Pertama?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghantar pendakwah"
+        },
+        {
+          "label": "B",
+          "text": "Menggalakkan penghijrahan"
+        },
+        {
+          "label": "C",
+          "text": "Melantik wali sebagai pentadbir"
+        },
+        {
+          "label": "D",
+          "text": "Menguatkuasakan undang-undang"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Selepas Perjanjian Aqabah Pertama, Nabi Muhammad SAW menghantar Mus'ab bin Umair ke Madinah untuk mengajar al-Quran dan asas Islam. Pendakwah itu berjaya menyediakan masyarakat Madinah sebelum hijrah.",
+      "explanations": {
+        "ms": "Selepas Perjanjian Aqabah Pertama, Nabi Muhammad SAW menghantar Mus'ab bin Umair ke Madinah untuk mengajar al-Quran dan asas Islam. Pendakwah itu berjaya menyediakan masyarakat Madinah sebelum hijrah.",
+        "en": "After the first Aqabah pledge the Prophet sent Mus'ab bin Umair to Madinah to teach the Quran and the basics of Islam. That envoy prepared the Madinah community ahead of the hijrah.",
+        "zh": "Aqabah 第一次誓约之后，先知派 Mus'ab bin Umair 到麦地那教导古兰经与伊斯兰基础，为日后的 hijrah（迁徙）预先铺路，使麦地那社会在先知抵达前已有信众基础。鼓励迁徙与执法都是较后阶段的行动。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 9,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-10",
+      "questionNo": 10,
+      "questionText": "Apakah peranan Asma binti Abu Bakar ketika penghijrahan Nabi Muhammad SAW ke Madinah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penunjuk jalan"
+        },
+        {
+          "label": "B",
+          "text": "Pemberi maklumat"
+        },
+        {
+          "label": "C",
+          "text": "Penghantar makanan"
+        },
+        {
+          "label": "D",
+          "text": "Penjaga keselamatan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ketika Nabi Muhammad SAW dan Abu Bakar bersembunyi di Gua Thawr, Asma binti Abu Bakar berulang-alik membawa makanan dan berita walaupun laluan itu diawasi orang Quraisy.",
+      "explanations": {
+        "ms": "Ketika Nabi Muhammad SAW dan Abu Bakar bersembunyi di Gua Thawr, Asma binti Abu Bakar berulang-alik membawa makanan dan berita walaupun laluan itu diawasi orang Quraisy.",
+        "en": "While the Prophet and Abu Bakar hid in the Cave of Thawr, Asma binti Abu Bakar carried food and news to them despite the Quraysh watching the route.",
+        "zh": "先知与 Abu Bakar 躲在山洞 Gua Thawr 三天时，Asma binti Abu Bakar 冒着被 Quraisy 监视的风险，来回送食物与消息，这是她在这段迁徙中的具体角色。她并非引路者、情报员或护卫。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 10,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-11",
+      "questionNo": 11,
+      "questionText": "Perpecahan umat Islam berlaku pada peringkat awal selepas kewafatan Nabi Muhammad SAW. Mengapakah perpecahan tersebut berlaku?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Campur tangan kuasa luar"
+        },
+        {
+          "label": "B",
+          "text": "Perebutan jawatan pemerintah"
+        },
+        {
+          "label": "C",
+          "text": "Kemunculan golongan murtad"
+        },
+        {
+          "label": "D",
+          "text": "Kewujudan perang saudara"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Selepas kewafatan Nabi Muhammad SAW, sebahagian kabilah Arab murtad dan enggan membayar zakat. Kemunculan golongan murtad inilah yang mencetuskan perpecahan awal umat Islam dan ditangani menerusi Perang Riddah.",
+      "explanations": {
+        "ms": "Selepas kewafatan Nabi Muhammad SAW, sebahagian kabilah Arab murtad dan enggan membayar zakat. Kemunculan golongan murtad inilah yang mencetuskan perpecahan awal umat Islam dan ditangani menerusi Perang Riddah.",
+        "en": "After the Prophet's death some Arab tribes renounced Islam and refused zakat. The rise of the golongan murtad triggered the early split in the ummah and was dealt with through the Riddah wars.",
+        "zh": "先知逝世后，部分阿拉伯部族叛教（murtad）并拒绝缴纳 zakat，造成伊斯兰社群初期分裂，后来通过 Riddah 战役处理。外来势力干预、单纯争位与内战都是后续结果，不是最初的分裂原因。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 11,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-12",
+      "questionNo": 12,
+      "questionText": "Apakah sumbangan kedua-dua kota berikut kepada tamadun dunia? • Cordova • Baghdad",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pusat kesenian"
+        },
+        {
+          "label": "B",
+          "text": "Pusat perdagangan"
+        },
+        {
+          "label": "C",
+          "text": "Pusat ilmu pengetahuan"
+        },
+        {
+          "label": "D",
+          "text": "Pusat kegiatan perindustrian"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Cordova di Andalusia dan Baghdad di bawah Abbasiyah kedua-duanya menjadi pusat ilmu pengetahuan, dengan masjid, perpustakaan, hospital dan majlis ilmu menarik sarjana dari seluruh dunia.",
+      "explanations": {
+        "ms": "Cordova di Andalusia dan Baghdad di bawah Abbasiyah kedua-duanya menjadi pusat ilmu pengetahuan, dengan masjid, perpustakaan, hospital dan majlis ilmu menarik sarjana dari seluruh dunia.",
+        "en": "Cordova in Andalusia and Abbasid Baghdad both became pusat ilmu pengetahuan, with mosques, libraries, hospitals and scholarly circles drawing savants from across the world.",
+        "zh": "安达卢西亚的 Cordova 与阿拔斯王朝的 Baghdad 都是 pusat ilmu pengetahuan（知识中心），拥有清真寺、图书馆、医院与学术聚会，吸引欧亚各地学者前来。两城并非以艺术、贸易或工业见称。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 12,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-13",
+      "questionNo": 13,
+      "questionText": "Tokoh berikut membincangkan tentang kedatangan Islam ke Asia Tenggara. • John Crawford • Emanuel Gadinho Eredia • Snock Hurgronje Mengapakah mereka berpendapat perdagangan merupakan faktor penting kedatangan Islam ke Asua Tenggara?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cukai perdagangan berpatutan"
+        },
+        {
+          "label": "B",
+          "text": "Syahbandar mengawal perdagangan"
+        },
+        {
+          "label": "C",
+          "text": "Penglibatan raja dalam perdagangan"
+        },
+        {
+          "label": "D",
+          "text": "Pelabuhan menjadi tumpuan pedagang"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pedagang asing yang berlabuh di pelabuhan Asia Tenggara berinteraksi dengan penduduk tempatan dan pembesar, lalu menyebarkan Islam. Pelabuhan yang menjadi tumpuan pedagang itulah saluran utama kedatangan Islam.",
+      "explanations": {
+        "ms": "Pedagang asing yang berlabuh di pelabuhan Asia Tenggara berinteraksi dengan penduduk tempatan dan pembesar, lalu menyebarkan Islam. Pelabuhan yang menjadi tumpuan pedagang itulah saluran utama kedatangan Islam.",
+        "en": "Foreign traders calling at Southeast Asian ports dealt with locals and chiefs and so spread Islam. The ports that drew the traders were the main channel for the arrival of Islam.",
+        "zh": "外来商人停靠东南亚各 pelabuhan（港口），与本地人和贵族往来、通婚并长期居留，把伊斯兰一并带进来，所以港口成为商人聚集之处，就是伊斯兰传入的主要通道。关税、港务官或王室经商都不是传播途径。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 13,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-14",
+      "questionNo": 14,
+      "questionText": "Berikut merupakan kerajaan Islam di Asia Tenggara. • Pasai • Pattani Bagaimanakah kerajaan tersebut dibentuk?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengislaman raja"
+        },
+        {
+          "label": "B",
+          "text": "Pengislaman rakyat"
+        },
+        {
+          "label": "C",
+          "text": "Penguasaan perdagangan"
+        },
+        {
+          "label": "D",
+          "text": "Penghapusan tradisi setempat"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kerajaan Islam Pasai dan Pattani terbentuk apabila raja tempatan memeluk Islam, kemudian agama itu dijadikan asas pemerintahan dan diikuti oleh rakyat. Pengislaman raja menjadi pemangkin pembentukan kerajaan Islam.",
+      "explanations": {
+        "ms": "Kerajaan Islam Pasai dan Pattani terbentuk apabila raja tempatan memeluk Islam, kemudian agama itu dijadikan asas pemerintahan dan diikuti oleh rakyat. Pengislaman raja menjadi pemangkin pembentukan kerajaan Islam.",
+        "en": "Pasai and Pattani became Islamic kingdoms when the local ruler converted, after which Islam became the basis of government and the people followed. Pengislaman raja was the catalyst.",
+        "zh": "Pasai 与 Pattani 是在当地统治者改信伊斯兰后形成的伊斯兰王国，之后伊斯兰成为统治基础，人民也跟着皈依。pengislaman raja（统治者入教）是关键推手。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 14,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-15",
+      "questionNo": 15,
+      "questionText": "Profesor Syed Muhammad Naquib al-Attas berpendapat kehidupan masyarakat Asia Tenggara berubah selepas kedatangan Islam. Apakah perubahan tersebut? I Melaksanakan hukum syarak II Mementingkan pendidikan III Mengutamakan adat tradisi IV Menekankan kemajuan fizikal",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Menurut Syed Muhammad Naquib al-Attas, kedatangan Islam mengubah kehidupan masyarakat Asia Tenggara dari segi pelaksanaan hukum syarak dalam kehidupan harian dan penekanan terhadap ilmu serta pendidikan.",
+      "explanations": {
+        "ms": "Menurut Syed Muhammad Naquib al-Attas, kedatangan Islam mengubah kehidupan masyarakat Asia Tenggara dari segi pelaksanaan hukum syarak dalam kehidupan harian dan penekanan terhadap ilmu serta pendidikan.",
+        "en": "For Syed Muhammad Naquib al-Attas, the coming of Islam changed Southeast Asian life through the application of hukum syarak in daily affairs and a new emphasis on knowledge and education.",
+        "zh": "Syed Muhammad Naquib al-Attas 认为，伊斯兰传入改变东南亚社会，一是日常生活中落实 hukum syarak（伊斯兰法），二是开始重视知识与教育。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 15,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-16",
+      "questionNo": 16,
+      "questionText": "Antara yang berikut yang manakah motif seni ukiran orang Melayu selepas kedatangan Islam? I Tumbuh-tumbuhan II Cakerawala III Haiwan IV Geometri",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas kedatangan Islam, seni ukiran Melayu meninggalkan motif haiwan dan manusia kerana larangan dalam Islam. Ukiran beralih kepada motif tumbuh-tumbuhan dan geometri yang bersifat abstrak.",
+      "explanations": {
+        "ms": "Selepas kedatangan Islam, seni ukiran Melayu meninggalkan motif haiwan dan manusia kerana larangan dalam Islam. Ukiran beralih kepada motif tumbuh-tumbuhan dan geometri yang bersifat abstrak.",
+        "en": "After Islam arrived, Malay carving dropped animal and human motifs because Islam discourages them. Work moved to the abstract motifs of tumbuh-tumbuhan and geometri.",
+        "zh": "伊斯兰传入后，马来雕刻放弃动物与人像纹样，改用抽象的 tumbuh-tumbuhan（植物）与 geometri（几何）纹样，既符合教义也发展出独特风格。Cakerawala 与 Haiwan 不是这时期的主流纹样。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 16,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-17",
+      "questionNo": 17,
+      "questionText": "Portugal dan Sepanyol bersaing untuk mendapatakn tanah jajahan. Bagaimanakah persaingan tersebut dapat diselesaikan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membayar wang pampasan"
+        },
+        {
+          "label": "B",
+          "text": "Mengadakan pungitan suara"
+        },
+        {
+          "label": "C",
+          "text": "Penetapan sempadan pengaruh"
+        },
+        {
+          "label": "D",
+          "text": "Penggunaan kekuatan tentera"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persaingan Portugal dan Sepanyol diselesaikan melalui Perjanjian Tordesillas yang menetapkan sempadan pengaruh: kawasan timur untuk Portugal dan kawasan barat untuk Sepanyol.",
+      "explanations": {
+        "ms": "Persaingan Portugal dan Sepanyol diselesaikan melalui Perjanjian Tordesillas yang menetapkan sempadan pengaruh: kawasan timur untuk Portugal dan kawasan barat untuk Sepanyol.",
+        "en": "The Portugal-Spain rivalry was settled by the Perjanjian Tordesillas, which drew a line of influence: the east for Portugal, the west for Spain.",
+        "zh": "葡萄牙与西班牙的竞争以 Perjanjian Tordesillas 收场，双方划定一条势力分界线，东方归葡萄牙、西方归西班牙，避免彼此争夺同一航线。赔款、投票与直接开战都不是当时的解决方式。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 17,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-18",
+      "questionNo": 18,
+      "questionText": "Apakah sumbangan pemerintah berikut terhadap negara mereka? Pemerintah Negara Ratu Isabella Sepanyol Putera Henry Portugal",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memperkenalkan sistem perladangan"
+        },
+        {
+          "label": "B",
+          "text": "Mewajibkan pendidikan berasaskan agama"
+        },
+        {
+          "label": "C",
+          "text": "Menggalakkan penerokaan ke kawasan luar"
+        },
+        {
+          "label": "D",
+          "text": "Menyekat kemasukan kaum pendatang"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ratu Isabella dari Sepanyol dan Putera Henry dari Portugal menjadi penaung pelayar seperti Columbus dan Vasco da Gama. Sokongan itu menggalakkan penerokaan ke kawasan luar Eropah.",
+      "explanations": {
+        "ms": "Ratu Isabella dari Sepanyol dan Putera Henry dari Portugal menjadi penaung pelayar seperti Columbus dan Vasco da Gama. Sokongan itu menggalakkan penerokaan ke kawasan luar Eropah.",
+        "en": "Isabella of Spain and Henry of Portugal patronised navigators such as Columbus and Vasco da Gama. Their backing drove exploration beyond Europe.",
+        "zh": "西班牙的 Isabella 女王与葡萄牙的 Henry 王子分别资助 Columbus、Vasco da Gama 等航海家，提供船队与经费，推动欧洲人向海外探索。种植园、宗教教育与限制移民都是后来的殖民措施。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 18,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-19",
+      "questionNo": 19,
+      "questionText": "Sebelum kedatangan British masyarakat Melayu menjalankan kegiatan ekonomi sara diri. Mengapakah masyarakat Melayu menjalankan kegiatan ekonomi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cukai tinggi"
+        },
+        {
+          "label": "B",
+          "text": "Peraturan ketat"
+        },
+        {
+          "label": "C",
+          "text": "Kawasan terhad"
+        },
+        {
+          "label": "D",
+          "text": "Teknologi rendah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ekonomi sara diri hanya menghasilkan keperluan keluarga dengan alat dan kaedah mudah. Tahap teknologi yang rendah menyekat pengeluaran lebihan, jadi kegiatan itu kekal kecil dan tertutup.",
+      "explanations": {
+        "ms": "Ekonomi sara diri hanya menghasilkan keperluan keluarga dengan alat dan kaedah mudah. Tahap teknologi yang rendah menyekat pengeluaran lebihan, jadi kegiatan itu kekal kecil dan tertutup.",
+        "en": "A subsistence economy met only household needs with simple tools. Low technological level blocked surplus production, so activity stayed small and closed.",
+        "zh": "sara diri（自给经济）只以简单工具满足家庭需要，技术层次低，无法生产剩余物资来交换，所以经济活动规模小且封闭。高税、严规与土地有限都不是主因。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 19,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-20",
+      "questionNo": 20,
+      "questionText": "Maklumat berikut berkaitan dengan mata wang yang digunakan oleh tiga buah negari di Tanah Melayu sebelum kedatangan penjajah. Negeri Mata wang Kelantan Dinar emas Terangganu Kupang emas Pahang Jongkong tampang Apakah kesan penggunaan mata wang tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peningkatan kadar upah"
+        },
+        {
+          "label": "B",
+          "text": "Kelancaran kutipan cukai"
+        },
+        {
+          "label": "C",
+          "text": "Kelicinan urusan perdagangan"
+        },
+        {
+          "label": "D",
+          "text": "Perkembangan kegiatan perlombongan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Mata wang dinar emas, kupang emas dan jongkong tampang memberi nilai yang disepakati bersama. Dengan wang, urusan jual beli menjadi lebih lancar berbanding sistem barter.",
+      "explanations": {
+        "ms": "Mata wang dinar emas, kupang emas dan jongkong tampang memberi nilai yang disepakati bersama. Dengan wang, urusan jual beli menjadi lebih lancar berbanding sistem barter.",
+        "en": "Gold dinar, kupang and tampang ingots gave an agreed measure of value. Money made buying and selling much smoother than barter.",
+        "zh": "吉兰丹的 dinar emas、登嘉楼的 kupang emas 与彭亨的 jongkong tampang 提供共同认可的价值标准，让买卖双方无需以物易物，交易更顺畅。工资、税收与采矿的变化是后续影响，不是货币本身带来的直接效果。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 20,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-21",
+      "questionNo": 21,
+      "questionText": "Gambar 2 menunjukkan pembesar Mandarin di Vietnam sebelum kedatangan Perancis. Gambar 2 Bagaimanakah cara perlantikan pembesar tersebut ke dalam pentadbiran.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Warisan turun-temurun"
+        },
+        {
+          "label": "B",
+          "text": "Melalui peperiksaan"
+        },
+        {
+          "label": "C",
+          "text": "Diperkenan oleh raja"
+        },
+        {
+          "label": "D",
+          "text": "Cadangan golongan agama"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pembesar Mandarin di Vietnam dilantik melalui peperiksaan awam yang menguji pengetahuan Confucian, bukan melalui warisan. Sistem ini melahirkan golongan pentadbir yang terlatih.",
+      "explanations": {
+        "ms": "Pembesar Mandarin di Vietnam dilantik melalui peperiksaan awam yang menguji pengetahuan Confucian, bukan melalui warisan. Sistem ini melahirkan golongan pentadbir yang terlatih.",
+        "en": "Vietnamese mandarins were appointed through civil service examinations testing Confucian learning rather than inheritance, producing a trained administrative class.",
+        "zh": "越南的 Mandarin 通过科举考试任用，考试内容以儒家经典为主，而不是靠世袭传承，因此产生一批受过训练的行政官员。世袭、王室恩准与宗教推荐都不符合越南的选官制度。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 21,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-22",
+      "questionNo": 22,
+      "questionText": "Jose Rizal melaksanakan gerakan dakyah untuk memperjuang nasib rakyat tetapi gagal mencapai matlamat. Apakah tindakan beliau selepas menemui kegagalan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menubuhkan katipunan"
+        },
+        {
+          "label": "B",
+          "text": "Membentuk Liga Filipina"
+        },
+        {
+          "label": "C",
+          "text": "Melancarkan gerakan bersenjata"
+        },
+        {
+          "label": "D",
+          "text": "Menyebarkan pemikiran melalui media cetak"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas gerakan dakyah melalui tulisan gagal, Jose Rizal menubuhkan Liga Filipina pada 1892 untuk menyatukan rakyat menuntut pembaharuan secara sah.",
+      "explanations": {
+        "ms": "Selepas gerakan dakyah melalui tulisan gagal, Jose Rizal menubuhkan Liga Filipina pada 1892 untuk menyatukan rakyat menuntut pembaharuan secara sah.",
+        "en": "After his propaganda movement in print failed, Jose Rizal founded the Liga Filipina in 1892 to unite Filipinos in lawful demands for reform.",
+        "zh": "以文字宣传推动改革的 gerakan dakyah 失败后，Jose Rizal 于 1892 年成立 Liga Filipina，主张以合法、团结的方式争取改革。Katipunan 由 Bonifacio 领导，武装起义与地下宣传也不是他的路线。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 22,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-23",
+      "questionNo": 23,
+      "questionText": "Penjajah Belanda mengasingkan pendidikan untuk anak golongan priyayi dengan anak golongan rakyat biasa di Indonesia. Mengapakah penjajah Belanda bertindak demikian?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memecahbelahkan penduduk pribumi"
+        },
+        {
+          "label": "B",
+          "text": "Mengawal kurikulum sekolah agama"
+        },
+        {
+          "label": "C",
+          "text": "Mempertahan warisan budaya"
+        },
+        {
+          "label": "D",
+          "text": "Menambah peluang pekerjaan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Belanda mengasingkan sekolah anak priyayi dan anak rakyat biasa untuk memecahbelahkan penduduk pribumi, supaya golongan elit tempatan terpisah daripada rakyat dan sukar bersatu menentang penjajah.",
+      "explanations": {
+        "ms": "Belanda mengasingkan sekolah anak priyayi dan anak rakyat biasa untuk memecahbelahkan penduduk pribumi, supaya golongan elit tempatan terpisah daripada rakyat dan sukar bersatu menentang penjajah.",
+        "en": "The Dutch split schools for priyayi children from those for commoners to memecahbelahkan the pribumi, keeping the local elite apart from the masses so they could not unite against colonial rule.",
+        "zh": "荷兰人把 priyayi（贵族）子女的学校与平民学校分开，用意是 memecahbelahkan（分化）原住民，让地方精英与民众彼此隔开、难以联合反抗殖民统治。这与控制宗教课程、保存文化或增加就业无关。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 23,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-24",
+      "questionNo": 24,
+      "questionText": "Seorang penduduk pribumi Tanah Melayu pada abad ke-19 berhasrat memajukan sebidang tanah yang belum dimiliki. Syarat manakah yang menyukarkan hasrat tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Persetujuan pembesar"
+        },
+        {
+          "label": "B",
+          "text": "Kerjasama pemodal"
+        },
+        {
+          "label": "C",
+          "text": "Kebenaran residen"
+        },
+        {
+          "label": "D",
+          "text": "Perkenan sultan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Di bawah sistem residen, tanah yang belum dimiliki memerlukan kebenaran Residen British sebelum boleh dibuka. Syarat itulah yang menyukarkan penduduk pribumi memajukan tanah baharu.",
+      "explanations": {
+        "ms": "Di bawah sistem residen, tanah yang belum dimiliki memerlukan kebenaran Residen British sebelum boleh dibuka. Syarat itulah yang menyukarkan penduduk pribumi memajukan tanah baharu.",
+        "en": "Under the resident system, unalienated land needed the British Residen's permission before it could be opened. That condition was the obstacle for a pribumi wanting to develop new land.",
+        "zh": "在 residen 制度下，未开垦或无主土地必须先取得英国 Residen（参政司）批准才能开发，这道手续正是原住民开拓新地的难关。贵族同意、资本合作与苏丹恩准都已不是决定性的关卡。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 24,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-25",
+      "questionNo": 25,
+      "questionText": "Bagaimanakah Rentap menentang pentadbiran Brooke di Sarawak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengutip hasil tanpa lesen"
+        },
+        {
+          "label": "B",
+          "text": "Memohon bantuan kuasa luar"
+        },
+        {
+          "label": "C",
+          "text": "Mengelak pembayaran cukai tanah"
+        },
+        {
+          "label": "D",
+          "text": "Menyerang kubu pertahanan musuh"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rentap menentang Brooke dengan serangan bersenjata, termasuk menyerang kubu pertahanan pihak Brooke di Sungai Skrang. Beliau terkenal dengan seruan 'Agi Idup, Agi Ngelaban'.",
+      "explanations": {
+        "ms": "Rentap menentang Brooke dengan serangan bersenjata, termasuk menyerang kubu pertahanan pihak Brooke di Sungai Skrang. Beliau terkenal dengan seruan 'Agi Idup, Agi Ngelaban'.",
+        "en": "Rentap fought Brooke by armed attack, including assaults on Brooke's forts along the Skrang, and is remembered for the cry 'Agi Idup, Agi Ngelaban'.",
+        "zh": "Rentap 以武装攻击对抗 Brooke 政权，多次攻打 Skrang 河一带的堡垒，并留下 Agi Idup, Agi Ngelaban（只要活着就要战斗）的名言。逃税、请求外援都不是他的手段。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 25,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-26",
+      "questionNo": 26,
+      "questionText": "Rajah 1 menunjukkan perbalahan antara dua orang pembesar di Sungai Ujong Dato' Syahbandar Merebut kawasan sempadan kutipan cukai di Sungai Ujong Dato' Kelana Rajah Apakah kesan perbalahan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kekurangan pelabur luar"
+        },
+        {
+          "label": "B",
+          "text": "Perluasan pengaruh asing"
+        },
+        {
+          "label": "C",
+          "text": "Perubahan sempadan negeri"
+        },
+        {
+          "label": "D",
+          "text": "Kemerosotan hasil tempatan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Perbalahan Dato' Syahbandar dan Dato' Kelana merebut hak kutipan cukai di Sungai Ujong membuka ruang kepada British campur tangan. Kesannya pengaruh asing di negeri itu bertambah luas.",
+      "explanations": {
+        "ms": "Perbalahan Dato' Syahbandar dan Dato' Kelana merebut hak kutipan cukai di Sungai Ujong membuka ruang kepada British campur tangan. Kesannya pengaruh asing di negeri itu bertambah luas.",
+        "en": "The quarrel between Dato' Syahbandar and Dato' Kelana over tax collection at Sungai Ujong opened the door to British intervention, widening foreign influence in the state.",
+        "zh": "Dato' Syahbandar 与 Dato' Kelana 为争夺 Sungai Ujong 的税收权而冲突，给了英国介入的借口，英国因而承认其中一方并派员驻守，外国势力在该州随之扩大。边界变动与地方收入下降只是附带结果。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 26,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-27",
+      "questionNo": 27,
+      "questionText": "Count Camillo Benso di Cavour (Itali) dan Otto Eduard von Bismarck (Jerman) menggunakan pendekatan realpolitik untuk membina negara bangsa masing-masing pada abad ke-19. Bagaimanakah mereka menggunakan pendekatan realpolitik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Melancarkan peperangan"
+        },
+        {
+          "label": "B",
+          "text": "Mengemaskini undang-undang"
+        },
+        {
+          "label": "C",
+          "text": "Mengawal institusi agama"
+        },
+        {
+          "label": "D",
+          "text": "Menggubal perlembagaan negara"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Realpolitik bermaksud menggunakan apa sahaja cara yang berkesan untuk mencapai matlamat. Cavour dan Bismarck menggunakan peperangan untuk menyatukan Itali dan Jerman.",
+      "explanations": {
+        "ms": "Realpolitik bermaksud menggunakan apa sahaja cara yang berkesan untuk mencapai matlamat. Cavour dan Bismarck menggunakan peperangan untuk menyatukan Itali dan Jerman.",
+        "en": "Realpolitik means using whatever works to reach a goal. Cavour and Bismarck used war as the instrument to unify Italy and Germany.",
+        "zh": "realpolitik（现实政治）主张为达目的可采用任何有效手段。Cavour 借助法国对抗奥地利，Bismarck 通过三次战争完成统一，战争就是他们的主要工具。修法、控教与立宪都不是这套路线的核心。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 27,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-28",
+      "questionNo": 28,
+      "questionText": "Konsep negara moden di Eropah tercetus pada abad ke-18 dan abad ke-19 ekoran tercetusnya Revolusi Inggeris 1688, Perang Kemerdekaan Amerika 1776 dan Revolusi Perancis 1789. Apakah asas konsep negara Eropah pada ketika itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengekalan sistem fuedal"
+        },
+        {
+          "label": "B",
+          "text": "Persamaan rumpun bangsa"
+        },
+        {
+          "label": "C",
+          "text": "Pembentukan empayar"
+        },
+        {
+          "label": "D",
+          "text": "Pemulihan agama"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Konsep negara moden Eropah ketika itu berasaskan persamaan rumpun bangsa, iaitu negara dibentuk untuk satu bangsa yang berkongsi bahasa, budaya dan sejarah.",
+      "explanations": {
+        "ms": "Konsep negara moden Eropah ketika itu berasaskan persamaan rumpun bangsa, iaitu negara dibentuk untuk satu bangsa yang berkongsi bahasa, budaya dan sejarah.",
+        "en": "The European nation state of that period rested on persamaan rumpun bangsa: a state built for one people sharing language, culture and history.",
+        "zh": "当时欧洲的民族国家以 persamaan rumpun bangsa（同一族群）为基础，国家为共享语言、文化与历史的民族而建。封建体制、帝国扩张与宗教复兴都与此相反或无关。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 28,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-29",
+      "questionNo": 29,
+      "questionText": "Perlembagaan 1941 adalah perlembagaan bertulis pertama di Sarawak. Mengapakah perlembagaan tersebut penting kepada penduduk Sarawak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ekonomi diagih sama rata"
+        },
+        {
+          "label": "B",
+          "text": "Mendapat taraf kerajaan sendiri"
+        },
+        {
+          "label": "C",
+          "text": "Sistem perkongsian kuasa diamalkan"
+        },
+        {
+          "label": "D",
+          "text": "Rakyat tempatan dilantik penasihat kerajaan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Perlembagaan 1941 memindahkan kuasa pemerintahan kepada penduduk tempatan secara berperingkat. Penduduk Sarawak melihatnya sebagai langkah mendapat taraf kerajaan sendiri.",
+      "explanations": {
+        "ms": "Perlembagaan 1941 memindahkan kuasa pemerintahan kepada penduduk tempatan secara berperingkat. Penduduk Sarawak melihatnya sebagai langkah mendapat taraf kerajaan sendiri.",
+        "en": "The 1941 constitution transferred governing power to locals in stages. Sarawakians saw it as a step towards taraf kerajaan sendiri.",
+        "zh": "1941 年宪法把统治权分阶段移交本地人，设立议会与官职，让砂拉越人看到迈向 taraf kerajaan sendiri（自治地位）的希望。平均分配经济、分享权力与委任本地顾问都不在该宪法的核心内容里。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 29,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-30",
+      "questionNo": 30,
+      "questionText": "Perjanjian Persekutuan Tanah Melayu telah dimeterai pada 21 Januari 1948 di Kuala Lumpur. Apakah kandungan perjanjian tersebut? I Konsep Raja Berperlembagaan diwujudkan II Dasar pengagihan kuasa dilaksankan III Kerakyataan jus soli diterima IV Gabenor Jeneral dilantik di setiap negeri",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Perjanjian Persekutuan Tanah Melayu 1948 mewujudkan konsep Raja Berperlembagaan dan melaksanakan dasar pengagihan kuasa antara kerajaan persekutuan dengan negeri.",
+      "explanations": {
+        "ms": "Perjanjian Persekutuan Tanah Melayu 1948 mewujudkan konsep Raja Berperlembagaan dan melaksanakan dasar pengagihan kuasa antara kerajaan persekutuan dengan negeri.",
+        "en": "The 1948 Federation of Malaya Agreement introduced the Raja Berperlembagaan concept and carried out the division of powers between federal and state governments.",
+        "zh": "1948 年马来亚联合邦协定确立 Raja Berperlembagaan（君主立宪）概念，并落实中央与州之间的权力分配。jus soli 公民权与每州设 Gabenor Jeneral 都不是这份协定的内容。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 30,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-31",
+      "questionNo": 31,
+      "questionText": "Vyner Brooke telah menyerahkan Sarawak kepada British pada tahun 1946. Mengapakah British menerima penyrahan tersebut? I Jajahan meluas II Kedudukan kukuh III Desakan penduduk IV Sokongan pembesar",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "British menerima penyerahan Sarawak kerana ingin meluaskan jajahan dan mengukuhkan kedudukannya di Borneo, terutamanya untuk mengawal laluan laut dan sumber ekonomi.",
+      "explanations": {
+        "ms": "British menerima penyerahan Sarawak kerana ingin meluaskan jajahan dan mengukuhkan kedudukannya di Borneo, terutamanya untuk mengawal laluan laut dan sumber ekonomi.",
+        "en": "Britain accepted the cession to extend its colonies and strengthen its position in Borneo, chiefly to control sea routes and economic resources.",
+        "zh": "英国接受砂拉越的让渡，一是要扩大殖民地版图，二是要巩固在婆罗洲的地位，尤其看中它的海路、石油与贸易资源；砂拉越王室当时也无力自行负担战后重建。人民请愿与贵族支持都不是英国考量的主因。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 31,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-32",
+      "questionNo": 32,
+      "questionText": "Apakah yang berkaitan dengan Perjanjian Persekutuan Tanah Melayu 1957?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuasa raja-raja dikurangkan"
+        },
+        {
+          "label": "B",
+          "text": "Sistem kewangan dikawal British"
+        },
+        {
+          "label": "C",
+          "text": "Jawatan Pesuruhjaya Tinggi dikekalkan"
+        },
+        {
+          "label": "D",
+          "text": "Pemisahan kuasa persekutuan dengan negeri"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Perjanjian Persekutuan Tanah Melayu 1957 menetapkan pembahagian kuasa antara kerajaan persekutuan dan kerajaan negeri, dengan senarai kuasa masing-masing dalam perlembagaan.",
+      "explanations": {
+        "ms": "Perjanjian Persekutuan Tanah Melayu 1957 menetapkan pembahagian kuasa antara kerajaan persekutuan dan kerajaan negeri, dengan senarai kuasa masing-masing dalam perlembagaan.",
+        "en": "The 1957 agreement set out the pemisahan kuasa between federal and state governments, with each side's powers listed in the constitution.",
+        "zh": "1957 年马来亚联合邦协定确立中央与州之间的 pemisahan kuasa（权力划分），把各自的权限写入宪法，而非削弱王权或保留英国对财政的控制。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 32,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-33",
+      "questionNo": 33,
+      "questionText": "Majlis Undangan Negeri Singapura telah meluluskan usul penggabungan Singapura dengan Persekutuan Tanah Melayu pada bulan Disember 1961. Apakah kesan penggabungan tersebut terhadap Singapura?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengaruh parti berhaluan kiri merosot"
+        },
+        {
+          "label": "B",
+          "text": "Bantahan daripada Republik Indonesia"
+        },
+        {
+          "label": "C",
+          "text": "Parti pemerintah mengalami kekalahan"
+        },
+        {
+          "label": "D",
+          "text": "Barisan Sosialis melancarkan pemberontakan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Penggabungan Singapura dengan Persekutuan Tanah Melayu melemahkan pengaruh parti berhaluan kiri seperti Barisan Sosialis kerana politik Singapura terikat pada politik persekutuan yang lebih kuat.",
+      "explanations": {
+        "ms": "Penggabungan Singapura dengan Persekutuan Tanah Melayu melemahkan pengaruh parti berhaluan kiri seperti Barisan Sosialis kerana politik Singapura terikat pada politik persekutuan yang lebih kuat.",
+        "en": "Merging with the Federation weakened left-wing parties such as the Barisan Sosialis, since Singapore politics became tied to the stronger federal arena.",
+        "zh": "新加坡并入马来亚联合邦后，左翼政党如 Barisan Sosialis 的影响力被削弱，因为新加坡政治被绑进更强势的联邦政治场域。印尼的反对、执政党败选与武装叛乱都不是这次合并的直接结果。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 33,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-34",
+      "questionNo": 34,
+      "questionText": "Pada bulan September 1965, Jeneral Soeharto telah menggulingkan Presiden Soekarno di Indonesia. Apakah kesan tindakan tersebut terhadap Malaysia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hubungan luar terhad"
+        },
+        {
+          "label": "B",
+          "text": "Dasar konfrontasi tamat"
+        },
+        {
+          "label": "C",
+          "text": "Kedaulatan negara tergugat"
+        },
+        {
+          "label": "D",
+          "text": "Golongan radikal memberontak"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jeneral Soeharto yang menggulingkan Soekarno mengubah pendirian Indonesia dan menamatkan dasar konfrontasi terhadap Malaysia.",
+      "explanations": {
+        "ms": "Jeneral Soeharto yang menggulingkan Soekarno mengubah pendirian Indonesia dan menamatkan dasar konfrontasi terhadap Malaysia.",
+        "en": "General Soeharto's removal of Soekarno changed Indonesia's stance and ended the konfrontasi policy against Malaysia.",
+        "zh": "Soeharto 推翻 Soekarno 后改变印尼的对外立场，结束 konfrontasi（对抗）政策，马印关系随之缓和。外交受限、主权受损与激进派叛乱都不符合当时的实际发展。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 34,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-35",
+      "questionNo": 35,
+      "questionText": "Pilihan raya di Malaysia dikendalikan oleh Suruhanjaya Pilihan Raya (SPR). Apakah fungsi suruhnjaya tersebut? I Memilih calon II Menubuhkan parti III Mendaftar pemilih IV Menetapkan sempadan",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Suruhanjaya Pilihan Raya bertanggungjawab mendaftar pemilih dan menetapkan sempadan bahagian pilihan raya. Ia tidak memilih calon dan tidak menubuhkan parti politik.",
+      "explanations": {
+        "ms": "Suruhanjaya Pilihan Raya bertanggungjawab mendaftar pemilih dan menetapkan sempadan bahagian pilihan raya. Ia tidak memilih calon dan tidak menubuhkan parti politik.",
+        "en": "The Election Commission registers voters and delimits constituencies. It does not select candidates or form political parties.",
+        "zh": "选举委员会（SPR）的职责是登记选民与划定选区界线，确保选举按期举行；它既不提名候选人，也无权成立或解散政党。I 与 II 属于政党与选民的范畴，不属于选委会职能。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 35,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-36",
+      "questionNo": 36,
+      "questionText": "Maklumat berikut berkaitan dengan calon yang akan bertanding dalam pilihan raya. Parti Calon Bertanding Sejahtera Muthu Kemajuan Ali Berdasarkan peraturan pilihan raya di Malaysia, mengapakah kedua-dua calon tersebut layak bertanding?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memiliki ramai penyokong"
+        },
+        {
+          "label": "B",
+          "text": "Bukan penjawat awam"
+        },
+        {
+          "label": "C",
+          "text": "Memiliki kekayaan"
+        },
+        {
+          "label": "D",
+          "text": "Tiada perniagaan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Calon pilihan raya di Malaysia tidak boleh terdiri daripada penjawat awam yang masih berkhidmat, kerana mereka terikat pada tugas kerajaan dan mesti berkecuali.",
+      "explanations": {
+        "ms": "Calon pilihan raya di Malaysia tidak boleh terdiri daripada penjawat awam yang masih berkhidmat, kerana mereka terikat pada tugas kerajaan dan mesti berkecuali.",
+        "en": "A candidate may not be a serving civil servant, because such a person is bound to government duty and must stay neutral.",
+        "zh": "在马来西亚，仍在职的公务员不能成为候选人，因为他们受政府职务约束、必须保持政治中立，须先辞职才能参选。支持者多寡、财产多少与是否经商都不是参选资格条件。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 36,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-37",
+      "questionNo": 37,
+      "questionText": "Dasar kependudukan telah diumumkan oleh kerajaan pada 29 Mei 1984. Mengapakah dasar tersebut dijangka dapat membantu meningkatkan kemajuan ekonomi Malaysia? I Pelabur luar terhad II Buruh asing meningkat III Tenaga kerja bertambah IV Pasaran tempatan meluas",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dasar Kependudukan bertujuan menambah tenaga kerja produktif dan meluaskan pasaran tempatan, supaya pertumbuhan ekonomi negara meningkat.",
+      "explanations": {
+        "ms": "Dasar Kependudukan bertujuan menambah tenaga kerja produktif dan meluaskan pasaran tempatan, supaya pertumbuhan ekonomi negara meningkat.",
+        "en": "The population policy aimed to enlarge the productive workforce and widen the domestic market so that economic growth would rise.",
+        "zh": "人口政策通过增加生产性劳动力、扩大本地市场来推动经济增长，III 与 IV 正是这套逻辑；政策对应的是本国人口结构与就业需求，限制外资与增加外劳都不是它的目标。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 37,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-38",
+      "questionNo": 38,
+      "questionText": "Rajah 2 menunjukkan dasar yang dilaksanakan oleh kerajaan. X Mengurangkan beban kewangan kerajaan Rajah 2 Apakah X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dasar Peningkatan Daya Pengeluaran Negara"
+        },
+        {
+          "label": "B",
+          "text": "Dasar Persyarikatan Malaysia"
+        },
+        {
+          "label": "C",
+          "text": "Dasar Pertanian Negara"
+        },
+        {
+          "label": "D",
+          "text": "Dasar Penswastaan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dasar Penswastaan memindahkan sebahagian perkhidmatan kerajaan kepada sektor swasta. Langkah itu mengurangkan beban kewangan kerajaan kerana kos operasi tidak lagi ditanggung sepenuhnya.",
+      "explanations": {
+        "ms": "Dasar Penswastaan memindahkan sebahagian perkhidmatan kerajaan kepada sektor swasta. Langkah itu mengurangkan beban kewangan kerajaan kerana kos operasi tidak lagi ditanggung sepenuhnya.",
+        "en": "The privatisation policy shifted some government services to the private sector, cutting the state's financial burden because operating costs were no longer fully borne by it.",
+        "zh": "Dasar Penswastaan（私营化政策）把部分政府服务交给私人界经营，营运成本不再全由国库承担，政府财政负担因此减轻。这与提高产能、族群合作或农业政策不同。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 38,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-39",
+      "questionNo": 39,
+      "questionText": "Melalui Pertubuhan Bangsa-Bangsa Bersatu (PBB) Malaysia telah menentang Dasar Apartheid yang diamalkan di Afrika Selatan. Mengapakah Malaysia menentang dasar tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghalang program senjata kimia"
+        },
+        {
+          "label": "B",
+          "text": "Mempertahan hak penduduk asal"
+        },
+        {
+          "label": "C",
+          "text": "Memiliknegarakan pelaburan asing"
+        },
+        {
+          "label": "D",
+          "text": "Menghapuskan sekatan perdagangan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Malaysia menentang apartheid kerana dasar itu menafikan hak asasi penduduk asal Afrika Selatan berdasarkan warna kulit. Penentangan itu selari dengan prinsip keadilan sejagat.",
+      "explanations": {
+        "ms": "Malaysia menentang apartheid kerana dasar itu menafikan hak asasi penduduk asal Afrika Selatan berdasarkan warna kulit. Penentangan itu selari dengan prinsip keadilan sejagat.",
+        "en": "Malaysia opposed apartheid because it denied the native people of South Africa their rights on the basis of skin colour, a stance in line with universal justice.",
+        "zh": "马来西亚反对种族隔离（apartheid），因为该政策按肤色剥夺南非原住民的基本权利与政治参与，这与普世公义及反殖民原则一致。禁止化武、国有化外资与解除贸易封锁都与这个立场无关。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 39,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-sejarah-k1u-2019-40",
+      "questionNo": 40,
+      "questionText": "Perjanjian Versailles menamatkan Perang Dunia Pertama. Apakah kesan perjanjian tersebut terhadap Jerman?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keahlian dalam Liga Bangsa ditamatkan"
+        },
+        {
+          "label": "B",
+          "text": "Pemulihan sistem monarki"
+        },
+        {
+          "label": "C",
+          "text": "Keluasan empayar berkurangan"
+        },
+        {
+          "label": "D",
+          "text": "Perkongsian sumber tenaga dengan negara lain"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perjanjian Versailles 1919 merampas wilayah Jerman seperti Alsace-Lorraine dan tanah jajahannya. Kesannya keluasan empayar Jerman berkurangan dengan ketara.",
+      "explanations": {
+        "ms": "Perjanjian Versailles 1919 merampas wilayah Jerman seperti Alsace-Lorraine dan tanah jajahannya. Kesannya keluasan empayar Jerman berkurangan dengan ketara.",
+        "en": "The 1919 Treaty of Versailles stripped Germany of territories such as Alsace-Lorraine and its colonies, sharply reducing the size of the German empire.",
+        "zh": "1919 年凡尔赛条约夺走德国在 Alsace-Lorraine 等地的领土与全部殖民地，并限制军备，使德意志帝国版图大幅缩小。退出国联是被迫的结果，恢复帝制与共享能源都不合史实。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sejarah",
+        "paper": "k1u",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM(U) 2019 Sejarah Kertas 1",
+        "questionNo": 40,
+        "file": "2019 SPM(U) Sejarah K1 + Jawapan.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  }
+}

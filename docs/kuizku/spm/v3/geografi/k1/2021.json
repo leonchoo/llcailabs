@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "geografi",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 30,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-01",
+      "questionNo": 1,
+      "questionText": "Di lapisan bumi yang manakah terdapat arus perolakan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mantel"
+        },
+        {
+          "label": "B",
+          "text": "Teras luar"
+        },
+        {
+          "label": "C",
+          "text": "Kerak bumi"
+        },
+        {
+          "label": "D",
+          "text": "Teras dalam"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Arus perolakan berlaku dalam mantel, iaitu lapisan batuan panas di bawah kerak bumi yang mengalir perlahan kerana perbezaan suhu. Teras luar dan teras dalam ialah zon logam cair dan pepejal yang tidak mengalir seperti mantel, manakala kerak bumi hanya lapisan nipis di permukaan. Jawapan: A.",
+      "explanations": {
+        "ms": "Arus perolakan berlaku dalam mantel, iaitu lapisan batuan panas di bawah kerak bumi yang mengalir perlahan kerana perbezaan suhu. Teras luar dan teras dalam ialah zon logam cair dan pepejal yang tidak mengalir seperti mantel, manakala kerak bumi hanya lapisan nipis di permukaan. Jawapan: A.",
+        "en": "Convection currents (arus perolakan) occur in the mantel, the hot rock layer beneath kerak bumi where the slow flow is driven by temperature differences. Teras luar and teras dalam are molten and solid metal zones that do not flow like the mantel, and kerak bumi is merely the thin surface layer. Answer: A.",
+        "zh": "对流（arus perolakan）发生在 mantel（地幔），即 kerak bumi（地壳）之下因温差而缓慢流动的高温岩石层；teras luar（外核）与 teras dalam（内核）是液态与固态金属区，不会像地幔那样缓慢流动，kerak bumi 只是地表薄壳。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 1,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Maklumat berikut adalah proses pembentukan batuan.\n\nBatu Kapur → Batuan X\n\nBatuan X ialah",
+      "options": [
+        {
+          "label": "A",
+          "text": "marmar"
+        },
+        {
+          "label": "B",
+          "text": "pasir"
+        },
+        {
+          "label": "C",
+          "text": "granit"
+        },
+        {
+          "label": "D",
+          "text": "syal"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Batu kapur yang dikenakan suhu dan tekanan tinggi akan berubah menjadi batuan metamorfosis, iaitu marmar. Pasir, granit dan syal bukan hasil metamorfosis batu kapur: granit terbentuk daripada magma yang menyejuk, pasir ialah serpihan batuan dan syal ialah batuan enapan berbutir halus. Jawapan: A.",
+      "explanations": {
+        "ms": "Batu kapur yang dikenakan suhu dan tekanan tinggi akan berubah menjadi batuan metamorfosis, iaitu marmar. Pasir, granit dan syal bukan hasil metamorfosis batu kapur: granit terbentuk daripada magma yang menyejuk, pasir ialah serpihan batuan dan syal ialah batuan enapan berbutir halus. Jawapan: A.",
+        "en": "Batu kapur subjected to high heat and pressure recrystallises into the metamorphic rock marmar. Pasir, granit and syal are not products of that change: granit cools from magma, pasir is rock debris and syal is a fine-grained sedimentary rock. Answer: A.",
+        "zh": "Batu kapur（石灰岩）在高温高压下重结晶，变成变质岩 marmar（大理岩）；pasir（砂）、granit（花岗岩）与 syal（页岩）都不是石灰岩的变质产物——granit 由岩浆冷却形成，pasir 是岩石碎屑，syal 属细粒沉积岩。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 2,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-04",
+      "questionNo": 4,
+      "questionText": "Bagaimanakah batuan igneus boleh berubah menjadi batuan metamorfosis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perekatan serpihan batuan"
+        },
+        {
+          "label": "B",
+          "text": "Pemadatan dan penyimenan"
+        },
+        {
+          "label": "C",
+          "text": "Proses tekanan haba yang tinggi"
+        },
+        {
+          "label": "D",
+          "text": "Penyejukan dan pembekuan magma"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Batuan igneus berubah menjadi batuan metamorfosis apabila dikenakan tekanan dan suhu yang sangat tinggi, contohnya di zon pertembungan plat. Perekatan serpihan dan pemadatan dengan penyimenan membentuk batuan enapan, manakala penyejukan dan pembekuan magma membentuk batuan igneus. Jawapan: C.",
+      "explanations": {
+        "ms": "Batuan igneus berubah menjadi batuan metamorfosis apabila dikenakan tekanan dan suhu yang sangat tinggi, contohnya di zon pertembungan plat. Perekatan serpihan dan pemadatan dengan penyimenan membentuk batuan enapan, manakala penyejukan dan pembekuan magma membentuk batuan igneus. Jawapan: C.",
+        "en": "Batuan igneus turns into batuan metamorfosis only when it is subjected to very high pressure and heat, for example along a plate collision zone. Cementing of fragments and compaction with cementation build batuan enapan, while cooling and freezing of magma builds batuan igneus. Answer: C.",
+        "zh": "Batuan igneus（火成岩）只有在极高压力与高温下（例如板块碰撞带）才转变为 batuan metamorfosis（变质岩）。碎屑胶结与压实胶结形成 batuan enapan（沉积岩），岩浆冷却凝固才形成 batuan igneus。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 4,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-05",
+      "questionNo": 5,
+      "questionText": "Kombinasi manakah benar tentang kesan luluhawa kimia di gurun panas dan kawasan tropika lembap?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gurun Panas: Pembentukan tors | Tropika Lembap: Pembentukan bornhard"
+        },
+        {
+          "label": "B",
+          "text": "Gurun Panas: Pembentukan tanah laterit | Tropika Lembap: Pembentukan kaolin"
+        },
+        {
+          "label": "C",
+          "text": "Gurun Panas: Pembentukan kaolin | Tropika Lembap: Pembentukan tors"
+        },
+        {
+          "label": "D",
+          "text": "Gurun Panas: Pembentukan tors | Tropika Lembap: Pembentukan tanah laterit"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Luluhawa kimia di gurun panas menghasilkan pandang darat tors selepas blok batuan dikupas, manakala di kawasan tropika lembap luluhawa kimia yang intensif membentuk tanah laterit. Bornhard, kaolin dan pasangan yang menyongsang tidak sepadan dengan kedua-dua kawasan tersebut. Jawapan: D.",
+      "explanations": {
+        "ms": "Luluhawa kimia di gurun panas menghasilkan pandang darat tors selepas blok batuan dikupas, manakala di kawasan tropika lembap luluhawa kimia yang intensif membentuk tanah laterit. Bornhard, kaolin dan pasangan yang menyongsang tidak sepadan dengan kedua-dua kawasan tersebut. Jawapan: D.",
+        "en": "Chemical weathering in hot deserts leaves tors once blocks of rock are stripped away, whereas in humid tropical areas intense chemical weathering produces tanah laterit. Bornhard, kaolin and the reversed pairings do not match those two regions. Answer: D.",
+        "zh": "Gurun panas（热沙漠）的 luluhawa kimia（化学风化）剥蚀岩块后留下 tors（孤峰残丘）；tropika lembap（潮湿热带）的强烈化学风化则形成 tanah laterit（红土）。bornhard、kaolin 以及与区域颠倒的配对都不符合。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 5,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-06",
+      "questionNo": 6,
+      "questionText": "Bagaimanakah aktiviti manusia boleh menyebabkan berlakunya proses pergerakan jisim?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kegiatan akuakultur di kawasan paya bakau"
+        },
+        {
+          "label": "B",
+          "text": "Pembinaan pelabuhan perikanan di pinggir laut"
+        },
+        {
+          "label": "C",
+          "text": "Pembinaan petempatan di kawasan cerun bukit"
+        },
+        {
+          "label": "D",
+          "text": "Pembajakan tanah untuk penanaman padi di kawasan delta"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pergerakan jisim berlaku apabila cerun menjadi tidak stabil. Pembinaan petempatan di kawasan cerun bukit menambah beban dan memotong kaki cerun, sehingga tanah runtuh mudah berlaku. Akuakultur di paya bakau, pelabuhan perikanan dan pembajakan di delta tidak mencetuskan pergerakan jisim. Jawapan: C.",
+      "explanations": {
+        "ms": "Pergerakan jisim berlaku apabila cerun menjadi tidak stabil. Pembinaan petempatan di kawasan cerun bukit menambah beban dan memotong kaki cerun, sehingga tanah runtuh mudah berlaku. Akuakultur di paya bakau, pelabuhan perikanan dan pembajakan di delta tidak mencetuskan pergerakan jisim. Jawapan: C.",
+        "en": "Mass movement (pergerakan jisim) starts when a slope loses stability. Building settlements on hill slopes adds load and cuts the toe of the slope, so tanah runtuh becomes likely. Aquaculture in mangroves, fishing harbours and ploughing on deltas do not trigger pergerakan jisim. Answer: C.",
+        "zh": "Pergerakan jisim（块体移动）源于坡面失稳。在 cerun bukit（山坡）上建 petempatan（聚落）会增加荷载并切挖坡脚，容易引发 tanah runtuh（土崩）；红树林水产养殖、渔港与三角洲耕作都不会触发块体移动。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 6,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Bagaimanakah bahan yang halus dan ringan diangkut oleh aliran sungai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Seretan"
+        },
+        {
+          "label": "B",
+          "text": "Larutan"
+        },
+        {
+          "label": "C",
+          "text": "Lompatan"
+        },
+        {
+          "label": "D",
+          "text": "Apungan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bahan yang halus dan ringan diangkut secara apungan, iaitu butiran halus terapung di permukaan atau dalam jasad air sungai. Seretan mengangkut batu kerakal di dasar, lompatan mengangkut pasir secara melompat dan larutan mengangkut bahan terlarut. Jawapan: D.",
+      "explanations": {
+        "ms": "Bahan yang halus dan ringan diangkut secara apungan, iaitu butiran halus terapung di permukaan atau dalam jasad air sungai. Seretan mengangkut batu kerakal di dasar, lompatan mengangkut pasir secara melompat dan larutan mengangkut bahan terlarut. Jawapan: D.",
+        "en": "Fine, light material travels by apungan (floating), suspended on or near the surface of the river water. Seretan rolls gravel along the bed, lompatan bounces sand along and larutan carries dissolved matter. Answer: D.",
+        "zh": "细而轻的物质以 apungan（悬浮/漂浮）方式搬运，浮在水面或水体之中；seretan（拖曳）沿河底推动砾石，lompatan（跳跃）使砂粒跳动前行，larutan（溶解）搬运溶解物质。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 7,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Apakah kegiatan manusia yang boleh meningkatkan kesan hakisan ombak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembinaan tukun tiruan"
+        },
+        {
+          "label": "B",
+          "text": "Perikanan pinggir pantai"
+        },
+        {
+          "label": "C",
+          "text": "Penebangan pokok bakau"
+        },
+        {
+          "label": "D",
+          "text": "Pembinaan jalan raya susur pantai"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pokok bakau menahan kuasa ombak di pinggir pantai. Apabila pokok bakau ditebang, pantai terdedah kepada hakisan ombak kerana tiada lagi penghalang semula jadi. Tukun tiruan, perikanan pinggir pantai dan jalan raya susur pantai tidak menghapuskan penghalang itu. Jawapan: C.",
+      "explanations": {
+        "ms": "Pokok bakau menahan kuasa ombak di pinggir pantai. Apabila pokok bakau ditebang, pantai terdedah kepada hakisan ombak kerana tiada lagi penghalang semula jadi. Tukun tiruan, perikanan pinggir pantai dan jalan raya susur pantai tidak menghapuskan penghalang itu. Jawapan: C.",
+        "en": "Pokok bakau absorb wave energy along the shore. Once they are felled the coast is exposed to hakisan ombak because the natural barrier is gone. Tukun tiruan, coastal fishing and shoreline roads do not remove that barrier. Answer: C.",
+        "zh": "Pokok bakau（红树）在海岸削弱波浪能量；一旦被砍伐，海岸失去天然屏障，便遭受 hakisan ombak（海浪侵蚀）。tukun tiruan（人工鱼礁）、近岸渔业与沿海公路都不会移除这道屏障。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 8,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Apakah fenomena alam yang menyebabkan keadaan berikut berlaku?\n\n• Suhu dunia meningkat\n• Aras laut meningkat",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ribut tropika"
+        },
+        {
+          "label": "B",
+          "text": "Hujan asid"
+        },
+        {
+          "label": "C",
+          "text": "Pulau haba"
+        },
+        {
+          "label": "D",
+          "text": "Kesan rumah hijau"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Suhu dunia meningkat dan aras laut meningkat ialah ciri kesan rumah hijau, iaitu haba terperangkap dalam atmosfera oleh gas seperti karbon dioksida sehingga ais mencair dan air laut mengembang. Ribut tropika, hujan asid dan pulau haba tidak menghasilkan kedua-dua keadaan serentak. Jawapan: D.",
+      "explanations": {
+        "ms": "Suhu dunia meningkat dan aras laut meningkat ialah ciri kesan rumah hijau, iaitu haba terperangkap dalam atmosfera oleh gas seperti karbon dioksida sehingga ais mencair dan air laut mengembang. Ribut tropika, hujan asid dan pulau haba tidak menghasilkan kedua-dua keadaan serentak. Jawapan: D.",
+        "en": "Rising global temperature together with rising sea level is the signature of kesan rumah hijau: heat trapped in the atmosphere by gases such as carbon dioxide melts ice and expands ocean water. Ribut tropika, hujan asid and pulau haba do not produce both at once. Answer: D.",
+        "zh": "全球升温加上海平面上升，是 kesan rumah hijau（温室效应）的典型表现：二氧化碳等气体把热量困在大气中，导致冰川融化与海水膨胀。ribut tropika、hujan asid、pulau haba 都不会同时造成这两种现象。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 10,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-11",
+      "questionNo": 11,
+      "questionText": "Mengapakah suhu di Kundasang rendah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Litupan awan tebal"
+        },
+        {
+          "label": "B",
+          "text": "Ketinggian bentuk muka bumi"
+        },
+        {
+          "label": "C",
+          "text": "Kurang menerima hujan"
+        },
+        {
+          "label": "D",
+          "text": "Pengaruh kelautan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kundasang terletak di kawasan tanah tinggi Banjaran Crocker. Suhu menurun kira-kira 6.5°C bagi setiap 1 000 meter ketinggian, jadi ketinggian bentuk muka bumi menyebabkan suhu di Kundasang rendah. Litupan awan, taburan hujan dan pengaruh kelautan bukan punca utamanya. Jawapan: B.",
+      "explanations": {
+        "ms": "Kundasang terletak di kawasan tanah tinggi Banjaran Crocker. Suhu menurun kira-kira 6.5°C bagi setiap 1 000 meter ketinggian, jadi ketinggian bentuk muka bumi menyebabkan suhu di Kundasang rendah. Litupan awan, taburan hujan dan pengaruh kelautan bukan punca utamanya. Jawapan: B.",
+        "en": "Kundasang sits on the high ground of Banjaran Crocker. Air cools by roughly 6.5°C per 1 000 metres of height, so ketinggian bentuk muka bumi is the reason its suhu is low; cloud cover, rainfall and pengaruh kelautan are not the main cause. Answer: B.",
+        "zh": "Kundasang 位于 Banjaran Crocker（克罗克山脉）高地。气温每升高 1 000 米约下降 6.5°C，所以 ketinggian bentuk muka bumi（地形高度）是当地低温的主因；云量、降雨与 pengaruh kelautan（海洋性影响）都不是主因。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 11,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-12",
+      "questionNo": 12,
+      "questionText": "Berikut adalah fenomena cuaca dan iklim yang berlaku di Malaysia.\n\n• Hujan asid\n\nMengapakah fenomena tersebut sering berlaku di Malaysia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembakaran hutan"
+        },
+        {
+          "label": "B",
+          "text": "Penggunaan baja kimia"
+        },
+        {
+          "label": "C",
+          "text": "Pembakaran bahan api fosil"
+        },
+        {
+          "label": "D",
+          "text": "Pembebasan gas klorofluorokarbon"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hujan asid terbentuk apabila sulfur dioksida dan nitrogen oksida daripada pembakaran bahan api fosil bertindak balas dengan wap air di atmosfera. Di Malaysia punca utamanya ialah pembakaran bahan api fosil oleh kenderaan, industri dan loji jana kuasa, bukan pembakaran hutan, baja kimia atau gas klorofluorokarbon. Jawapan: C.",
+      "explanations": {
+        "ms": "Hujan asid terbentuk apabila sulfur dioksida dan nitrogen oksida daripada pembakaran bahan api fosil bertindak balas dengan wap air di atmosfera. Di Malaysia punca utamanya ialah pembakaran bahan api fosil oleh kenderaan, industri dan loji jana kuasa, bukan pembakaran hutan, baja kimia atau gas klorofluorokarbon. Jawapan: C.",
+        "en": "Hujan asid forms when sulphur dioxide and nitrogen oxides from burning bahan api fosil react with water vapour in the air. In Malaysia that fossil-fuel burning by vehicles, industry and power stations is the main source; forest burning, chemical fertiliser and CFC gas are not. Answer: C.",
+        "zh": "Hujan asid（酸雨）由燃烧 bahan api fosil（化石燃料）产生的二氧化硫与氮氧化物在空中与水汽反应而成。在马来西亚，主因是车辆、工业与发电厂燃烧化石燃料，而不是烧林、化肥或 chlorofluorocarbon 气体。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 12,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-13",
+      "questionNo": 13,
+      "questionText": "Maklumat berikut menunjukkan suhu tahunan bagi Stesen X.\n\nBulan: J | F | M | A | M | J | J | O | S | O | N | D | Suhu °C: 25 | 30 | 29.5 | 29 | 28.5 | 28 | 27.5 | 27 | 26.5 | 26 | 25.5 | 25 | Stesen: X\n\nBerapakah julat suhu tahunan bagi Stesen X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5°C"
+        },
+        {
+          "label": "B",
+          "text": "25°C"
+        },
+        {
+          "label": "C",
+          "text": "27.5°C"
+        },
+        {
+          "label": "D",
+          "text": "30°C"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Julat suhu tahunan ialah perbezaan antara suhu bulanan tertinggi dan terendah. Bagi Stesen X, suhu tertinggi 30°C pada Februari dan terendah 25°C pada Januari dan Disember, maka julatnya 30°C − 25°C = 5°C. Pilihan 25°C, 27.5°C dan 30°C ialah bacaan individu, bukan julat. Jawapan: A.",
+      "explanations": {
+        "ms": "Julat suhu tahunan ialah perbezaan antara suhu bulanan tertinggi dan terendah. Bagi Stesen X, suhu tertinggi 30°C pada Februari dan terendah 25°C pada Januari dan Disember, maka julatnya 30°C − 25°C = 5°C. Pilihan 25°C, 27.5°C dan 30°C ialah bacaan individu, bukan julat. Jawapan: A.",
+        "en": "Annual temperature range is the gap between the highest and lowest monthly suhu. For Stesen X the highest is 30°C in February and the lowest 25°C in January and December, so the range is 30°C − 25°C = 5°C. The values 25°C, 27.5°C and 30°C are single readings, not a range. Answer: A.",
+        "zh": "Suhu tahunan（年气温）的年温差是最高月均温与最低月均温之差。Stesen X 二月最高 30°C、一月与十二月最低 25°C，故年温差 = 30°C − 25°C = 5°C；25°C、27.5°C、30°C 都只是单个读数，不是差值。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 13,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-14",
+      "questionNo": 14,
+      "questionText": "Apakah ciri tumbuhan semula jadi berikut?\n\n• Jati\n• Penaga",
+      "options": [
+        {
+          "label": "A",
+          "text": "Berkayu lembut"
+        },
+        {
+          "label": "B",
+          "text": "Pokok berbentuk kon"
+        },
+        {
+          "label": "C",
+          "text": "Daun berbentuk jarum"
+        },
+        {
+          "label": "D",
+          "text": "Daun gugur pada musim kering"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jati dan penaga ialah pokok keras hutan Monsun Tropika yang menggugurkan daun pada musim kering untuk mengurangkan kehilangan air. Pokok berbentuk kon, daun berbentuk jarum dan berkayu lembut ialah ciri hutan Konifer atau hutan Khatulistiwa, bukan ciri jati dan penaga. Jawapan: D.",
+      "explanations": {
+        "ms": "Jati dan penaga ialah pokok keras hutan Monsun Tropika yang menggugurkan daun pada musim kering untuk mengurangkan kehilangan air. Pokok berbentuk kon, daun berbentuk jarum dan berkayu lembut ialah ciri hutan Konifer atau hutan Khatulistiwa, bukan ciri jati dan penaga. Jawapan: D.",
+        "en": "Jati and penaga are hardwood species of hutan Monsun Tropika that shed their leaves in the dry season to cut water loss. Conical crowns, needle-shaped leaves and softwood belong to hutan Konifer or hutan Khatulistiwa, not to jati and penaga. Answer: D.",
+        "zh": "Jati（柚木）与 penaga 属 hutan Monsun Tropika（季风林）的硬木，旱季落叶以减少失水；锥形树冠、针状叶与 softwood 是 hutan Konifer（针叶林）或 hutan Khatulistiwa（赤道雨林）的特征，不符合 jati 与 penaga。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 14,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-15",
+      "questionNo": 15,
+      "questionText": "Bagaimanakah cara untuk mengurangkan penggunaan sumber hutan dalam kehidupan masa kini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengamalkan kitar semula"
+        },
+        {
+          "label": "B",
+          "text": "Meningkatkan eksport balak"
+        },
+        {
+          "label": "C",
+          "text": "Mempelbagaikan kegunaan bahan semula jadi"
+        },
+        {
+          "label": "D",
+          "text": "Menguatkuasakan undang-undang alam sekitar"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Mengamalkan kitar semula mengurangkan keperluan menghasilkan produk baharu daripada kayu, jadi tekanan terhadap sumber hutan menurun. Meningkatkan eksport balak dan mempelbagaikan kegunaan bahan semula jadi menambah penggunaan, manakala penguatkuasaan undang-undang hanya mengawal, tidak mengurangkan penggunaan harian. Jawapan: A.",
+      "explanations": {
+        "ms": "Mengamalkan kitar semula mengurangkan keperluan menghasilkan produk baharu daripada kayu, jadi tekanan terhadap sumber hutan menurun. Meningkatkan eksport balak dan mempelbagaikan kegunaan bahan semula jadi menambah penggunaan, manakala penguatkuasaan undang-undang hanya mengawal, tidak mengurangkan penggunaan harian. Jawapan: A.",
+        "en": "Practising kitar semula lowers the need to make new wood-based products, so pressure on sumber hutan falls. Raising log exports and diversifying uses of natural materials increase consumption, while enforcement of environmental law only controls extraction and does not cut day-to-day use. Answer: A.",
+        "zh": "实践 kitar semula（回收）可减少制造新木材产品的需求，从而降低对 sumber hutan（森林资源）的压力；增加原木出口、扩大天然材料用途都会提高消耗，而环保执法只是管制开采，不能减少日常使用。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 15,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-17",
+      "questionNo": 17,
+      "questionText": "Mengapakah hutan di kawasan Monsun Tropika menggugurkan daun pada bulan Mac hingga Mei?\n\nI Angin bertiup kencang\nII Kelembapan bandingan tinggi\nIII Musim kering yang nyata\nIV Suhu yang tinggi",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Hutan Monsun Tropika menggugurkan daun pada Mac hingga Mei kerana musim kering yang nyata (III) dan suhu yang tinggi (IV) menyebabkan kehilangan air yang besar, jadi pokok mengurangkan permukaan transpirasi. Angin kencang dan kelembapan bandingan tinggi tidak mendorong proses tersebut. Jawapan: D.",
+      "explanations": {
+        "ms": "Hutan Monsun Tropika menggugurkan daun pada Mac hingga Mei kerana musim kering yang nyata (III) dan suhu yang tinggi (IV) menyebabkan kehilangan air yang besar, jadi pokok mengurangkan permukaan transpirasi. Angin kencang dan kelembapan bandingan tinggi tidak mendorong proses tersebut. Jawapan: D.",
+        "en": "Hutan Monsun Tropika sheds leaves from March to May because a marked dry season (III) and high suhu (IV) cause heavy water loss, so the trees shrink their transpiration surface. Strong wind and high relative humidity do not drive that process. Answer: D.",
+        "zh": "Hutan Monsun Tropika 在 3 至 5 月落叶，是因为明显的旱季（III）与高温（IV）造成大量失水，树木遂缩小蒸腾面积；强风与高相对湿度不会促成这一过程。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 17,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Maklumat berikut berkaitan dengan konsep taburan penduduk.\n\nMempunyai penduduk 50 hingga 200 orang sekilometer persegi.\n\nTaburan penduduk tersebut dikategorikan sebagai",
+      "options": [
+        {
+          "label": "A",
+          "text": "penduduk padat"
+        },
+        {
+          "label": "B",
+          "text": "penduduk sederhana"
+        },
+        {
+          "label": "C",
+          "text": "penduduk optimum"
+        },
+        {
+          "label": "D",
+          "text": "penduduk jarang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Taburan penduduk dibahagikan kepada padat, sederhana dan jarang. Kepadatan 50 hingga 200 orang sekilometer persegi tergolong penduduk sederhana; melebihi 200 orang dianggap padat dan kurang 50 orang dianggap jarang. Jawapan: B.",
+      "explanations": {
+        "ms": "Taburan penduduk dibahagikan kepada padat, sederhana dan jarang. Kepadatan 50 hingga 200 orang sekilometer persegi tergolong penduduk sederhana; melebihi 200 orang dianggap padat dan kurang 50 orang dianggap jarang. Jawapan: B.",
+        "en": "Population distribution is classified as padat, sederhana and jarang. A density of 50 to 200 persons per square kilometre counts as penduduk sederhana; above 200 is padat and below 50 is jarang. Answer: B.",
+        "zh": "人口分布分为 padat（稠密）、sederhana（中等）与 jarang（稀疏）。每平方公里 50 至 200 人属 penduduk sederhana；超过 200 人为 padat，少于 50 人为 jarang。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 19,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-20",
+      "questionNo": 20,
+      "questionText": "Faktor yang mempengaruhi kadar pertumbuhan penduduk yang tinggi di sesebuah negara ialah",
+      "options": [
+        {
+          "label": "A",
+          "text": "ramai wanita yang berkerjaya"
+        },
+        {
+          "label": "B",
+          "text": "jangka hayat penduduk yang tinggi"
+        },
+        {
+          "label": "C",
+          "text": "tahap pendidikan yang rendah"
+        },
+        {
+          "label": "D",
+          "text": "kadar migrasi yang tinggi"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tahap pendidikan yang rendah sering dikaitkan dengan perkahwinan pada usia muda dan kadar kelahiran yang tinggi, jadi ia menaikkan kadar pertumbuhan penduduk. Ramai wanita berkerjaya, jangka hayat tinggi dan migrasi tinggi tidak menaikkan kadar kelahiran. Jawapan: C.",
+      "explanations": {
+        "ms": "Tahap pendidikan yang rendah sering dikaitkan dengan perkahwinan pada usia muda dan kadar kelahiran yang tinggi, jadi ia menaikkan kadar pertumbuhan penduduk. Ramai wanita berkerjaya, jangka hayat tinggi dan migrasi tinggi tidak menaikkan kadar kelahiran. Jawapan: C.",
+        "en": "A low tahap pendidikan is linked to early marriage and higher birth rates, which raises the population growth rate. Many career women, long life expectancy and heavy migration do not raise the birth rate. Answer: C.",
+        "zh": "tahap pendidikan（教育程度）偏低常伴随早婚与较高生育率，因而推高人口增长率；女性大量就业、寿命延长与高迁移率都不会提高出生率。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 20,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Mengapakah penduduk luar bandar di Malaysia berhijrah ke Jengka, Pahang pada tahun 1980-an?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penyediaan bekalan elektrik"
+        },
+        {
+          "label": "B",
+          "text": "Pendidikan percuma untuk anak"
+        },
+        {
+          "label": "C",
+          "text": "Pemberian tanah pertanian oleh kerajaan"
+        },
+        {
+          "label": "D",
+          "text": "Pemberian elaun sara hidup oleh kerajaan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pada tahun 1980-an kerajaan membuka Rancangan Tanah Persekutuan seperti Jengka di Pahang dan menawarkan tanah pertanian kepada keluarga luar bandar. Tanah itulah tarikan utama penghijrahan, bukan bekalan elektrik, pendidikan percuma atau elaun sara hidup. Jawapan: C.",
+      "explanations": {
+        "ms": "Pada tahun 1980-an kerajaan membuka Rancangan Tanah Persekutuan seperti Jengka di Pahang dan menawarkan tanah pertanian kepada keluarga luar bandar. Tanah itulah tarikan utama penghijrahan, bukan bekalan elektrik, pendidikan percuma atau elaun sara hidup. Jawapan: C.",
+        "en": "In the 1980s the government opened Rancangan Tanah Persekutuan schemes such as Jengka in Pahang and offered farmland to rural families. That land was the main pull factor, not electricity supply, free schooling or a living allowance. Answer: C.",
+        "zh": "1980 年代政府开辟 Jengka（彭亨）等 Rancangan Tanah Persekutuan（联邦土地发展计划），把农地分给乡村家庭；农地才是主要拉力，而不是供电、免费教育或生活津贴。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 22,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Apakah kesan sosial akibat migrasi antarabangsa terhadap negara yang dituju?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Persaingan peluang pekerjaan"
+        },
+        {
+          "label": "B",
+          "text": "Pertambahan pendapatan isi rumah"
+        },
+        {
+          "label": "C",
+          "text": "Peningkatan penggunaan teknologi moden"
+        },
+        {
+          "label": "D",
+          "text": "Peluasan pasaran barangan dan perkhidmatan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Migrasi antarabangsa menambah bilangan tenaga buruh asing di negara yang dituju, sehingga berlaku persaingan peluang pekerjaan dengan penduduk tempatan, terutamanya pada pekerjaan bergaji rendah. Pertambahan pendapatan isi rumah, teknologi moden dan peluasan pasaran ialah kesan ekonomi, bukan kesan sosial. Jawapan: A.",
+      "explanations": {
+        "ms": "Migrasi antarabangsa menambah bilangan tenaga buruh asing di negara yang dituju, sehingga berlaku persaingan peluang pekerjaan dengan penduduk tempatan, terutamanya pada pekerjaan bergaji rendah. Pertambahan pendapatan isi rumah, teknologi moden dan peluasan pasaran ialah kesan ekonomi, bukan kesan sosial. Jawapan: A.",
+        "en": "International migration adds foreign workers to the destination country, so competition for jobs with locals appears, especially in low-wage work. Higher household income, modern technology and wider markets are economic effects, not social ones. Answer: A.",
+        "zh": "Migrasi antarabangsa（国际移民）使目的地国增加外籍劳工，与本地人争夺就业机会，低薪岗位尤其明显；家庭收入增加、技术普及与市场扩大属经济影响，不是社会影响。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 23,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-25",
+      "questionNo": 25,
+      "questionText": "Apakah perubahan ekonomi yang menunjukkan kemajuan petempatan luar bandar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jalan raya yang baik"
+        },
+        {
+          "label": "B",
+          "text": "Kemudahan bekalan air"
+        },
+        {
+          "label": "C",
+          "text": "Kemudahan klinik kesihatan"
+        },
+        {
+          "label": "D",
+          "text": "Banyak industri kecil dan sederhana"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kemajuan petempatan luar bandar dari segi ekonomi ditunjukkan oleh kemunculan banyak industri kecil dan sederhana yang mencipta pekerjaan serta pendapatan. Jalan raya, bekalan air dan klinik kesihatan ialah kemudahan asas atau perubahan sosial, bukan penunjuk perubahan ekonomi. Jawapan: D.",
+      "explanations": {
+        "ms": "Kemajuan petempatan luar bandar dari segi ekonomi ditunjukkan oleh kemunculan banyak industri kecil dan sederhana yang mencipta pekerjaan serta pendapatan. Jalan raya, bekalan air dan klinik kesihatan ialah kemudahan asas atau perubahan sosial, bukan penunjuk perubahan ekonomi. Jawapan: D.",
+        "en": "Economic progress of a rural settlement shows up as many small and medium industries creating jobs and income. Roads, water supply and clinics are basic amenities or social change, not economic indicators. Answer: D.",
+        "zh": "乡村 petempatan（聚落）的经济进步表现为大量 industri kecil dan sederhana（中小企业）创造就业与收入；公路、供水与诊所属于基础设施或社会变化，不是经济指标。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 25,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Apakah faktor yang mempengaruhi proses urbanisasi awal di Malaysia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jalan raya yang baik"
+        },
+        {
+          "label": "B",
+          "text": "Kadar upah yang tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Pemodenan sektor pertanian"
+        },
+        {
+          "label": "D",
+          "text": "Perkembangan sektor perlombongan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Urbanisasi awal di Malaysia didorong oleh perkembangan sektor perlombongan bijih timah dan getah, yang mewujudkan bandar perlombongan dan perdagangan baharu. Jalan raya yang baik, kadar upah tinggi dan pemodenan pertanian datang kemudian sebagai kesan, bukan punca awal. Jawapan: D.",
+      "explanations": {
+        "ms": "Urbanisasi awal di Malaysia didorong oleh perkembangan sektor perlombongan bijih timah dan getah, yang mewujudkan bandar perlombongan dan perdagangan baharu. Jalan raya yang baik, kadar upah tinggi dan pemodenan pertanian datang kemudian sebagai kesan, bukan punca awal. Jawapan: D.",
+        "en": "Early urbanisation in Malaysia was driven by the growth of the tin and rubber sectors, which created new mining and trading towns. Good roads, higher wages and agricultural modernisation came later as consequences, not as the early cause. Answer: D.",
+        "zh": "马来西亚早期的 urbanisasi（城市化）由锡矿与橡胶业发展带动，形成新的采矿与贸易城镇；良好公路、较高工资与农业现代化都是后来出现的结果，并非早期成因。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 27,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-29",
+      "questionNo": 29,
+      "questionText": "Apakah sumber tidak boleh baharu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suria"
+        },
+        {
+          "label": "B",
+          "text": "Ombak"
+        },
+        {
+          "label": "C",
+          "text": "Petroleum"
+        },
+        {
+          "label": "D",
+          "text": "Tenaga hidro"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sumber tidak boleh baharu ialah sumber yang akan habis apabila terus diterokai, contohnya petroleum. Suria, ombak dan tenaga hidro diperbaharui secara berterusan oleh alam, jadi ketiga-tiganya sumber boleh baharu. Jawapan: C.",
+      "explanations": {
+        "ms": "Sumber tidak boleh baharu ialah sumber yang akan habis apabila terus diterokai, contohnya petroleum. Suria, ombak dan tenaga hidro diperbaharui secara berterusan oleh alam, jadi ketiga-tiganya sumber boleh baharu. Jawapan: C.",
+        "en": "A sumber tidak boleh baharu is one that runs out once it is continually extracted, for example petroleum. Suria, ombak and tenaga hidro are renewed continuously by nature, so all three are renewable. Answer: C.",
+        "zh": "sumber tidak boleh baharu（不可再生资源）指持续开采后会耗尽的资源，例如 petroleum（石油）；suria（太阳能）、ombak（波浪）与 tenaga hidro（水电）由自然持续补充，三者都属可再生资源。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 29,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-30",
+      "questionNo": 30,
+      "questionText": "Maklumat berikut adalah kesan penerokaan suatu sumber terhadap alam sekitar.\n\n• Menjejaskan rantaian makanan\n• Meningkatkan suhu setempat\n\nApakah sumber tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hutan"
+        },
+        {
+          "label": "B",
+          "text": "Angin"
+        },
+        {
+          "label": "C",
+          "text": "Air bawah tanah"
+        },
+        {
+          "label": "D",
+          "text": "Pantai dan marin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Penerokaan hutan menjejaskan rantaian makanan kerana habitat dan sumber makanan hidupan liar hilang, dan meningkatkan suhu setempat kerana litupan pokok yang menyejukkan persekitaran berkurangan. Angin, air bawah tanah dan pantai tidak memberi kedua-dua kesan tersebut. Jawapan: A.",
+      "explanations": {
+        "ms": "Penerokaan hutan menjejaskan rantaian makanan kerana habitat dan sumber makanan hidupan liar hilang, dan meningkatkan suhu setempat kerana litupan pokok yang menyejukkan persekitaran berkurangan. Angin, air bawah tanah dan pantai tidak memberi kedua-dua kesan tersebut. Jawapan: A.",
+        "en": "Exploiting hutan breaks the food chain because wildlife habitat and food sources disappear, and it raises suhu setempat because the tree cover that cools the surroundings is reduced. Angin, air bawah tanah and pantai do not cause both effects. Answer: A.",
+        "zh": "开采 hutan（森林）破坏 rantaian makanan（食物链），因为野生动物栖息地与食源消失；同时树冠减少，使 suhu setempat（局部气温）上升。angin、air bawah tanah 与 pantai 都不会同时造成这两种影响。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 30,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-31",
+      "questionNo": 31,
+      "questionText": "Mengapakah sumber semula jadi di negara membangun kurang dieksploitasi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kurang permintaan"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai penduduk padat"
+        },
+        {
+          "label": "C",
+          "text": "Persaingan dengan negara lain"
+        },
+        {
+          "label": "D",
+          "text": "Teknologi rendah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Negara membangun selalunya mempunyai teknologi rendah dan modal terhad, jadi sumber semula jadi tidak dapat dieksploitasi sepenuhnya walaupun permintaan antarabangsa tinggi. Kurang permintaan, penduduk padat dan persaingan dengan negara lain bukan sebab utama. Jawapan: D.",
+      "explanations": {
+        "ms": "Negara membangun selalunya mempunyai teknologi rendah dan modal terhad, jadi sumber semula jadi tidak dapat dieksploitasi sepenuhnya walaupun permintaan antarabangsa tinggi. Kurang permintaan, penduduk padat dan persaingan dengan negara lain bukan sebab utama. Jawapan: D.",
+        "en": "Developing countries usually have low technology and limited capital, so sumber semula jadi cannot be fully exploited even when world demand is strong. Low demand, dense population and rivalry with other countries are not the main reason. Answer: D.",
+        "zh": "Negara membangun（发展中国家）多受技术与资金限制，即使国际需求强劲也无法充分开采 sumber semula jadi；需求不足、人口稠密与别国竞争都不是主因。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 31,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Apakah langkah yang sesuai bagi memelihara dan memulihara sumber pantai dan marin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penambakan laut"
+        },
+        {
+          "label": "B",
+          "text": "Membina tukun tiruan"
+        },
+        {
+          "label": "C",
+          "text": "Penyahgaraman air laut"
+        },
+        {
+          "label": "D",
+          "text": "Memajukan kawasan pelancongan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Membina tukun tiruan menyediakan habitat baharu untuk hidupan marin seperti ikan dan karang, sekali gus memelihara dan memulihara sumber pantai dan marin. Penambakan laut, penyahgaraman air laut dan pembangunan pelancongan tanpa kawalan merosakkan habitat tersebut. Jawapan: B.",
+      "explanations": {
+        "ms": "Membina tukun tiruan menyediakan habitat baharu untuk hidupan marin seperti ikan dan karang, sekali gus memelihara dan memulihara sumber pantai dan marin. Penambakan laut, penyahgaraman air laut dan pembangunan pelancongan tanpa kawalan merosakkan habitat tersebut. Jawapan: B.",
+        "en": "Building tukun tiruan gives marine life such as fish and coral a new habitat, so sumber pantai dan marin is conserved and restored. Sea reclamation, desalination and uncontrolled tourism development damage those habitats instead. Answer: B.",
+        "zh": "建造 tukun tiruan（人工鱼礁）为鱼类与珊瑚提供新栖息地，从而养护并修复 sumber pantai dan marin（海岸与海洋资源）；填海、海水淡化与无管制旅游开发反而破坏这些栖息地。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 33,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-34",
+      "questionNo": 34,
+      "questionText": "Apakah kesan pembinaan empangan di kawasan tanah tinggi terhadap alam sekitar?\n\nI Pencemaran tanih\nII Ekosistem sungai terganggu\nIII Habitat hidupan liar musnah\nIV Kandungan karbon dioksida meningkat",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Empangan di kawasan tanah tinggi menenggelamkan hutan, jadi ekosistem sungai terganggu (II) dan habitat hidupan liar musnah (III). Pencemaran tanih dan kenaikan kandungan karbon dioksida tidak tergolong kesan langsung pembinaan empangan yang disenaraikan. Jawapan: C.",
+      "explanations": {
+        "ms": "Empangan di kawasan tanah tinggi menenggelamkan hutan, jadi ekosistem sungai terganggu (II) dan habitat hidupan liar musnah (III). Pencemaran tanih dan kenaikan kandungan karbon dioksida tidak tergolong kesan langsung pembinaan empangan yang disenaraikan. Jawapan: C.",
+        "en": "A dam in the highlands drowns forest, so the river ecosystem is disturbed (II) and wildlife habitat is destroyed (III). Soil pollution and rising carbon dioxide are not the direct effects listed for dam construction. Answer: C.",
+        "zh": "高地的 empangan（水坝）淹没森林，使 ekosistem sungai（河流生态）受到干扰（II）、hidupan liar 栖息地毁坏（III）；tanih 污染与二氧化碳上升不属水坝建设的直接后果。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 34,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-36",
+      "questionNo": 36,
+      "questionText": "Kombinasi manakah yang benar tentang pembinaan dan kesannya terhadap alam sekitar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembinaan: Pelabuhan | Kesan: Aras laut naik"
+        },
+        {
+          "label": "B",
+          "text": "Pembinaan: Terowong | Kesan: Suhu meningkat"
+        },
+        {
+          "label": "C",
+          "text": "Pembinaan: Lapangan terbang | Kesan: Jerebu"
+        },
+        {
+          "label": "D",
+          "text": "Pembinaan: Lebuh raya | Kesan: Tanah runtuh"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pembinaan lebuh raya memotong dan menarah lereng bukit, sehingga tanah runtuh mudah berlaku, dan pasangan ini benar. Pelabuhan tidak menaikkan aras laut, terowong tidak menurunkan suhu dan lapangan terbang tidak menghasilkan jerebu secara langsung. Jawapan: D.",
+      "explanations": {
+        "ms": "Pembinaan lebuh raya memotong dan menarah lereng bukit, sehingga tanah runtuh mudah berlaku, dan pasangan ini benar. Pelabuhan tidak menaikkan aras laut, terowong tidak menurunkan suhu dan lapangan terbang tidak menghasilkan jerebu secara langsung. Jawapan: D.",
+        "en": "Road building cuts and levels hill slopes, so tanah runtuh becomes likely, and that pairing is correct. Ports do not raise sea level, tunnels do not lower suhu and airports do not directly cause jerebu. Answer: D.",
+        "zh": "修建 lebuh raya（高速公路）会切挖并削平山坡，容易引发 tanah runtuh，这一配对正确；港口不会抬高海平面，terowong（隧道）不会降低气温，lapangan terbang 也不直接造成 jerebu（烟霾）。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 36,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-37",
+      "questionNo": 37,
+      "questionText": "Maklumat berikut adalah faktor yang menggalakkan pertanian di Indonesia.\n\n• Bentuk muka bumi beralun\n• Tanih laterit\n\nApakah jenis tanaman yang sesuai dengan faktor tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Padi"
+        },
+        {
+          "label": "B",
+          "text": "Kelapa sawit"
+        },
+        {
+          "label": "C",
+          "text": "Tembakau"
+        },
+        {
+          "label": "D",
+          "text": "Nanas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bentuk muka bumi beralun dan tanih laterit sesuai untuk kelapa sawit kerana tanaman ini memerlukan saliran yang baik serta toleran terhadap tanih berasid. Padi memerlukan tanah rata dan berair, tembakau memerlukan tanih ringan dan nanas tumbuh subur pada tanih berpasir. Jawapan: B.",
+      "explanations": {
+        "ms": "Bentuk muka bumi beralun dan tanih laterit sesuai untuk kelapa sawit kerana tanaman ini memerlukan saliran yang baik serta toleran terhadap tanih berasid. Padi memerlukan tanah rata dan berair, tembakau memerlukan tanih ringan dan nanas tumbuh subur pada tanih berpasir. Jawapan: B.",
+        "en": "Rolling land and laterite soil suit kelapa sawit because the crop needs good drainage and tolerates acidic tanih laterit. Padi needs flat, flooded land, tembakau needs light soil and nanas thrives on sandy ground. Answer: B.",
+        "zh": "beralun（起伏）地形与 tanih laterit（红土）适合 kelapa sawit（油棕），因为油棕需要良好排水并耐酸性红土；padi 需要平坦水田，tembakau 需要轻质土，nanas 适合砂质土。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 37,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-38",
+      "questionNo": 38,
+      "questionText": "Maklumat berikut berkaitan dengan jenis kegiatan ekonomi utama.\n\nKegiatan Ekonomi: Primer | Sekunder | X\n\nApakah kegiatan ekonomi yang bertanda X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perikanan"
+        },
+        {
+          "label": "B",
+          "text": "Pembalakan"
+        },
+        {
+          "label": "C",
+          "text": "Pengangkutan"
+        },
+        {
+          "label": "D",
+          "text": "Perlombongan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kegiatan ekonomi utama dibahagikan kepada primer, sekunder dan tertier. X mewakili kegiatan tertier kerana pengangkutan ialah perkhidmatan, manakala perikanan, pembalakan dan perlombongan tergolong kegiatan primer. Jawapan: C.",
+      "explanations": {
+        "ms": "Kegiatan ekonomi utama dibahagikan kepada primer, sekunder dan tertier. X mewakili kegiatan tertier kerana pengangkutan ialah perkhidmatan, manakala perikanan, pembalakan dan perlombongan tergolong kegiatan primer. Jawapan: C.",
+        "en": "Economic activity is grouped into primer, sekunder and tertier. X stands for tertier because pengangkutan is a service, while perikanan, pembalakan and perlombongan all belong to the primary group. Answer: C.",
+        "zh": "经济活动分为 primer（初级）、sekunder（次级）与 tertier（三级）。X 属 tertier，因为 pengangkutan（运输）是服务；perikanan、pembalakan、perlombongan 都属初级活动。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 38,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Apakah kaedah pertanian yang dapat mengurangkan hakisan di kawasan tanah tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tanaman bergilir"
+        },
+        {
+          "label": "B",
+          "text": "Tanaman berjajar"
+        },
+        {
+          "label": "C",
+          "text": "Tanaman berteres"
+        },
+        {
+          "label": "D",
+          "text": "Tanaman hidroponik"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tanaman berteres memotong panjang cerun dengan teres bertingkat, sehingga air larian menjadi perlahan dan hakisan tanih di kawasan tanah tinggi berkurang. Tanaman bergilir, tanaman berjajar dan tanaman hidroponik tidak memperlahankan air larian pada cerun curam. Jawapan: C.",
+      "explanations": {
+        "ms": "Tanaman berteres memotong panjang cerun dengan teres bertingkat, sehingga air larian menjadi perlahan dan hakisan tanih di kawasan tanah tinggi berkurang. Tanaman bergilir, tanaman berjajar dan tanaman hidroponik tidak memperlahankan air larian pada cerun curam. Jawapan: C.",
+        "en": "Tanaman berteres breaks a long slope into stepped terraces, so runoff slows down and soil erosion on high ground is reduced. Crop rotation, row cropping and hydroponics do not slow runoff on steep slopes. Answer: C.",
+        "zh": "Tanaman berteres（梯田种植）把长坡切成台阶，使地表径流减速，从而减少高地的土壤侵蚀；轮作、条植与 hidroponik（水耕）都无法减缓陡坡径流。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 39,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-geografi-k1-2021-40",
+      "questionNo": 40,
+      "questionText": "Mengapakah kerjasama ekonomi antarabangsa penting terhadap negara?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meningkatkan harga barangan import"
+        },
+        {
+          "label": "B",
+          "text": "Meningkatkan pemindahan teknologi"
+        },
+        {
+          "label": "C",
+          "text": "Mengurangkan pelaburan modal asing"
+        },
+        {
+          "label": "D",
+          "text": "Mengehadkan kemasukan tenaga buruh"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kerjasama ekonomi antarabangsa membolehkan pemindahan teknologi, modal dan kepakaran masuk ke negara yang menyertainya, jadi produktiviti dan daya saing meningkat. Ia tidak menaikkan harga import secara sengaja, tidak mengurangkan pelaburan asing dan tidak mengehadkan tenaga buruh. Jawapan: B.",
+      "explanations": {
+        "ms": "Kerjasama ekonomi antarabangsa membolehkan pemindahan teknologi, modal dan kepakaran masuk ke negara yang menyertainya, jadi produktiviti dan daya saing meningkat. Ia tidak menaikkan harga import secara sengaja, tidak mengurangkan pelaburan asing dan tidak mengehadkan tenaga buruh. Jawapan: B.",
+        "en": "International economic cooperation lets technology, capital and expertise flow into member countries, so productivity and competitiveness rise. It does not deliberately raise import prices, reduce foreign investment or restrict labour movement. Answer: B.",
+        "zh": "Kerjasama ekonomi antarabangsa（国际经济合作）让技术、资金与专才流入参与国，提升生产力与竞争力；它不会刻意抬高进口价格、减少外资，也不会限制劳动力流动。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "geografi",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Geografi Kertas 1 (2280/1)",
+        "questionNo": 40,
+        "file": "2021 SPM Geografi Kertas 1 dan 2.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    3,
+    9,
+    16,
+    18,
+    21,
+    24,
+    26,
+    28,
+    32,
+    35
+  ],
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, Kertas Soalan Peperiksaan Sebenar SPM Geografi (Jwp compilation) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}

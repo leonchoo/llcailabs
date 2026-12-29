@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "biologi",
+  "paperCode": "k1",
+  "year": 2022,
+  "questionCount": 23,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-03",
+      "questionNo": 3,
+      "questionText": "Rajah 3 menunjukkan satu set radas untuk mengkaji pergerakan bahan merentasi tiub Visking.\n\nRajah 3: tiub Visking di dalam bikar, disambung kepada tiub kapilari; aras awal larutan sukrosa 5% di dalam tiub kapilari = 20 mm.\n\nJadual 1 menunjukkan keputusan eksperimen.\n\nJadual 1: masa (minit) 0 = 20 mm, 2 = 18 mm, 4 = 15 mm, 6 = 11 mm, 8 = 9 mm, 10 = 9 mm (aras larutan sukrosa 5%).\n\nAntara yang berikut, yang manakah betul mengenai keputusan eksperimen tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pada minit ke-2, larutan dalam tiub Visking bersifat hipertonik",
+          "textEn": "At the 2nd minute, the solution in Visking tubing is hypertonic"
+        },
+        {
+          "label": "B",
+          "text": "Pada minit ke-4, larutan dalam tiub Visking bersifat hipertonik",
+          "textEn": "At the 4th minute, the solution in Visking tubing is hypertonic"
+        },
+        {
+          "label": "C",
+          "text": "Pada minit ke-8, larutan dalam tiub Visking bersifat isotonik",
+          "textEn": "At the 8th minute, the solution in Visking tubing is isotonic"
+        },
+        {
+          "label": "D",
+          "text": "Pada minit ke-10, larutan dalam tiub visking bersifat hipotonik",
+          "textEn": "At the 10th minute, the solution in visking tubing is hypotonic"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Aras larutan menurun dari 20 mm ke 9 mm kerana air keluar dari tiub Visking secara osmosis. Selepas minit ke-8 aras tidak berubah lagi (kekal 9 mm), bermakna kepekatan larutan di dalam dan di luar tiub sudah sama, jadi larutan dalam tiub bersifat isotonik. Jawapan: C",
+      "explanations": {
+        "ms": "Aras larutan menurun dari 20 mm ke 9 mm kerana air keluar dari tiub Visking secara osmosis. Selepas minit ke-8 aras tidak berubah lagi (kekal 9 mm), bermakna kepekatan larutan di dalam dan di luar tiub sudah sama, jadi larutan dalam tiub bersifat isotonik. Jawapan: C",
+        "en": "The level falls from 20 mm to 9 mm because water leaves the Visking tubing by osmosis. From the 8th minute the level stops changing (stays at 9 mm), meaning the solutions inside and outside have the same concentration, so the solution in the tubing is isotonic. Answer: C",
+        "zh": "管内液面从 20 mm 降到 9 mm，是水通过渗透作用离开 Visking 管造成的。第 8 分钟起液面不再变化（停在 9 mm），说明管内与管外溶液浓度已相同，管内溶液变为等渗（isotonik）。A、B 说第 2、4 分钟为髙渗不成立，D 把第 10 分钟说成低渗也不成立。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 3,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 3 shows a set of apparatus to study the movement of substances across the Visking tubing.\n\nDiagram 3: Visking tubing in a beaker, connected to a capillary tube; initial level of 5% sucrose solution in the capillary tube = 20 mm.\n\nTable 1 shows the results of the experiment.\n\nTable 1: time (minute) 0 = 20 mm, 2 = 18 mm, 4 = 15 mm, 6 = 11 mm, 8 = 9 mm, 10 = 9 mm (level of 5% sucrose solution).\n\nWhich of the following is correct about the results of the experiment?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-05",
+      "questionNo": 5,
+      "questionText": "Antara yang berikut, sel manakah yang menjalani pembahagian sel secara meiosis dalam proses pembentukan debunga?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sel induk mikrospora",
+          "textEn": "Microspore mother cell"
+        },
+        {
+          "label": "B",
+          "text": "Nukleus penjana",
+          "textEn": "Generative nucleus"
+        },
+        {
+          "label": "C",
+          "text": "Nukleus tiub",
+          "textEn": "Tube nucleus"
+        },
+        {
+          "label": "D",
+          "text": "Tetrad",
+          "textEn": "Tetrad"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Butir debunga dibentuk apabila sel induk mikrospora menjalani meiosis menghasilkan empat sel haploid; setiap butir debunga kemudian mengandungi nukleus tiub dan nukleus penjana. Jawapan: A",
+      "explanations": {
+        "ms": "Butir debunga dibentuk apabila sel induk mikrospora menjalani meiosis menghasilkan empat sel haploid; setiap butir debunga kemudian mengandungi nukleus tiub dan nukleus penjana. Jawapan: A",
+        "en": "Pollen grains are formed when microspore mother cells undergo meiosis to produce four haploid cells; each pollen grain then contains a tube nucleus and a generative nucleus. Answer: A",
+        "zh": "花粉粒由小孢子母细胞（sel induk mikrospora）经减数分裂产生四个单倍体细胞而形成；之后每个花粉粒含管核与生殖核。生殖核和管核的形成只是核分裂，不是减数分裂发生的位置。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 5,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following cells undergoes cell division by meiosis in the formation of pollen grain?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-07",
+      "questionNo": 7,
+      "questionText": "Rajah 5 menunjukkan satu rajah skema bagi individu K yang menghidap penyakit genetik.\n\nRajah 5: individu 44 + XX menjalani meiosis menghasilkan dua gamet 22 + X dan 22 + X; individu 44 + XY menjalani meiosis menghasilkan gamet 22 dan 22 + XY; persenyawaan gamet-gamet itu membentuk individu K.\n\nAntara yang berikut, yang manakah betul tentang gamet yang membentuk individu K?\n\nI  Mikrofilamen gagal berfungsi semasa sitokinesis\nII  Pembahagian sel tidak terkawal berlaku\nIII  Tak disjungsi berlaku semasa meiosis\nIV  Gentian gelendong gagal berfungsi ketika anafasa I",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II",
+          "textEn": "I and II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III",
+          "textEn": "I and III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV",
+          "textEn": "II and IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV",
+          "textEn": "III and IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Individu K hanya mempunyai 45 kromosom kerana satu gamet kehilangan kromosom X: gentian gelendong gagal berfungsi ketika anafasa I, menyebabkan tak disjungsi semasa meiosis. Jawapan: D",
+      "explanations": {
+        "ms": "Individu K hanya mempunyai 45 kromosom kerana satu gamet kehilangan kromosom X: gentian gelendong gagal berfungsi ketika anafasa I, menyebabkan tak disjungsi semasa meiosis. Jawapan: D",
+        "en": "Individual K has only 45 chromosomes because one gamete lost its X chromosome: the spindle fibres failed to function during anaphase I, causing non-disjunction in meiosis. Answer: D",
+        "zh": "个体 K 只有 45 条染色体，因为其中一个配子少了 X 染色体：减数第一次分裂后期（anafasa I）纺锤丝失灵造成不分离（tak disjungsi）。I 讲的是胞质分裂微丝，与染色体数目无关；II 是失控分裂，属癌细胞特征。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 7,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 5 shows a schematic diagram of individual K who suffers from genetic disease.\n\nDiagram 5: individual 44 + XX undergoes meiosis producing two gametes 22 + X and 22 + X; individual 44 + XY undergoes meiosis producing gametes 22 and 22 + XY; fertilisation of these gametes forms individual K.\n\nWhich of the following are correct about the gamete that formed individual K?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-10",
+      "questionNo": 10,
+      "questionText": "Antara yang berikut, yang manakah penyesuaian pada kulit katak yang meningkatkan kecekapan pertukaran gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kulit yang licin",
+          "textEn": "Smooth skin"
+        },
+        {
+          "label": "B",
+          "text": "Kulit berupaya mengembang",
+          "textEn": "Skin is able to expand"
+        },
+        {
+          "label": "C",
+          "text": "Kulit kaya dengan kapilari darah",
+          "textEn": "Skin rich in blood capillaries"
+        },
+        {
+          "label": "D",
+          "text": "Kulit yang kenyal",
+          "textEn": "Elastic skin"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kulit katak lembap dan kaya dengan kapilari darah di bawah permukaan, jadi O2 dan CO2 boleh bertukar dengan cekap melalui kulit. Jawapan: C",
+      "explanations": {
+        "ms": "Kulit katak lembap dan kaya dengan kapilari darah di bawah permukaan, jadi O2 dan CO2 boleh bertukar dengan cekap melalui kulit. Jawapan: C",
+        "en": "Frog skin is moist and rich in blood capillaries beneath the surface, so oxygen and carbon dioxide are exchanged efficiently through the skin. Answer: C",
+        "zh": "青蛙皮肤湿润，皮下密布毛细血管，氧气与二氧化碳可经皮肤高效交换，这是皮肤呼吸的关键适应。皮肤光滑、可膨胀或富弹性都不直接提高气体交换效率。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 10,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the adaptation of the skin of a frog that increases the efficiency of gaseous exchange?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-11",
+      "questionNo": 11,
+      "questionText": "Pernyataan berikut adalah mengenai struktur respirasi dua organisma, X dan Y.\n\nX: mempunyai trakeol\nY: mempunyai filamen dan lamela\n\nAntara yang berikut, yang manakah betul mengenai X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nisbah luas permukaan kepada isi padu trakeol yang tinggi | Nisbah luas permukaan kepada isi padu filamen yang rendah",
+          "textEn": "High ratio of total surface area to volume of tracheole | Low ratio of total surface area to volume of filament"
+        },
+        {
+          "label": "B",
+          "text": "Pernafasan dibantu oleh rongga mulut berotot | Pernafasan dibantu oleh toraks dan abdomen",
+          "textEn": "Breathing is assisted by a muscular oral cavity | Breathing is assisted by thorax and abdomen"
+        },
+        {
+          "label": "C",
+          "text": "Bernafas melalui spirakel | Bernafas melalui mulut dan operkulum",
+          "textEn": "Breathe through spiracle | Breathe through mouth and operculum"
+        },
+        {
+          "label": "D",
+          "text": "Dinding trakeol nipis | Dinding lamela tebal",
+          "textEn": "Thin tracheole wall | Thick lamellae wall"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "X ialah serangga: sistem trakea dengan trakeol, bernafas melalui spirakel. Y ialah ikan: insang dengan filamen dan lamela, bernafas melalui mulut dan operkulum. Jawapan: C",
+      "explanations": {
+        "ms": "X ialah serangga: sistem trakea dengan trakeol, bernafas melalui spirakel. Y ialah ikan: insang dengan filamen dan lamela, bernafas melalui mulut dan operkulum. Jawapan: C",
+        "en": "X is an insect: a tracheal system with tracheoles, breathing through spiracles. Y is a fish: gills with filaments and lamellae, breathing through the mouth and operculum. Answer: C",
+        "zh": "X 有气管小管（trakeol），是昆虫，靠气门（spirakel）呼吸；Y 有鳃丝与鳃片（filamen dan lamela），是鱼，靠口与鳃盖（operkulum）让水流过鳃。A 把鱼鳃的比表面积说成低，B 把昆虫说成口腔呼吸，都不对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 11,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following statement is about the respiratory structure of two organisms, X and Y.\n\nX: has tracheole | Y: has filament and lamellae\n\nWhich of the following is correct about X and Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-12",
+      "questionNo": 12,
+      "questionText": "Seorang individu terlibat dalam suatu kemalangan dan menyebabkan kecederaan pada pundi hempedunya.\n\nApakah kesan kecederaan tersebut ke atas sistem pencernaan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penghasilan hempedu berkurang",
+          "textEn": "Production of bile decreases"
+        },
+        {
+          "label": "B",
+          "text": "Kuantiti enzim lipase berkurang",
+          "textEn": "Quantity of lipase enzyme decreases"
+        },
+        {
+          "label": "C",
+          "text": "Molekul asid lemak bertambah",
+          "textEn": "Fatty acid molecules increases"
+        },
+        {
+          "label": "D",
+          "text": "Pengemulsian lipid berkurang",
+          "textEn": "Emulsifying of lipid decreases"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pundi hempedu menyimpan hempedu yang mengemulsikan lipid. Selepas pundi hempedu cedera, kurang hempedu dihantar ke duodenum, jadi pengemulsian lipid berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Pundi hempedu menyimpan hempedu yang mengemulsikan lipid. Selepas pundi hempedu cedera, kurang hempedu dihantar ke duodenum, jadi pengemulsian lipid berkurang. Jawapan: D",
+        "en": "The gall bladder stores bile, which emulsifies lipids. After injury less bile reaches the duodenum, so lipid emulsification decreases. Answer: D",
+        "zh": "胆囊储存胆汁，胆汁负责把脂质乳化成小油滴。胆囊受伤后送到十二指肠的胆汁减少，乳化作用随之减弱，脂肪便难以被分解吸收。脂肪酶由胰脏分泌，不因胆囊受伤而减少；脂肪酸分子也不会因乳化减少而增多。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 12,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "An individual involved in an accident and caused injury to his gall bladder.\n\nWhat is the effect of the injury to the digestive system?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-13",
+      "questionNo": 13,
+      "questionText": "Seorang lelaki mengalami ketagihan alkohol yang kronik yang menyebabkan sel-sel parut terbentuk pada organ Z. Organ Z terlibat dalam asimilasi makanan tercerna.\n\nApakah kemungkinan kesan yang akan berlaku akibat daripada kerosakan organ Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Simpanan glikogen meningkat",
+          "textEn": "Storage of glycogen increases"
+        },
+        {
+          "label": "B",
+          "text": "Lebih banyak jus hempedu dihasilkan",
+          "textEn": "More bile juice is produced"
+        },
+        {
+          "label": "C",
+          "text": "Kepekatan urea dalam darah meningkat",
+          "textEn": "Concentration of urea in blood increases"
+        },
+        {
+          "label": "D",
+          "text": "Peningkatan kepekatan bahan toksik dalam darah",
+          "textEn": "Increase of toxic substance concentration in blood"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Alkohol kronik merosakkan hati (Z). Hati yang bersel parut tidak dapat menjalankan detoksifikasi, jadi kepekatan bahan toksik dalam darah meningkat. Jawapan: D",
+      "explanations": {
+        "ms": "Alkohol kronik merosakkan hati (Z). Hati yang bersel parut tidak dapat menjalankan detoksifikasi, jadi kepekatan bahan toksik dalam darah meningkat. Jawapan: D",
+        "en": "Chronic alcohol damages the liver (Z). A liver with scarred cells cannot carry out detoxification, so toxic substances rise in the blood. Answer: D",
+        "zh": "长期酗酒使肝脏（Z）出现疤痕细胞，即肝硬化。受损肝脏无法解毒（detoksifikasi），血液中毒性物质浓度上升。糖原储存会减少而不是增加，胆汁由肝细胞制造，也不会‘更多’。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 13,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A man experiences a chronic alcohol addiction that causes scarred cells formed on organ Z. Organ Z involves in assimilation of digested food.\n\nWhat is the consequence that might happen due to the damage of organ Z?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-16",
+      "questionNo": 16,
+      "questionText": "Mamalia yang berlainan mempunyai struktur ginjal yang berbeza bergantung kepada habitatnya.\n\nAntara yang berikut, haiwan manakah yang mempunyai tubul liku Henle yang paling panjang?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Unta",
+          "textEn": "Camel"
+        },
+        {
+          "label": "B",
+          "text": "Gajah",
+          "textEn": "Elephant"
+        },
+        {
+          "label": "C",
+          "text": "Zirafah",
+          "textEn": "Giraffe"
+        },
+        {
+          "label": "D",
+          "text": "Badak sumbu",
+          "textEn": "Rhinoceros"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Unta hidup di habitat kering, jadi tubul liku Henle-nya paling panjang; ini membolehkan lebih banyak air diserap semula dan kurang air kencing dihasilkan. Jawapan: A",
+      "explanations": {
+        "ms": "Unta hidup di habitat kering, jadi tubul liku Henle-nya paling panjang; ini membolehkan lebih banyak air diserap semula dan kurang air kencing dihasilkan. Jawapan: A",
+        "en": "The camel lives in a dry habitat, so its loop of Henle is the longest; this allows more water to be reabsorbed and less urine to be produced. Answer: A",
+        "zh": "骆驼生活在缺水环境，肾的亨利氏环（tubul liku Henle）最长，可回收更多水分、减少排尿。大象、长颈鹿、犀牛生活在水分较充足的环境，亨利氏环较短。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 16,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Different mammals have different structures of kidney depending on their habitat.\n\nWhich of the following animals has the longest loop of Henle?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-17",
+      "questionNo": 17,
+      "questionText": "Rajah 9 menunjukkan suatu graf aras antibodi dalam darah seorang individu bagi suatu jenis keimunan.\n\nRajah 9: paksi menegak 'Aras antibodi dalam darah' (0-60, dengan garis putus-putus 'Aras keimunan' pada 40); paksi mendatar 'Masa (bulan)' (0-8). Lengkung: naik ke satu puncak kecil di bawah aras keimunan sekitar bulan ke-2, turun semula, kemudian naik semula melepasi aras keimunan dan mencapai puncak tertinggi sekitar bulan ke-8.\n\nApakah jenis keimunan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keimunan pasif semula jadi",
+          "textEn": "Natural passive immunity"
+        },
+        {
+          "label": "B",
+          "text": "Keimunan aktif semula jadi",
+          "textEn": "Natural active immunity"
+        },
+        {
+          "label": "C",
+          "text": "Keimunan pasif buatan",
+          "textEn": "Artificial passive immunity"
+        },
+        {
+          "label": "D",
+          "text": "Keimunan aktif buatan",
+          "textEn": "Artificial active immunity"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Lengkung menunjukkan dua puncak: suntikan vaksin pertama mencetuskan puncak kecil di bawah aras keimunan, suntikan kedua mencetuskan puncak tinggi melepasi aras keimunan. Antibodi dihasilkan oleh limfosit individu itu sendiri, jadi ini keimunan aktif buatan. Jawapan: D",
+      "explanations": {
+        "ms": "Lengkung menunjukkan dua puncak: suntikan vaksin pertama mencetuskan puncak kecil di bawah aras keimunan, suntikan kedua mencetuskan puncak tinggi melepasi aras keimunan. Antibodi dihasilkan oleh limfosit individu itu sendiri, jadi ini keimunan aktif buatan. Jawapan: D",
+        "en": "The curve shows two peaks: the first vaccine injection produces a small peak below the immunity level, the second produces a high peak above it. The antibodies come from the person's own lymphocytes, so this is artificial active immunity. Answer: D",
+        "zh": "曲线有两个峰：第一针疫苗引起低于免疫水平的小峰，第二针引起超过免疫水平的高峰。抗体由接种者自身的淋巴细胞产生，属人工主动免疫（keimunan aktif buatan）；被动免疫是直接输入现成抗体，不会出现随接种节节上升的曲线。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 17,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 9 shows a graph of antibody level in the blood of an individual for a type of immunity.\n\nDiagram 9: vertical axis 'Level of antibody in blood' (0-60, with dashed line 'Level of immunity' at 40); horizontal axis 'Time (month)' (0-8). Curve: rises to a small peak below the level of immunity around the 2nd month, falls back, then rises again passing the level of immunity and reaching the highest peak around the 8th month.\n\nWhat is the type of immunity?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-19",
+      "questionNo": 19,
+      "questionText": "Rajah 11 menunjukkan suatu graf aras gula darah bagi suatu mekanisme suap balik negatif.\n\nRajah 11: paksi menegak 'Aras gula darah' lawan paksi mendatar 'Masa'; satu jalur mendatar bertanda 'Julat normal' ditandakan. P ialah titik tertinggi pada lengkung (di atas julat normal), Q ialah titik pada lengkung menurun yang berada dalam julat normal, R ialah titik paling rendah (di bawah julat normal), S ialah titik pada lengkung menaik yang berada dalam julat normal.\n\nAntara yang berikut, pernyataan manakah yang betul?\n\nI  Kepekatan insulin dalam darah adalah tinggi pada P\nII  Pada Q, kadar respirasi sel semakin berkurang\nIII  Kepekatan glukagon dalam darah adalah tinggi pada R\nIV  Pada S, simpanan glikogen dalam hati meningkat",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II",
+          "textEn": "I and II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III",
+          "textEn": "I and III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV",
+          "textEn": "II and IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV",
+          "textEn": "III and IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pada P aras gula darah tinggi, jadi lebih banyak insulin dirembeskan untuk menukar glukosa kepada glikogen. Pada R aras gula darah rendah, jadi glukagon dirembeskan untuk menukar glikogen kepada glukosa. Jawapan: B",
+      "explanations": {
+        "ms": "Pada P aras gula darah tinggi, jadi lebih banyak insulin dirembeskan untuk menukar glukosa kepada glikogen. Pada R aras gula darah rendah, jadi glukagon dirembeskan untuk menukar glikogen kepada glukosa. Jawapan: B",
+        "en": "At P the blood glucose is high, so more insulin is secreted to convert glucose into glycogen. At R glucose is low, so glucagon is secreted to convert glycogen back into glucose. Answer: B",
+        "zh": "P 点血糖最高，胰岛素分泌增加，把多余葡萄糖转成糖原，所以 I 对；R 点血糖最低，胰高血糖素分泌增加，把糖原分解回葡萄糖，所以 III 对。Q 处于下降段且仍在正常范围，细胞呼吸不会因血糖轻微回落而减弱；S 处于上升段，糖原正在分解而不是增加。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 19,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 11 shows a graph of blood sugar level for a negative feedback mechanism.\n\nDiagram 11: vertical axis 'Blood sugar level' against horizontal axis 'Time'; a horizontal band labelled 'Normal range' is marked. P is the highest point on the curve (above the normal range), Q is a point on the descending curve that is within the normal range, R is the lowest point (below the normal range), S is a point on the ascending curve that is within the normal range.\n\nWhich of the following statements are correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-20",
+      "questionNo": 20,
+      "questionText": "Antara yang berikut, padanan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sendi bebas bergerak | Suture pada kranium tengkorak",
+          "textEn": "Movable joint | Suture at the cranium of skull"
+        },
+        {
+          "label": "B",
+          "text": "Sendi bergerak sedikit | Antara tulang rusuk dan sternum",
+          "textEn": "Slightly movable joint | Between ribs and sternum"
+        },
+        {
+          "label": "C",
+          "text": "Sendi tidak bergerak | Antara femur dan lengkungan pelvis",
+          "textEn": "Immovable joint | Between femur and pelvic girdle"
+        },
+        {
+          "label": "D",
+          "text": "Sendi bebas bergerak | Antara vertebra lumbar dan sakrum",
+          "textEn": "Movable joint | Between lumbar vertebrae and sacrum"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sendi antara tulang rusuk dan sternum ialah sendi bergerak sedikit yang membenarkan pergerakan terbatas semasa bernafas; suture pada kranium ialah sendi tidak bergerak. Jawapan: B",
+      "explanations": {
+        "ms": "Sendi antara tulang rusuk dan sternum ialah sendi bergerak sedikit yang membenarkan pergerakan terbatas semasa bernafas; suture pada kranium ialah sendi tidak bergerak. Jawapan: B",
+        "en": "The joint between the ribs and the sternum is a slightly movable joint allowing limited movement during breathing; a skull suture is an immovable joint. Answer: B",
+        "zh": "肋骨与胸骨之间是微动关节（sendi bergerak sedikit），呼吸时可有小幅活动；颅骨骨缝（suture）是不动关节，所以 A 配对错；股骨与骨盆、腰椎与骶骨都不是‘不动’或与选项所写类型相符的配对。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 20,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is the correct match?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-21",
+      "questionNo": 21,
+      "questionText": "Seorang wanita menggunakan kit ujian kehamilan untuk menguji sampel air kencingnya. Ujian tersebut telah menunjukkan keputusan positif.\n\nAntara yang berikut, hormon manakah yang hadir dalam sampel air kencing wanita tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Estrogen",
+          "textEn": "Oestrogen"
+        },
+        {
+          "label": "B",
+          "text": "Progesteron",
+          "textEn": "Progesterone"
+        },
+        {
+          "label": "C",
+          "text": "Hormone peluteinan",
+          "textEn": "Luteinising hormone"
+        },
+        {
+          "label": "D",
+          "text": "Hormon gonadotrofin korion manusia",
+          "textEn": "Human chorionic gonadotropin hormone"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kit ujian kehamilan mengesan hormon gonadotrofin korion manusia (hCG) yang dihasilkan oleh embrio dan dilemburkan melalui air kencing ibu hamil. Jawapan: D",
+      "explanations": {
+        "ms": "Kit ujian kehamilan mengesan hormon gonadotrofin korion manusia (hCG) yang dihasilkan oleh embrio dan dilemburkan melalui air kencing ibu hamil. Jawapan: D",
+        "en": "Pregnancy test kits detect human chorionic gonadotrophin (hCG), produced by the embryo and excreted in the urine of a pregnant woman. Answer: D",
+        "zh": "验孕棒检测的是人绒毛膜促性腺激素（hCG），由胚胎产生并经孕妇尿液排出；雌激素、孕酮与促黄体素都不是验孕棒检测的目标，只有 hCG 在受孕后由胚胎大量产生并经尿液排出。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 21,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A woman uses a pregnancy test kit to test her urine sample. The test has shown a positive result.\n\nWhich of the following hormones presents in the woman urine sample?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-23",
+      "questionNo": 23,
+      "questionText": "Pernyataan manakah yang betul mengenai masalah kesihatan berikut?\n\nJadual: Osteomalasia | Osteoporosis\n\nAntara yang berikut, padanan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dialami oleh ibu hamil | Dialami oleh wanita putus haid",
+          "textEn": "Experienced by pregnant mother | Experienced by menopause women"
+        },
+        {
+          "label": "B",
+          "text": "Tidak dihidapi oleh kanak-kanak | Dihidapi oleh kanak-kanak",
+          "textEn": "Not suffered by children | Suffered by children"
+        },
+        {
+          "label": "C",
+          "text": "Tulang menjadi kurang tumpat | Tulang menjadi lembut",
+          "textEn": "Bones become less dense | Bones become soft"
+        },
+        {
+          "label": "D",
+          "text": "Tulang belakang membengkok | Tulang kaki membengkok",
+          "textEn": "Backbone bends | Leg bone bends"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Osteomalasia dihidapi ibu hamil kerana kekurangan vitamin D yang membantu penyerapan kalsium, jadi tulang menjadi lembut. Osteoporosis dihidapi wanita putus haid kerana kekurangan estrogen, jadi tulang menjadi kurang tumpat. Jawapan: A",
+      "explanations": {
+        "ms": "Osteomalasia dihidapi ibu hamil kerana kekurangan vitamin D yang membantu penyerapan kalsium, jadi tulang menjadi lembut. Osteoporosis dihidapi wanita putus haid kerana kekurangan estrogen, jadi tulang menjadi kurang tumpat. Jawapan: A",
+        "en": "Osteomalacia affects pregnant mothers due to a lack of vitamin D, so bones soften; osteoporosis affects menopausal women due to a lack of oestrogen, so bones become less dense. Answer: A",
+        "zh": "骨软化症（osteomalasia）多发生在孕妇，因缺乏维生素 D 使钙吸收不足、骨质变软；骨质疏松（osteoporosis）多发生在停经妇女，因雌激素不足使骨密度下降。C 把两种病的骨质变化互换了。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 23,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which statements are correct about the following health problems?\n\nTable: Osteomalacia | Osteoporosis\n\nWhich of the following is the correct match?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-27",
+      "questionNo": 27,
+      "questionText": "Sekumpulan murid menjalankan satu eksperimen untuk mengkaji kesan keamatan cahaya ke atas kadar transpirasi bagi suatu tumbuhan dengan menggunakan potometer. Rajah 16 menunjukkan perubahan kedudukan gelembung udara bagi keamatan cahaya yang tinggi.\n\nRumus: kadar transpirasi = jarak pergerakan gelembung udara / masa\n\nRajah 16: pembaris 0-15 cm; kedudukan awal gelembung udara pada 0 minit dan kedudukan akhir selepas 10 minit, dengan jarak pergerakan gelembung udara sebanyak 11.5 cm.\n\nBerapakah kadar transpirasi bagi tumbuhan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.95 cm/minit",
+          "textEn": "0.95 cm/minute"
+        },
+        {
+          "label": "B",
+          "text": "1.05 cm/minit",
+          "textEn": "1.05 cm/minute"
+        },
+        {
+          "label": "C",
+          "text": "1.15 cm/minit",
+          "textEn": "1.15 cm/minute"
+        },
+        {
+          "label": "D",
+          "text": "1.35 cm/minit",
+          "textEn": "1.35 cm/minute"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kadar transpirasi = jarak pergerakan gelembung udara / masa = 11.5 cm / 10 minit = 1.15 cm/minit. Jawapan: C",
+      "explanations": {
+        "ms": "Kadar transpirasi = jarak pergerakan gelembung udara / masa = 11.5 cm / 10 minit = 1.15 cm/minit. Jawapan: C",
+        "en": "Rate of transpiration = distance travelled by the air bubble / time = 11.5 cm / 10 minutes = 1.15 cm/minute. Answer: C",
+        "zh": "蒸腾速率＝气泡移动距离÷时间＝11.5 cm÷10 分钟＝1.15 cm/分钟。0.95、1.05、1.35 都是刻度读错或时间用错的结果；关键是先把位移距离取准为 11.5 cm。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 27,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A group of students carried out an experiment to study the effect of light intensity on the rate of transpiration of a plant by using a potometer. Diagram 16 shows the changes in the position of air bubble for high light intensity.\n\nFormula: Rate of transpiration = Distance travelled by air bubble / Time\n\nDiagram 16: ruler 0-15 cm; initial position of air bubble at 0 minute and final position after 10 minutes, with the distance travelled by the air bubble of 11.5 cm.\n\nWhat is the rate of transpiration of the plant?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-28",
+      "questionNo": 28,
+      "questionText": "Rajah 17 menunjukkan perubahan yang berlaku pada sel pengawal.\n\nRajah 17: dua sel pengawal dengan vakuol ditunjuk oleh anak panah; keadaan pertama liang stoma tertutup, keadaan kedua vakuol membesar dan sel pengawal menjadi segah sehingga liang stoma terbuka.\n\nApakah yang menyebabkan proses tersebut berlaku?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air dan ion kalium keluar dari sel",
+          "textEn": "Water and potassium ion move out from the cells"
+        },
+        {
+          "label": "B",
+          "text": "Air dan ion kalium masuk ke dalam sel",
+          "textEn": "Water and potassium ion move into the cells"
+        },
+        {
+          "label": "C",
+          "text": "Ion kalium masuk ke sel dan air keluar dari sel",
+          "textEn": "Potassium ion moves into the cells and water moves out from the cells"
+        },
+        {
+          "label": "D",
+          "text": "Air masuk ke dalam sel dan ion kalium keluar dari sel",
+          "textEn": "Water moves into the cells and potassium ion moves out from the cells"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Apabila ion kalium dan air meresap masuk ke dalam sel pengawal, sel menjadi segah, dinding sel menegang dan liang stoma terbuka. Jawapan: B",
+      "explanations": {
+        "ms": "Apabila ion kalium dan air meresap masuk ke dalam sel pengawal, sel menjadi segah, dinding sel menegang dan liang stoma terbuka. Jawapan: B",
+        "en": "When potassium ions and water move into the guard cells, the cells become turgid, the cell walls stretch and the stoma opens. Answer: B",
+        "zh": "钾离子与水进入保卫细胞后，细胞膨压升高变硬（segah），气孔随之张开。C、D 只说其中一项向内、另一项向外，两者无法同时造成张开；A 说两者都外出则是关闭的过程。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 28,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 17 shows changes that occured in guard cells.\n\nDiagram 17: two guard cells with vacuole pointed by arrows; in the first condition the stoma pore is closed, in the second condition the vacuole enlarges and the guard cells become turgid so that the stoma pore opens.\n\nWhat causes the process to occur?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-30",
+      "questionNo": 30,
+      "questionText": "Seorang murid menjalankan eksperimen untuk mengkaji rawatan fitoremediasi ke atas sampel air dari kolam yang berdekatan dengan kawasan perindustrian. Rajah 19 menunjukkan keputusan eksperimen tersebut.\n\nRajah 19: Set Y - air tercemar tanpa tumbuhan, selepas 2 minggu tiada perubahan. Set Z - air tercemar dengan pokok kiambang, selepas 2 minggu air menjadi jernih.\n\nApakah peranan akar pokok kiambang dalam eksperimen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menapis air tercemar",
+          "textEn": "Filters polluted water"
+        },
+        {
+          "label": "B",
+          "text": "Menyerap logam berat",
+          "textEn": "Absorbs heavy metal"
+        },
+        {
+          "label": "C",
+          "text": "Mengeramkap keladak dalam air",
+          "textEn": "Traps silts in the water"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan tahap B.O.D dalam air",
+          "textEn": "Increases B.O.D level in the water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Akar kiambang bertindak sebagai hiperakumulator yang menyerap logam berat daripada air tercemar, jadi air menjadi jernih selepas dua minggu; set Y tanpa tumbuhan tidak berubah. Jawapan: B",
+      "explanations": {
+        "ms": "Akar kiambang bertindak sebagai hiperakumulator yang menyerap logam berat daripada air tercemar, jadi air menjadi jernih selepas dua minggu; set Y tanpa tumbuhan tidak berubah. Jawapan: B",
+        "en": "Water lettuce roots act as hyperaccumulators that absorb heavy metals from the polluted water, so the water becomes clear after two weeks; Set Y without plants shows no change. Answer: B",
+        "zh": "浮萍（kiambang）的根属超累积组织，能吸收水中的重金属，所以两周后水变清；没种浮萍的 Set Y 完全没变化，正好当对照。A 说‘过滤’、C 说‘困住淤泥’都不是根吸收重金属的机制。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 30,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A student carried out an experiment to study phytoremediation treatment on samples of water from a pond near an industrial area. Diagram 19 shows the results of the experiment.\n\nDiagram 19: Set Y - polluted water without plants, after 2 weeks no changes. Set Z - polluted water with water lettuce, after 2 weeks the water becomes clear.\n\nWhat is the role of roots of water lettuce in the experiment?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-34",
+      "questionNo": 34,
+      "questionText": "Maklumat berikut ialah mengenai hierarki taksonomi organisma.\n\nRajah: satu anak panah menurun dengan kotak Y di atas aras 'Alam', kemudian Alam, Filum, Kelas, Order, Famili, Genus, dan kotak Z di bawah aras 'Genus'.\n\nAntara yang berikut, pernyataan manakah yang betul apabila menuruni hierarki dari Y ke Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bilangan organisma dalam setiap kumpulan semakin bertambah",
+          "textEn": "The number of organisms in each group increases"
+        },
+        {
+          "label": "B",
+          "text": "Hubungan genetik antara organisma dalam setiap kumpulan semakin rapat",
+          "textEn": "The genetic link between organisms in each group becomes closer"
+        },
+        {
+          "label": "C",
+          "text": "Struktur homolog organisma dalam setiap kumpulan menjadi semakin berbeza",
+          "textEn": "Homologous structure of the organisms in each group becomes more different"
+        },
+        {
+          "label": "D",
+          "text": "Kebolehan saling membiak antara organisma dalam setiap kumpulan semakin berkurang",
+          "textEn": "The ability to reproduce each other between organisms in each group decreases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Menuruni hierarki dari Y (domain) ke Z (spesies), bilangan organisma berkurang tetapi hubungan genetik semakin rapat, struktur homolog semakin serupa dan keupayaan saling membiak meningkat. Jawapan: B",
+      "explanations": {
+        "ms": "Menuruni hierarki dari Y (domain) ke Z (spesies), bilangan organisma berkurang tetapi hubungan genetik semakin rapat, struktur homolog semakin serupa dan keupayaan saling membiak meningkat. Jawapan: B",
+        "en": "Descending from Y (domain) to Z (species), the number of organisms decreases while the genetic relationship becomes closer, homologous structures become more similar and the ability to interbreed increases. Answer: B",
+        "zh": "从 Y（域）降到 Z（种），每一层的生物数量减少，亲缘关系越来越近，同源结构越来越相似，彼此交配繁殖的能力增强。A 说数量增加、C 说同源结构越来越不同、D 说繁殖能力减弱，方向都反过来。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 34,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information is about the taxonomy hierarchy of organisms.\n\nDiagram: a downward arrow with box Y above the 'Kingdom' level, then Kingdom, Phylum, Class, Order, Family, Genus, and box Z below the 'Genus' level.\n\nWhich of the following statements is correct as descending the hierarchy from Y to Z?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-35",
+      "questionNo": 35,
+      "questionText": "Rajah 23 menunjukkan suatu piramid ekologi.\n\nRajah 23: piramid tegak dengan empat aras; dari dasar ke puncak: rumput, kemudian rusa dan arnab, kemudian seekor karnivor, dan di puncak seekor karnivor besar.\n\nAntara yang berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kandungan tenaga organisma bertambah menuruni piramid",
+          "textEn": "The energy content of organisms increases descending the pyramid"
+        },
+        {
+          "label": "B",
+          "text": "Jisim kering organisma bertambah menaiki piramid",
+          "textEn": "The dry mass of organisms increases ascending the pyramid"
+        },
+        {
+          "label": "C",
+          "text": "Bilangan organisma berkurang menuruni piramid",
+          "textEn": "The number of organisms decreases descending the pyramid"
+        },
+        {
+          "label": "D",
+          "text": "Saiz organisma berkurang menaiki piramid",
+          "textEn": "The size of organisms decreases ascending the pyramid"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Piramid tenaga mengecil ke atas kerana sebahagian besar tenaga hilang sebagai haba pada setiap aras pemindahan, jadi kandungan tenaga bertambah apabila menuruni piramid. Jawapan: A",
+      "explanations": {
+        "ms": "Piramid tenaga mengecil ke atas kerana sebahagian besar tenaga hilang sebagai haba pada setiap aras pemindahan, jadi kandungan tenaga bertambah apabila menuruni piramid. Jawapan: A",
+        "en": "An energy pyramid narrows upwards because much energy is lost as heat at each transfer level, so the energy content increases as you descend the pyramid. Answer: A",
+        "zh": "能量金字塔越往上越窄，因为每经过一个营养级都有大量能量以热能散失，所以越往下能量越多，A 对。干重与生物量同样向上递减（B 错）；数量一般向上递减，C 把方向说反；体型并不随营养级规律变化（D 错）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 35,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 23 shows an ecological pyramid.\n\nDiagram 23: upright pyramid with four levels; from base to top: grass, then deer and rabbit, then a carnivore, and at the top a large carnivore.\n\nWhich of the following statements is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-36",
+      "questionNo": 36,
+      "questionText": "Jadual 2 menunjukkan keputusan untuk menentukan tahap pencemaran air bagi sampel air yang diambil daripada tiga kawasan yang berbeza di sebatang sungai.\n\nJadual 2: masa untuk melunturkan larutan metilena biru (jam) - kawasan P = 12, kawasan Q = 8, kawasan R = 2.\n\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Proses eutrofikasi berlaku di kawasan P",
+          "textEn": "Eutrophication process occured at area P"
+        },
+        {
+          "label": "B",
+          "text": "Sampel air di kawasan Q mengandungi bahan organik yang paling tinggi",
+          "textEn": "Water sample at area Q contains the highest organic substances"
+        },
+        {
+          "label": "C",
+          "text": "Kandungan oksigen terlarut dalam sampel air di kawasan R adalah paling rendah",
+          "textEn": "The dissolved oxygen content in water sample at area R is the lowest"
+        },
+        {
+          "label": "D",
+          "text": "Tahap keperluan oksigen biokimia (BOD) sampel air di kawasan P adalah paling tinggi",
+          "textEn": "The Biochemical Oxygen Demand (BOD) level of water sample at area P is the highest"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sampel air kawasan R paling cepat melunturkan metilena biru (2 jam) kerana kandungan oksigen terlarut paling rendah; bakteria menggunakan oksigen terlarut untuk menguraikan bahan organik. Jawapan: C",
+      "explanations": {
+        "ms": "Sampel air kawasan R paling cepat melunturkan metilena biru (2 jam) kerana kandungan oksigen terlarut paling rendah; bakteria menggunakan oksigen terlarut untuk menguraikan bahan organik. Jawapan: C",
+        "en": "Water from area R decolourises methylene blue fastest (2 hours) because its dissolved oxygen is lowest, since bacteria use the dissolved oxygen to break down organic matter. Answer: C",
+        "zh": "R 区水样最快使亚甲基蓝褪色（2 小时），说明溶解氧最少——细菌耗氧分解有机物。P 区耗时最长（12 小时）表示溶解氧最充足、污染最轻；B 说 Q 有机物最高、D 说 P 的 BOD 最高，都与数据相反。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 36,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 2 shows the results to determine the level of water pollution for water samples taken from three different areas in a river.\n\nTable 2: time taken to decolourise methylene blue solution (hour) - area P = 12, area Q = 8, area R = 2.\n\nWhich of the following statements is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-37",
+      "questionNo": 37,
+      "questionText": "Rajah 24 menunjukkan satu kacukan monohibrid.\n\nRajah 24: genotip induk TT dan tt; L ditandakan pada dua bulatan yang berlabel T dan t; proses M ditandakan pada anak panah yang menuju ke anak Tt.\n\nApakah yang diwakili oleh L dan proses M?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gamet | Persenyawaan",
+          "textEn": "Gamete | Fertilisation"
+        },
+        {
+          "label": "B",
+          "text": "Gamet | Meiosis",
+          "textEn": "Gamete | Meiosis"
+        },
+        {
+          "label": "C",
+          "text": "Anak | Persenyawaan",
+          "textEn": "Offspring | Fertilisation"
+        },
+        {
+          "label": "D",
+          "text": "Anak | Meiosis",
+          "textEn": "Offspring | Meiosis"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "L mewakili gamet yang membawa satu alel sahaja (T atau t) hasil meiosis; proses M ialah persenyawaan antara gamet T dan t yang menghasilkan anak Tt. Jawapan: A",
+      "explanations": {
+        "ms": "L mewakili gamet yang membawa satu alel sahaja (T atau t) hasil meiosis; proses M ialah persenyawaan antara gamet T dan t yang menghasilkan anak Tt. Jawapan: A",
+        "en": "L represents gametes carrying a single allele each (T or t) formed by meiosis; process M is fertilisation between gametes T and t giving the offspring Tt. Answer: A",
+        "zh": "L 是只带一个等位基因的配子（T 或 t），由减数分裂产生；过程 M 是两个配子结合成合子，即受精（persenyawaan），得到后代 Tt。把 M 说成减数分裂会把‘亲代→配子’与‘配子→合子’两个步骤混淆。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 37,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 24 shows a monohybrid cross.\n\nDiagram 24: parent genotype TT and tt; L is marked on two circles labelled T and t; process M is marked on the arrow leading to offspring Tt.\n\nWhat are represented by L and process M?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-38",
+      "questionNo": 38,
+      "questionText": "Rajah 25 menunjukkan segi empat Punnett untuk mengkaji kacukan dihibrid antara dua pokok kacang soya heterozigot. Dalam kajian genetik pokok kacang soya, kandungan minyak tinggi dan empat biji kacang soya dalam satu lengai diwakili oleh alel dominan, H dan E.\n\nRajah 25: segi empat Punnett 4 x 4 dengan label genotip baris dan lajur HE, He, hE, he.\n\nPeratus anak yang dihasilkan dalam generasi F2 ialah 56.25%, 18.75% dan 6.25%.\n\nAntara yang berikut, genotip manakah mungkin menghasilkan 18.75%?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HHEE, HHee",
+          "textEn": "HHEE, HHee"
+        },
+        {
+          "label": "B",
+          "text": "HHee, Hhee",
+          "textEn": "HHee, Hhee"
+        },
+        {
+          "label": "C",
+          "text": "HhEe, hHEe",
+          "textEn": "HhEe, hHEe"
+        },
+        {
+          "label": "D",
+          "text": "hhee, HHEE",
+          "textEn": "hhee, HHEE"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kacukan dihibrid heterozigot HhEe x HhEe memberi nisbah fenotip 9:3:3:1, iaitu 56.25%:18.75%:18.75%:6.25%. Genotip yang menghasilkan 18.75% ialah yang heterozigot pada satu gen dan homozigot resesif pada gen yang satu lagi: HHee, Hhee, hhEE dan hhEe. Jawapan: B",
+      "explanations": {
+        "ms": "Kacukan dihibrid heterozigot HhEe x HhEe memberi nisbah fenotip 9:3:3:1, iaitu 56.25%:18.75%:18.75%:6.25%. Genotip yang menghasilkan 18.75% ialah yang heterozigot pada satu gen dan homozigot resesif pada gen yang satu lagi: HHee, Hhee, hhEE dan hhEe. Jawapan: B",
+        "en": "A dihybrid cross HhEe x HhEe gives the phenotypic ratio 9:3:3:1, that is 56.25%:18.75%:18.75%:6.25%. Genotypes giving 18.75% are heterozygous at one gene and homozygous recessive at the other: HHee, Hhee, hhEE and hhEe. Answer: B",
+        "zh": "双杂合 HhEe×HhEe 的子二代表型比是 9:3:3:1，即 56.25%:18.75%:18.75%:6.25%。能给出 18.75% 的基因型是一对基因杂合、另一对隐性纯合：HHee、Hhee、hhEE、hhEe。A 和 D 是纯显性或纯隐性组合，C 是双杂合。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 38,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 25 shows Punnett square to study dihybrid cross between two heterozygote soybean plants. In the genetic study of soybean plant, high content of oil and four soybean seeds in a pod represented by dominant alleles, H and E.\n\nDiagram 25: Punnett square 4 x 4 with row and column genotype labels HE, He, hE, he.\n\nThe percentage of offspring produced in F2 generation is 56.25%, 18.75% and 6.25%.\n\nWhich of the following genotype is likely to produce 18.75%?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-39",
+      "questionNo": 39,
+      "questionText": "Jadual 3 menunjukkan faktor persekitaran yang mempengaruhi variasi pada pokok Hydrangea sp.\n\nJadual 3: nilai pH tanah 4 - 5 = bunga biru; 8 - 9 = bunga merah jambu.\n\nSeorang suri rumah mendapati bunga Hydrangea sp. yang ditanam olehnya berwarna putih. Antara yang berikut, bahan manakah yang perlu ditambah untuk mendapatkan bunga berwarna biru dan bunga berwarna merah jambu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air suling | Air kapur",
+          "textEn": "Distilled water | Limewater"
+        },
+        {
+          "label": "B",
+          "text": "Larutan ammonia | Larutan cuka",
+          "textEn": "Ammonium solution | Vinegar solution"
+        },
+        {
+          "label": "C",
+          "text": "Baja foliar | Baja kompos",
+          "textEn": "Foliar fertiliser | Compost fertiliser"
+        },
+        {
+          "label": "D",
+          "text": "Larutan asid hidroklorik | Larutan natrium hidroksida",
+          "textEn": "Hydrochloric acid solution | Sodium hydroxide solution"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jadual 3 menunjukkan bunga biru terbentuk pada pH tanah 4-5 (berasid) dan bunga merah jambu pada pH 8-9 (beralkali). Jadi tanah perlu dijadikan berasid dengan larutan asid hidroklorik untuk bunga biru, dan beralkali dengan larutan natrium hidroksida untuk bunga merah jambu. Jawapan: D",
+      "explanations": {
+        "ms": "Jadual 3 menunjukkan bunga biru terbentuk pada pH tanah 4-5 (berasid) dan bunga merah jambu pada pH 8-9 (beralkali). Jadi tanah perlu dijadikan berasid dengan larutan asid hidroklorik untuk bunga biru, dan beralkali dengan larutan natrium hidroksida untuk bunga merah jambu. Jawapan: D",
+        "en": "Table 3 shows blue flowers at soil pH 4-5 (acidic) and pink flowers at pH 8-9 (alkaline). The soil therefore needs hydrochloric acid solution for blue flowers and sodium hydroxide solution for pink flowers. Answer: D",
+        "zh": "表 3 显示土壤 pH 4–5（酸性）开蓝花、pH 8–9（碱性）开粉红（merah jambu）花。要让花变蓝需加盐酸使土变酸，要变粉红需加氢氧化钠使土变碱。蒸馏水、石灰水、氨水、醋、肥料都不是能定点调节 pH 的药剂。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 39,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 3 shows the environmental factor that influences variation in Hydrangea sp. plant.\n\nTable 3: soil pH value 4 - 5 = blue flower; 8 - 9 = pink flower.\n\nA housewife found that the colour of Hydrangea sp. flower planted by her is white. Which of the following substances need to be added to obtain blue flowers and pink flowers?"
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2022-40",
+      "questionNo": 40,
+      "questionText": "Maklumat berikut adalah mengenai sejenis pencemaran air.\n\nRajah aliran: Tumpahan minyak di laut - Kaedah pembersihan - Laut menjadi bersih\n\nKaedah manakah yang berkesan dan mesra alam sekitar untuk merawat tumpahan minyak tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rawatan penstabilan kimia",
+          "textEn": "Chemical stabilisation treatment"
+        },
+        {
+          "label": "B",
+          "text": "Penghalang fizikal",
+          "textEn": "Physical barrier"
+        },
+        {
+          "label": "C",
+          "text": "Fitoremediasi",
+          "textEn": "Phytoremediation"
+        },
+        {
+          "label": "D",
+          "text": "Bioremediasi",
+          "textEn": "Bioremediation"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bioremediasi menggunakan bakteria (termasuk bakteria transgenik) untuk menguraikan petroleum dalam tumpahan minyak, jadi ia berkesan dan mesra alam berbanding rawatan kimia atau penghalang fizikal. Jawapan: D",
+      "explanations": {
+        "ms": "Bioremediasi menggunakan bakteria (termasuk bakteria transgenik) untuk menguraikan petroleum dalam tumpahan minyak, jadi ia berkesan dan mesra alam berbanding rawatan kimia atau penghalang fizikal. Jawapan: D",
+        "en": "Bioremediation uses bacteria (including transgenic bacteria) to break down the petroleum of an oil spill, so it is effective and environmentally friendly compared with chemical treatment or physical barriers. Answer: D",
+        "zh": "生物修复（bioremediasi）用细菌（包括转基因菌）分解泄漏的原油，既有效又不引入化学药剂，是最环保的清理法。化学稳定剂与物理围栏只是把油沉降或围住；植物修复针对重金属或营养盐，不是原油。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Biologi Kertas 1 (4551/1)",
+        "questionNo": 40,
+        "file": "2022 SPM Biologi K1.pdf",
+        "fileEn": "2022 SPM Biologi K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information is about a type of water pollution.\n\nDiagram: Oil spillage in the sea - Cleaning method - Sea becomes clean\n\nWhich method is effective and environmental friendly to treat the oil spillage?"
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9,
+    14,
+    15,
+    18,
+    22,
+    24,
+    25,
+    26,
+    29,
+    31,
+    32,
+    33
+  ],
+  "omittedNote": "Q1 (Rajah 1, organisma P dan Q tidak dinamakan - perlu dikenal pasti sebagai Amoeba dan Paramecium), Q2 (Rajah 2, hanya bentuk enzim dan substrat tanpa sebarang label atau teks), Q4 (rajah aliran 'Protein - Hidrolisis - R' tidak menyatakan organ Q, dan kunci penerbit (Perut + Asid amino) bercanggah dengan buku teks - tiada pasangan pilihan yang betul sepenuhnya), Q6 (Rajah 4, proses T hanya dapat dibaca daripada bentuk kromosom yang tidak berlabel), Q8 (Rajah 6, spesies tumbuhan dalam sawah banjir tidak dinamakan - perlu dikenal pasti sebagai padi), Q9 (Rajah 7, sisa biologi hanya dapat dikenal pasti daripada gambar, dan pilihan C dan D kedua-duanya boleh dipertahankan), Q14 (Rajah 8, injap sabit tidak berlabel - jenis salur darah mesti dikenal pasti dahulu), Q15 (hanya tiga pilihan A, B, C dicetak pada kertas asal - tiada pilihan D), Q18 (Rajah 10, penunjuk Y tidak berlabel - kelenjar tiroid mesti ditemui pada rajah badan), Q22 (Rajah 12, peringkat Z tidak berlabel - mesti dikenal pasti sebagai larva daripada kitaran hidup), Q24 (Rajah 13, hanya 'Tisu W' yang berlabel - tisu itu mesti dikenal pasti sebagai kambium), Q25 (Rajah 14, dua lengkung pertumbuhan tanpa nilai bercetak - jawapan bergantung pada bentuk lengkung), Q26 (Rajah 15, penunjuk Z ke struktur kloroplas tanpa nama), Q29 (Rajah 18, K dan L adalah kedudukan dalam keratan rentas tanpa nama tisu - xilem mesti dikenal pasti melalui kedudukan), Q31 (Rajah 20, arah lengkok akar mesti dibaca daripada gambar tanpa label), Q32 (Rajah 21, penunjuk M ke dalam ovari tanpa nama - nukleus triploid mesti dikenal pasti), Q33 (Rajah 22, penunjuk V ke struktur tumbuhan xerofit tanpa nama - duri mesti dikenal pasti). For every one of these the answer depends on identifying or locating an unlabelled structure, organism or stage, or on a printed option set that is defective, so no faithful text form exists.",
+  "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. Kesemua 23 soalan yang dimasukkan dipadankan dengan kunci itu (23/23). The answer key and reference explanations come from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 23 retained questions were matched against it (23/23).",
+  "verbatimSource": "2022 SPM Biologi Kertas 1 (4551/1), 12 halaman (594x840). PDF ini mempunyai lapisan teks OCR 31 283 aksara yang kualitinya rendah (contoh: 'PHLAJARAN', 'Viisking', 'Tlable'), jadi stem dan pilihan Melayu ditranskrip semula daripada imej halaman 200-300 dpi dan lapisan OCR hanya digunakan sebagai bantuan bacaan. The PDF carries a low-quality OCR text layer, so stems/options were transcribed from 200-300 dpi page renders, using the OCR layer only as a reading aid.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p019-p022 (blok Kertas 1 2022; Kertas 2 bermula p023) - jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan."
+}

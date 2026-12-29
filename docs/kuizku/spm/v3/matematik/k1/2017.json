@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2017,
+  "questionCount": 27,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-01",
+      "questionNo": 1,
+      "questionText": "Bundarkan 0.02886 betul kepada tiga angka bererti.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.028"
+        },
+        {
+          "label": "B",
+          "text": "0.029"
+        },
+        {
+          "label": "C",
+          "text": "0.0288"
+        },
+        {
+          "label": "D",
+          "text": "0.0289"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Angka bererti ketiga bagi 0.02886 ialah 8, dan digit selepasnya ialah 6. Oleh sebab 6 lebih besar daripada 5, tambah 1 kepada 8 dan hasilnya 0.0289. Pilihan 0.028 dan 0.029 hanya dua angka bererti, manakala 0.0288 ialah empat angka bererti. Jawapan: D",
+      "explanations": {
+        "ms": "Angka bererti ketiga bagi 0.02886 ialah 8, dan digit selepasnya ialah 6. Oleh sebab 6 lebih besar daripada 5, tambah 1 kepada 8 dan hasilnya 0.0289. Pilihan 0.028 dan 0.029 hanya dua angka bererti, manakala 0.0288 ialah empat angka bererti. Jawapan: D",
+        "en": "The third significant figure of 0.02886 is 8 and the next digit is 6. Since 6 is greater than 5, add 1 to 8, giving 0.0289. The choices 0.028 and 0.029 keep only two significant figures, and 0.0288 keeps four. Answer: D",
+        "zh": "0.02886 的第三位 angka bererti 是 8，其后一位是 6，因为 6 大于 5，所以向 8 进 1，得 0.0289。0.028 与 0.029 只有两位 angka bererti，0.0288 则是四位。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-02",
+      "questionNo": 2,
+      "questionText": "Niesha membawa sebuah kotak yang mempunyai isi padu 0.00825 m³. Ungkapkan isi padu kotak itu dalam bentuk piawai.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.825 × 10⁻² m³"
+        },
+        {
+          "label": "B",
+          "text": "0.825 × 10² m³"
+        },
+        {
+          "label": "C",
+          "text": "8.25 × 10⁻³ m³"
+        },
+        {
+          "label": "D",
+          "text": "8.25 × 10³ m³"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Titik perpuluhan digerakkan tiga tempat ke kanan supaya mantissa berada antara 1 dan 10: 0.00825 = 8.25 × 10⁻³ m³. 0.825 × 10⁻² m³ sama nilainya tetapi mantissa 0.825 bukan bentuk piawai; 8.25 × 10³ m³ pula terlalu besar. Jawapan: C",
+      "explanations": {
+        "ms": "Titik perpuluhan digerakkan tiga tempat ke kanan supaya mantissa berada antara 1 dan 10: 0.00825 = 8.25 × 10⁻³ m³. 0.825 × 10⁻² m³ sama nilainya tetapi mantissa 0.825 bukan bentuk piawai; 8.25 × 10³ m³ pula terlalu besar. Jawapan: C",
+        "en": "Move the decimal point three places to the right so that the mantissa lies between 1 and 10: 0.00825 = 8.25 × 10⁻³ m³. The value 0.825 × 10⁻² m³ is equal in size but 0.825 is not a standard-form mantissa, and 8.25 × 10³ m³ is far too large. Answer: C",
+        "zh": "把小数点向右移三位，使 mantissa 落在 1 与 10 之间：0.00825 = 8.25 × 10⁻³ m³。0.825 × 10⁻² m³ 数值虽同，但 0.825 不是 bentuk piawai 的 mantissa；8.25 × 10³ m³ 则太大。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-03",
+      "questionNo": 3,
+      "questionText": "Ungkapkan 20210/5 dalam bentuk piawai.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.4042 × 10⁻⁴"
+        },
+        {
+          "label": "B",
+          "text": "0.4042 × 10⁴"
+        },
+        {
+          "label": "C",
+          "text": "4.042 × 10⁻³"
+        },
+        {
+          "label": "D",
+          "text": "4.042 × 10³"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kira 20210/5 = 4042 dahulu, kemudian tulis dalam bentuk piawai: 4042 = 4.042 × 10³. Pilihan 0.4042 × 10⁴ dan 4.042 × 10⁻³ tidak sama nilainya dengan 4042. Jawapan: D",
+      "explanations": {
+        "ms": "Kira 20210/5 = 4042 dahulu, kemudian tulis dalam bentuk piawai: 4042 = 4.042 × 10³. Pilihan 0.4042 × 10⁴ dan 4.042 × 10⁻³ tidak sama nilainya dengan 4042. Jawapan: D",
+        "en": "First 20210/5 = 4042, then write it in standard form: 4042 = 4.042 × 10³. The choices 0.4042 × 10⁴ and 4.042 × 10⁻³ do not equal 4042. Answer: D",
+        "zh": "先算 20210/5 = 4042，再写成 bentuk piawai：4042 = 4.042 × 10³。0.4042 × 10⁴ 与 4.042 × 10⁻³ 的数值都不等于 4042。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-04",
+      "questionNo": 4,
+      "questionText": "Jarak planet Zuhal dari Matahari ialah 1.43 × 10⁹ km. Jika kelajuan cahaya ialah 3 × 10⁸ m s⁻¹, berapakah tempoh masa, dalam saat, yang diperlukan oleh cahaya untuk bergerak dari Matahari ke planet Zuhal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.77 × 10³"
+        },
+        {
+          "label": "B",
+          "text": "4.77 × 10¹"
+        },
+        {
+          "label": "C",
+          "text": "2.10 × 10⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "2.10 × 10⁻⁴"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tukar jarak kepada meter dahulu: 1.43 × 10⁹ km = 1.43 × 10¹² m. Masa = jarak ÷ kelajuan = (1.43 × 10¹²)/(3 × 10⁸) = 0.477 × 10⁴ = 4.77 × 10³ saat. Jawapan: A",
+      "explanations": {
+        "ms": "Tukar jarak kepada meter dahulu: 1.43 × 10⁹ km = 1.43 × 10¹² m. Masa = jarak ÷ kelajuan = (1.43 × 10¹²)/(3 × 10⁸) = 0.477 × 10⁴ = 4.77 × 10³ saat. Jawapan: A",
+        "en": "Convert the distance to metres first: 1.43 × 10⁹ km = 1.43 × 10¹² m. Time = distance ÷ speed = (1.43 × 10¹²)/(3 × 10⁸) = 0.477 × 10⁴ = 4.77 × 10³ seconds. Answer: A",
+        "zh": "先把距离换成米：1.43 × 10⁹ km = 1.43 × 10¹² m。masa = jarak ÷ kelajuan = (1.43 × 10¹²)/(3 × 10⁸) = 0.477 × 10⁴ = 4.77 × 10³ saat。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-05",
+      "questionNo": 5,
+      "questionText": "Diberi bahawa 1m11₅ = 181₁₀, cari nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Nilai 1m11₅ = 1×5³ + m×5² + 1×5 + 1 = 125 + 25m + 6 = 131 + 25m. Diberi sama dengan 181, maka 25m = 50 dan m = 2. Jawapan: B",
+      "explanations": {
+        "ms": "Nilai 1m11₅ = 1×5³ + m×5² + 1×5 + 1 = 125 + 25m + 6 = 131 + 25m. Diberi sama dengan 181, maka 25m = 50 dan m = 2. Jawapan: B",
+        "en": "The value 1m11₅ = 1×5³ + m×5² + 1×5 + 1 = 125 + 25m + 6 = 131 + 25m. It equals 181, so 25m = 50 and m = 2. Answer: B",
+        "zh": "1m11₅ 的 nilai = 1×5³ + m×5² + 1×5 + 1 = 125 + 25m + 6 = 131 + 25m。已知等于 181，所以 25m = 50，m = 2。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-06",
+      "questionNo": 6,
+      "questionText": "Hitung beza antara 11011101₂ dan 1000110₂.",
+      "options": [
+        {
+          "label": "A",
+          "text": "101101001₂"
+        },
+        {
+          "label": "B",
+          "text": "10010111₂"
+        },
+        {
+          "label": "C",
+          "text": "1010111₂"
+        },
+        {
+          "label": "D",
+          "text": "1010001₂"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tukar ke asas sepuluh: 11011101₂ = 128 + 64 + 16 + 8 + 4 + 1 = 221 dan 1000110₂ = 64 + 4 + 2 = 70. Beza = 221 − 70 = 151. Dalam asas dua, 151 = 10010111₂. Jawapan: B",
+      "explanations": {
+        "ms": "Tukar ke asas sepuluh: 11011101₂ = 128 + 64 + 16 + 8 + 4 + 1 = 221 dan 1000110₂ = 64 + 4 + 2 = 70. Beza = 221 − 70 = 151. Dalam asas dua, 151 = 10010111₂. Jawapan: B",
+        "en": "Convert to base ten: 11011101₂ = 128 + 64 + 16 + 8 + 4 + 1 = 221 and 1000110₂ = 64 + 4 + 2 = 70. The difference is 221 − 70 = 151, and 151 = 10010111₂. Answer: B",
+        "zh": "换成 asas sepuluh：11011101₂ = 128 + 64 + 16 + 8 + 4 + 1 = 221，1000110₂ = 64 + 4 + 2 = 70。beza = 221 − 70 = 151，而 151 = 10010111₂。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-13",
+      "questionNo": 13,
+      "questionText": "Rajah 5: bulatan unit berpusat O, dengan titik P(−0.707, 0.707) dan titik Q(0.5, −0.866) pada lilitan bulatan itu. Cari nilai sudut bagi sektor minor POQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "150°"
+        },
+        {
+          "label": "B",
+          "text": "165°"
+        },
+        {
+          "label": "C",
+          "text": "180°"
+        },
+        {
+          "label": "D",
+          "text": "195°"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Titik P(−0.707, 0.707) berada di sukuan kedua, jadi tan 0.707/0.707 = 1 memberi sudut 45° dari paksi-x negatif, iaitu 135°. Titik Q(0.5, −0.866) memberi tan 0.866/0.5 = 1.732, iaitu 60° di bawah paksi-x, bersamaan 300°. Sudut sektor minor POQ = 360° − 135° − 60° = 165°. Jawapan: B",
+      "explanations": {
+        "ms": "Titik P(−0.707, 0.707) berada di sukuan kedua, jadi tan 0.707/0.707 = 1 memberi sudut 45° dari paksi-x negatif, iaitu 135°. Titik Q(0.5, −0.866) memberi tan 0.866/0.5 = 1.732, iaitu 60° di bawah paksi-x, bersamaan 300°. Sudut sektor minor POQ = 360° − 135° − 60° = 165°. Jawapan: B",
+        "en": "P(−0.707, 0.707) lies in the second quadrant, and tan 0.707/0.707 = 1 gives 45° from the negative x-axis, i.e. 135°. Q(0.5, −0.866) gives tan 0.866/0.5 = 1.732, i.e. 60° below the x-axis, which is 300°. The minor sector POQ = 360° − 135° − 60° = 165°. Answer: B",
+        "zh": "P(−0.707, 0.707) 在 sukuan kedua，tan 0.707/0.707 = 1 表示距负 x 轴 45°，即 135°；Q(0.5, −0.866) 的 tan 0.866/0.5 = 1.732，即 x 轴下方 60°，等于 300°。sektor minor POQ = 360° − 135° − 60° = 165°。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 13,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-18",
+      "questionNo": 18,
+      "questionText": "Sebuah kapal terbang berlepas dari Q dan terbang arah utara menuju ke Kutub Utara. Jarak dari Q ke Kutub Utara ialah 6 300 batu nautika. Cari latitud bagi Q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "15°N / 15°U"
+        },
+        {
+          "label": "B",
+          "text": "15°E / 15°T"
+        },
+        {
+          "label": "C",
+          "text": "15°S / 15°S"
+        },
+        {
+          "label": "D",
+          "text": "15°W / 15°B"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Setiap darjah latitud bersamaan 60 batu nautika, jadi 6 300 ÷ 60 = 105°. Bergerak 105° dari Q ke arah utara hingga Kutub Utara bermakna Q berada 15° selatan Khatulistiwa. Latitud = 15°S. Jawapan: C",
+      "explanations": {
+        "ms": "Setiap darjah latitud bersamaan 60 batu nautika, jadi 6 300 ÷ 60 = 105°. Bergerak 105° dari Q ke arah utara hingga Kutub Utara bermakna Q berada 15° selatan Khatulistiwa. Latitud = 15°S. Jawapan: C",
+        "en": "One degree of latitude equals 60 nautical miles, so 6 300 ÷ 60 = 105°. Travelling 105° north from Q to the North Pole means Q lies 15° south of the Equator, so the latitude is 15°S. Answer: C",
+        "zh": "每 1° latitud 等于 60 batu nautika，所以 6 300 ÷ 60 = 105°。从 Q 一路向北走 105° 才到 Kutub Utara，说明 Q 位于 khatulistiwa 以南 15°，latitud = 15°S。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-19",
+      "questionNo": 19,
+      "questionText": "(p − q)(p + q) − (p + q)² =",
+      "options": [
+        {
+          "label": "A",
+          "text": "−2pq − 2q²"
+        },
+        {
+          "label": "B",
+          "text": "2pq − 2q²"
+        },
+        {
+          "label": "C",
+          "text": "−2q²"
+        },
+        {
+          "label": "D",
+          "text": "2pq"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kembangkan dahulu: (p − q)(p + q) = p² − q² dan (p + q)² = p² + 2pq + q². Tolak: p² − q² − p² − 2pq − q² = −2pq − 2q². Jawapan: A",
+      "explanations": {
+        "ms": "Kembangkan dahulu: (p − q)(p + q) = p² − q² dan (p + q)² = p² + 2pq + q². Tolak: p² − q² − p² − 2pq − q² = −2pq − 2q². Jawapan: A",
+        "en": "Expand first: (p − q)(p + q) = p² − q² and (p + q)² = p² + 2pq + q². Subtract: p² − q² − p² − 2pq − q² = −2pq − 2q². Answer: A",
+        "zh": "先展开：(p − q)(p + q) = p² − q²，(p + q)² = p² + 2pq + q²。相减得 p² − q² − p² − 2pq − q² = −2pq − 2q²。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-20",
+      "questionNo": 20,
+      "questionText": "Ungkapkan 1/(h − r) − 2h/(h² − r²) sebagai satu pecahan tunggal dalam bentuk termudah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(−h + r)/(h² − r²)"
+        },
+        {
+          "label": "B",
+          "text": "(−h − r)/(h² − r²)"
+        },
+        {
+          "label": "C",
+          "text": "(h² − r² − 2h)/(h² − r²)"
+        },
+        {
+          "label": "D",
+          "text": "(−h² − r² + 2hr)/(h² − r²)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Samakan penyebut kepada h² − r² = (h − r)(h + r): (h + r)/(h² − r²) − 2h/(h² − r²) = (r − h)/(h² − r²). Oleh sebab r − h = −(h − r), pecahan ini memudahkan kepada −1/(h + r), yang juga sama dengan (−h + r)/(h² − r²). Jawapan: A",
+      "explanations": {
+        "ms": "Samakan penyebut kepada h² − r² = (h − r)(h + r): (h + r)/(h² − r²) − 2h/(h² − r²) = (r − h)/(h² − r²). Oleh sebab r − h = −(h − r), pecahan ini memudahkan kepada −1/(h + r), yang juga sama dengan (−h + r)/(h² − r²). Jawapan: A",
+        "en": "Put both terms over h² − r² = (h − r)(h + r): (h + r)/(h² − r²) − 2h/(h² − r²) = (r − h)/(h² − r²). Since r − h = −(h − r), this simplifies to −1/(h + r), which equals (−h + r)/(h² − r²). Answer: A",
+        "zh": "通分到 h² − r² = (h − r)(h + r)：(h + r)/(h² − r²) − 2h/(h² − r²) = (r − h)/(h² − r²)。因为 r − h = −(h − r)，可约成 −1/(h + r)，也就是 (−h + r)/(h² − r²)。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-21",
+      "questionNo": 21,
+      "questionText": "Diberi bahawa (3r² + p)/2 = 2(3 + 4p), ungkapkan p dalam sebutan r.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = (r² + 4)/5"
+        },
+        {
+          "label": "B",
+          "text": "p = (r² − 4)/5"
+        },
+        {
+          "label": "C",
+          "text": "p = (3r² − 12)/17"
+        },
+        {
+          "label": "D",
+          "text": "p = (3r² + 12)/17"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Darab kedua-dua ruas dengan 2: 3r² + p = 12 + 16p. Kumpulkan p: 3r² − 12 = 15p, maka p = (3r² − 12)/15 = (r² − 4)/5. Jawapan: B",
+      "explanations": {
+        "ms": "Darab kedua-dua ruas dengan 2: 3r² + p = 12 + 16p. Kumpulkan p: 3r² − 12 = 15p, maka p = (3r² − 12)/15 = (r² − 4)/5. Jawapan: B",
+        "en": "Multiply both sides by 2: 3r² + p = 12 + 16p. Collect p: 3r² − 12 = 15p, so p = (3r² − 12)/15 = (r² − 4)/5. Answer: B",
+        "zh": "两边乘 2：3r² + p = 12 + 16p。移项集 p：3r² − 12 = 15p，所以 p = (3r² − 12)/15 = (r² − 4)/5。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-22",
+      "questionNo": 22,
+      "questionText": "Rajah 9: segi empat tepat PQRS dengan PS = x cm. Segi empat itu dibentuk menggunakan seutas dawai yang panjangnya (48 + x) cm. Panjang PQ ialah 3 cm lebih daripada PS. Cari nilai x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.6"
+        },
+        {
+          "label": "B",
+          "text": "10.8"
+        },
+        {
+          "label": "C",
+          "text": "14.0"
+        },
+        {
+          "label": "D",
+          "text": "16.0"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perimeter = 48 + x dan perimeter segi empat tepat = 2(PQ + PS). Dengan PQ = x + 3: 2(x + 3 + x) = 48 + x, iaitu 4x + 6 = 48 + x, maka 3x = 42 dan x = 14.0. Jawapan: C",
+      "explanations": {
+        "ms": "Perimeter = 48 + x dan perimeter segi empat tepat = 2(PQ + PS). Dengan PQ = x + 3: 2(x + 3 + x) = 48 + x, iaitu 4x + 6 = 48 + x, maka 3x = 42 dan x = 14.0. Jawapan: C",
+        "en": "Perimeter = 48 + x, and for a rectangle perimeter = 2(PQ + PS). With PQ = x + 3: 2(x + 3 + x) = 48 + x, that is 4x + 6 = 48 + x, so 3x = 42 and x = 14.0. Answer: C",
+        "zh": "perimeter = 48 + x，而 segi empat tepat 的 perimeter = 2(PQ + PS)。取 PQ = x + 3：2(x + 3 + x) = 48 + x，即 4x + 6 = 48 + x，得 3x = 42，x = 14.0。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 22,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-23",
+      "questionNo": 23,
+      "questionText": "Diberi bahawa n = (3⁻² × 81^¾), cari nilai n².",
+      "options": [
+        {
+          "label": "A",
+          "text": "18"
+        },
+        {
+          "label": "B",
+          "text": "9"
+        },
+        {
+          "label": "C",
+          "text": "−6"
+        },
+        {
+          "label": "D",
+          "text": "−9"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "81^¾ = (81^(1/4))³ = 3³ = 27. Maka n = 3⁻² × 27 = 3⁻² × 3³ = 3¹ = 3, dan n² = 3² = 9. Jawapan: B",
+      "explanations": {
+        "ms": "81^¾ = (81^(1/4))³ = 3³ = 27. Maka n = 3⁻² × 27 = 3⁻² × 3³ = 3¹ = 3, dan n² = 3² = 9. Jawapan: B",
+        "en": "81^¾ = (81^(1/4))³ = 3³ = 27. Then n = 3⁻² × 27 = 3⁻² × 3³ = 3¹ = 3, so n² = 3² = 9. Answer: B",
+        "zh": "81^¾ = (81^(1/4))³ = 3³ = 27。于是 n = 3⁻² × 27 = 3⁻² × 3³ = 3¹ = 3，n² = 3² = 9。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-24",
+      "questionNo": 24,
+      "questionText": "Permudahkan: [ (r¹⁰ × (4s⁸)^½) / (r¹⁶ s²⁴)^¼ ]³",
+      "options": [
+        {
+          "label": "A",
+          "text": "4s⁶/r²"
+        },
+        {
+          "label": "B",
+          "text": "8r⁶/s⁶"
+        },
+        {
+          "label": "C",
+          "text": "8r¹⁸/s⁶"
+        },
+        {
+          "label": "D",
+          "text": "64/(r¹⁸ s⁶)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "(4s⁸)^½ = 2s⁴ dan (r¹⁶ s²⁴)^¼ = r⁴ s⁶. Pecahan menjadi (r¹⁰ × 2s⁴)/(r⁴ s⁶) = 2r⁶/s². Kuasa tiga: (2r⁶/s²)³ = 8r¹⁸/s⁶. Jawapan: C",
+      "explanations": {
+        "ms": "(4s⁸)^½ = 2s⁴ dan (r¹⁶ s²⁴)^¼ = r⁴ s⁶. Pecahan menjadi (r¹⁰ × 2s⁴)/(r⁴ s⁶) = 2r⁶/s². Kuasa tiga: (2r⁶/s²)³ = 8r¹⁸/s⁶. Jawapan: C",
+        "en": "(4s⁸)^½ = 2s⁴ and (r¹⁶ s²⁴)^¼ = r⁴ s⁶. The fraction becomes (r¹⁰ × 2s⁴)/(r⁴ s⁶) = 2r⁶/s². Cubing gives (2r⁶/s²)³ = 8r¹⁸/s⁶. Answer: C",
+        "zh": "(4s⁸)^½ = 2s⁴，(r¹⁶ s²⁴)^¼ = r⁴ s⁶。括号内化为 (r¹⁰ × 2s⁴)/(r⁴ s⁶) = 2r⁶/s²，再立方得 (2r⁶/s²)³ = 8r¹⁸/s⁶。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 24,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-25",
+      "questionNo": 25,
+      "questionText": "Selesaikan: 4m − 3 ≤ 13 + 6m",
+      "options": [
+        {
+          "label": "A",
+          "text": "m ≥ −8"
+        },
+        {
+          "label": "B",
+          "text": "m ≤ −8"
+        },
+        {
+          "label": "C",
+          "text": "m ≥ 8"
+        },
+        {
+          "label": "D",
+          "text": "m ≤ 8"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Susun semula: 4m − 6m ≤ 13 + 3, iaitu −2m ≤ 16. Membahagi dengan −2 membalikkan tanda ketaksamaan, jadi m ≥ −8. Jawapan: A",
+      "explanations": {
+        "ms": "Susun semula: 4m − 6m ≤ 13 + 3, iaitu −2m ≤ 16. Membahagi dengan −2 membalikkan tanda ketaksamaan, jadi m ≥ −8. Jawapan: A",
+        "en": "Rearrange: 4m − 6m ≤ 13 + 3, that is −2m ≤ 16. Dividing by −2 reverses the inequality, so m ≥ −8. Answer: A",
+        "zh": "移项并合并同类项：4m − 6m ≤ 13 + 3，即 −2m ≤ 16。两边除以 −2 时不等号必须翻转，所以 m ≥ −8；选项 B 是没有翻转导致的错解。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 25,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-26",
+      "questionNo": 26,
+      "questionText": "Senaraikan semua integer y yang memuaskan kedua-dua ketaksamaan linear serentak y/2 − 7 ≥ −9 dan 1 − 3y > 6.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−3, −2"
+        },
+        {
+          "label": "B",
+          "text": "−4, −3, −2"
+        },
+        {
+          "label": "C",
+          "text": "−4, −3, −2, −1"
+        },
+        {
+          "label": "D",
+          "text": "−3, −2, −1, 0, 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ketaksamaan pertama: y/2 ≥ −2, jadi y ≥ −4. Kedua: −3y > 5, jadi y < −5/3 ≈ −1.67. Integer yang memenuhi kedua-duanya ialah −4, −3, −2. Jawapan: B",
+      "explanations": {
+        "ms": "Ketaksamaan pertama: y/2 ≥ −2, jadi y ≥ −4. Kedua: −3y > 5, jadi y < −5/3 ≈ −1.67. Integer yang memenuhi kedua-duanya ialah −4, −3, −2. Jawapan: B",
+        "en": "First inequality: y/2 ≥ −2, so y ≥ −4. Second: −3y > 5, so y < −5/3 ≈ −1.67. The integers satisfying both are −4, −3, −2. Answer: B",
+        "zh": "第一个 ketaksamaan：y/2 ≥ −2，得 y ≥ −4；第二个：−3y > 5，得 y < −5/3 ≈ −1.67。同时成立的 integer 只有 −4, −3, −2。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 26,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-27",
+      "questionNo": 27,
+      "questionText": "Diberi suatu set nombor 4, 6, 8, 9, x, y, 17, 21, 22 dan 23 disusun mengikut turutan menaik dan mempunyai min 14. Tentukan median.",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "15"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Min 14 bagi 10 nombor bermakna jumlah = 140. Nombor yang diketahui berjumlah 110, jadi x + y = 30. Kedudukan kelima dan keenam ialah x dan y, maka median = (x + y)/2 = 30/2 = 15. Jawapan: B",
+      "explanations": {
+        "ms": "Min 14 bagi 10 nombor bermakna jumlah = 140. Nombor yang diketahui berjumlah 110, jadi x + y = 30. Kedudukan kelima dan keenam ialah x dan y, maka median = (x + y)/2 = 30/2 = 15. Jawapan: B",
+        "en": "A mean of 14 over 10 numbers gives a total of 140. The known numbers add to 110, so x + y = 30. The fifth and sixth values are x and y, so the median is (x + y)/2 = 30/2 = 15. Answer: B",
+        "zh": "10 个数的 min 为 14，总和 = 140；已知数字合计 110，所以 x + y = 30。第五、第六位正好是 x 与 y，median = (x + y)/2 = 30/2 = 15。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-29",
+      "questionNo": 29,
+      "questionText": "Rajah 11: piktograf bilangan kereta yang dikeluarkan oleh sebuah kilang — April 4 ikon kereta (setiap ikon mewakili 30 buah kereta) | Mei kosong | Jun kosong. Sebanyak 240 buah kereta telah dikeluarkan dalam masa tiga bulan tersebut. Bilangan kereta yang dikeluarkan pada bulan Mei adalah tiga kali bilangan kereta yang dikeluarkan pada bulan Jun. Berapakah bilangan kereta yang dikeluarkan pada bulan Mei?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30"
+        },
+        {
+          "label": "B",
+          "text": "60"
+        },
+        {
+          "label": "C",
+          "text": "80"
+        },
+        {
+          "label": "D",
+          "text": "90"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "April menunjukkan 4 ikon, iaitu 4 × 30 = 120 buah kereta. Baki 240 − 120 = 120 dibahagi antara Jun (x) dan Mei (3x): 4x = 120, x = 30, maka Mei = 3 × 30 = 90. Jawapan: D",
+      "explanations": {
+        "ms": "April menunjukkan 4 ikon, iaitu 4 × 30 = 120 buah kereta. Baki 240 − 120 = 120 dibahagi antara Jun (x) dan Mei (3x): 4x = 120, x = 30, maka Mei = 3 × 30 = 90. Jawapan: D",
+        "en": "April shows 4 icons, that is 4 × 30 = 120 cars. The remaining 240 − 120 = 120 is split between June (x) and May (3x): 4x = 120, x = 30, so May = 3 × 30 = 90. Answer: D",
+        "zh": "April 有 4 个 ikon，即 4 × 30 = 120 辆车；余下 240 − 120 = 120 由 Jun（x）与 Mei（3x）分：4x = 120，x = 30，所以 Mei = 3 × 30 = 90。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-30",
+      "questionNo": 30,
+      "questionText": "Jadual 1: masa yang diambil oleh 50 murid untuk sampai ke sekolah — 5–9 minit: 14 murid | 10–14 minit: 8 murid | 15–19 minit: 10 murid | 20–24 minit: 6 murid | 25–29 minit: 12 murid. Hitung min.",
+      "options": [
+        {
+          "label": "A",
+          "text": "14.4"
+        },
+        {
+          "label": "B",
+          "text": "16.4"
+        },
+        {
+          "label": "C",
+          "text": "17.0"
+        },
+        {
+          "label": "D",
+          "text": "18.4"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gunakan titik tengah setiap kelas: 7, 12, 17, 22, 27. Jumlah fx = 14×7 + 8×12 + 10×17 + 6×22 + 12×27 = 98 + 96 + 170 + 132 + 324 = 820. Min = 820/50 = 16.4. Jawapan: B",
+      "explanations": {
+        "ms": "Gunakan titik tengah setiap kelas: 7, 12, 17, 22, 27. Jumlah fx = 14×7 + 8×12 + 10×17 + 6×22 + 12×27 = 98 + 96 + 170 + 132 + 324 = 820. Min = 820/50 = 16.4. Jawapan: B",
+        "en": "Use the midpoint of each class: 7, 12, 17, 22, 27. Total fx = 14×7 + 8×12 + 10×17 + 6×22 + 12×27 = 98 + 96 + 170 + 132 + 324 = 820. Mean = 820/50 = 16.4. Answer: B",
+        "zh": "取每组的 titik tengah：7, 12, 17, 22, 27。fx 合计 = 14×7 + 8×12 + 10×17 + 6×22 + 12×27 = 98 + 96 + 170 + 132 + 324 = 820，min = 820/50 = 16.4。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-31",
+      "questionNo": 31,
+      "questionText": "Rajah 12: graf pada suatu satah Cartes — satu lengkung melalui (−1, 0), (0, 1) dan (1, 0), menghala ke bawah dan simetri pada paksi-y. Antara berikut, yang manakah persamaan bagi graf itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = x² + 1"
+        },
+        {
+          "label": "B",
+          "text": "y = −x² + 1"
+        },
+        {
+          "label": "C",
+          "text": "y = x³ + 1"
+        },
+        {
+          "label": "D",
+          "text": "y = −x³ + 1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lengkung melalui (0, 1) dan menyentuh paksi-x di (−1, 0) dan (1, 0), menghala ke bawah, jadi persamaannya berbentuk y = −x² + 1. Ganti x = 0 memberi 1 dan x = ±1 memberi 0. Jawapan: B",
+      "explanations": {
+        "ms": "Lengkung melalui (0, 1) dan menyentuh paksi-x di (−1, 0) dan (1, 0), menghala ke bawah, jadi persamaannya berbentuk y = −x² + 1. Ganti x = 0 memberi 1 dan x = ±1 memberi 0. Jawapan: B",
+        "en": "The curve passes through (0, 1) and meets the x-axis at (−1, 0) and (1, 0), opening downwards, so its equation is y = −x² + 1. Substituting x = 0 gives 1, and x = ±1 gives 0. Answer: B",
+        "zh": "曲线过 (0, 1)，在 (−1, 0) 与 (1, 0) 处与 paksi-x 相交，开口向下，所以 persamaan 是 y = −x² + 1。代 x = 0 得 1，代 x = ±1 得 0。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 31,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-34",
+      "questionNo": 34,
+      "questionText": "Rajah 15: dua garis lurus PQ dan PT pada suatu satah Cartes — PT memotong paksi-y di P dan paksi-x di T, manakala PQ memotong paksi-x di Q. P berada pada paksi-y. Diberi bahawa persamaan garis lurus PT ialah y = x + 5 dan koordinat titik Q ialah (4, 0). Cari kecerunan PQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−5/4"
+        },
+        {
+          "label": "B",
+          "text": "−4/5"
+        },
+        {
+          "label": "C",
+          "text": "4/5"
+        },
+        {
+          "label": "D",
+          "text": "5/4"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "PT: y = x + 5 memotong paksi-y di P(0, 5). Dengan Q(4, 0), kecerunan PQ = (0 − 5)/(4 − 0) = −5/4. Jawapan: A",
+      "explanations": {
+        "ms": "PT: y = x + 5 memotong paksi-y di P(0, 5). Dengan Q(4, 0), kecerunan PQ = (0 − 5)/(4 − 0) = −5/4. Jawapan: A",
+        "en": "PT: y = x + 5 meets the y-axis at P(0, 5). With Q(4, 0), the gradient of PQ is (0 − 5)/(4 − 0) = −5/4. Answer: A",
+        "zh": "PT：y = x + 5 与 paksi-y 交于 P(0, 5)。配合 Q(4, 0)，PQ 的 kecerunan = (0 − 5)/(4 − 0) = −5/4。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-35",
+      "questionNo": 35,
+      "questionText": "Rajah 16: garis lurus MN memotong paksi-x di (−10, 0) dan titik N ialah (−2, −4). Cari pintasan-y bagi garis lurus MN.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−10"
+        },
+        {
+          "label": "B",
+          "text": "−8"
+        },
+        {
+          "label": "C",
+          "text": "−5"
+        },
+        {
+          "label": "D",
+          "text": "−3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kecerunan MN = (−4 − 0)/(−2 − (−10)) = −4/8 = −1/2. Guna M(−10, 0): 0 = (−1/2)(−10) + c, jadi 0 = 5 + c dan c = −5. Pintasan-y ialah −5. Jawapan: C",
+      "explanations": {
+        "ms": "Kecerunan MN = (−4 − 0)/(−2 − (−10)) = −4/8 = −1/2. Guna M(−10, 0): 0 = (−1/2)(−10) + c, jadi 0 = 5 + c dan c = −5. Pintasan-y ialah −5. Jawapan: C",
+        "en": "Gradient of MN = (−4 − 0)/(−2 − (−10)) = −4/8 = −1/2. Using M(−10, 0): 0 = (−1/2)(−10) + c, so 0 = 5 + c and c = −5. The y-intercept is −5. Answer: C",
+        "zh": "MN 的 kecerunan = (−4 − 0)/(−2 − (−10)) = −4/8 = −1/2。用 M(−10, 0)：0 = (−1/2)(−10) + c，即 0 = 5 + c，c = −5，pintasan-y 为 −5。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-36",
+      "questionNo": 36,
+      "questionText": "Seramai 240 calon telah lulus dalam temuduga bagi jawatan pembantu perubatan, jururawat dan pembantu farmasi. Sebanyak 60 calon telah dilantik sebagai pembantu perubatan. Kebarangkalian memilih seorang pembantu farmasi daripada kumpulan itu ialah 1/6. Hitung bilangan jururawat.",
+      "options": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "140"
+        },
+        {
+          "label": "C",
+          "text": "150"
+        },
+        {
+          "label": "D",
+          "text": "180"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pembantu farmasi = 240 × 1/6 = 40 orang. Jururawat = 240 − 60 − 40 = 140 orang. Jawapan: B",
+      "explanations": {
+        "ms": "Pembantu farmasi = 240 × 1/6 = 40 orang. Jururawat = 240 − 60 − 40 = 140 orang. Jawapan: B",
+        "en": "Pharmacy assistants = 240 × 1/6 = 40. Nurses = 240 − 60 − 40 = 140. Answer: B",
+        "zh": "pembantu farmasi = 240 × 1/6 = 40 人；jururawat = 240 − 60 − 40 = 140 人。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 36,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-37",
+      "questionNo": 37,
+      "questionText": "Terdapat beberapa biji bola yang bernombor siri dari 14 hingga 35 di dalam sebuah kotak. Sebiji bola dipilih secara rawak dari kotak itu. Cari kebarangkalian memilih sebiji bola yang bukan nombor perdana.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5/22"
+        },
+        {
+          "label": "B",
+          "text": "11/22"
+        },
+        {
+          "label": "C",
+          "text": "12/22"
+        },
+        {
+          "label": "D",
+          "text": "17/22"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dari 14 hingga 35 ada 22 nombor. Nombor perdana dalam julat itu ialah 17, 19, 23, 29 dan 31, iaitu 5 nombor. Bukan nombor perdana = 22 − 5 = 17, jadi kebarangkalian = 17/22. Jawapan: D",
+      "explanations": {
+        "ms": "Dari 14 hingga 35 ada 22 nombor. Nombor perdana dalam julat itu ialah 17, 19, 23, 29 dan 31, iaitu 5 nombor. Bukan nombor perdana = 22 − 5 = 17, jadi kebarangkalian = 17/22. Jawapan: D",
+        "en": "There are 22 numbers from 14 to 35. The primes in that range are 17, 19, 23, 29 and 31, five numbers. Not prime = 22 − 5 = 17, so the probability is 17/22. Answer: D",
+        "zh": "14 到 35 共 22 个数，其中的 nombor perdana 是 17, 19, 23, 29, 31 共 5 个；bukan nombor perdana = 22 − 5 = 17，kebarangkalian = 17/22。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-38",
+      "questionNo": 38,
+      "questionText": "Diberi bahawa y berubah secara songsang dengan 2x − 1 dan y = 2 apabila x = 3. Cari nilai x apabila y = −2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3/4"
+        },
+        {
+          "label": "B",
+          "text": "1/4"
+        },
+        {
+          "label": "C",
+          "text": "−2"
+        },
+        {
+          "label": "D",
+          "text": "−3"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "y = k/(2x − 1). Dengan y = 2, x = 3: 2 = k/(6 − 1), jadi k = 10. Apabila y = −2: −2 = 10/(2x − 1), maka 2x − 1 = −5 dan x = −2. Jawapan: C",
+      "explanations": {
+        "ms": "y = k/(2x − 1). Dengan y = 2, x = 3: 2 = k/(6 − 1), jadi k = 10. Apabila y = −2: −2 = 10/(2x − 1), maka 2x − 1 = −5 dan x = −2. Jawapan: C",
+        "en": "y = k/(2x − 1). With y = 2, x = 3: 2 = k/(6 − 1), so k = 10. When y = −2: −2 = 10/(2x − 1), so 2x − 1 = −5 and x = −2. Answer: C",
+        "zh": "y = k/(2x − 1)。由 y = 2, x = 3 得 2 = k/(6 − 1)，k = 10。当 y = −2：−2 = 10/(2x − 1)，2x − 1 = −5，x = −2。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-39",
+      "questionNo": 39,
+      "questionText": "Jadual 2: P 9 dan 12 | Q 3 dan 1/2 | R 4 dan m. Diberi bahawa P berubah secara langsung dengan Q dan berubah secara songsang dengan punca kuasa dua R. Hitung nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2/3"
+        },
+        {
+          "label": "B",
+          "text": "1/16"
+        },
+        {
+          "label": "C",
+          "text": "81"
+        },
+        {
+          "label": "D",
+          "text": "256"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "P berubah secara langsung dengan Q dan songsang dengan punca kuasa dua R, jadi P = kQ/√R. Guna P = 9, Q = 3, R = 4: 9 = 3k/2, maka k = 6. Untuk P = 12 dan Q = 1/2: 12 = 6(1/2)/√m, iaitu √m = 3/12 = 1/4, maka m = 1/16. Jawapan: B",
+      "explanations": {
+        "ms": "P berubah secara langsung dengan Q dan songsang dengan punca kuasa dua R, jadi P = kQ/√R. Guna P = 9, Q = 3, R = 4: 9 = 3k/2, maka k = 6. Untuk P = 12 dan Q = 1/2: 12 = 6(1/2)/√m, iaitu √m = 3/12 = 1/4, maka m = 1/16. Jawapan: B",
+        "en": "P varies directly with Q and inversely with the square root of R, so P = kQ/√R. Using P = 9, Q = 3, R = 4: 9 = 3k/2, so k = 6. For P = 12 and Q = 1/2: 12 = 6(1/2)/√m, that is √m = 3/12 = 1/4, so m = 1/16. Answer: B",
+        "zh": "P 与 Q 成正比、与 √R 成反比，即 P = kQ/√R。用 P = 9, Q = 3, R = 4 得 9 = 3k/2，k = 6。再由 P = 12, Q = 1/2：12 = 6(1/2)/√m，即 √m = 3/12 = 1/4，m = 1/16。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 39,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2017-40",
+      "questionNo": 40,
+      "questionText": "Restoran Ali membeli 4 kotak ais krim coklat dan 6 kotak ais krim vanila. Restoran Ayu membeli 7 kotak ais krim coklat dan 9 kotak ais krim vanila. Setiap kotak ais krim coklat berharga RM30 dan setiap kotak ais krim vanila berharga RM21.60. Antara berikut, manakah kaedah yang betul untuk mengira jumlah bayaran yang perlu dibayar oleh restoran Ali, x, dan restoran Ayu, y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[4 7 ; 6 9] × [30.00 ; 21.60] = [x ; y]"
+        },
+        {
+          "label": "B",
+          "text": "[4 7 ; 6 9] × [21.60 ; 30.00] = [x ; y]"
+        },
+        {
+          "label": "C",
+          "text": "[4 6 ; 7 9] × [30.00 ; 21.60] = [x ; y]"
+        },
+        {
+          "label": "D",
+          "text": "[4 6 ; 7 9] × [21.60 ; 30.00] = [x ; y]"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Susun harga mengikut lajur: coklat RM30.00 dahulu, kemudian vanila RM21.60, dan bilangan kotak mengikut baris: Ali (4, 6), Ayu (7, 9). Maka [4 6 ; 7 9] × [30.00 ; 21.60] = [x ; y]. Jawapan: C",
+      "explanations": {
+        "ms": "Susun harga mengikut lajur: coklat RM30.00 dahulu, kemudian vanila RM21.60, dan bilangan kotak mengikut baris: Ali (4, 6), Ayu (7, 9). Maka [4 6 ; 7 9] × [30.00 ; 21.60] = [x ; y]. Jawapan: C",
+        "en": "Order the prices by column: chocolate RM30.00 first, then vanilla RM21.60, with the number of boxes by row: Ali (4, 6), Ayu (7, 9). So [4 6 ; 7 9] × [30.00 ; 21.60] = [x ; y]. Answer: C",
+        "zh": "价钱按列排：先 coklat RM30.00，再 vanila RM21.60；箱数按行排：Ali (4, 6)，Ayu (7, 9)。所以矩阵为 [4 6 ; 7 9] × [30.00 ; 21.60] = [x ; y]。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Matematik Kertas 1 (1449/1)",
+        "questionNo": 40,
+        "file": "2017 SPM Matematik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    28,
+    32,
+    33
+  ],
+  "omittedNote": "13 soalan tidak dimasukkan ke dalam pek ini kerana pilihan jawapan atau maklumat pentingnya hanya terdapat pada rajah yang tidak dapat dipaparkan dalam format teks. / 13 items are left out of this pack because their options, or the information needed to answer them, exist only inside a printed figure that the text-only pack format cannot carry: (1) the four answer options are drawings or graphs (Q12 graf sin, Q17 empat rajah arah, Q11 jadual bergambar); (2) the answer depends on a labelled position read off the figure (Q7 sudut x/y poligon, Q8 sudut pentagon LMNOP, Q9 sudut x pada bulatan, Q10 putaran pada grid, Q14 satah K pada prisma, Q28 carta pai gred, Q32 dan Q33 gambar rajah Venn); (3) the figure carries a datum that cannot be stated in words (Q15 sudut dongak/tunduk belon udara panas, Q16 tanda tick PN = NQ pada Rajah 8).",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "2017 SPM Matematik K1 Jawapan.pdf — 6 pages, worked solutions, publisher key; not the official Lembaga Peperiksaan answer sheet"
+}

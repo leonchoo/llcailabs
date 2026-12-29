@@ -1,0 +1,2193 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "sains",
+  "paperCode": "k1",
+  "year": 2021,
+  "questionCount": 36,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan bahan sisa bagi suatu eksperimen: P — hidrogen peroksida, Q — agar-agar nutrien, R — minuman kultur, S — air kapur.\n\nAntara padanan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boleh dibuang ke dalam singki: R, S — Tidak boleh dibuang ke dalam singki: P, Q",
+          "textEn": "Substances that can be disposed of into the sink: R, S — Substances that cannot be disposed of into the sink: P, Q"
+        },
+        {
+          "label": "B",
+          "text": "Boleh dibuang ke dalam singki: P, R — Tidak boleh dibuang ke dalam singki: Q, S",
+          "textEn": "Substances that can be disposed of into the sink: P, R — Substances that cannot be disposed of into the sink: Q, S"
+        },
+        {
+          "label": "C",
+          "text": "Boleh dibuang ke dalam singki: Q, S — Tidak boleh dibuang ke dalam singki: P, R",
+          "textEn": "Substances that can be disposed of into the sink: Q, S — Substances that cannot be disposed of into the sink: P, R"
+        },
+        {
+          "label": "D",
+          "text": "Boleh dibuang ke dalam singki: Q, R — Tidak boleh dibuang ke dalam singki: P, S",
+          "textEn": "Substances that can be disposed of into the sink: Q, R — Substances that cannot be disposed of into the sink: P, S"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "P ialah hidrogen peroksida, iaitu bahan kimia berbahaya, manakala Q ialah agar-agar nutrien yang merupakan sisa pepejal. Kedua-duanya tidak boleh dibuang ke dalam singki. R (minuman kultur) dan S (air kapur) pula larut dalam air dan tidak berbahaya, jadi boleh dibuang ke dalam singki. Jawapan: A",
+      "explanations": {
+        "ms": "P ialah hidrogen peroksida, iaitu bahan kimia berbahaya, manakala Q ialah agar-agar nutrien yang merupakan sisa pepejal. Kedua-duanya tidak boleh dibuang ke dalam singki. R (minuman kultur) dan S (air kapur) pula larut dalam air dan tidak berbahaya, jadi boleh dibuang ke dalam singki. Jawapan: A",
+        "en": "P is hydrogen peroxide, a hazardous chemical, and Q is nutrient agar, a solid waste; neither may be poured into the sink. R (cultured drink) and S (limewater) are water-soluble and harmless, so they can be disposed of into the sink. Answer: A",
+        "zh": "P 是过氧化氢，属危险化学品；Q 是 agar-agar nutrien（营养琼脂），属固体废物，两者都不能倒进水槽。R（minuman kultur，培养饮料）与 S（air kapur，石灰水）可溶于水且无害，可以倒进水槽。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 1,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 1 shows the waste substances of an experiment: P — hydrogen peroxide, Q — nutrient agar, R — cultured drink, S — limewater.\n\nWhich of the following pairs are correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Rajah 2 menunjukkan sejenis alat pemadam kebakaran yang berlabel AIR / WATER.\n\nAntara yang berikut, bahan yang manakah sesuai dipadamkan oleh pemadam api tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cat",
+          "textEn": "Paint"
+        },
+        {
+          "label": "B",
+          "text": "Kain",
+          "textEn": "Cloth"
+        },
+        {
+          "label": "C",
+          "text": "Minyak masak",
+          "textEn": "Cooking oil"
+        },
+        {
+          "label": "D",
+          "text": "Peralatan elektrik",
+          "textEn": "Electrical appliances"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pemadam api berlabel AIR / WATER hanya sesuai untuk memadamkan kebakaran bahan pepejal seperti kain, kertas dan kayu. Ia tidak sesuai untuk cecair mudah terbakar seperti cat dan minyak masak, dan tidak boleh digunakan pada peralatan elektrik kerana air mengkonduksi elektrik. Jawapan: B",
+      "explanations": {
+        "ms": "Pemadam api berlabel AIR / WATER hanya sesuai untuk memadamkan kebakaran bahan pepejal seperti kain, kertas dan kayu. Ia tidak sesuai untuk cecair mudah terbakar seperti cat dan minyak masak, dan tidak boleh digunakan pada peralatan elektrik kerana air mengkonduksi elektrik. Jawapan: B",
+        "en": "The extinguisher labelled AIR / WATER is only suitable for fires involving solids such as cloth, paper and wood. It is unsuitable for flammable liquids such as paint and cooking oil, and must not be used on electrical appliances because water conducts electricity. Answer: B",
+        "zh": "标示 AIR / WATER 的水式灭火器只适合扑灭固体可燃物，例如 kain（布）、纸张与木材引起的火。它不适合扑灭 cat（油漆）、minyak masak（食用油）等易燃液体，也不能用在 peralatan elektrik（电器）上，因为水会导电。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 2,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 2 shows a type of fire extinguisher labelled AIR / WATER.\n\nWhich of the following substances is suitable to be extinguished by the fire extinguisher?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-03",
+      "questionNo": 3,
+      "questionText": "Semasa melakukan teknik Heimlich Manoeuvre, bahagian di antara pusat dengan bawah rusuk perlu ditekan dan disentak ke atas dengan kuat dan cepat.\n\nMengapakah tindakan itu dilakukan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meningkatkan daya pernafasan pada salur pernafasan",
+          "textEn": "To increase breathing force in the respiratory tract"
+        },
+        {
+          "label": "B",
+          "text": "Meningkatkan diameter salur pernafasan",
+          "textEn": "To increase the diameter of the respiratory tract"
+        },
+        {
+          "label": "C",
+          "text": "Meningkatkan tekanan di dalam peparu",
+          "textEn": "To increase pressure in the lungs"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan isi padu udara di dalam peparu",
+          "textEn": "To increase air volume in the lungs"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tekanan dan sentakan kuat ke atas pada bahagian antara pusat dengan bawah rusuk menambah tekanan di dalam peparu. Tekanan ini memaksa udara keluar dengan laju sehingga bendasing yang tersekat di salur pernafasan tertolak keluar. Jawapan: C",
+      "explanations": {
+        "ms": "Tekanan dan sentakan kuat ke atas pada bahagian antara pusat dengan bawah rusuk menambah tekanan di dalam peparu. Tekanan ini memaksa udara keluar dengan laju sehingga bendasing yang tersekat di salur pernafasan tertolak keluar. Jawapan: C",
+        "en": "A firm inward press and upward jerk between the navel and the ribcage raises the pressure inside the lungs. That sudden pressure drives air out fast enough to push the obstructing object out of the respiratory tract. Answer: C",
+        "zh": "在肚脐与肋骨下方之间向内按压并向上猛推，会增加 peparu（肺）内的压力。这股突然的压力把空气高速压出，把卡在 salur pernafasan（呼吸道）里的异物顶出来。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 3,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "While performing Heimlich Manoeuvre, the area between the navel and below the ribs need to be pressed and jerked upwards with quick force.\n\nWhy is that action taken?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-04",
+      "questionNo": 4,
+      "questionText": "Ali dan ayahnya sedang menonton televisyen di rumah. Tiba-tiba, ayahnya terkena serangan jantung lalu pengsan dan tidak dapat bernafas.\n\nAli telah melakukan Resusitasi Kardiopulmonari (CPR) kepada ayahnya sehingga ayahnya boleh bernafas semula tetapi dia masih belum sedar.\n\nApakah yang perlu dilakukan oleh Ali?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lakukan tekanan dada sehingga ayahnya sedar",
+          "textEn": "Perform chest compression until his father is conscious"
+        },
+        {
+          "label": "B",
+          "text": "Ubah kedudukan badan ayahnya kepada keadaan mengiring",
+          "textEn": "Change his father's body position on his side"
+        },
+        {
+          "label": "C",
+          "text": "Dongakkan kepala ayahnya ke belakang dan angkat dagunya",
+          "textEn": "Tilt his father's head back and lift his chin"
+        },
+        {
+          "label": "D",
+          "text": "Bangun dan condongkan badan ayahnya sedikit ke depan",
+          "textEn": "Rise and lean his father's body slightly to the front"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas mangsa bernafas semula tetapi masih belum sedar, dia perlu diletakkan dalam kedudukan mengiring. Kedudukan ini mengekalkan salur pernafasan terbuka dan membolehkan cecair dalam mulut mengalir keluar, supaya mangsa boleh bernafas dengan lebih mudah sambil menunggu bantuan. Jawapan: B",
+      "explanations": {
+        "ms": "Selepas mangsa bernafas semula tetapi masih belum sedar, dia perlu diletakkan dalam kedudukan mengiring. Kedudukan ini mengekalkan salur pernafasan terbuka dan membolehkan cecair dalam mulut mengalir keluar, supaya mangsa boleh bernafas dengan lebih mudah sambil menunggu bantuan. Jawapan: B",
+        "en": "Once the victim breathes again but is still unconscious, he must be placed on his side. This recovery position keeps the airway open and lets fluid drain from the mouth, so the victim can breathe more easily while waiting for help. Answer: B",
+        "zh": "伤者恢复呼吸但仍未清醒时，应把他摆成侧卧（kedudukan mengiring）的复原姿势。这个姿势能保持 salur pernafasan（呼吸道）畅通，让口中的液体流出，使伤者在等救援期间呼吸更顺畅。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 4,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Ali and his father are watching television at home. Suddenly, his father had a heart attack, fainted and could not breathe.\n\nAli has performed Cardiopulmonary Resuscitation (CPR) on his father until he can breathe again but he is still unconscious.\n\nWhat does Ali need to do?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-05",
+      "questionNo": 5,
+      "questionText": "Rajah 3 menunjukkan bacaan tekanan darah bagi seorang pesakit, iaitu 150 / 95 mmHg.\n\nApakah yang akan berlaku pada pesakit itu jika bacaan tersebut kekal berterusan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hipertensi",
+          "textEn": "Hypertension"
+        },
+        {
+          "label": "B",
+          "text": "Keracunan darah",
+          "textEn": "Blood poisoning"
+        },
+        {
+          "label": "C",
+          "text": "Kegagalan dalam sistem pernafasan",
+          "textEn": "Failure in respiratory system"
+        },
+        {
+          "label": "D",
+          "text": "Kekurangan oksigen dalam darah",
+          "textEn": "Lack of oxygen in blood"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bacaan 150 / 95 mmHg bermaksud tekanan sistolik 150 mmHg dan tekanan diastolik 95 mmHg. Hipertensi peringkat 1 bermula pada bacaan 140 / 90 mmHg, jadi bacaan yang kekal pada aras ini menunjukkan pesakit menghidap hipertensi. Jawapan: A",
+      "explanations": {
+        "ms": "Bacaan 150 / 95 mmHg bermaksud tekanan sistolik 150 mmHg dan tekanan diastolik 95 mmHg. Hipertensi peringkat 1 bermula pada bacaan 140 / 90 mmHg, jadi bacaan yang kekal pada aras ini menunjukkan pesakit menghidap hipertensi. Jawapan: A",
+        "en": "A reading of 150 / 95 mmHg means a systolic pressure of 150 mmHg and a diastolic pressure of 95 mmHg. Stage 1 hypertension starts at 140 / 90 mmHg, so a reading that stays at this level means the patient has hypertension. Answer: A",
+        "zh": "150 / 95 mmHg 表示 tekanan sistolik（收缩压）150 mmHg、tekanan diastolik（舒张压）95 mmHg。第一期 hipertensi（高血压）的门槛是 140 / 90 mmHg，所以读数长期停在这个水平就属高血压。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 5,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 3 shows a blood pressure reading of a patient, which is 150 / 95 mmHg.\n\nWhat will happen to the patient if the reading continues constantly?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-06",
+      "questionNo": 6,
+      "questionText": "Ariana mempunyai ketinggian 1.54 m dan berjisim 55 kg.\n\nBMI = Jisim badan (kg) ÷ (Ketinggian)² (m²)\nKategori BMI: < 18.5 — Kurang jisim badan; 18.5 – 24.9 — Jisim badan unggul; 25.0 – 29.9 — Berlebihan jisim badan; ≥ 30.0 — Obes.\n\nApakah kategori Indeks Jisim Badan (BMI) Ariana?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kurang jisim badan",
+          "textEn": "Underweight"
+        },
+        {
+          "label": "B",
+          "text": "Jisim badan unggul",
+          "textEn": "Desirable weight"
+        },
+        {
+          "label": "C",
+          "text": "Berlebihan jisim badan",
+          "textEn": "Overweight"
+        },
+        {
+          "label": "D",
+          "text": "Obes",
+          "textEn": "Obese"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "BMI = jisim badan ÷ (ketinggian)² = 55 ÷ (1.54 × 1.54) = 55 ÷ 2.3716 ≈ 23.2. Nilai 23.2 berada dalam julat 18.5 – 24.9, iaitu kategori jisim badan unggul. Jawapan: B",
+      "explanations": {
+        "ms": "BMI = jisim badan ÷ (ketinggian)² = 55 ÷ (1.54 × 1.54) = 55 ÷ 2.3716 ≈ 23.2. Nilai 23.2 berada dalam julat 18.5 – 24.9, iaitu kategori jisim badan unggul. Jawapan: B",
+        "en": "BMI = body mass ÷ (height)² = 55 ÷ (1.54 × 1.54) = 55 ÷ 2.3716 ≈ 23.2. The value 23.2 lies within 18.5 – 24.9, which is the desirable weight category. Answer: B",
+        "zh": "BMI = jisim badan（体重）÷ (ketinggian)² = 55 ÷ (1.54×1.54) = 55 ÷ 2.3716 ≈ 23.2。23.2 落在 18.5–24.9 这一档，属 jisim badan unggul（理想体重）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 6,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Ariana has a height of 1.54 m and mass of 55 kg.\n\nBMI = Body mass (kg) ÷ (Height)² (m²)\nBMI categories: < 18.5 — Underweight; 18.5 – 24.9 — Desirable weight; 25.0 – 29.9 — Overweight; ≥ 30.0 — Obese.\n\nWhat is the category of Ariana's Body Mass Index (BMI)?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Maklumat berikut menunjukkan kesan-kesan aktiviti manusia: kemusnahan habitat, hakisan tanah, banjir kilat.\n\nAntara yang berikut, yang manakah punca kejadian di atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perlombongan",
+          "textEn": "Mining"
+        },
+        {
+          "label": "B",
+          "text": "Penyahhutanan",
+          "textEn": "Deforestation"
+        },
+        {
+          "label": "C",
+          "text": "Pembuangan sisa",
+          "textEn": "Waste disposal"
+        },
+        {
+          "label": "D",
+          "text": "Pembakaran terbuka",
+          "textEn": "Open burning"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Penyahhutanan ialah pemusnahan hutan secara meluas. Apabila hutan ditebang, habitat tumbuhan dan haiwan musnah, tanah terdedah kepada hakisan, dan tanah yang terhakis termendap di dasar sungai sehingga air sungai melimpah dan berlaku banjir kilat. Jawapan: B",
+      "explanations": {
+        "ms": "Penyahhutanan ialah pemusnahan hutan secara meluas. Apabila hutan ditebang, habitat tumbuhan dan haiwan musnah, tanah terdedah kepada hakisan, dan tanah yang terhakis termendap di dasar sungai sehingga air sungai melimpah dan berlaku banjir kilat. Jawapan: B",
+        "en": "Deforestation is the large-scale clearing of forest. When the forest is cut down, plant and animal habitats are destroyed, the exposed soil is eroded, and the eroded soil settles in river beds so that rivers overflow and flash floods occur. Answer: B",
+        "zh": "penyahhutanan（砍伐森林）是大规模清除森林。森林被砍后，动植物的 habitat（栖息地）被破坏，裸露的土壤遭到 hakisan（侵蚀），冲下的泥沙淤积在河床，河水溢出便形成 banjir kilat（山洪）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 7,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information shows the effects of human activities: habitat destruction, soil erosion, flash flood.\n\nWhich of the following is the cause of the situations above?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-08",
+      "questionNo": 8,
+      "questionText": "Apakah kromosom bagi anak apabila satu ovum disenyawakan dengan sperma yang membawa kromosom 22 + X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "22 + X",
+          "textEn": "22 + X"
+        },
+        {
+          "label": "B",
+          "text": "22 + Y",
+          "textEn": "22 + Y"
+        },
+        {
+          "label": "C",
+          "text": "44 + XX",
+          "textEn": "44 + XX"
+        },
+        {
+          "label": "D",
+          "text": "44 + XY",
+          "textEn": "44 + XY"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ovum membawa 22 + X kromosom dan sperma juga membawa 22 + X. Selepas persenyawaan, kedua-dua set bergabung menjadi 44 + XX, iaitu kromosom anak perempuan. Jawapan: C",
+      "explanations": {
+        "ms": "Ovum membawa 22 + X kromosom dan sperma juga membawa 22 + X. Selepas persenyawaan, kedua-dua set bergabung menjadi 44 + XX, iaitu kromosom anak perempuan. Jawapan: C",
+        "en": "The ovum carries 22 + X chromosomes and the sperm also carries 22 + X. After fertilisation the two sets combine into 44 + XX, the chromosome set of a baby girl. Answer: C",
+        "zh": "ovum（卵子）带 22 + X 染色体，sperma（精子）同样带 22 + X。受精后两组结合成 44 + XX，即女婴的 kromosom（染色体）组合。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 8,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the chromosome of a child when an ovum is fertilised by sperm which carries 22 + X chromosome?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-09",
+      "questionNo": 9,
+      "questionText": "Antara yang berikut, yang manakah disebabkan oleh mutasi kromosom?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Albinisme",
+          "textEn": "Albinism"
+        },
+        {
+          "label": "B",
+          "text": "Hemofilia",
+          "textEn": "Haemophilia"
+        },
+        {
+          "label": "C",
+          "text": "Anemia sel sabit",
+          "textEn": "Sickle cell anaemia"
+        },
+        {
+          "label": "D",
+          "text": "Sindrom Turner",
+          "textEn": "Turner syndrome"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sindrom Turner disebabkan oleh mutasi kromosom, iaitu kehilangan satu kromosom X sehingga set kromosom menjadi 44 + X0. Albinisme, hemofilia dan anemia sel sabit pula disebabkan oleh mutasi gen, bukan mutasi kromosom. Jawapan: D",
+      "explanations": {
+        "ms": "Sindrom Turner disebabkan oleh mutasi kromosom, iaitu kehilangan satu kromosom X sehingga set kromosom menjadi 44 + X0. Albinisme, hemofilia dan anemia sel sabit pula disebabkan oleh mutasi gen, bukan mutasi kromosom. Jawapan: D",
+        "en": "Turner syndrome is caused by chromosome mutation, namely the loss of one X chromosome so that the set becomes 44 + X0. Albinism, haemophilia and sickle cell anaemia are caused by gene mutation instead, not chromosome mutation. Answer: D",
+        "zh": "Sindrom Turner（特纳综合征）由 kromosom（染色体）突变造成，即缺少一条 X 染色体，组合成 44 + X0。Albinisme（白化病）、Hemofilia（血友病）、Anemia sel sabit（镰状细胞贫血）都是 mutasi gen（基因突变），不是染色体突变。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 9,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is caused by chromosome mutation?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Maklumat berikut menunjukkan Amir yang mempunyai lesung pipit, berkahwin dengan Amira yang tidak mempunyai lesung pipit. Induk: Dd × dd.\n\nApakah nisbah bilangan anak yang mempunyai lesung pipit kepada bilangan anak yang tidak mempunyai lesung pipit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 : 1",
+          "textEn": "1 : 1"
+        },
+        {
+          "label": "B",
+          "text": "2 : 1",
+          "textEn": "2 : 1"
+        },
+        {
+          "label": "C",
+          "text": "3 : 1",
+          "textEn": "3 : 1"
+        },
+        {
+          "label": "D",
+          "text": "1 : 3",
+          "textEn": "1 : 3"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kacukan Dd × dd menghasilkan dua anak berlesung pipit (Dd) dan dua anak tanpa lesung pipit (dd) dalam nisbah 2 : 2, iaitu 1 : 1. Lesung pipit ialah trait dominan yang dibawa oleh alel D. Jawapan: A",
+      "explanations": {
+        "ms": "Kacukan Dd × dd menghasilkan dua anak berlesung pipit (Dd) dan dua anak tanpa lesung pipit (dd) dalam nisbah 2 : 2, iaitu 1 : 1. Lesung pipit ialah trait dominan yang dibawa oleh alel D. Jawapan: A",
+        "en": "The cross Dd × dd produces two children with dimples (Dd) and two without dimples (dd), a ratio of 2 : 2, that is 1 : 1. Dimples are the dominant trait carried by the D allele. Answer: A",
+        "zh": "Dd × dd 杂交产生两只有 lesung pipit（酒窝）的 Dd 子女和两只没有酒窝的 dd 子女，比例 2 : 2，即 1 : 1。酒窝是由 alel D（显性等位基因）带来的显性性状。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 10,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "The following information shows that Amir who has dimples married to Amira who does not have dimples. Parent : Dd × dd.\n\nWhat is the ratio of the number of children having dimples to the number of children who do not have dimples?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-11",
+      "questionNo": 11,
+      "questionText": "Rajah 4 menunjukkan satu carta palang yang mewakili sejenis variasi. Carta palang itu menunjukkan bilangan murid bagi empat kategori trait yang berasingan dan tidak bersambung.\n\nTrait manakah yang diwakili oleh Rajah 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketinggian",
+          "textEn": "Height"
+        },
+        {
+          "label": "B",
+          "text": "Berat badan",
+          "textEn": "Body weight"
+        },
+        {
+          "label": "C",
+          "text": "Jenis cap jari",
+          "textEn": "Type of fingerprint"
+        },
+        {
+          "label": "D",
+          "text": "Saiz tapak kaki",
+          "textEn": "Size of sole of the feet"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Carta palang dalam Rajah 4 terdiri daripada kategori trait yang berasingan dan tidak bersambung, jadi ia mewakili variasi tidak selanjar. Antara pilihan, hanya jenis cap jari ialah variasi tidak selanjar; ketinggian, berat badan dan saiz tapak kaki berubah secara selanjar. Jawapan: C",
+      "explanations": {
+        "ms": "Carta palang dalam Rajah 4 terdiri daripada kategori trait yang berasingan dan tidak bersambung, jadi ia mewakili variasi tidak selanjar. Antara pilihan, hanya jenis cap jari ialah variasi tidak selanjar; ketinggian, berat badan dan saiz tapak kaki berubah secara selanjar. Jawapan: C",
+        "en": "The bar chart in Diagram 4 consists of separate, non-continuous trait categories, so it represents discontinuous variation. Among the options only fingerprint type is a discontinuous variation; height, body weight and sole size vary continuously. Answer: C",
+        "zh": "Rajah 4 的 carta palang（柱状图）由彼此分开、不连续的 trait 类别组成，所以代表 variasi tidak selanjar（不连续变异）。选项中只有 jenis cap jari（指纹类型）属不连续变异；ketinggian（身高）、berat badan（体重）、saiz tapak kaki（脚掌大小）都是连续变化。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 11,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 4 shows a bar chart representing a type of variation. The bar chart shows the number of students for four separate and discontinuous categories of traits.\n\nWhich trait is represented by Diagram 4?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-12",
+      "questionNo": 12,
+      "questionText": "Rajah 5 menunjukkan suatu keratan rentas sendi. Bahagian berlabel X ialah rawan yang melapisi hujung tulang pada permukaan sendi.\n\nApakah fungsi bahagian yang berlabel X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengurangkan geseran",
+          "textEn": "Reduces friction"
+        },
+        {
+          "label": "B",
+          "text": "Bertindak sebagai pelincir",
+          "textEn": "Acts as a lubricant"
+        },
+        {
+          "label": "C",
+          "text": "Membekalkan nutrien",
+          "textEn": "Provides nutrients"
+        },
+        {
+          "label": "D",
+          "text": "Memindahkan daya pengecutan otot",
+          "textEn": "Transfers muscle contraction force"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "X ialah rawan yang melapisi hujung tulang pada permukaan sendi. Rawan licin dan kenyal sehingga geseran antara dua tulang dapat dikurangkan semasa pergerakan sendi. Pelincir sebenarnya ialah bendalir sinovial, bukan rawan. Jawapan: A",
+      "explanations": {
+        "ms": "X ialah rawan yang melapisi hujung tulang pada permukaan sendi. Rawan licin dan kenyal sehingga geseran antara dua tulang dapat dikurangkan semasa pergerakan sendi. Pelincir sebenarnya ialah bendalir sinovial, bukan rawan. Jawapan: A",
+        "en": "X is cartilage lining the ends of the bones at the joint surface. Cartilage is smooth and slightly elastic so that friction between the two bones is reduced when the joint moves. The actual lubricant is synovial fluid, not cartilage. Answer: A",
+        "zh": "X 是覆盖在关节面骨端的 rawan（软骨）。软骨光滑而略带弹性，关节活动时能减少两根骨头之间的 geseran（摩擦）。真正的 pelincir（润滑剂）是 bendalir sinovial（滑液），不是软骨。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 12,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 5 shows a cross-section of a joint. The part labelled X is the cartilage that lines the end of the bone at the joint surface.\n\nWhat is the function of the part labelled X?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-13",
+      "questionNo": 13,
+      "questionText": "Rajah 6 menunjukkan sejenis haiwan, iaitu tapak sulaiman.\n\nAntara pernyataan berikut, yang manakah betul tentang haiwan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempunyai rangka dalam",
+          "textEn": "Has an internal skeleton"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai rangka hidrostatik",
+          "textEn": "Has hydrostatic skeleton"
+        },
+        {
+          "label": "C",
+          "text": "Lengkung pertumbuhannya adalah berperingkat",
+          "textEn": "Its growth curve is in stages"
+        },
+        {
+          "label": "D",
+          "text": "Badannya terdiri daripada lapisan kitin",
+          "textEn": "The body is made up of chitin layer"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tapak sulaiman ialah haiwan invertebrata tanpa rangka luar yang keras. Sokongan badannya disediakan oleh rangka hidrostatik, iaitu sistem saluran air yang dipenuhi cecair dan bertekanan. Oleh itu pilihan rangka dalam, lengkung pertumbuhan berperingkat dan lapisan kitin tidak betul. Jawapan: B",
+      "explanations": {
+        "ms": "Tapak sulaiman ialah haiwan invertebrata tanpa rangka luar yang keras. Sokongan badannya disediakan oleh rangka hidrostatik, iaitu sistem saluran air yang dipenuhi cecair dan bertekanan. Oleh itu pilihan rangka dalam, lengkung pertumbuhan berperingkat dan lapisan kitin tidak betul. Jawapan: B",
+        "en": "The starfish is an invertebrate without a hard exoskeleton. Its body is supported by a hydrostatic skeleton, a water vascular system filled with fluid under pressure. Hence the options of internal skeleton, staged growth curve and chitin layer are wrong. Answer: B",
+        "zh": "tapak sulaiman（海星）是无脊椎动物，没有坚硬的外骨骼，身体支撑来自 rangka hidrostatik（流体静力骨骼），即充满加压液体的水管系统。所以 rangka dalam（内骨骼）、生长曲线分阶段、kitin（几丁质）层这三项都不对。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 13,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 6 shows a type of animal, which is a starfish.\n\nWhich of the following statements is correct about the animal?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-14",
+      "questionNo": 14,
+      "questionText": "Kelenjar endokrin yang manakah mengawal aras gula dalam darah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pankreas",
+          "textEn": "Pancreas"
+        },
+        {
+          "label": "B",
+          "text": "Adrenal",
+          "textEn": "Adrenal"
+        },
+        {
+          "label": "C",
+          "text": "Tiroid",
+          "textEn": "Thyroid"
+        },
+        {
+          "label": "D",
+          "text": "Ovari",
+          "textEn": "Ovary"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pankreas merembeskan hormon insulin. Insulin mengawal aras gula dalam darah dengan membantu sel menyerap glukosa, jadi aras glukosa darah kekal dalam julat normal. Adrenal, tiroid dan ovari tidak mengawal aras gula darah secara langsung. Jawapan: A",
+      "explanations": {
+        "ms": "Pankreas merembeskan hormon insulin. Insulin mengawal aras gula dalam darah dengan membantu sel menyerap glukosa, jadi aras glukosa darah kekal dalam julat normal. Adrenal, tiroid dan ovari tidak mengawal aras gula darah secara langsung. Jawapan: A",
+        "en": "The pancreas secretes the hormone insulin. Insulin controls the blood sugar level by helping cells take up glucose, so the blood glucose level stays within the normal range. The adrenal, thyroid and ovary do not directly control blood sugar. Answer: A",
+        "zh": "Pankreas（胰脏）分泌 hormon insulin（胰岛素）。胰岛素帮助细胞吸收 glukosa（葡萄糖），从而控制血液中的糖分水平。Adrenal（肾上腺）、Tiroid（甲状腺）、Ovari（卵巢）都不直接控制血糖。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 14,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which endocrine gland controls the sugar level in blood?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-15",
+      "questionNo": 15,
+      "questionText": "Apakah kesan pengambilan alkohol secara berlebihan terhadap koordinasi badan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempercepatkan penuaan",
+          "textEn": "Rapid aging"
+        },
+        {
+          "label": "B",
+          "text": "Mengalami kerosakan otak",
+          "textEn": "Experiencing brain damage"
+        },
+        {
+          "label": "C",
+          "text": "Menyebabkan penyakit jantung",
+          "textEn": "Causes heart disease"
+        },
+        {
+          "label": "D",
+          "text": "Menyebabkan penghantaran impuls menjadi lambat",
+          "textEn": "Causes impulse transmission to be slow"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Alkohol bertindak sebagai depresan yang memperlahankan aktiviti sistem saraf. Penghantaran impuls saraf menjadi lambat, jadi masa tindak balas dan koordinasi badan merosot. Kesan itu ialah gangguan koordinasi, bukan sekadar penuaan atau penyakit jantung. Jawapan: D",
+      "explanations": {
+        "ms": "Alkohol bertindak sebagai depresan yang memperlahankan aktiviti sistem saraf. Penghantaran impuls saraf menjadi lambat, jadi masa tindak balas dan koordinasi badan merosot. Kesan itu ialah gangguan koordinasi, bukan sekadar penuaan atau penyakit jantung. Jawapan: D",
+        "en": "Alcohol acts as a depressant that slows down nervous system activity. Nerve impulse transmission becomes slower, so reaction time and body coordination deteriorate. That effect is impaired coordination, not merely ageing or heart disease. Answer: D",
+        "zh": "酒精是抑制性物质，会减慢 sistem saraf（神经系统）的活动。penghantaran impuls（神经冲动传导）变慢，反应时间与 koordinasi badan（身体协调）随之变差。这正是本题问的协调影响，而非单纯老化或心脏病。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 15,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the effect of excessive consumption of alcohol on body coordination?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-16",
+      "questionNo": 16,
+      "questionText": "Jirim terdiri daripada zarah-zarah yang halus dan diskrit.\n\nApakah tiga jenis zarah yang membina jirim?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atom, molekul dan ion",
+          "textEn": "Atom, molecule and ion"
+        },
+        {
+          "label": "B",
+          "text": "Molekul, proton dan neutron",
+          "textEn": "Molecule, proton and neutron"
+        },
+        {
+          "label": "C",
+          "text": "Proton, neutron dan elektron",
+          "textEn": "Proton, neutron and electron"
+        },
+        {
+          "label": "D",
+          "text": "Elektron, ion dan atom",
+          "textEn": "Electron, ion and atom"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jirim terdiri daripada zarah halus dan diskrit. Tiga jenis zarah yang membina jirim ialah atom, molekul dan ion. Proton, neutron dan elektron ialah zarah subatom yang membina atom, bukan zarah pembina jirim. Jawapan: A",
+      "explanations": {
+        "ms": "Jirim terdiri daripada zarah halus dan diskrit. Tiga jenis zarah yang membina jirim ialah atom, molekul dan ion. Proton, neutron dan elektron ialah zarah subatom yang membina atom, bukan zarah pembina jirim. Jawapan: A",
+        "en": "Matter is made of tiny discrete particles. The three types of particles that form matter are atom, molecule and ion. Protons, neutrons and electrons are subatomic particles inside an atom, not the particles that build matter. Answer: A",
+        "zh": "jirim（物质）由细小而离散的 zarah（粒子）组成，构成物质的三种粒子是 atom（原子）、molekul（分子）和 ion（离子）。proton、neutron、elektron 是组成原子的次原子粒子，不是构成物质的粒子类型。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 16,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Matter consists of tiny and discrete particles.\n\nWhat are the three types of particles that form matter?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-17",
+      "questionNo": 17,
+      "questionText": "Rajah 7 menunjukkan satu unsur X dalam Jadual Berkala Unsur Moden. Unsur X mempunyai nombor proton 16 dan nombor nukleon 32.\n\nKedudukan yang manakah dalam Jadual Berkala Unsur Moden adalah betul bagi unsur yang ditunjukkan dalam Rajah 7? (Kedudukan dinyatakan sebagai kumpulan dan kala.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kumpulan 1, Kala 2",
+          "textEn": "Group 1, Period 2"
+        },
+        {
+          "label": "B",
+          "text": "Kumpulan 14, Kala 2",
+          "textEn": "Group 14, Period 2"
+        },
+        {
+          "label": "C",
+          "text": "Kumpulan 13, Kala 3",
+          "textEn": "Group 13, Period 3"
+        },
+        {
+          "label": "D",
+          "text": "Kumpulan 16, Kala 3",
+          "textEn": "Group 16, Period 3"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Unsur X mempunyai nombor proton 16, jadi ia mempunyai 16 elektron dengan susunan elektron 2.8.6. Tiga petala elektron bermaksud unsur berada pada kala 3, dan enam elektron valens bermaksud ia berada pada kumpulan 16. Oleh itu kedudukan yang betul ialah kumpulan 16, kala 3. Jawapan: D",
+      "explanations": {
+        "ms": "Unsur X mempunyai nombor proton 16, jadi ia mempunyai 16 elektron dengan susunan elektron 2.8.6. Tiga petala elektron bermaksud unsur berada pada kala 3, dan enam elektron valens bermaksud ia berada pada kumpulan 16. Oleh itu kedudukan yang betul ialah kumpulan 16, kala 3. Jawapan: D",
+        "en": "Element X has proton number 16, so it has 16 electrons arranged 2.8.6. Three electron shells place the element in period 3, and six valence electrons place it in group 16. The correct location is therefore group 16, period 3. Answer: D",
+        "zh": "X 的 nombor proton（质子数）为 16，即 16 个 elektron，排布 2.8.6。三个电子层表示它在 kala 3（第 3 周期），6 个价电子表示它在 kumpulan 16（第 16 族）。所以正确位置是第 16 族、第 3 周期。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 17,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 7 shows an element X in the Modern Periodic Table of Elements. Element X has a proton number of 16 and a nucleon number of 32.\n\nWhich is the correct location in the Modern Periodic Table of Elements for the element shown in Diagram 7? (The location is stated as group and period.)"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-18",
+      "questionNo": 18,
+      "questionText": "Antara isotop yang berikut, yang manakah digunakan untuk mengkaji kadar penyerapan baja dalam tumbuhan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iodin-131",
+          "textEn": "Iodine-131"
+        },
+        {
+          "label": "B",
+          "text": "Natrium-24",
+          "textEn": "Sodium-24"
+        },
+        {
+          "label": "C",
+          "text": "Fosforus-32",
+          "textEn": "Phosphorus-32"
+        },
+        {
+          "label": "D",
+          "text": "Karbon-14",
+          "textEn": "Carbon-14"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Fosforus-32 ialah isotop radioaktif yang digunakan sebagai pengesan dalam baja untuk mengkaji kadar penyerapan baja fosforus oleh tumbuhan. Iodin-131 digunakan untuk tiroid, natrium-24 untuk kebocoran paip, dan karbon-14 untuk penentuan umur bahan organik. Jawapan: C",
+      "explanations": {
+        "ms": "Fosforus-32 ialah isotop radioaktif yang digunakan sebagai pengesan dalam baja untuk mengkaji kadar penyerapan baja fosforus oleh tumbuhan. Iodin-131 digunakan untuk tiroid, natrium-24 untuk kebocoran paip, dan karbon-14 untuk penentuan umur bahan organik. Jawapan: C",
+        "en": "Phosphorus-32 is a radioactive isotope used as a tracer in fertiliser to study how fast plants absorb phosphorus fertiliser. Iodine-131 is used for the thyroid, sodium-24 for pipe leak detection and carbon-14 for dating organic material. Answer: C",
+        "zh": "Fosforus-32（磷-32）是放射性同位素，可作肥料中的示踪剂，用来研究植物吸收含磷 b baja（肥料）的速率。Iodin-131 用于甲状腺，Natrium-24 用于探测水管渗漏，Karbon-14 用于测定有机物年代。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 18,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following isotopes is used to study the rate of absorption of fertiliser in plants?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-19",
+      "questionNo": 19,
+      "questionText": "Antara yang berikut, yang manakah adalah ciri piuter yang menjadikannya sesuai untuk dibuat bahan hiasan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuat",
+          "textEn": "Strong"
+        },
+        {
+          "label": "B",
+          "text": "Ringan",
+          "textEn": "Light"
+        },
+        {
+          "label": "C",
+          "text": "Berkilat",
+          "textEn": "Shiny"
+        },
+        {
+          "label": "D",
+          "text": "Keras",
+          "textEn": "Hard"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Piuter ialah aloi yang berkilat dan sangat sesuai untuk barang hiasan kerana kilauannya. Sifat kuat, ringan dan keras juga ada pada aloi lain, tetapi kilauan menonjol piuter berbanding aloi lain. Jawapan: C",
+      "explanations": {
+        "ms": "Piuter ialah aloi yang berkilat dan sangat sesuai untuk barang hiasan kerana kilauannya. Sifat kuat, ringan dan keras juga ada pada aloi lain, tetapi kilauan menonjol piuter berbanding aloi lain. Jawapan: C",
+        "en": "Pewter is an alloy that is shiny, which makes it very suitable for decorative items. Strength, lightness and hardness are shared by other alloys, but the shine is what distinguishes pewter from other alloys. Answer: C",
+        "zh": "piuter（锡合金）是一种 berkilat（有光泽）的合金，正因这份光泽而适合做 bahan hiasan（装饰品）。kuat、ringan、keras 这些性质其他合金也有，唯独光泽让 piuter 与其他合金区别开来。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 19,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is a characteristic of pewter that makes it suitable to be made as decorative items?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-20",
+      "questionNo": 20,
+      "questionText": "Rajah 8 menunjukkan suatu proses untuk menghasilkan bahan polimer, iaitu monomer-monomer bergabung membentuk rantai panjang.\n\nApakah proses R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengoksidaan",
+          "textEn": "Oxidation"
+        },
+        {
+          "label": "B",
+          "text": "Peneutralan",
+          "textEn": "Neutralisation"
+        },
+        {
+          "label": "C",
+          "text": "Pempolimeran",
+          "textEn": "Polymerisation"
+        },
+        {
+          "label": "D",
+          "text": "Penyahpolimeran",
+          "textEn": "Depolymerisation"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Proses R ialah pempolimeran, iaitu proses monomer bergabung secara berulang membentuk rantai panjang yang dipanggil polimer. Pengoksidaan, peneutralan dan penyahpolimeran tidak membina rantai polimer daripada monomer. Jawapan: C",
+      "explanations": {
+        "ms": "Proses R ialah pempolimeran, iaitu proses monomer bergabung secara berulang membentuk rantai panjang yang dipanggil polimer. Pengoksidaan, peneutralan dan penyahpolimeran tidak membina rantai polimer daripada monomer. Jawapan: C",
+        "en": "Process R is polymerisation, the process in which monomers join repeatedly to form a long chain called a polymer. Oxidation, neutralisation and depolymerisation do not build a polymer chain from monomers. Answer: C",
+        "zh": "Proses R 是 pempolimeran（聚合反应），即 monomer（单体）不断结合成长链 polimer（聚合物）。Pengoksidaan（氧化）、Peneutralan（中和）、Penyahpolimeran（解聚）都不会把单体接成聚合物长链。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 20,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 8 shows a process to produce polymer substance, which is monomers join together to form a long chain.\n\nWhat is process R?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-21",
+      "questionNo": 21,
+      "questionText": "Tayar kereta yang diperbuat daripada getah asli didapati lebih lembut dan mudah melekit pada cuaca panas. Masalah ini dapat diatasi dengan memanaskan getah asli bersama bahan P.\n\nApakah P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karbon",
+          "textEn": "Carbon"
+        },
+        {
+          "label": "B",
+          "text": "Naftalena",
+          "textEn": "Naphthalene"
+        },
+        {
+          "label": "C",
+          "text": "Sulfur",
+          "textEn": "Sulphur"
+        },
+        {
+          "label": "D",
+          "text": "Alkohol",
+          "textEn": "Alcohol"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bahan P ialah sulfur. Memanaskan getah asli bersama sulfur ialah proses pemvulkanan. Sulfur membentuk rangkaian silang antara rantai getah, jadi getah menjadi lebih kenyal, kuat dan tidak mudah melekit pada cuaca panas. Jawapan: C",
+      "explanations": {
+        "ms": "Bahan P ialah sulfur. Memanaskan getah asli bersama sulfur ialah proses pemvulkanan. Sulfur membentuk rangkaian silang antara rantai getah, jadi getah menjadi lebih kenyal, kuat dan tidak mudah melekit pada cuaca panas. Jawapan: C",
+        "en": "Substance P is sulphur. Heating natural rubber with sulphur is the vulcanisation process. Sulphur forms cross-links between the rubber chains, so the rubber becomes more elastic, stronger and no longer sticky in hot weather. Answer: C",
+        "zh": "P 是 sulfur（硫）。把 getah asli（天然橡胶）与硫一起加热就是 pemvulkanan（硫化）。硫在橡胶分子链之间形成交联，橡胶因此更有弹性、更结实，在炎热天气也不易发黏。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 21,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Car tyre made from natural rubber becomes soft and sticky during hot weather. This problem can be solved by heating natural rubber with substance P.\n\nWhat is P?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-22",
+      "questionNo": 22,
+      "questionText": "Apakah maklumat yang boleh diperoleh daripada luas di bawah graf halaju-masa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pecutan",
+          "textEn": "Acceleration"
+        },
+        {
+          "label": "B",
+          "text": "Halaju",
+          "textEn": "Velocity"
+        },
+        {
+          "label": "C",
+          "text": "Laju",
+          "textEn": "Speed"
+        },
+        {
+          "label": "D",
+          "text": "Sesaran",
+          "textEn": "Displacement"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Luas di bawah graf halaju-masa mewakili sesaran objek. Halaju (paksi menegak) didarab dengan masa (paksi mendatar) menghasilkan unit meter, iaitu unit sesaran, bukan pecutan atau laju. Jawapan: D",
+      "explanations": {
+        "ms": "Luas di bawah graf halaju-masa mewakili sesaran objek. Halaju (paksi menegak) didarab dengan masa (paksi mendatar) menghasilkan unit meter, iaitu unit sesaran, bukan pecutan atau laju. Jawapan: D",
+        "en": "The area under a velocity-time graph represents the displacement of the object. Velocity (vertical axis) multiplied by time (horizontal axis) gives a value in metres, the unit of displacement, not acceleration or speed. Answer: D",
+        "zh": "graf halaju-masa（速度—时间图）下方的 luas（面积）代表物体的 sesaran（位移）。halaju（速度，纵轴）乘以 masa（时间，横轴）得到以米为单位的值，正是位移，不是 pecutan 或 laju。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 22,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "What is the information that can be obtained from the area under a velocity-time graph?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-23",
+      "questionNo": 23,
+      "questionText": "Sebiji durian jatuh dari pokoknya. Buah durian itu mengambil masa 2 saat untuk sampai ke tanah.\n\nPecutan graviti = (Halaju akhir – Halaju awal) ÷ Masa\n\nBerapakah halaju akhir buah tersebut sekiranya pecutan graviti ialah 9.8 m s⁻²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.9 m s⁻¹",
+          "textEn": "4.9 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "9.8 m s⁻¹",
+          "textEn": "9.8 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "11.8 m s⁻¹",
+          "textEn": "11.8 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "19.6 m s⁻¹",
+          "textEn": "19.6 m s⁻¹"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Halaju awal ialah sifar kerana durian jatuh dari keadaan rehat. Dengan rumus yang diberi, 9.8 = (v – 0) ÷ 2, jadi v = 9.8 × 2 = 19.6 m s⁻¹. Jawapan: D",
+      "explanations": {
+        "ms": "Halaju awal ialah sifar kerana durian jatuh dari keadaan rehat. Dengan rumus yang diberi, 9.8 = (v – 0) ÷ 2, jadi v = 9.8 × 2 = 19.6 m s⁻¹. Jawapan: D",
+        "en": "The initial velocity is zero because the durian falls from rest. Using the given formula, 9.8 = (v – 0) ÷ 2, so v = 9.8 × 2 = 19.6 m s⁻¹. Answer: D",
+        "zh": "durian 从静止掉落，初速为 0。按题给公式：9.8 = (v − 0) ÷ 2，所以 v = 9.8 × 2 = 19.6 m s⁻¹。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 23,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A durian falls from its tree. The durian takes 2 seconds to reach the ground.\n\nGravitational acceleration = (Final velocity – Initial velocity) ÷ Time\n\nWhat is the final velocity of the fruit if the gravitational acceleration is 9.8 m s⁻²?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-24",
+      "questionNo": 24,
+      "questionText": "Antara yang berikut, yang manakah menunjukkan kesan inersia dalam kehidupan harian?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memutarkan payung basah untuk mengeringkannya",
+          "textEn": "Spinning wet umbrella to dry it"
+        },
+        {
+          "label": "B",
+          "text": "Kapal terbang mempunyai sayap berbentuk aerofoil",
+          "textEn": "Aeroplane has aerofoil shaped wings"
+        },
+        {
+          "label": "C",
+          "text": "Bumbung rumah terangkat semasa ribut",
+          "textEn": "The house roof is lifted during a storm"
+        },
+        {
+          "label": "D",
+          "text": "Pergerakan kapal layar di lautan",
+          "textEn": "The movement of a sailing ship in the ocean"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Memutarkan payung basah menunjukkan inersia: titisan air yang sedang bergerak cenderung mengekalkan arah geraknya lalu terlepas dari payung. Sayap aerofoil, bumbung terangkat semasa ribut dan gerakan kapal layar berkaitan dengan tekanan bendalir, bukan inersia. Jawapan: A",
+      "explanations": {
+        "ms": "Memutarkan payung basah menunjukkan inersia: titisan air yang sedang bergerak cenderung mengekalkan arah geraknya lalu terlepas dari payung. Sayap aerofoil, bumbung terangkat semasa ribut dan gerakan kapal layar berkaitan dengan tekanan bendalir, bukan inersia. Jawapan: A",
+        "en": "Spinning a wet umbrella shows inertia: the moving water droplets tend to keep moving in their direction and leave the umbrella. Aerofoil wings, a roof lifted in a storm and the motion of a sailing ship involve fluid pressure, not inertia. Answer: A",
+        "zh": "旋转湿雨伞体现 inersia（惯性）：正在运动的水滴倾向于保持原来的运动方向，于是被甩离伞面。aerofoil 机翼、暴风中掀起的屋顶、帆船航行都与 bendalir（流体）压力有关，不是惯性。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 24,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following shows the inertia effect in daily life?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-25",
+      "questionNo": 25,
+      "questionText": "Rajah 9 menunjukkan suatu proses yang berlaku dalam reaktor nuklear: satu neutron melanggar nukleus uranium, nukleus itu terpecah kepada dua nukleus yang lebih kecil sambil membebaskan neutron-neutron baharu.\n\nApakah proses tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pelakuran nukleus",
+          "textEn": "Nuclear fusion"
+        },
+        {
+          "label": "B",
+          "text": "Pembelahan nukleus",
+          "textEn": "Nuclear fission"
+        },
+        {
+          "label": "C",
+          "text": "Pereputan radioaktif",
+          "textEn": "Radioactive decay"
+        },
+        {
+          "label": "D",
+          "text": "Pembedilan nukleus",
+          "textEn": "Nuclear bombardment"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Satu neutron melanggar nukleus uranium, nukleus itu terpecah kepada dua nukleus yang lebih kecil sambil membebaskan tenaga dan neutron baharu. Proses pemecahan nukleus berat ini dipanggil pembelahan nukleus, bukan pelakuran atau pereputan radioaktif. Jawapan: B",
+      "explanations": {
+        "ms": "Satu neutron melanggar nukleus uranium, nukleus itu terpecah kepada dua nukleus yang lebih kecil sambil membebaskan tenaga dan neutron baharu. Proses pemecahan nukleus berat ini dipanggil pembelahan nukleus, bukan pelakuran atau pereputan radioaktif. Jawapan: B",
+        "en": "A neutron strikes a uranium nucleus, which splits into two smaller nuclei while releasing energy and new neutrons. This splitting of a heavy nucleus is called nuclear fission, not fusion or radioactive decay. Answer: B",
+        "zh": "一个 neutron 撞击 uranium 原子核，核分裂成两个较小的核，同时放出能量与新的中子。这种重核分裂叫pembelahan nukleus（核裂变），不是 pelakuran（核聚变）或 pereputan radioaktif（放射性衰变）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 25,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 9 shows a process that happens in nuclear reactor: a neutron hits a uranium nucleus, the nucleus splits into two smaller nuclei while releasing new neutrons.\n\nWhat is the process?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-26",
+      "questionNo": 26,
+      "questionText": "Rajah 10 menunjukkan sejenis haiwan, iaitu kambing.\n\nApakah mikroorganisma yang membantu dalam sistem penghadamannya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bakteria",
+          "textEn": "Bacteria"
+        },
+        {
+          "label": "B",
+          "text": "Kulat",
+          "textEn": "Fungi"
+        },
+        {
+          "label": "C",
+          "text": "Alga",
+          "textEn": "Algae"
+        },
+        {
+          "label": "D",
+          "text": "Virus",
+          "textEn": "Virus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kambing ialah haiwan ruminan yang memakan bahan berfibre seperti rumput. Bakteria dalam rumennya merembeskan enzim selulase untuk mencerna selulosa, dan bakteria itu juga membekalkan protein serta vitamin B kepada haiwan. Jawapan: A",
+      "explanations": {
+        "ms": "Kambing ialah haiwan ruminan yang memakan bahan berfibre seperti rumput. Bakteria dalam rumennya merembeskan enzim selulase untuk mencerna selulosa, dan bakteria itu juga membekalkan protein serta vitamin B kepada haiwan. Jawapan: A",
+        "en": "The goat is a ruminant that eats fibrous material such as grass. Bacteria in its rumen secrete cellulase to digest cellulose, and these bacteria also supply protein and vitamin B to the animal. Answer: A",
+        "zh": "kambing（山羊）是反刍动物，吃草类含纤维的饲料。其 rumen（瘤胃）里的 bakteria（细菌）分泌 selulase（纤维素酶）分解 selulosa（纤维素），同时给宿主提供蛋白质与维生素 B。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 26,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 10 shows a type of animal, which is a goat.\n\nWhat is the microorganism that helps in its digestive system?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-27",
+      "questionNo": 27,
+      "questionText": "Jadual 1 menunjukkan keputusan suatu eksperimen untuk menentukan nilai kalori bagi suatu sampel makanan: jisim sampel makanan 0.3 g, jisim air 20 g, suhu awal air 29 °C, suhu akhir air 57 °C.\n\nNilai kalori = (4.2 J g⁻¹ °C⁻¹ × Jisim air (g) × Perubahan suhu air (°C)) ÷ (Jisim sampel makanan (g) × 1000)\n\nBerapakah nilai kalori bagi sampel makanan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.84 kJ g⁻¹",
+          "textEn": "7.84 kJ g⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "8.12 kJ g⁻¹",
+          "textEn": "8.12 kJ g⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "15.86 kJ g⁻¹",
+          "textEn": "15.86 kJ g⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "15.96 kJ g⁻¹",
+          "textEn": "15.96 kJ g⁻¹"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Perubahan suhu air = 57 – 29 = 28 °C. Nilai kalori = (4.2 × 20 × 28) ÷ (0.3 × 1000) = 2352 ÷ 300 = 7.84 kJ g⁻¹. Jawapan: A",
+      "explanations": {
+        "ms": "Perubahan suhu air = 57 – 29 = 28 °C. Nilai kalori = (4.2 × 20 × 28) ÷ (0.3 × 1000) = 2352 ÷ 300 = 7.84 kJ g⁻¹. Jawapan: A",
+        "en": "Change in water temperature = 57 – 29 = 28 °C. Calorific value = (4.2 × 20 × 28) ÷ (0.3 × 1000) = 2352 ÷ 300 = 7.84 kJ g⁻¹. Answer: A",
+        "zh": "水温变化 = 57 − 29 = 28 °C。nilai kalori（热值）= (4.2 × 20 × 28) ÷ (0.3 × 1000) = 2352 ÷ 300 = 7.84 kJ g⁻¹。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 27,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 1 shows the results of an experiment to determine the calorific value of a food sample: mass of food sample 0.3 g, mass of water 20 g, initial temperature of water 29 °C, final temperature of water 57 °C.\n\nCalorific value = (4.2 J g⁻¹ °C⁻¹ × Mass of water (g) × Change in water temperature (°C)) ÷ (Mass of food sample (g) × 1000)\n\nWhat is the calorific value for the food sample?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-29",
+      "questionNo": 29,
+      "questionText": "Unsur manakah yang merupakan makronutrien?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zink",
+          "textEn": "Zinc"
+        },
+        {
+          "label": "B",
+          "text": "Boron",
+          "textEn": "Boron"
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "textEn": "Nitrogen"
+        },
+        {
+          "label": "D",
+          "text": "Mangan",
+          "textEn": "Manganese"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Makronutrien ialah nutrien yang diperlukan tumbuhan dalam kuantiti besar, iaitu nitrogen, fosforus, kalium, kalsium, magnesium dan sulfur. Zink, boron dan mangan ialah mikronutrien yang diperlukan dalam kuantiti kecil sahaja. Jawapan: C",
+      "explanations": {
+        "ms": "Makronutrien ialah nutrien yang diperlukan tumbuhan dalam kuantiti besar, iaitu nitrogen, fosforus, kalium, kalsium, magnesium dan sulfur. Zink, boron dan mangan ialah mikronutrien yang diperlukan dalam kuantiti kecil sahaja. Jawapan: C",
+        "en": "Macronutrients are nutrients needed by plants in large amounts, namely nitrogen, phosphorus, potassium, calcium, magnesium and sulphur. Zinc, boron and manganese are micronutrients needed only in small amounts. Answer: C",
+        "zh": "makronutrien（大量元素）是植物需要量大的养分，包括 nitrogen、fosforus、kalium、kalsium、magnesium、sulfur。Zink（锌）、Boron（硼）、Mangan（锰）是需要量很小的 mikronutrien（微量元素）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 29,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which element is a macronutrient?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-30",
+      "questionNo": 30,
+      "questionText": "Rajah 12 menunjukkan suatu objek, iaitu beg plastik.\n\nMengapakah objek tersebut perlu dikitar semula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bersifat mesra alam",
+          "textEn": "Environmental friendly"
+        },
+        {
+          "label": "B",
+          "text": "Tidak terbiodegradasi",
+          "textEn": "Non-biodegradable"
+        },
+        {
+          "label": "C",
+          "text": "Tidak termusnah oleh haba",
+          "textEn": "Does not destroy by heat"
+        },
+        {
+          "label": "D",
+          "text": "Bertindak balas dengan bahan kimia",
+          "textEn": "React with chemical substance"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Beg plastik diperbuat daripada polimer seperti polietilena yang tidak terbiodegradasi. Mikroorganisma tidak dapat menguraikannya, jadi beg plastik kekal lama dalam alam sekitar dan perlu dikitar semula supaya pencemaran dan timbunan sisa dapat dikurangkan. Jawapan: B",
+      "explanations": {
+        "ms": "Beg plastik diperbuat daripada polimer seperti polietilena yang tidak terbiodegradasi. Mikroorganisma tidak dapat menguraikannya, jadi beg plastik kekal lama dalam alam sekitar dan perlu dikitar semula supaya pencemaran dan timbunan sisa dapat dikurangkan. Jawapan: B",
+        "en": "Plastic bags are made of polymers such as polyethylene that are non-biodegradable. Microorganisms cannot break them down, so plastic bags persist in the environment and must be recycled to reduce pollution and waste accumulation. Answer: B",
+        "zh": "beg plastik（塑料袋）由聚乙烯等 polimer 制成，属 tidak terbiodegradasi（不可生物降解）。微生物无法把它分解，所以塑料会长期留在环境中，必须 dikitar semula（回收）以减少污染和废物堆积。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 30,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 12 shows an object, which is a plastic bag.\n\nWhy does this object need to be recycled?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-31",
+      "questionNo": 31,
+      "questionText": "Seorang petani mempunyai sebidang kebun di tepi sungai. Setiap petang dia menyembur tanamannya dengan sejenis racun serangga bagi memastikan tanamannya hidup dengan subur.\n\nBerdasarkan situasi di atas, apakah jenis pencemaran yang mungkin berlaku jika racun serangga itu tidak digunakan dengan betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pencemaran terma",
+          "textEn": "Thermal pollution"
+        },
+        {
+          "label": "B",
+          "text": "Pencemaran udara",
+          "textEn": "Air pollution"
+        },
+        {
+          "label": "C",
+          "text": "Pencemaran air",
+          "textEn": "Water pollution"
+        },
+        {
+          "label": "D",
+          "text": "Pencemaran bau",
+          "textEn": "Smell pollution"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kebun itu terletak di tepi sungai. Racun serangga yang disembur dan tidak digunakan dengan betul akan larut atau terbawa air hujan ke dalam sungai, lalu mencemarkan air sungai dan membunuh hidupan akuatik. Pencemaran yang berlaku ialah pencemaran air. Jawapan: C",
+      "explanations": {
+        "ms": "Kebun itu terletak di tepi sungai. Racun serangga yang disembur dan tidak digunakan dengan betul akan larut atau terbawa air hujan ke dalam sungai, lalu mencemarkan air sungai dan membunuh hidupan akuatik. Pencemaran yang berlaku ialah pencemaran air. Jawapan: C",
+        "en": "The farm is beside a river. Pesticide that is sprayed and not used correctly dissolves in or is carried by rainwater into the river, polluting the river water and killing aquatic life. The pollution involved is water pollution. Answer: C",
+        "zh": "农园位于河边。喷洒而未正确使用的 racun serangga（杀虫剂）会溶解或被雨水带进河里，污染河水并杀死水生生物。这里发生的 pencemaran（污染）类型是 pencemaran air（水污染）。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 31,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "A farmer owns a farm near a river. Every evening, he sprays his crops with a type of pesticide to ensure his crops grow healthily.\n\nBased on the situation above, what is the possible type of pollution that might occur if the pesticide is not used correctly?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-32",
+      "questionNo": 32,
+      "questionText": "Jadual 2 menunjukkan keputusan bagi suatu tindak balas antara logam dengan air. Isi padu gas pada masa 0 s, 15 s, 30 s, 45 s, 60 s, 75 s, 90 s, 105 s dan 120 s ialah 0, 12, 20, 24, 27, 29, 30, 30 dan 30 cm³.\n\nKadar tindak balas purata keseluruhan = Jumlah isi padu gas ÷ Masa yang diambil\n\nBerdasarkan Jadual 2, berapakah kadar tindak balas purata keseluruhan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.25 cm³ s⁻¹",
+          "textEn": "0.25 cm³ s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "0.33 cm³ s⁻¹",
+          "textEn": "0.33 cm³ s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "0.80 cm³ s⁻¹",
+          "textEn": "0.80 cm³ s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "1.68 cm³ s⁻¹",
+          "textEn": "1.68 cm³ s⁻¹"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Isi padu gas akhir ialah 30 cm³ dan masa yang diambil ialah 120 s. Kadar tindak balas purata keseluruhan = 30 ÷ 120 = 0.25 cm³ s⁻¹. Nilai 0.33, 0.80 dan 1.68 tidak sepadan dengan data jadual. Jawapan: A",
+      "explanations": {
+        "ms": "Isi padu gas akhir ialah 30 cm³ dan masa yang diambil ialah 120 s. Kadar tindak balas purata keseluruhan = 30 ÷ 120 = 0.25 cm³ s⁻¹. Nilai 0.33, 0.80 dan 1.68 tidak sepadan dengan data jadual. Jawapan: A",
+        "en": "The final gas volume is 30 cm³ and the time taken is 120 s. Average rate of reaction for the whole reaction = 30 ÷ 120 = 0.25 cm³ s⁻¹. The values 0.33, 0.80 and 1.68 do not match the table data. Answer: A",
+        "zh": "最终气体体积是 30 cm³，所需时间是 120 s。kadar tindak balas purata keseluruhan（全程平均反应速率）= 30 ÷ 120 = 0.25 cm³ s⁻¹。0.33、0.80、1.68 都与表格数据不符。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 32,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Table 2 shows the results of a reaction between metal and water. The volume of gas at 0 s, 15 s, 30 s, 45 s, 60 s, 75 s, 90 s, 105 s and 120 s is 0, 12, 20, 24, 27, 29, 30, 30 and 30 cm³.\n\nAverage rate of reaction for the whole reaction = Total volume of gas ÷ Time taken\n\nBased on Table 2, what is the average rate of reaction for the whole reaction?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Antara yang berikut, yang manakah merupakan sebatian karbon organik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ester",
+          "textEn": "Ester"
+        },
+        {
+          "label": "B",
+          "text": "Sianida",
+          "textEn": "Cyanide"
+        },
+        {
+          "label": "C",
+          "text": "Kalsium karbonat",
+          "textEn": "Calcium carbonate"
+        },
+        {
+          "label": "D",
+          "text": "Karbon dioksida",
+          "textEn": "Carbon dioxide"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Ester ialah sebatian karbon organik kerana ia terhasil daripada asid organik dan alkohol, dan rantai karbonnya terikat kepada hidrogen. Sianida, kalsium karbonat dan karbon dioksida pula tergolong dalam sebatian karbon tak organik. Jawapan: A",
+      "explanations": {
+        "ms": "Ester ialah sebatian karbon organik kerana ia terhasil daripada asid organik dan alkohol, dan rantai karbonnya terikat kepada hidrogen. Sianida, kalsium karbonat dan karbon dioksida pula tergolong dalam sebatian karbon tak organik. Jawapan: A",
+        "en": "Ester is an organic carbon compound because it is formed from an organic acid and an alcohol and its carbon chain is bonded to hydrogen. Cyanide, calcium carbonate and carbon dioxide belong to inorganic carbon compounds. Answer: A",
+        "zh": "ester（酯）是有机碳化合物，因为它由有机酸与醇生成，碳链与氢相连。Sianida（氰化物）、Kalsium karbonat（碳酸钙）、Karbon dioksida（二氧化碳）属无机碳化合物。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 33,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which of the following is an organic carbon compound?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-34",
+      "questionNo": 34,
+      "questionText": "Rajah 13 menunjukkan persamaan perkataan bagi suatu tindak balas kimia: glukosa + yis → X + karbon dioksida.\n\nApakah ciri-ciri bagi X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyalakan kayu uji berbara",
+          "textEn": "Lights up a glowing wooden splinter"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai takat didih yang tinggi",
+          "textEn": "Has a high boiling point"
+        },
+        {
+          "label": "C",
+          "text": "Menyebabkan air kapur menjadi keruh",
+          "textEn": "Causes limewater to turn cloudy"
+        },
+        {
+          "label": "D",
+          "text": "Bertindak balas dengan asid organik untuk menghasilkan ester",
+          "textEn": "Reacts with organic acid to produce ester"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Persamaan glukosa + yis → X + karbon dioksida ialah penapaian. Yis menukar glukosa kepada etanol (alkohol) dan karbon dioksida, jadi X ialah alkohol. Alkohol bertindak balas dengan asid organik untuk menghasilkan ester, iaitu ciri alkohol. Jawapan: D",
+      "explanations": {
+        "ms": "Persamaan glukosa + yis → X + karbon dioksida ialah penapaian. Yis menukar glukosa kepada etanol (alkohol) dan karbon dioksida, jadi X ialah alkohol. Alkohol bertindak balas dengan asid organik untuk menghasilkan ester, iaitu ciri alkohol. Jawapan: D",
+        "en": "The word equation glucose + yeast → X + carbon dioxide is fermentation. Yeast converts glucose into ethanol (alcohol) and carbon dioxide, so X is alcohol. Alcohol reacts with an organic acid to form an ester, which is the stated characteristic. Answer: D",
+        "zh": "glukosa + yis → X + karbon dioksida 是 penapaian（发酵）。酵母把葡萄糖转成 etanol（乙醇，即酒精）和二氧化碳，所以 X 是 alkohol。酒精与有机酸反应生成 ester（酯），正是题中要找的特性。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 34,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 13 shows a word equation of a chemical reaction: glucose + yeast → X + carbon dioxide.\n\nWhat is the characteristic of X?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-35",
+      "questionNo": 35,
+      "questionText": "Larutan zink klorida cair, ZnCl₂ dielektrolisis dengan menggunakan elektrod karbon.\n\nIon manakah tertarik ke anod dan katod?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anod: Cl⁻ — Katod: Zn²⁺",
+          "textEn": "Anode: Cl⁻ — Cathode: Zn²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Anod: Zn²⁺ — Katod: Cl⁻",
+          "textEn": "Anode: Zn²⁺ — Cathode: Cl⁻"
+        },
+        {
+          "label": "C",
+          "text": "Anod: Zn²⁺, H⁺ — Katod: Cl⁻, OH⁻",
+          "textEn": "Anode: Zn²⁺, H⁺ — Cathode: Cl⁻, OH⁻"
+        },
+        {
+          "label": "D",
+          "text": "Anod: Cl⁻, OH⁻ — Katod: Zn²⁺, H⁺",
+          "textEn": "Anode: Cl⁻, OH⁻ — Cathode: Zn²⁺, H⁺"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam larutan zink klorida terdapat ion Zn²⁺, Cl⁻, H⁺ dan OH⁻. Anod bercas positif menarik ion negatif Cl⁻ dan OH⁻, manakala katod bercas negatif menarik ion positif Zn²⁺ dan H⁺. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam larutan zink klorida terdapat ion Zn²⁺, Cl⁻, H⁺ dan OH⁻. Anod bercas positif menarik ion negatif Cl⁻ dan OH⁻, manakala katod bercas negatif menarik ion positif Zn²⁺ dan H⁺. Jawapan: D",
+        "en": "Zinc chloride solution contains Zn²⁺, Cl⁻, H⁺ and OH⁻ ions. The positively charged anode attracts the negative Cl⁻ and OH⁻ ions, while the negatively charged cathode attracts the positive Zn²⁺ and H⁺ ions. Answer: D",
+        "zh": "zink klorida（氯化锌）溶液中有 Zn²⁺、Cl⁻、H⁺、OH⁻ 离子。带正电的 anod（阳极）吸引负离子 Cl⁻ 与 OH⁻，带负电的 katod（阴极）吸引正离子 Zn²⁺ 与 H⁺。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 35,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diluted zinc chloride, ZnCl₂ solution is electrolysed using carbon electrodes.\n\nWhich ions are attracted to the anode and the cathode?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-36",
+      "questionNo": 36,
+      "questionText": "Rajah 14 menunjukkan maklumat tentang elektrolisis larutan akueus. Faktor yang mempengaruhi elektrolisis bagi larutan akueus ialah kepekatan ion dalam elektrolit, jenis elektrod yang digunakan dan Y.\n\nApakah Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Isi padu elektrolit",
+          "textEn": "Volume of electrolyte"
+        },
+        {
+          "label": "B",
+          "text": "Kedudukan logam dalam siri kereaktifan",
+          "textEn": "Position of metal in the reactivity series"
+        },
+        {
+          "label": "C",
+          "text": "Keelektropositifan logam",
+          "textEn": "Electropositivity of metals"
+        },
+        {
+          "label": "D",
+          "text": "Kedudukan ion dalam siri elektrokimia",
+          "textEn": "Position of ion in the electrochemical series"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tiga faktor yang mempengaruhi hasil elektrolisis larutan akueus ialah kepekatan ion dalam elektrolit, jenis elektrod yang digunakan dan kedudukan ion dalam siri elektrokimia. Kedudukan ion menentukan ion mana yang lebih mudah dinyahcas di elektrod, jadi Y ialah kedudukan ion dalam siri elektrokimia. Jawapan: D",
+      "explanations": {
+        "ms": "Tiga faktor yang mempengaruhi hasil elektrolisis larutan akueus ialah kepekatan ion dalam elektrolit, jenis elektrod yang digunakan dan kedudukan ion dalam siri elektrokimia. Kedudukan ion menentukan ion mana yang lebih mudah dinyahcas di elektrod, jadi Y ialah kedudukan ion dalam siri elektrokimia. Jawapan: D",
+        "en": "The three factors affecting the electrolysis of an aqueous solution are the concentration of ions in the electrolyte, the type of electrode used and the position of the ions in the electrochemical series. That position decides which ion is discharged more readily, so Y is the position of ion in the electrochemical series. Answer: D",
+        "zh": "影响 larutan akueus（水溶液）电解结果的三个因素是：elektrolit 中离子浓度、所用 elektrod 类型、离子在 siri elektrokimia（电化学序）中的位置。离子位置决定哪个离子更易在电极放电，所以 Y 就是这个位置。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 36,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 14 shows the information about electrolysis of an aqueous solution. The factors that affect the electrolysis of an aqueous solution are the concentration of ions in the electrolyte, the type of electrode used and Y.\n\nWhat is Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Rajah 17 menunjukkan satu sistem hidraulik. Daya yang dikenakan ialah 20 N dan luas permukaan omboh X ialah 0.05 m².\n\nTekanan = Daya ÷ Luas permukaan\n\nBerapakah tekanan yang dihasilkan pada omboh X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.0025 N m⁻²",
+          "textEn": "0.0025 N m⁻²"
+        },
+        {
+          "label": "B",
+          "text": "1 N m⁻²",
+          "textEn": "1 N m⁻²"
+        },
+        {
+          "label": "C",
+          "text": "40 N m⁻²",
+          "textEn": "40 N m⁻²"
+        },
+        {
+          "label": "D",
+          "text": "400 N m⁻²",
+          "textEn": "400 N m⁻²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Tekanan = Daya ÷ Luas permukaan = 20 N ÷ 0.05 m² = 400 N m⁻². Pilihan 0.0025, 1 dan 40 tidak sepadan dengan pembahagian yang betul. Jawapan: D",
+      "explanations": {
+        "ms": "Tekanan = Daya ÷ Luas permukaan = 20 N ÷ 0.05 m² = 400 N m⁻². Pilihan 0.0025, 1 dan 40 tidak sepadan dengan pembahagian yang betul. Jawapan: D",
+        "en": "Pressure = Force ÷ Surface area = 20 N ÷ 0.05 m² = 400 N m⁻². The options 0.0025, 1 and 40 do not match the correct division. Answer: D",
+        "zh": "tekanan（压强）= 力 ÷ 面积 = 20 N ÷ 0.05 m² = 400 N m⁻²。0.0025、1、40 都不符合正确的除法结果。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Sains Kertas 1 (1511/1)",
+        "questionNo": 39,
+        "file": "01_KSsSPM_SC2021.pdf",
+        "fileEn": "01_KSsSPM_SC2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 17 shows a hydraulic system. The force applied is 20 N and the surface area of piston X is 0.05 m².\n\nPressure = Force ÷ Surface area\n\nWhat is the pressure produced by piston X?"
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    28,
+    37,
+    38,
+    40
+  ],
+  "omittedNote": "Soalan yang bergantung sepenuhnya pada rajah dan tidak boleh dipaparkan semula sebagai teks dikeluarkan: Q28 (anak panah A-D dalam kitar nitrogen), Q37 (gambar rajah sinar yang tidak lengkap), Q38 (arah aliran udara A-D pada keratan sayap kapal terbang), Q40 (kedudukan A-D satelit dalam orbit elips). Questions that depend entirely on a diagram that cannot be reproduced as text are left out: Q28 (arrows A-D of the nitrogen cycle), Q37 (incomplete ray diagram), Q38 (air-flow positions A-D on an aeroplane wing section), Q40 (positions A-D of a satellite in an elliptical orbit).",
+  "answerKeyNote": "Kunci jawapan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. The answer key is taken from a third-party answer book (Pustaka Yakin Pelajar), not the official Lembaga Peperiksaan marking scheme.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "2021 SPM Sains Kertas 1 K2 Jawapan.pdf (Pustaka Yakin Pelajar Sdn. Bhd.)"
+}
