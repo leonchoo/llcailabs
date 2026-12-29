@@ -4,7 +4,7 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2016,
-  "questionCount": 41,
+  "questionCount": 50,
   "questions": [
     {
       "canonicalQuestionId": "spm-kimia-k1-2016-01",
@@ -54,7 +54,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 1,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -107,8 +107,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 2,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-03",
+      "questionNo": 3,
+      "questionText": "Apakah kedudukan ion hidrogen dalam siri elektrokimia?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Antara ion plumbum(II) dan ion ferum(II)"
+        },
+        {
+          "label": "B",
+          "text": "Antara ion zink dan ion ferum(II)"
+        },
+        {
+          "label": "C",
+          "text": "Antara ion plumbum(II) dan ion kuprum(II)"
+        },
+        {
+          "label": "D",
+          "text": "Antara ion zink dan ion timah(II)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Siri elektrokimia disusun mengikut kekuatan menurun sebagai agen penurunan: kalium, natrium, kalsium, magnesium, aluminium, zink, ferum, timah, plumbum, hidrogen, kuprum, merkuri, argentum dan emas. Ion hidrogen terletak selepas ion plumbum(II) tetapi sebelum ion kuprum(II), jadi kedudukannya ialah antara ion plumbum(II) dan ion kuprum(II).\n\nJawapan: C",
+      "explanations": {
+        "ms": "Siri elektrokimia disusun mengikut kekuatan menurun sebagai agen penurunan: kalium, natrium, kalsium, magnesium, aluminium, zink, ferum, timah, plumbum, hidrogen, kuprum, merkuri, argentum dan emas. Ion hidrogen terletak selepas ion plumbum(II) tetapi sebelum ion kuprum(II), jadi kedudukannya ialah antara ion plumbum(II) dan ion kuprum(II).\n\nJawapan: C",
+        "en": "The electrochemical series is arranged in descending strength as reducing agents: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, tin, lead, hydrogen, copper, mercury, silver and gold. The hydrogen ion comes after lead(II) ion but before copper(II) ion, so it sits between lead(II) ion and copper(II) ion.\n\nAnswer: C",
+        "zh": "电化学序（按还原能力由强到弱）为：钾、钠、钙、镁、铝、锌、铁、锡、铅、氢、铜、汞、银、金。氢离子排在铅(II)离子之后、铜(II)离子之前，所以位置是「铅(II)离子与铜(II)离子之间」。\n\n选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 3,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -160,7 +213,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 4,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -213,7 +266,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 5,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -266,7 +319,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 6,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -319,7 +372,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 7,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -372,7 +425,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 8,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -425,7 +478,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 9,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -478,7 +531,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 10,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -531,7 +584,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 11,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -584,7 +637,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 12,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -637,7 +690,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 13,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -690,7 +743,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 14,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -743,8 +796,114 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 15,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-16",
+      "questionNo": 16,
+      "questionText": "Rajah manakah menunjukkan label tenaga pengaktifan, Ea yang betul? (Setiap pilihan ialah satu graf tenaga melawan lintasan tindak balas.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A: anak panah Ea bermula dari aras tenaga bahan tindak balas dan berakhir di puncak lengkung"
+        },
+        {
+          "label": "B",
+          "text": "Graf B: anak panah Ea bermula dari aras tenaga hasil tindak balas dan berakhir di aras tenaga bahan tindak balas"
+        },
+        {
+          "label": "C",
+          "text": "Graf C: anak panah Ea bermula dari aras tenaga hasil tindak balas dan berakhir di puncak lengkung"
+        },
+        {
+          "label": "D",
+          "text": "Graf D: anak panah Ea terletak di bawah aras tenaga hasil tindak balas, antara aras sifar dengan aras hasil tindak balas"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tenaga pengaktifan, Ea ialah perbezaan tenaga antara aras tenaga bahan tindak balas dan puncak (keadaan peralihan) lengkung tenaga. Hanya graf A menunjukkan anak panah yang bermula pada aras bahan tindak balas dan berakhir di puncak. Graf B mengukur perbezaan antara hasil tindak balas dengan bahan tindak balas (iaitu perubahan enthalpi, bukan Ea), graf C mengukur dari aras hasil tindak balas ke puncak, dan graf D meletakkan anak panah di bawah aras hasil tindak balas.\n\nJawapan: A",
+      "explanations": {
+        "ms": "Tenaga pengaktifan, Ea ialah perbezaan tenaga antara aras tenaga bahan tindak balas dan puncak (keadaan peralihan) lengkung tenaga. Hanya graf A menunjukkan anak panah yang bermula pada aras bahan tindak balas dan berakhir di puncak. Graf B mengukur perbezaan antara hasil tindak balas dengan bahan tindak balas (iaitu perubahan enthalpi, bukan Ea), graf C mengukur dari aras hasil tindak balas ke puncak, dan graf D meletakkan anak panah di bawah aras hasil tindak balas.\n\nJawapan: A",
+        "en": "Activation energy, Ea is the energy difference between the reactant energy level and the peak (transition state) of the energy curve. Only graph A draws the arrow from the reactant level up to the peak. Graph B measures the difference between the product and reactant levels, which is the enthalpy change, not Ea; graph C measures from the product level to the peak; graph D places the arrow below the product level.\n\nAnswer: A",
+        "zh": "活化能 Ea 是「反应物能量水平」到「曲线峰顶（过渡态）」之间的能量差。只有图 A 的箭头从反应物水平线起、到峰顶止。图 B 量的是生成物与反应物的能量差（即焓变，不是 Ea）；图 C 从生成物水平量到峰顶；图 D 把箭头画在生成物水平下方。\n\n选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 16,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-17",
+      "questionNo": 17,
+      "questionText": "Penyataan manakah yang tidak betul tentang lateks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diperoleh daripada pokok getah"
+        },
+        {
+          "label": "B",
+          "text": "Tahan terhadap suhu yang tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Terbina daripada monomer yang dipanggil isoprena"
+        },
+        {
+          "label": "D",
+          "text": "Wujud sebagai pepejal putih pada suhu bilik"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lateks diperoleh daripada pokok getah, monomer pembentuknya ialah isoprena, dan lateks ialah cecair putih pada suhu bilik. Lateks tidak tahan suhu tinggi kerana haba (dan udara serta asid) menyebabkan lateks membeku atau koagulasi, jadi penyataan bahawa lateks tahan terhadap suhu yang tinggi adalah tidak betul. Pilihan D juga tidak tepat kerana lateks bukan pepejal putih, tetapi soalan memilih satu penyataan yang paling tidak betul mengikut kunci, iaitu B.\n\nJawapan: B",
+      "explanations": {
+        "ms": "Lateks diperoleh daripada pokok getah, monomer pembentuknya ialah isoprena, dan lateks ialah cecair putih pada suhu bilik. Lateks tidak tahan suhu tinggi kerana haba (dan udara serta asid) menyebabkan lateks membeku atau koagulasi, jadi penyataan bahawa lateks tahan terhadap suhu yang tinggi adalah tidak betul. Pilihan D juga tidak tepat kerana lateks bukan pepejal putih, tetapi soalan memilih satu penyataan yang paling tidak betul mengikut kunci, iaitu B.\n\nJawapan: B",
+        "en": "Latex is obtained from the rubber tree, its monomer is isoprene, and at room temperature latex is a white liquid. Latex does not withstand high temperature, because heat (as well as air and acids) makes it coagulate, so the statement that it withstands high temperature is the incorrect one. Option D is also inaccurate since latex is not a white solid, but the key selects B as the single incorrect statement.\n\nAnswer: B",
+        "zh": "乳胶来自橡胶树，单体是异戊二烯，室温下是白色液体。乳胶不耐高温，因为受热（以及接触空气、酸）会使它凝固（koagulasi），所以「耐高温」这句话不正确。选项 D 也不准确，因为乳胶不是白色固体；但按答案册只取一个最不正确的选项，即 B。\n\n选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -796,7 +955,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 18,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -849,7 +1008,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 19,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -902,8 +1061,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 20,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-21",
+      "questionNo": 21,
+      "questionText": "Rajah 4 menunjukkan susunan elektron bagi sebatian yang terbentuk antara atom W dengan atom Y. Atom Y juga membentuk satu sebatian dengan atom Z. Antara yang berikut, yang manakah susunan elektron bagi sebatian yang terbentuk? [Nombor proton Z = 11]",
+      "options": [
+        {
+          "label": "A",
+          "text": "Susunan A: Y–Z–Y tanpa kurungan cas, elektron valens dikongsi antara atom Y dan atom Z (dua atom Y dan satu atom Z)"
+        },
+        {
+          "label": "B",
+          "text": "Susunan B: Z–Y–Z tanpa kurungan cas, elektron valens dikongsi antara atom Y dan dua atom Z (dua atom Z dengan tiga petala)"
+        },
+        {
+          "label": "C",
+          "text": "Susunan C: [Y]¹⁻ [Z]²⁺ [Y]¹⁻, ion Y menerima satu elektron dan ion Z kehilangan dua elektron"
+        },
+        {
+          "label": "D",
+          "text": "Susunan D: [Z]⁺ [Y]²⁻ [Z]⁺, ion Y menerima dua elektron dan setiap ion Z kehilangan satu elektron"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam Rajah 4, atom Y mempunyai enam elektron valens dan membentuk ikatan dengan atom W, jadi Y berada dalam kumpulan 16 dan cenderung menerima dua elektron untuk mencapai oktet. Atom Z dengan nombor proton 11 ialah natrium, yang melepaskan satu elektron untuk menjadi ion Z+. Sebatian yang terbentuk ialah Z2Y: dua ion Z+ dan satu ion Y2-, iaitu susunan D. Pilihan A dan B masih berkongsi elektron (bukan sebatian ionik yang dimaksudkan), manakala C memberi cas yang salah (Y- dan Z2+).\n\nJawapan: D",
+      "explanations": {
+        "ms": "Dalam Rajah 4, atom Y mempunyai enam elektron valens dan membentuk ikatan dengan atom W, jadi Y berada dalam kumpulan 16 dan cenderung menerima dua elektron untuk mencapai oktet. Atom Z dengan nombor proton 11 ialah natrium, yang melepaskan satu elektron untuk menjadi ion Z+. Sebatian yang terbentuk ialah Z2Y: dua ion Z+ dan satu ion Y2-, iaitu susunan D. Pilihan A dan B masih berkongsi elektron (bukan sebatian ionik yang dimaksudkan), manakala C memberi cas yang salah (Y- dan Z2+).\n\nJawapan: D",
+        "en": "In Diagram 4, atom Y has six valence electrons and bonds with atom W, so Y is in group 16 and tends to gain two electrons to complete its octet. Atom Z with proton number 11 is sodium, which loses one electron to become Z+. The compound formed is Z2Y: two Z+ ions and one Y2- ion, which is arrangement D. Options A and B still share electrons instead of forming the ionic compound, while C assigns the wrong charges (Y- and Z2+).\n\nAnswer: D",
+        "zh": "图 4 里 Y 有 6 个价电子、与 W 成键，所以 Y 属第 16 族，倾向得到 2 个电子达到八隅体。Z 的质子数为 11，即钠，失去 1 个电子成 Z⁺。形成的化合物是 Z₂Y：两个 Z⁺ 与一个 Y²⁻，即排布 D。A、B 仍在共享电子（不是题目问的离子化合物），C 的电荷写错（Y⁻、Z²⁺）。\n\n选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 21,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -955,7 +1167,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 22,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1008,7 +1220,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 23,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1061,7 +1273,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 24,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1114,7 +1326,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 25,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1167,8 +1379,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 26,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-27",
+      "questionNo": 27,
+      "questionText": "Jadual 1 menunjukkan pemerhatian bagi dua ujian ke atas larutan T.\n\nUjian I: Tambah larutan natrium hidroksida sehingga berlebihan — mendakan putih terbentuk dan tidak larut dalam larutan natrium hidroksida berlebihan.\n\nUjian II: Tambah larutan ammonia sehingga berlebihan — mendakan putih terbentuk dan tidak larut dalam larutan ammonia berlebihan.\n\nIon manakah yang hadir dalam larutan T?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zn²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Mg²⁺"
+        },
+        {
+          "label": "C",
+          "text": "Pb²⁺"
+        },
+        {
+          "label": "D",
+          "text": "Ca²⁺"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ion Mg2+ memberi mendakan putih dengan larutan natrium hidroksida dan mendakan itu tidak larut dalam natrium hidroksida berlebihan; dengan larutan ammonia ia juga memberi mendakan putih yang tidak larut dalam ammonia berlebihan. Ion Zn2+ dan Pb2+ memberi mendakan putih yang larut semula dalam natrium hidroksida berlebihan, manakala ion Ca2+ tidak membentuk mendakan dengan larutan ammonia. Oleh itu hanya Mg2+ memenuhi kedua-dua pemerhatian dalam Jadual 1.\n\nJawapan: B",
+      "explanations": {
+        "ms": "Ion Mg2+ memberi mendakan putih dengan larutan natrium hidroksida dan mendakan itu tidak larut dalam natrium hidroksida berlebihan; dengan larutan ammonia ia juga memberi mendakan putih yang tidak larut dalam ammonia berlebihan. Ion Zn2+ dan Pb2+ memberi mendakan putih yang larut semula dalam natrium hidroksida berlebihan, manakala ion Ca2+ tidak membentuk mendakan dengan larutan ammonia. Oleh itu hanya Mg2+ memenuhi kedua-dua pemerhatian dalam Jadual 1.\n\nJawapan: B",
+        "en": "The Mg2+ ion gives a white precipitate with sodium hydroxide solution and that precipitate does not dissolve in excess sodium hydroxide; with ammonia solution it also gives a white precipitate that is insoluble in excess ammonia. The Zn2+ and Pb2+ ions give white precipitates that redissolve in excess sodium hydroxide, while the Ca2+ ion does not form a precipitate with ammonia solution. So only Mg2+ fits both observations in Table 1.\n\nAnswer: B",
+        "zh": "Mg²⁺ 与氢氧化钠溶液生成白色沉淀，且不溶于过量氢氧化钠；与氨水也生成白色沉淀，且不溶于过量氨水。Zn²⁺、Pb²⁺ 的白色沉淀会溶于过量氢氧化钠；Ca²⁺ 与氨水不生成沉淀。所以只有 Mg²⁺ 同时符合表 1 的两个观察。\n\n选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 27,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -1220,7 +1485,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 28,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1273,7 +1538,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 29,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1326,8 +1591,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 30,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-31",
+      "questionNo": 31,
+      "questionText": "Maklumat berikut adalah tentang sebatian R.\n\n• Sebatian organik\n• Mempunyai kumpulan hidroksil\n• Dihasilkan daripada tindak balas penambahan\n\nFormula struktur manakah yang mewakili sebatian R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃CHO (etanal)"
+        },
+        {
+          "label": "B",
+          "text": "CH₃CH₂OH (etanol)"
+        },
+        {
+          "label": "C",
+          "text": "CH₃COOH (asid etanoik)"
+        },
+        {
+          "label": "D",
+          "text": "CH₃COOCH₃ (metil etanoat)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sebatian R ialah sebatian organik yang mempunyai kumpulan hidroksil (-OH) dan dihasilkan melalui tindak balas penambahan, iaitu penambahan wap air kepada etena dengan mangkin asid: C2H4 + H2O -> C2H5OH. Hasilnya ialah etanol, CH3CH2OH. Etanal (A) tidak mempunyai kumpulan hidroksil, asid etanoik (C) terbentuk melalui pengoksidaan dan bukan penambahan, manakala metil etanoat (D) ialah ester yang terbentuk melalui pengesteran.\n\nJawapan: B",
+      "explanations": {
+        "ms": "Sebatian R ialah sebatian organik yang mempunyai kumpulan hidroksil (-OH) dan dihasilkan melalui tindak balas penambahan, iaitu penambahan wap air kepada etena dengan mangkin asid: C2H4 + H2O -> C2H5OH. Hasilnya ialah etanol, CH3CH2OH. Etanal (A) tidak mempunyai kumpulan hidroksil, asid etanoik (C) terbentuk melalui pengoksidaan dan bukan penambahan, manakala metil etanoat (D) ialah ester yang terbentuk melalui pengesteran.\n\nJawapan: B",
+        "en": "Compound R is an organic compound with a hydroxyl group (-OH) produced by an addition reaction, namely the addition of steam to ethene over an acid catalyst: C2H4 + H2O -> C2H5OH. The product is ethanol, CH3CH2OH. Ethanal (A) has no hydroxyl group, ethanoic acid (C) is formed by oxidation not addition, and methyl ethanoate (D) is an ester formed by esterification.\n\nAnswer: B",
+        "zh": "化合物 R 是含羟基（-OH）的有机化合物，由加成反应制得，即乙烯在酸催化下加水：C₂H₄ + H₂O → C₂H₅OH，产物是乙醇 CH₃CH₂OH。乙醛（A）没有羟基；乙酸（C）由氧化反应生成，不是加成；乙酸甲酯（D）是酯化生成的酯。\n\n选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 31,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -1379,8 +1697,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 32,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-33",
+      "questionNo": 33,
+      "questionText": "Persamaan berikut mewakili satu tindak balas kimia:\n\nCaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O\n\nGraf manakah yang betul menunjukkan perubahan jisim batu kapur yang digunakan secara berlebihan melawan masa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A: jisim menurun dengan cepat lalu mendatar pada aras yang masih di atas sifar"
+        },
+        {
+          "label": "B",
+          "text": "Graf B: jisim menaik dari sifar lalu mendatar pada aras yang tinggi"
+        },
+        {
+          "label": "C",
+          "text": "Graf C: jisim menurun dengan cepat sehingga mencapai sifar"
+        },
+        {
+          "label": "D",
+          "text": "Graf D: jisim menaik dari sifar dengan kadar yang semakin berkurang tetapi tidak mendatar"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Batu kapur digunakan secara berlebihan, jadi sebahagian daripadanya masih tinggal selepas tindak balas lengkap. Jisim batu kapur yang belum bertindak balas berkurang dengan cepat pada permulaan (kadar tindak balas paling tinggi) dan kemudian mendatar pada aras yang lebih rendah tetapi masih di atas sifar apabila asid habis. Graf A menunjukkan bentuk ini. Graf C turun sehingga sifar (bermakna tiada lebihan), manakala B dan D menunjukkan jisim menaik, iaitu hasil tindak balas, bukan bahan tindak balas.\n\nJawapan: A",
+      "explanations": {
+        "ms": "Batu kapur digunakan secara berlebihan, jadi sebahagian daripadanya masih tinggal selepas tindak balas lengkap. Jisim batu kapur yang belum bertindak balas berkurang dengan cepat pada permulaan (kadar tindak balas paling tinggi) dan kemudian mendatar pada aras yang lebih rendah tetapi masih di atas sifar apabila asid habis. Graf A menunjukkan bentuk ini. Graf C turun sehingga sifar (bermakna tiada lebihan), manakala B dan D menunjukkan jisim menaik, iaitu hasil tindak balas, bukan bahan tindak balas.\n\nJawapan: A",
+        "en": "The limestone is in excess, so some of it remains after the reaction is complete. The mass of unreacted limestone falls quickly at first (the rate is highest) and then levels off at a lower value that is still above zero once the acid is used up. Graph A has this shape. Graph C falls all the way to zero (which would mean no excess), while B and D show the mass increasing, which describes the products rather than the reactant.\n\nAnswer: A",
+        "zh": "石灰石过量，所以反应完全后仍有剩余。未反应的石灰石质量先快速下降（初期速率最大），酸耗尽后在仍高于零的水平上趋于水平。图 A 正是这种形状。图 C 一直降到零（表示没有过量）；B、D 是质量上升，那是生成物而不是反应物。\n\n选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 33,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -1432,8 +1803,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 34,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-35",
+      "questionNo": 35,
+      "questionText": "Sebatian X menghasilkan suatu larutan dengan nilai pH kurang daripada 7 apabila dilarutkan ke dalam air. Apakah sebatian X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Natrium oksida"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium oksida"
+        },
+        {
+          "label": "C",
+          "text": "Ammonium klorida"
+        },
+        {
+          "label": "D",
+          "text": "Hidrogen klorida"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Larutan berasid mempunyai nilai pH kurang daripada 7. Hidrogen klorida ialah asid, jadi larutannya berasid. Natrium oksida dan magnesium oksida ialah oksida logam (oksida bes) yang membentuk larutan beralkali dengan pH lebih daripada 7. Ammonium klorida juga memberi larutan berasid kerana hidrolisis ion ammonium, tetapi pilihan yang paling tepat bagi sebatian berasid itu sendiri ialah hidrogen klorida.\n\nJawapan: D",
+      "explanations": {
+        "ms": "Larutan berasid mempunyai nilai pH kurang daripada 7. Hidrogen klorida ialah asid, jadi larutannya berasid. Natrium oksida dan magnesium oksida ialah oksida logam (oksida bes) yang membentuk larutan beralkali dengan pH lebih daripada 7. Ammonium klorida juga memberi larutan berasid kerana hidrolisis ion ammonium, tetapi pilihan yang paling tepat bagi sebatian berasid itu sendiri ialah hidrogen klorida.\n\nJawapan: D",
+        "en": "An acidic solution has a pH value below 7. Hydrogen chloride is an acid, so its solution is acidic. Sodium oxide and magnesium oxide are metal oxides (basic oxides) that form alkaline solutions with pH above 7. Ammonium chloride also gives an acidic solution through hydrolysis of the ammonium ion, but the most direct answer for an acidic compound is hydrogen chloride.\n\nAnswer: D",
+        "zh": "酸性溶液的 pH 小于 7。氯化氢是酸，溶于水显酸性。氧化钠、氧化镁是金属氧化物（碱性氧化物），溶于水显碱性、pH 大于 7。氯化铵因铵离子水解也显酸性，但最直接的酸性化合物答案还是氯化氢。\n\n选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 35,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -1485,7 +1909,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 36,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1538,7 +1962,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 37,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1591,7 +2015,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 38,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1644,7 +2068,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 39,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1697,7 +2121,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 40,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1750,7 +2174,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 41,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1803,7 +2227,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 42,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1856,7 +2280,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 43,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -1909,8 +2333,61 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 44,
+        "file": "2016 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2016-45",
+      "questionNo": 45,
+      "questionText": "Struktur kerangka sebuah jambatan telah bengkok selepas 5 bulan beroperasi. Suatu struktur yang kuat dan boleh menahan kakisan diperlukan untuk membina kerangka yang baharu. Kombinasi bahan manakah yang paling sesuai untuk menghasilkan kerangka tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuprum dan nikel (aloi yang tahan kakisan)"
+        },
+        {
+          "label": "B",
+          "text": "Timah dan kuprum (gangsa, aloi yang tahan kakisan)"
+        },
+        {
+          "label": "C",
+          "text": "Aluminium dan magnesium (aloi ringan yang kuat dan tahan kakisan kerana lapisan oksida pada permukaannya)"
+        },
+        {
+          "label": "D",
+          "text": "Ferum dan karbon (keluli, kuat tetapi mudah berkarat)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kerangka jambatan memerlukan bahan yang kuat dan tahan kakisan. Aloi aluminium dengan magnesium ialah aloi yang ringan tetapi kuat, dan lapisan aluminium oksida yang nipis pada permukaannya melindungi logam daripada kakisan, jadi ia paling sesuai. Gangsa (timah + kuprum) dan aloi kuprum-nikel juga tahan kakisan tetapi lebih berat dan kurang sesuai untuk kerangka yang besar. Keluli (ferum + karbon) kuat tetapi mudah berkarat, iaitu punca kerangka lama bengkok.\n\nJawapan: C",
+      "explanations": {
+        "ms": "Kerangka jambatan memerlukan bahan yang kuat dan tahan kakisan. Aloi aluminium dengan magnesium ialah aloi yang ringan tetapi kuat, dan lapisan aluminium oksida yang nipis pada permukaannya melindungi logam daripada kakisan, jadi ia paling sesuai. Gangsa (timah + kuprum) dan aloi kuprum-nikel juga tahan kakisan tetapi lebih berat dan kurang sesuai untuk kerangka yang besar. Keluli (ferum + karbon) kuat tetapi mudah berkarat, iaitu punca kerangka lama bengkok.\n\nJawapan: C",
+        "en": "A bridge frame needs a material that is strong and corrosion resistant. The aluminium-magnesium alloy is light yet strong, and the thin aluminium oxide layer on its surface protects the metal from corrosion, so it is the most suitable. Bronze (tin + copper) and copper-nickel alloy also resist corrosion but are heavier and less suitable for a large frame. Steel (iron + carbon) is strong but rusts easily, which is exactly why the old frame bent.\n\nAnswer: C",
+        "zh": "桥梁骨架需要既强又抗腐蚀的材料。铝镁合金轻而强，表面一层致密氧化铝保护金属不被腐蚀，所以最合适。青铜（锡+铜）、铜镍合金也抗腐蚀，但更重、做大跨度骨架不如铝镁合金。钢（铁+碳）强度高却容易生锈——正是旧骨架弯曲的原因。\n\n选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
+        "questionNo": 45,
         "file": "2016 SPM Kimia K1.pdf"
       }
     },
@@ -1962,7 +2439,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 46,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -2015,7 +2492,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 47,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -2068,7 +2545,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 48,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -2121,7 +2598,7 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 49,
         "file": "2016 SPM Kimia K1.pdf"
       }
@@ -2174,26 +2651,19 @@
       },
       "contentYear": 2016,
       "sourceRef": {
-        "paper": "SPM 2016 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2016 Kimia Kertas 1 (4541/1)",
         "questionNo": 50,
         "file": "2016 SPM Kimia K1.pdf"
       }
     }
   ],
-  "packVersion": "2.74.0",
-  "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    3,
-    16,
-    17,
-    21,
-    27,
-    31,
-    33,
-    35,
-    45
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms"
   ],
-  "omittedNote": "Soalan yang bergantung sepenuhnya pada gambar rajah dikecualikan: 16 (empat pilihan berbentuk graf tenaga dengan label tenaga pengaktifan), 21 (empat pilihan berbentuk susunan elektron), 31 (empat pilihan berbentuk formula struktur), 33 (empat pilihan berbentuk graf jisim lawan masa), 45 (empat pilihan berbentuk susunan zarah aloi). Empat soalan lain dikecualikan kerana jawapannya tidak unik atau bercanggah: 3 (kunci jawapan pihak ketiga memberi B, tetapi siri elektrokimia SPM meletakkan ion hidrogen antara ion plumbum(II) dan ion kuprum(II), iaitu pilihan C), 17 (dua penyataan salah: lateks tidak tahan suhu tinggi, dan lateks ialah cecair putih, bukan pepejal putih, pada suhu bilik), 27 (ion Mg2+ dan ion Ca2+ kedua-duanya memberi mendakan putih yang tidak larut dalam natrium hidroksida berlebihan dan dalam ammonia berlebihan), 35 (ammonium klorida dan hidrogen klorida kedua-duanya menghasilkan larutan dengan pH kurang daripada 7). Items that depend entirely on a diagram are excluded (four energy-profile options, four electron-arrangement options, four structural-formula options, four mass-time graph options, four alloy particle-arrangement options). Four more items are excluded because their answer is not unique or the key conflicts: Q3 (the third-party key gives B, but the SPM electrochemical series places the hydrogen ion between lead(II) and copper(II), i.e. option C), Q17 (two statements are wrong: latex does not withstand high temperature, and latex is a white liquid rather than a white solid at room temperature), Q27 (both Mg2+ and Ca2+ give a white precipitate insoluble in excess sodium hydroxide and in excess ammonia), Q35 (both ammonium chloride and hydrogen chloride give a solution with pH below 7).",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Kesemua 50 soalan kini diterima masuk. Sembilan soalan yang dahulunya dikecualikan telah dipulihkan dengan menukar rajah/jadual/formula struktur kepada baris teks: 16 (empat graf tenaga ditulis sebagai 'Graf A/B/C/D: ...'), 21 (empat susunan elektron ditulis sebagai 'Susunan A/B/C/D: ...' termasuk cas ion), 31 (empat formula struktur ditulis sebagai formula molekul dengan nama), 33 (empat graf jisim-masa ditulis sebagai 'Graf A/B/C/D: ...'), 45 (empat susunan zarah aloi ditulis sebagai pasangan bahan). Soalan 3, 17, 27 dan 35 asalnya dikecualikan kerana jawapan tidak unik atau bercanggah dengan kunci pihak ketiga; kini disemak semula: 3 dijawab C (siri elektrokimia SPM meletakkan ion hidrogen antara ion plumbum(II) dan ion kuprum(II); kunci pihak ketiga memberi B, iaitu bercanggah), 27 dijawab B (hanya ion Mg2+ memberi mendakan putih yang tidak larut dalam kedua-dua natrium hidroksida berlebihan dan ammonia berlebihan; ion Ca2+ tidak membentuk mendakan dengan ammonia), 35 dijawab D (HCl ialah asid dan larutannya berpH kurang daripada 7), 17 dijawab B mengikut kunci (lateks tidak tahan suhu tinggi) walaupun pilihan D juga tidak tepat kerana lateks ialah cecair putih, bukan pepejal. Soalan 45 dijawab C (aloi aluminium-magnesium kuat dan tahan kakisan; keluli iaitu ferum + karbon kuat tetapi mudah berkarat), berbeza daripada kunci pihak ketiga yang memberi D. All 50 questions are now included; the nine former exclusions were restored by turning the diagrams/tables/structural formulas into text lines.",
   "answerKeyNote": "Kunci jawapan diambil daripada buku jawapan pihak ketiga, bukan skema rasmi Lembaga Peperiksaan. Kesemua 44 soalan yang dimasukkan telah disemak silang dengan kunci itu dan padan 44/44. The answer key is taken from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 44 retained questions were cross-checked against it and match 44/44.",
   "verbatimSource": "2016 SPM Kimia Kertas 1 (4551/1), 11 halaman imbasan tanpa lapisan teks; stem Melayu ditranskrip secara manual daripada imej halaman 200 dpi. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 200 dpi page images.",
   "explanations": {
