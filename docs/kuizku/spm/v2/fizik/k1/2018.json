@@ -1,0 +1,2675 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2018,
+  "questionCount": 44,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-01",
+      "questionNo": 1,
+      "questionText": "Tukarkan 300 km j⁻¹ kepada m s⁻¹.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.083 m s⁻¹",
+          "textEn": "0.083 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "5.00 m s⁻¹",
+          "textEn": "5.00 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "83.33 m s⁻¹",
+          "textEn": "83.33 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "5 000 m s⁻¹",
+          "textEn": "5 000 m s⁻¹"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tukaran unit: 1 km = 1 000 m dan 1 jam = 3 600 s, jadi 300 km j⁻¹ = 300 × 1 000 ÷ 3 600 = 83.33 m s⁻¹. Pilihan lain salah kerana 0.083 ialah pembahagian terbalik dan 5 000 hanya menukar kilometer kepada meter tanpa membahagi masa. Jawapan: C",
+      "explanations": {
+        "ms": "Tukaran unit: 1 km = 1 000 m dan 1 jam = 3 600 s, jadi 300 km j⁻¹ = 300 × 1 000 ÷ 3 600 = 83.33 m s⁻¹. Pilihan lain salah kerana 0.083 ialah pembahagian terbalik dan 5 000 hanya menukar kilometer kepada meter tanpa membahagi masa. Jawapan: C",
+        "en": "Unit conversion: 1 km = 1 000 m and 1 hour = 3 600 s, so 300 km h⁻¹ = 300 × 1 000 ÷ 3 600 = 83.33 m s⁻¹. The other choices fail because 0.083 comes from dividing the wrong way and 5 000 only changes kilometres to metres without dividing by time. Answer: C",
+        "zh": "单位换算：1 km = 1 000 m，1 小时 = 3 600 s，所以 300 km h⁻¹ = 300 × 1 000 ÷ 3 600 = 83.33 m s⁻¹。选 0.083 是把除法做反了，选 5 000 只换了长度单位却没有除以时间，因此都不对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Change 300 km h⁻¹ to m s⁻¹.\n\nWhich of the following is the speed in m s⁻¹?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-02",
+      "questionNo": 2,
+      "questionText": "Kuantiti manakah adalah kuantiti terbitan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daya",
+          "textEn": "Force"
+        },
+        {
+          "label": "B",
+          "text": "Panjang",
+          "textEn": "Length"
+        },
+        {
+          "label": "C",
+          "text": "Arus",
+          "textEn": "Current"
+        },
+        {
+          "label": "D",
+          "text": "Suhu",
+          "textEn": "Temperature"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kuantiti terbitan ialah kuantiti yang terbentuk daripada gabungan kuantiti asas, contohnya Daya = jisim × pecutan, iaitu kg m s⁻². Panjang, arus dan suhu pula ialah kuantiti asas kerana tidak diterbitkan daripada kuantiti lain. Jawapan: A",
+      "explanations": {
+        "ms": "Kuantiti terbitan ialah kuantiti yang terbentuk daripada gabungan kuantiti asas, contohnya Daya = jisim × pecutan, iaitu kg m s⁻². Panjang, arus dan suhu pula ialah kuantiti asas kerana tidak diterbitkan daripada kuantiti lain. Jawapan: A",
+        "en": "A derived quantity is formed by combining base quantities, for example Force = mass × acceleration, i.e. kg m s⁻². Length, current and temperature are base quantities because they are not derived from other quantities. Answer: A",
+        "zh": "导出量由基本量组合而成，例如力（Daya）= 质量 × 加速度，单位是 kg m s⁻²；长度、电流、温度都是基本量，不能再由别的量组合出来。所以只有 A 是导出量。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Which quantity is a derived quantity?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-03",
+      "questionNo": 3,
+      "questionText": "Rajah 1.1 menunjukkan bacaan tolok skru mikrometer ketika spindal bersentuhan dengan anvil tanpa objek di antaranya.\nRajah 1.2 menunjukkan bacaan tolok skru mikrometer ketika ia digunakan untuk mengukur diameter suatu objek.\nRajah 1.1: tiada objek antara spindal dan anvil — bidal pada sifar, ralat sifar 0.00 mm\nRajah 1.2: skala utama 5.5 mm, bidal 25 bahagian\nBerapakah bacaan sebenar diameter objek itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.19 mm",
+          "textEn": "5.19 mm"
+        },
+        {
+          "label": "B",
+          "text": "5.25 mm",
+          "textEn": "5.25 mm"
+        },
+        {
+          "label": "C",
+          "text": "5.69 mm",
+          "textEn": "5.69 mm"
+        },
+        {
+          "label": "D",
+          "text": "5.75 mm",
+          "textEn": "5.75 mm"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila spindal bersentuhan dengan anvil tanpa objek, bacaan bidal berada pada sifar, jadi ralat sifar ialah 0.00 mm dan tidak perlu ditolak. Bacaan pada Rajah 1.2 = skala utama 5.5 mm + (25 × 0.01 mm) = 5.5 + 0.25 = 5.75 mm. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila spindal bersentuhan dengan anvil tanpa objek, bacaan bidal berada pada sifar, jadi ralat sifar ialah 0.00 mm dan tidak perlu ditolak. Bacaan pada Rajah 1.2 = skala utama 5.5 mm + (25 × 0.01 mm) = 5.5 + 0.25 = 5.75 mm. Jawapan: D",
+        "en": "With the spindle touching the anvil and no object in between, the thimble stands at zero, so the zero error is 0.00 mm and nothing has to be subtracted. The reading in Diagram 1.2 = main scale 5.5 mm + (25 × 0.01 mm) = 5.5 + 0.25 = 5.75 mm. Answer: D",
+        "zh": "螺杆与砧座直接接触、中间没有物体时，微分筒读数为 0，所以零误差是 0.00 mm，不需要加减修正。图 1.2 的读数 = 主尺 5.5 mm + 微分筒 25 格 × 0.01 mm = 5.5 + 0.25 = 5.75 mm。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 1.1 shows the reading of a micrometer screw gauge when the spindle touches the anvil without any object in between.\nDiagram 1.2 shows the reading of a micrometer screw gauge when it is used to measure the diameter of an object.\n\nDiagram 1.1: no object between the spindle and the anvil — the thimble stands at zero, so the zero error is 0.00 mm\nDiagram 1.2: main scale reads 5.5 mm and the thimble reads 25 divisions\n\nWhat is the actual reading for the diameter of the object?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-04",
+      "questionNo": 4,
+      "questionText": "Rajah 2 menunjukkan graf bagi satu objek yang bergerak ke arah sasaran dan kembali semula ke kedudukan asalnya.\nRajah 2: graf sesaran melawan masa — 0 s: 0 m, 4 s: 20 m, 8 s: 20 m, 12 s: 0 m\nBerapakah sesaran objek itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 m",
+          "textEn": "0 m"
+        },
+        {
+          "label": "B",
+          "text": "20 m",
+          "textEn": "20 m"
+        },
+        {
+          "label": "C",
+          "text": "40 m",
+          "textEn": "40 m"
+        },
+        {
+          "label": "D",
+          "text": "160 m",
+          "textEn": "160 m"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sesaran diukur dari kedudukan asal ke kedudukan akhir, dan objek kembali semula ke kedudukan asalnya pada 12 s, jadi sesarannya 0 m. Nilai 20 m hanyalah sesaran maksimum ketika di sasaran, manakala 40 m ialah jumlah jarak yang dilalui (20 m pergi + 20 m balik). Jawapan: A",
+      "explanations": {
+        "ms": "Sesaran diukur dari kedudukan asal ke kedudukan akhir, dan objek kembali semula ke kedudukan asalnya pada 12 s, jadi sesarannya 0 m. Nilai 20 m hanyalah sesaran maksimum ketika di sasaran, manakala 40 m ialah jumlah jarak yang dilalui (20 m pergi + 20 m balik). Jawapan: A",
+        "en": "Displacement is measured from the starting position to the final position, and the object returns to its starting point at 12 s, so its displacement is 0 m. The 20 m value is only the maximum displacement at the target, while 40 m is the total distance travelled (20 m out + 20 m back). Answer: A",
+        "zh": "位移只算起点到终点，物体在 12 s 又回到出发点，所以位移是 0 m。20 m 只是到达目标时的最大位移，40 m 是走过的总路程（去 20 m + 回 20 m），都不等于末位移。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 2 shows a graph of an object that moves towards a target and returns to its original position.\n\nDiagram 2: Displacement-time graph — 0 s: 0 m, 4 s: 20 m, 8 s: 20 m, 12 s: 0 m\n\nWhat is the displacement of the object?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-05",
+      "questionNo": 5,
+      "questionText": "Rajah 3 menunjukkan dua buah gasing yang serupa, gasing F dan gasing G. Beberapa keping aluminium diletakkan di atas gasing G. Kedua-dua gasing itu kemudiannya dipusinkan secara serentak.\nRajah 3: gasing F tanpa beban | gasing G dengan kepingan aluminium di atasnya\nApakah konsep yang menyebabkan gasing G mengambil masa yang lebih panjang untuk berhenti?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daya",
+          "textEn": "Force"
+        },
+        {
+          "label": "B",
+          "text": "Inersia",
+          "textEn": "Inertia"
+        },
+        {
+          "label": "C",
+          "text": "Impuls",
+          "textEn": "Impulse"
+        },
+        {
+          "label": "D",
+          "text": "Gerakan linear",
+          "textEn": "Linear motion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Inersia ialah kecenderungan objek mengekalkan keadaan geraknya, dan ia bergantung pada jisim. Kepingan aluminium menambahkan jisim gasing G, jadi inersianya lebih besar dan ia mengambil masa lebih panjang untuk berhenti walaupun dipusing dengan cara yang sama. Jawapan: B",
+      "explanations": {
+        "ms": "Inersia ialah kecenderungan objek mengekalkan keadaan geraknya, dan ia bergantung pada jisim. Kepingan aluminium menambahkan jisim gasing G, jadi inersianya lebih besar dan ia mengambil masa lebih panjang untuk berhenti walaupun dipusing dengan cara yang sama. Jawapan: B",
+        "en": "Inertia is the tendency of an object to keep its state of motion, and it depends on mass. The pieces of aluminium add mass to top G, so its inertia is larger and it takes longer to stop even though both tops are spun the same way. Answer: B",
+        "zh": "惯性是物体保持原来运动状态的性质，大小由质量决定。铝片让 G 陀螺的质量变大，惯性随之变大，所以在同样方式旋转下它转得更久才停。这是惯性而不是力、冲量或线性运动。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 3 shows two identical tops, F and G. Several pieces of aluminium are placed on the top of G. Both tops are then spun simultaneously.\n\nDiagram 3: top F without a load | top G with pieces of aluminium on it\n\nWhat is the concept that causes top G to take a longer time to stop?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-06",
+      "questionNo": 6,
+      "questionText": "Rajah 4 menunjukkan seorang peluncur ais sedang meluncur di atas ais.\nRajah 4: peluncur ais — tangki di belakang badan, sepatu luncur di kaki, ais di bawah\nApakah yang boleh dilakukan untuk meningkatkan laju peluncur ais?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan jisim tangki",
+          "textEn": "Increase the mass of the tank"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan panjang sepatu luncur",
+          "textEn": "Increase the length of the ice skates"
+        },
+        {
+          "label": "C",
+          "text": "Menambahkan kadar pembakaran bahan api",
+          "textEn": "Increase the rate of the fuel combustion"
+        },
+        {
+          "label": "D",
+          "text": "Menambahkan diameter ekzos tangki",
+          "textEn": "Increase the diameter of the tank exhaust"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Peluncur ais bergerak ke hadapan kerana udara panas yang diluahkan dari tangki di belakangnya menolaknya ke belakang (tujahan). Menaikkan kadar pembakaran bahan api menambah tujahan, jadi laju bertambah. Menambah jisim atau memanjangkan sepatu luncur hanya menambah geseran atau beban. Jawapan: C",
+      "explanations": {
+        "ms": "Peluncur ais bergerak ke hadapan kerana udara panas yang diluahkan dari tangki di belakangnya menolaknya ke belakang (tujahan). Menaikkan kadar pembakaran bahan api menambah tujahan, jadi laju bertambah. Menambah jisim atau memanjangkan sepatu luncur hanya menambah geseran atau beban. Jawapan: C",
+        "en": "The ice skater moves forward because the hot air expelled from the tank on his back pushes him backward (thrust). Raising the rate of fuel combustion increases the thrust, so the speed increases. Adding mass or making the skates longer only adds friction or load. Answer: C",
+        "zh": "滑冰者靠背后储罐喷出的气体产生反作用推力前进。提高燃料燃烧速率能加大推力，速度就上升；加大储罐质量或加长冰刀只会增加负担与摩擦，不会提速。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 4 shows an ice skater skiing on ice.\n\nDiagram 4: the ice skater — a tank on his back, ice skates on his feet, ice underneath\n\nWhat can be done to increase the speed of the ice skater?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-07",
+      "questionNo": 7,
+      "questionText": "Rajah 5 menunjukkan daya-daya yang bertindak ke atas seorang pelumba basikal. Jisim basikal dan pelumba basikal tersebut adalah 9.5 kg dan 70 kg masing-masing.\nRajah 5: daya 550 N mengufuk ke hadapan | daya 150 N mengufuk ke belakang\nBerapakah pecutan pelumba tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.03 m s⁻²",
+          "textEn": "5.03 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "5.71 m s⁻²",
+          "textEn": "5.71 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "6.92 m s⁻²",
+          "textEn": "6.92 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "8.81 m s⁻²",
+          "textEn": "8.81 m s⁻²"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya bersih = 550 N − 150 N = 400 N. Jumlah jisim = 9.5 kg + 70 kg = 79.5 kg. Pecutan a = F ÷ m = 400 ÷ 79.5 = 5.03 m s⁻². Pilihan lain timbul jika salah satu daya tidak diambil kira atau jisim basikal diabaikan. Jawapan: A",
+      "explanations": {
+        "ms": "Daya bersih = 550 N − 150 N = 400 N. Jumlah jisim = 9.5 kg + 70 kg = 79.5 kg. Pecutan a = F ÷ m = 400 ÷ 79.5 = 5.03 m s⁻². Pilihan lain timbul jika salah satu daya tidak diambil kira atau jisim basikal diabaikan. Jawapan: A",
+        "en": "Net force = 550 N − 150 N = 400 N. Total mass = 9.5 kg + 70 kg = 79.5 kg. Acceleration a = F ÷ m = 400 ÷ 79.5 = 5.03 m s⁻². The other choices appear when one force is ignored or the mass of the bicycle is left out. Answer: A",
+        "zh": "净力 = 550 N − 150 N = 400 N；总质量 = 9.5 kg + 70 kg = 79.5 kg，所以 a = F/m = 400 ÷ 79.5 = 5.03 m s⁻²。漏掉其中一个力或漏掉自行车质量就会得到其他选项。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 5 shows the forces that are exerted on a cyclist. The mass of the bicycle and the cyclist are 9.5 kg and 70 kg respectively.\n\nDiagram 5: a force of 550 N horizontally forward | a force of 150 N horizontally backward\n\nWhat is the acceleration of the cyclist?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-09",
+      "questionNo": 9,
+      "questionText": "Rajah 6 menunjukkan beberapa orang penumpang menaiki sebuah 'roller coaster' yang dipasangkan palang keselamatan.\nHukum atau prinsip fizik manakah menerangkan kepentingan penggunaan palang keselamatan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip Keabadian Momentum",
+          "textEn": "Principle of Conservation of Momentum"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Keabadian Tenaga",
+          "textEn": "Principle of Conservation of Energy"
+        },
+        {
+          "label": "C",
+          "text": "Hukum Gerakan Newton Kedua",
+          "textEn": "Newton's Second Law of Motion"
+        },
+        {
+          "label": "D",
+          "text": "Hukum Gerakan Newton Pertama",
+          "textEn": "Newton's First Law of Motion"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Palang keselamatan perlu kerana penumpang terus bergerak ke hadapan apabila gerabak tiba-tiba membrek atau membelok — ini Hukum Gerakan Newton Pertama (inersia). Palang itu membekalkan daya yang menahan penumpang di tempat duduk. Jawapan: D",
+      "explanations": {
+        "ms": "Palang keselamatan perlu kerana penumpang terus bergerak ke hadapan apabila gerabak tiba-tiba membrek atau membelok — ini Hukum Gerakan Newton Pertama (inersia). Palang itu membekalkan daya yang menahan penumpang di tempat duduk. Jawapan: D",
+        "en": "The safety bar is needed because the passengers keep moving forward when the car suddenly brakes or turns — this is Newton's First Law of Motion (inertia). The bar supplies the force that holds the passengers in their seats. Answer: D",
+        "zh": "车厢突然刹车或转向时，乘客仍保持原有运动状态往前冲，这正是牛顿第一定律（惯性）；安全压杆提供把乘客固定在座位上的力。动量守恒、能量守恒与牛顿第二定律都不是解释压杆必要性的直接原理。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 6 shows a few passengers on a roller coaster that is installed with safety bars.\n\nWhich physics law or principle explains the importance of using the safety bars?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-10",
+      "questionNo": 10,
+      "questionText": "Berat Karim di Bumi ialah 800 N.\nApakah yang akan berlaku kepada beratnya di bulan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bertambah",
+          "textEn": "Increased"
+        },
+        {
+          "label": "B",
+          "text": "Berkurang",
+          "textEn": "Decreased"
+        },
+        {
+          "label": "C",
+          "text": "Tidak berubah",
+          "textEn": "Unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Menjadi sifar",
+          "textEn": "Becomes zero"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Berat W = mg bergantung pada pecutan graviti g. Pecutan graviti di bulan lebih kecil daripada di Bumi (lebih kurang satu per enam), jadi berat Karim berkurang walaupun jisimnya tidak berubah dan tidak menjadi sifar. Jawapan: B",
+      "explanations": {
+        "ms": "Berat W = mg bergantung pada pecutan graviti g. Pecutan graviti di bulan lebih kecil daripada di Bumi (lebih kurang satu per enam), jadi berat Karim berkurang walaupun jisimnya tidak berubah dan tidak menjadi sifar. Jawapan: B",
+        "en": "Weight W = mg depends on the gravitational acceleration g. The gravitational acceleration on the moon is smaller than on Earth (about one sixth), so Karim's weight decreases even though his mass is unchanged, and it does not become zero. Answer: B",
+        "zh": "重量 W = mg 取决于重力加速度 g。月球的重力加速度约为地球的六分之一，所以卡林的重量变小，但质量不变、也不会变成零；只有在完全没有引力的太空里重量才会是零。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Karim's weight on Earth is 800 N.\nWhat will happen to his weight on the moon?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-11",
+      "questionNo": 11,
+      "questionText": "Rajah 7 menunjukkan sebuah bagasi yang ditarik dengan daya, F = 50 N.\nRajah 7: bagasi ditarik pada sudut 50° di atas arah mengufuk, F = 50 N, komponen mengufuk dilabel Fx\nBerapakah magnitud Fx?",
+      "options": [
+        {
+          "label": "A",
+          "text": "32.14 N",
+          "textEn": "32.14 N"
+        },
+        {
+          "label": "B",
+          "text": "38.30 N",
+          "textEn": "38.30 N"
+        },
+        {
+          "label": "C",
+          "text": "50.00 N",
+          "textEn": "50.00 N"
+        },
+        {
+          "label": "D",
+          "text": "59.59 N",
+          "textEn": "59.59 N"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Fx ialah komponen daya yang mengufuk, iaitu sisi bersebelahan dengan sudut 50°, jadi Fx = F kos 50° = 50 × 0.6428 = 32.14 N. Nilai 38.30 N datang daripada menggunakan sudut yang salah, manakala 50.00 N ialah magnitud F sendiri. Jawapan: A",
+      "explanations": {
+        "ms": "Fx ialah komponen daya yang mengufuk, iaitu sisi bersebelahan dengan sudut 50°, jadi Fx = F kos 50° = 50 × 0.6428 = 32.14 N. Nilai 38.30 N datang daripada menggunakan sudut yang salah, manakala 50.00 N ialah magnitud F sendiri. Jawapan: A",
+        "en": "Fx is the horizontal component, the side adjacent to the 50° angle, so Fx = F cos 50° = 50 × 0.6428 = 32.14 N. The value 38.30 N comes from using the wrong angle, while 50.00 N is the magnitude of F itself. Answer: A",
+        "zh": "Fx 是与 50° 角相邻的水平分量，所以 Fx = F cos 50° = 50 × 0.6428 = 32.14 N。38.30 N 是角度用错的结果，50.00 N 是 F 本身的大小。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 7 shows a luggage being pulled with a force, F = 50 N.\n\nDiagram 7: the luggage is pulled at 50° above the horizontal, F = 50 N, the horizontal component is labelled Fx\n\nWhich is the magnitude of Fx?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-12",
+      "questionNo": 12,
+      "questionText": "Tindakan manakah yang boleh meningkatkan kecekapan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menambahkan tenaga input",
+          "textEn": "Increase the input energy"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan kuasa input",
+          "textEn": "Increase the input power"
+        },
+        {
+          "label": "C",
+          "text": "Menambahkan kuasa output",
+          "textEn": "Increase the output power"
+        },
+        {
+          "label": "D",
+          "text": "Menambahkan tenaga input dan output",
+          "textEn": "Increase the input and output energy"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kecekapan = tenaga output berguna ÷ tenaga input × 100%. Jika kuasa output ditambah tanpa menambah input, pecahan tenaga berguna meningkat dan kecekapan naik. Menambah tenaga atau kuasa input sahaja tidak menaikkan nisbah ini. Jawapan: C",
+      "explanations": {
+        "ms": "Kecekapan = tenaga output berguna ÷ tenaga input × 100%. Jika kuasa output ditambah tanpa menambah input, pecahan tenaga berguna meningkat dan kecekapan naik. Menambah tenaga atau kuasa input sahaja tidak menaikkan nisbah ini. Jawapan: C",
+        "en": "Efficiency = useful output energy ÷ input energy × 100%. If the output power is increased without increasing the input, the fraction of useful energy rises and efficiency goes up. Adding input energy or input power alone does not raise this ratio. Answer: C",
+        "zh": "效率 = 有用输出能量 ÷ 输入能量 × 100%。在输入不变的前提下提高输出功率，有用能量所占比例变大，效率才上升；单纯增加输入能量或输入功率反而可能降低这一比值。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Which action increases efficiency?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-13",
+      "questionNo": 13,
+      "questionText": "Tindakan manakah yang mengurangkan kecekapan sebuah kereta?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggunakan reka bentuk aerodinamik",
+          "textEn": "Using an aerodynamic design"
+        },
+        {
+          "label": "B",
+          "text": "Menggunakan enjin hibrid",
+          "textEn": "Using a hybrid engine"
+        },
+        {
+          "label": "C",
+          "text": "Melicinkan bahagian yang bergerak",
+          "textEn": "Lubricating the moving parts"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan bahan berketumpatan tinggi",
+          "textEn": "Using high density materials"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bahan berketumpatan tinggi menjadikan kereta lebih berat, jadi lebih banyak tenaga hilang untuk menggerakkan jisim tambahan dan geseran bertambah — kecekapan menurun. Reka bentuk aerodinamik, enjin hibrid dan melicinkan bahagian bergerak semuanya mengurangkan kehilangan tenaga. Jawapan: D",
+      "explanations": {
+        "ms": "Bahan berketumpatan tinggi menjadikan kereta lebih berat, jadi lebih banyak tenaga hilang untuk menggerakkan jisim tambahan dan geseran bertambah — kecekapan menurun. Reka bentuk aerodinamik, enjin hibrid dan melicinkan bahagian bergerak semuanya mengurangkan kehilangan tenaga. Jawapan: D",
+        "en": "High density materials make the car heavier, so more energy is lost in moving the extra mass and friction grows — efficiency falls. An aerodynamic design, a hybrid engine and lubricating the moving parts all reduce energy loss. Answer: D",
+        "zh": "高密度材料让车身更重，驱动额外质量要消耗更多能量、摩擦也更大，效率因此下降；流线外形、混合动力、润滑运动部件都是减少能量损失、提升效率的做法。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Which action reduces the efficiency of a car?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-14",
+      "questionNo": 14,
+      "questionText": "Rajah 8 menunjukkan dua spring yang serupa. Spring X adalah tanpa beban manakala beban 1 000 N diletakkan di atas spring Y.\nRajah 8: spring X tanpa beban | spring Y dimampatkan sebanyak 2 cm oleh beban 1 000 N\nBerapakah pemalar spring tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 × 10⁻³ N cm⁻¹",
+          "textEn": "2.0 × 10⁻³ N cm⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "5.0 × 10² N cm⁻¹",
+          "textEn": "5.0 × 10² N cm⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "2.0 × 10³ N cm⁻¹",
+          "textEn": "2.0 × 10³ N cm⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "5.0 × 10³ N cm⁻¹",
+          "textEn": "5.0 × 10³ N cm⁻¹"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pemalar spring k = F ÷ x. Beban 1 000 N memampatkan spring Y sebanyak 2 cm, jadi k = 1 000 ÷ 2 = 500 N cm⁻¹ = 5.0 × 10² N cm⁻¹. Spring X tanpa beban hanya menunjukkan panjang asal, bukan nilai mampatan. Jawapan: B",
+      "explanations": {
+        "ms": "Pemalar spring k = F ÷ x. Beban 1 000 N memampatkan spring Y sebanyak 2 cm, jadi k = 1 000 ÷ 2 = 500 N cm⁻¹ = 5.0 × 10² N cm⁻¹. Spring X tanpa beban hanya menunjukkan panjang asal, bukan nilai mampatan. Jawapan: B",
+        "en": "The spring constant k = F ÷ x. The 1 000 N load compresses spring Y by 2 cm, so k = 1 000 ÷ 2 = 500 N cm⁻¹ = 5.0 × 10² N cm⁻¹. Spring X without a load only shows the original length, not a compression value. Answer: B",
+        "zh": "弹簧常数 k = F ÷ x。1 000 N 的负载把 Y 弹簧压缩 2 cm，所以 k = 1 000 ÷ 2 = 500 N cm⁻¹ = 5.0 × 10² N cm⁻¹。X 弹簧没有负载，只用来显示原长，不参与计算。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 8 shows two identical springs. Spring X is without any load while a load of 1 000 N is placed on spring Y.\n\nDiagram 8: spring X without a load | spring Y compressed by 2 cm under a load of 1 000 N\n\nWhat is the spring constant?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-15",
+      "questionNo": 15,
+      "questionText": "Rajah 9 menunjukkan 5 rod logam yang serupa disusun secara menegak di atas meja. Berat sebatang rod logam ialah 3 N dan luas keratan rentasnya ialah 3.0 × 10⁻³ m².\nRajah 9: tiga rod berdiri di atas meja, dua rod lagi diletakkan di atasnya\nBerapakah tekanan yang dikenakan oleh rod logam tersebut ke atas meja?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.3 × 10² N m⁻²",
+          "textEn": "3.3 × 10² N m⁻²"
+        },
+        {
+          "label": "B",
+          "text": "1.0 × 10³ N m⁻²",
+          "textEn": "1.0 × 10³ N m⁻²"
+        },
+        {
+          "label": "C",
+          "text": "1.7 × 10³ N m⁻²",
+          "textEn": "1.7 × 10³ N m⁻²"
+        },
+        {
+          "label": "D",
+          "text": "5.0 × 10³ N m⁻²",
+          "textEn": "5.0 × 10³ N m⁻²"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jumlah berat 5 rod = 5 × 3 N = 15 N, tetapi hanya 3 rod yang menyentuh meja, jadi luas bersentuhan = 3 × 3.0 × 10⁻³ = 9.0 × 10⁻³ m². Tekanan p = W ÷ A = 15 ÷ 9.0 × 10⁻³ = 1 667 ≈ 1.7 × 10³ N m⁻². Jawapan: C",
+      "explanations": {
+        "ms": "Jumlah berat 5 rod = 5 × 3 N = 15 N, tetapi hanya 3 rod yang menyentuh meja, jadi luas bersentuhan = 3 × 3.0 × 10⁻³ = 9.0 × 10⁻³ m². Tekanan p = W ÷ A = 15 ÷ 9.0 × 10⁻³ = 1 667 ≈ 1.7 × 10³ N m⁻². Jawapan: C",
+        "en": "Total weight of the 5 rods = 5 × 3 N = 15 N, but only 3 rods touch the table, so the contact area = 3 × 3.0 × 10⁻³ = 9.0 × 10⁻³ m². Pressure p = W ÷ A = 15 ÷ 9.0 × 10⁻³ = 1 667 ≈ 1.7 × 10³ N m⁻². Answer: C",
+        "zh": "5 根金属棒总重 = 5 × 3 N = 15 N，但只有 3 根接触桌面，受力面积 = 3 × 3.0 × 10⁻³ = 9.0 × 10⁻³ m²，所以 p = 15 ÷ 9.0 × 10⁻³ ≈ 1 667 ≈ 1.7 × 10³ N m⁻²。若只用一根的截面积或只算一根的重量就会得到别的选项。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 9 shows 5 identical metal rods arranged vertically on a table. The weight of a metal rod is 3 N and its cross-section area is 3.0 × 10⁻³ m².\n\nDiagram 9: three rods stand on the table and two more rods are placed on top of them\n\nWhat is the pressure exerted by the metal rods onto the table?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-16",
+      "questionNo": 16,
+      "questionText": "Rajah 10 menunjukkan sebuah bekas air dicondongkan untuk meningkatkan laju pengaliran air keluar.\nRajah 10: bekas air diletakkan condong di atas blok kayu, air mengalir keluar melalui muncung\nFaktor manakah yang meningkatkan laju air itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graviti",
+          "textEn": "Gravity"
+        },
+        {
+          "label": "B",
+          "text": "Kedalaman air",
+          "textEn": "Depth of water"
+        },
+        {
+          "label": "C",
+          "text": "Isi padu air",
+          "textEn": "Volume of water"
+        },
+        {
+          "label": "D",
+          "text": "Ketumpatan air",
+          "textEn": "Density of water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Laju air keluar bergantung pada tekanan di muncung, dan tekanan itu p = ρgh, iaitu bergantung pada kedalaman air di atas muncung. Mencondongkan bekas menambah kedalaman pada muncung, jadi air keluar lebih laju; isi padu dan ketumpatan air tidak mengubah tekanan pada kedalaman yang sama. Jawapan: B",
+      "explanations": {
+        "ms": "Laju air keluar bergantung pada tekanan di muncung, dan tekanan itu p = ρgh, iaitu bergantung pada kedalaman air di atas muncung. Mencondongkan bekas menambah kedalaman pada muncung, jadi air keluar lebih laju; isi padu dan ketumpatan air tidak mengubah tekanan pada kedalaman yang sama. Jawapan: B",
+        "en": "The outflow speed depends on the pressure at the spout, and that pressure is p = ρgh, i.e. it depends on the depth of water above the spout. Tilting the container increases the depth at the spout, so water flows out faster; volume and density do not change the pressure at the same depth. Answer: B",
+        "zh": "出水速度取决于出水口处的压强，而 p = ρgh 说明压强由出水口上方的水深决定。把容器倾斜，出水口上方水柱变深，流速就变大；水量多少与水的密度都不改变同一深度处的压强。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 10 shows a water container being tilted to increase the outflow of the speed of water.\n\nDiagram 10: the container is tilted on a wooden block and water flows out through a spout\n\nWhich factor increases the speed of water?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-17",
+      "questionNo": 17,
+      "questionText": "Tekanan gas dalam bekas adalah disebabkan oleh perlanggaran molekul-molekul gas dengan dinding bekas.\nPerubahan manakah yang akan meningkatkan tekanan gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meningkatkan halaju purata molekul-molekul gas",
+          "textEn": "Increase the average velocity of gas molecules"
+        },
+        {
+          "label": "B",
+          "text": "Meningkatkan isi padu bekas",
+          "textEn": "Increase the volume of the container"
+        },
+        {
+          "label": "C",
+          "text": "Mengurangkan jisim bekas",
+          "textEn": "Decrease the mass of the container"
+        },
+        {
+          "label": "D",
+          "text": "Mengurangkan suhu gas",
+          "textEn": "Decrease the temperature of the gas"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tekanan gas timbul daripada perlanggaran molekul dengan dinding. Jika halaju purata molekul meningkat, perlanggaran berlaku lebih kerap dan lebih kuat, jadi tekanan naik. Menambah isi padu atau menurunkan suhu mengurangkan tekanan. Jawapan: A",
+      "explanations": {
+        "ms": "Tekanan gas timbul daripada perlanggaran molekul dengan dinding. Jika halaju purata molekul meningkat, perlanggaran berlaku lebih kerap dan lebih kuat, jadi tekanan naik. Menambah isi padu atau menurunkan suhu mengurangkan tekanan. Jawapan: A",
+        "en": "Gas pressure comes from molecules colliding with the wall. If the average velocity of the molecules increases, collisions happen more often and harder, so the pressure rises. Increasing the volume or lowering the temperature reduces the pressure. Answer: A",
+        "zh": "气体压强来自分子对器壁的碰撞。分子平均速率增大，碰撞更频繁也更猛烈，压强就升高；增大体积或降低温度都会让压强下降，容器质量与压强无关。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "The gas pressure in a container is caused by the collision of gas molecules with the wall of the container.\nWhich one of the changes will increase the gas pressure?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-18",
+      "questionNo": 18,
+      "questionText": "Rajah 11 menunjukkan dua buah picagari berlainan saiz yang digunakan untuk mengkaji prinsip Pascal. Daya yang dikenakan pada picagari kecil ialah 5 N dan luas keratan rentasnya adalah 5.0 × 10⁻⁴ m². Daya yang terhasil pada picagari besar adalah 20 N.\nBerapakah luas keratan rentas picagari besar itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.25 × 10⁻² m²",
+          "textEn": "1.25 × 10⁻² m²"
+        },
+        {
+          "label": "B",
+          "text": "2.00 × 10⁻³ m²",
+          "textEn": "2.00 × 10⁻³ m²"
+        },
+        {
+          "label": "C",
+          "text": "7.50 × 10⁻³ m²",
+          "textEn": "7.50 × 10⁻³ m²"
+        },
+        {
+          "label": "D",
+          "text": "1.25 × 10⁻⁴ m²",
+          "textEn": "1.25 × 10⁻⁴ m²"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Prinsip Pascal: tekanan dipindahkan sama rata, jadi F₁ ÷ A₁ = F₂ ÷ A₂. A₂ = F₂ × A₁ ÷ F₁ = 20 × 5.0 × 10⁻⁴ ÷ 5 = 2.0 × 10⁻³ m². Daya lebih besar empat kali, jadi luas keratan rentas juga empat kali lebih besar. Jawapan: B",
+      "explanations": {
+        "ms": "Prinsip Pascal: tekanan dipindahkan sama rata, jadi F₁ ÷ A₁ = F₂ ÷ A₂. A₂ = F₂ × A₁ ÷ F₁ = 20 × 5.0 × 10⁻⁴ ÷ 5 = 2.0 × 10⁻³ m². Daya lebih besar empat kali, jadi luas keratan rentas juga empat kali lebih besar. Jawapan: B",
+        "en": "Pascal's principle: pressure is transmitted equally, so F₁ ÷ A₁ = F₂ ÷ A₂. A₂ = F₂ × A₁ ÷ F₁ = 20 × 5.0 × 10⁻⁴ ÷ 5 = 2.0 × 10⁻³ m². The force is four times larger, so the cross-section area is also four times larger. Answer: B",
+        "zh": "帕斯卡原理：压强等值传递，所以 F₁ ÷ A₁ = F₂ ÷ A₂，得 A₂ = 20 × 5.0 × 10⁻⁴ ÷ 5 = 2.0 × 10⁻³ m²。力大了四倍，受力面积也应大四倍。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 11 shows two syringes of different sizes used to study the Pascal principle. The force applied on the small syringe is 5 N and its cross-section area is 5.0 × 10⁻⁴ m². The force produced on the large syringe is 20 N.\n\nWhat is the cross-section area of the large syringe?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-19",
+      "questionNo": 19,
+      "questionText": "Rajah 12 menunjukkan dua tin ringan diletakkan di atas sebaris penyedut minuman. Apabila pelajar itu meniup di antara kedua-dua tin tersebut, kedua-dua tin itu mendekati antara satu sama lain.\nSituasi ini dapat dijelaskan oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip keabadian momentum",
+          "textEn": "Conservation of momentum principle"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Archimedes",
+          "textEn": "Archimedes principle"
+        },
+        {
+          "label": "C",
+          "text": "Prinsip Bernoulli",
+          "textEn": "Bernoulli's principle"
+        },
+        {
+          "label": "D",
+          "text": "Prinsip Pascal",
+          "textEn": "Pascal's principle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Apabila udara ditiup di antara dua tin, udara di celah itu bergerak lebih laju. Menurut prinsip Bernoulli, tempat yang halaju udaranya lebih tinggi mempunyai tekanan lebih rendah, jadi tekanan udara di luar tin yang lebih tinggi menolak kedua-dua tin ke tengah. Jawapan: C",
+      "explanations": {
+        "ms": "Apabila udara ditiup di antara dua tin, udara di celah itu bergerak lebih laju. Menurut prinsip Bernoulli, tempat yang halaju udaranya lebih tinggi mempunyai tekanan lebih rendah, jadi tekanan udara di luar tin yang lebih tinggi menolak kedua-dua tin ke tengah. Jawapan: C",
+        "en": "When air is blown between the two cans, the air in the gap moves faster. By Bernoulli's principle, a place where the air velocity is higher has a lower pressure, so the higher air pressure outside the cans pushes both cans towards the middle. Answer: C",
+        "zh": "向两罐之间吹气，缝隙里的空气流速变大；按伯努利原理，流速大的地方压强小，于是罐外侧较大的气压把两个罐往中间推。这不是动量守恒、浮力或帕斯卡原理。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 12 shows two light cans that are placed on a row of straws. When the student blows air in between the cans, the two cans move closer to each other.\nThis situation can be explained by"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-20",
+      "questionNo": 20,
+      "questionText": "Seorang budak lelaki cuba memutuskan seutas wayar logam dengan membengkok dan meluruskannya berulang kali. Tidak lama kemudian wayar itu menjadi panas.\nWayar itu menjadi panas kerana",
+      "options": [
+        {
+          "label": "A",
+          "text": "daya antara molekul berkurang",
+          "textEn": "the forces between molecules decrease"
+        },
+        {
+          "label": "B",
+          "text": "wayar menyerap haba dari sekeliling",
+          "textEn": "the wire absorbs heat from the surrounding"
+        },
+        {
+          "label": "C",
+          "text": "tenaga kinetik molekul wayar meningkat",
+          "textEn": "the kinetic energy of molecules of wire increases"
+        },
+        {
+          "label": "D",
+          "text": "tenaga keupayaan molekul wayar meningkat",
+          "textEn": "the potential energy of the molecule of wire increases"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Membengkok dan meluruskan wayar berulang kali melakukan kerja ke atas wayar. Kerja itu menambah tenaga kinetik molekul-molekul dalam wayar, jadi molekul bergetar lebih cepat dan suhu wayar meningkat. Jawapan: C",
+      "explanations": {
+        "ms": "Membengkok dan meluruskan wayar berulang kali melakukan kerja ke atas wayar. Kerja itu menambah tenaga kinetik molekul-molekul dalam wayar, jadi molekul bergetar lebih cepat dan suhu wayar meningkat. Jawapan: C",
+        "en": "Bending and straightening the wire repeatedly does work on the wire. That work increases the kinetic energy of the molecules inside the wire, so they vibrate faster and the temperature of the wire rises. Answer: C",
+        "zh": "反复弯折再拉直是对金属丝做功，这些功转化为丝内分子的动能，分子振动加快，温度就升高。这不是分子间作用力变小、也不是从周围吸热，势能增加也不是发热的原因。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "A boy tries to break a metal wire by bending and straightening the wire repeatedly. After a while, the wire becomes hot.\nThe metal wire becomes hot because"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-21",
+      "questionNo": 21,
+      "questionText": "Pasangan magnitud jisim dan muatan haba tentu manakah yang menghasilkan peningkatan suhu paling tinggi apabila bahan itu dipanaskan?\nJadual: A Jisim rendah | Muatan haba tentu tinggi; B Jisim rendah | Muatan haba tentu rendah; C Jisim tinggi | Muatan haba tentu rendah; D Jisim tinggi | Muatan haba tentu tinggi",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jisim rendah, muatan haba tentu tinggi",
+          "textEn": "Low mass, high specific heat capacity"
+        },
+        {
+          "label": "B",
+          "text": "Jisim rendah, muatan haba tentu rendah",
+          "textEn": "Low mass, low specific heat capacity"
+        },
+        {
+          "label": "C",
+          "text": "Jisim tinggi, muatan haba tentu rendah",
+          "textEn": "High mass, low specific heat capacity"
+        },
+        {
+          "label": "D",
+          "text": "Jisim tinggi, muatan haba tentu tinggi",
+          "textEn": "High mass, high specific heat capacity"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Peningkatan suhu Δθ = Q ÷ (mc), jadi untuk tenaga Q yang sama, jisim kecil dan muatan haba tentu kecil memberi Δθ paling besar. Pasangan jisim rendah dengan muatan haba tentu rendah (baris B) ialah pilihan yang betul; jisim atau muatan haba tentu yang tinggi memperlahan pemanasan. Jawapan: B",
+      "explanations": {
+        "ms": "Peningkatan suhu Δθ = Q ÷ (mc), jadi untuk tenaga Q yang sama, jisim kecil dan muatan haba tentu kecil memberi Δθ paling besar. Pasangan jisim rendah dengan muatan haba tentu rendah (baris B) ialah pilihan yang betul; jisim atau muatan haba tentu yang tinggi memperlahan pemanasan. Jawapan: B",
+        "en": "The temperature rise Δθ = Q ÷ (mc), so for the same energy Q, a small mass and a small specific heat capacity give the largest Δθ. The pair of low mass with low specific heat capacity (row B) is correct; a larger mass or a larger specific heat capacity slows the heating. Answer: B",
+        "zh": "温升 Δθ = Q ÷ (mc)，在同样吸热 Q 下，质量小、比热容小的一组升温最多。表中「质量低 + 比热容低」这一对（B 行）才符合；质量大或比热容大都会让升温变慢。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Which pair of magnitude of mass and specific heat capacity produces the highest rise in temperature when a substance is heated?\n\nTable: A low mass | high specific heat capacity; B low mass | low specific heat capacity; C high mass | low specific heat capacity; D high mass | high specific heat capacity"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-22",
+      "questionNo": 22,
+      "questionText": "Rajah 13 menunjukkan suatu graf bagi hubungan antara suhu, θ dengan masa, t apabila ais bertukar secara beransur-ansur kepada wap.\nRajah 13: graf suhu melawan masa — P suhu menaik ke 0 °C, Q mendatar pada 0 °C, R suhu menaik ke 100 °C, S mendatar pada 100 °C\nFasa manakah menunjukkan proses haba pendam pelakuran dibebaskan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P",
+          "textEn": "P"
+        },
+        {
+          "label": "B",
+          "text": "Q",
+          "textEn": "Q"
+        },
+        {
+          "label": "C",
+          "text": "R",
+          "textEn": "R"
+        },
+        {
+          "label": "D",
+          "text": "S",
+          "textEn": "S"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fasa Q ialah garis mendatar pada 0 °C, iaitu ais sedang bertukar menjadi air pada suhu tetap. Perubahan ini melepaskan haba pendam pelakuran tanpa perubahan suhu, manakala P dan R ialah pemanasan biasa dan S ialah pendidihan. Jawapan: B",
+      "explanations": {
+        "ms": "Fasa Q ialah garis mendatar pada 0 °C, iaitu ais sedang bertukar menjadi air pada suhu tetap. Perubahan ini melepaskan haba pendam pelakuran tanpa perubahan suhu, manakala P dan R ialah pemanasan biasa dan S ialah pendidihan. Jawapan: B",
+        "en": "Phase Q is the flat line at 0 °C, where ice is changing into water at constant temperature. This change releases the latent heat of fusion without a temperature change, while P and R are ordinary heating and S is boiling. Answer: B",
+        "zh": "Q 段是在 0 °C 的水平线，表示冰在恒温下熔化成水，这一段放出（或吸收）的是熔化潜热，温度不变；P、R 是普通的升温段，S 是沸腾段。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 13 shows a graph of the relationship between temperature, θ and time, t when ice changes gradually to steam.\n\nDiagram 13: temperature-time graph — P rises to 0 °C, Q stays flat at 0 °C, R rises to 100 °C, S stays flat at 100 °C\n\nWhich phase shows the process of the latent heat of fusion being released?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-23",
+      "questionNo": 23,
+      "questionText": "Rajah 14.1 menunjukkan sebiji telur yang telah dikupas diletakkan di atas sebuah kelalang kon yang mengandungi lilin bernyala.\nRajah 14.2 menunjukkan telur tersebut masuk ke dalam kelalang kon sebaik sahaja nyalaan lilin terpadam.\nJadual: A Tekanan dalam kelalang kon bertambah | Suhu dalam kelalang kon berkurang; B Bertambah | Tidak berubah; C Berkurang | Berkurang; D Berkurang | Tidak berubah\nPasangan manakah yang menerangkan situasi ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tekanan bertambah, suhu berkurang",
+          "textEn": "Pressure increased, temperature decreased"
+        },
+        {
+          "label": "B",
+          "text": "Tekanan bertambah, suhu tidak berubah",
+          "textEn": "Pressure increased, temperature unchanged"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan berkurang, suhu berkurang",
+          "textEn": "Pressure decreased, temperature decreased"
+        },
+        {
+          "label": "D",
+          "text": "Tekanan berkurang, suhu tidak berubah",
+          "textEn": "Pressure decreased, temperature unchanged"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lilin yang menyala menggunakan oksigen di dalam kelalang dan menaikkan suhu udara. Selepas nyalaan terpadam, udara di dalam kelalang menyejuk dan sebahagian oksigen sudah hilang, jadi tekanan dan suhu di dalam kelalang kedua-duanya berkurang dan tekanan luar menolak telur masuk. Jawapan: C",
+      "explanations": {
+        "ms": "Lilin yang menyala menggunakan oksigen di dalam kelalang dan menaikkan suhu udara. Selepas nyalaan terpadam, udara di dalam kelalang menyejuk dan sebahagian oksigen sudah hilang, jadi tekanan dan suhu di dalam kelalang kedua-duanya berkurang dan tekanan luar menolak telur masuk. Jawapan: C",
+        "en": "The burning candle uses up oxygen inside the flask and raises the air temperature. After the flame goes out, the air inside cools down and part of the oxygen is gone, so both the pressure and the temperature inside the flask decrease and the outside pressure pushes the egg in. Answer: C",
+        "zh": "蜡烛燃烧消耗瓶内氧气并使空气升温；火焰熄灭后瓶内空气冷却，加上氧气已被消耗，所以瓶内压强和温度都下降，外面的大气压比瓶内高，就把鸡蛋压进瓶口。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 14.1 shows a peeled egg is placed on the top of a conical flask that contains a burning candle.\nDiagram 14.2 shows the peeled egg moving into the conical flask once the flame of the candle extinguished.\n\nTable: A pressure in the conical flask increased | temperature in the conical flask decreased; B increased | unchanged; C decreased | decreased; D decreased | unchanged\n\nWhich pair explains this situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-24",
+      "questionNo": 24,
+      "questionText": "Rajah 15 menunjukkan satu cermin cembung yang diletakkan di suatu sudut kedai serbaneka.\nCiri-ciri imej manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nyata dan tegak",
+          "textEn": "Real and upright"
+        },
+        {
+          "label": "B",
+          "text": "Nyata dan lebih besar",
+          "textEn": "Real and magnified"
+        },
+        {
+          "label": "C",
+          "text": "Maya dan songsang",
+          "textEn": "Virtual and inverted"
+        },
+        {
+          "label": "D",
+          "text": "Maya dan lebih kecil",
+          "textEn": "Virtual and diminished"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cermin cembung (cermin cembung di sudut kedai) sentiasa membentuk imej maya, tegak dan lebih kecil daripada objek, tanpa mengira jarak objek. Imej itu membantu pemantau melihat kawasan yang lebih luas, tetapi objek kelihatan lebih kecil. Jawapan: D",
+      "explanations": {
+        "ms": "Cermin cembung (cermin cembung di sudut kedai) sentiasa membentuk imej maya, tegak dan lebih kecil daripada objek, tanpa mengira jarak objek. Imej itu membantu pemantau melihat kawasan yang lebih luas, tetapi objek kelihatan lebih kecil. Jawapan: D",
+        "en": "A convex mirror (the one at the corner of the shop) always forms a virtual, upright image that is smaller than the object, whatever the object distance. That image lets the camera see a wider area, but the objects look smaller. Answer: D",
+        "zh": "凸面镜无论物体远近，成的都是虚像、正立、缩小。它能让摄像头看到更大范围，但画面里的物体显得更小、左右不颠倒；所以「虚像、正立且缩小」才正确。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 15 shows a convex mirror placed at a corner of a convenience store.\n\nWhich characteristics of the image are correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-25",
+      "questionNo": 25,
+      "questionText": "Rajah 16 menunjukkan sinar cahaya ditujukan ke arah cermin satah.\nRajah 16: sinar tuju mengenai cermin satah pada sudut 70° terhadap permukaan cermin\nJadual: A Sudut tuju 20° | Sudut pantulan 20°; B 20° | 70°; C 70° | 20°; D 70° | 70°\nPasangan sudut tuju dan sudut pantulan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sudut tuju 20°, sudut pantulan 20°",
+          "textEn": "Incidence angle 20°, reflection angle 20°"
+        },
+        {
+          "label": "B",
+          "text": "Sudut tuju 20°, sudut pantulan 70°",
+          "textEn": "Incidence angle 20°, reflection angle 70°"
+        },
+        {
+          "label": "C",
+          "text": "Sudut tuju 70°, sudut pantulan 20°",
+          "textEn": "Incidence angle 70°, reflection angle 20°"
+        },
+        {
+          "label": "D",
+          "text": "Sudut tuju 70°, sudut pantulan 70°",
+          "textEn": "Incidence angle 70°, reflection angle 70°"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sudut tuju dan sudut pantulan diukur dari garis normal, bukan dari permukaan cermin. Sinar membuat 70° dengan permukaan, jadi sudut tuju = 90° − 70° = 20°, dan menurut hukum pantulan sudut pantulan juga 20°. Jawapan: A",
+      "explanations": {
+        "ms": "Sudut tuju dan sudut pantulan diukur dari garis normal, bukan dari permukaan cermin. Sinar membuat 70° dengan permukaan, jadi sudut tuju = 90° − 70° = 20°, dan menurut hukum pantulan sudut pantulan juga 20°. Jawapan: A",
+        "en": "The angle of incidence and the angle of reflection are measured from the normal, not from the mirror surface. The ray makes 70° with the surface, so the angle of incidence = 90° − 70° = 20°, and by the law of reflection the angle of reflection is also 20°. Answer: A",
+        "zh": "入射角和反射角都从法线量起，不是从镜面量起。光线与镜面成 70°，所以入射角 = 90° − 70° = 20°；按反射定律，反射角同样是 20°。把 70° 直接当成入射角就会选错。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 16 shows a light ray that is incident upon a plane mirror.\n\nDiagram 16: the incident ray meets the plane mirror at 70° to the surface of the mirror\n\nTable: A incidence angle 20° | reflection angle 20°; B 20° | 70°; C 70° | 20°; D 70° | 70°\n\nWhich pair of angle of incidence and angle of reflection is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-27",
+      "questionNo": 27,
+      "questionText": "Sebuah berlian berkilauan apabila dihentam oleh sinar tuju.\nFenomenon ini disebabkan oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "pantulan cahaya",
+          "textEn": "reflection of light"
+        },
+        {
+          "label": "B",
+          "text": "pembiasan cahaya",
+          "textEn": "refraction of light"
+        },
+        {
+          "label": "C",
+          "text": "interferens cahaya",
+          "textEn": "interference of light"
+        },
+        {
+          "label": "D",
+          "text": "pantulan dalam penuh cahaya",
+          "textEn": "total internal reflection of light"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cahaya yang masuk ke dalam berlian mengalami pantulan dalam penuh berkali-kali pada muka yang bersudut, kerana sudut genting berlian kecil dan indeks biasannya tinggi. Cahaya itu akhirnya keluar dari beberapa arah dan berlian kelihatan berkilauan. Jawapan: D",
+      "explanations": {
+        "ms": "Cahaya yang masuk ke dalam berlian mengalami pantulan dalam penuh berkali-kali pada muka yang bersudut, kerana sudut genting berlian kecil dan indeks biasannya tinggi. Cahaya itu akhirnya keluar dari beberapa arah dan berlian kelihatan berkilauan. Jawapan: D",
+        "en": "Light entering a diamond undergoes total internal reflection many times at the angled facets, because a diamond has a small critical angle and a high refractive index. The light finally leaves in several directions and the diamond glitters. Answer: D",
+        "zh": "钻石临界角小、折射率高，进入的光在各个斜面上发生多次全反射，最后从多个方向射出，才显得闪闪发亮。这是全反射，不是普通反射、折射或干涉。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "A diamond glitters when struck by incident rays.\nThis phenomenon is caused by"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-29",
+      "questionNo": 29,
+      "questionText": "Sebuah dewan memerlukan penyusunan semula peralatan dan ciri tambahan bagi memastikan bunyi boleh didengar dengan jelas.\nApakah penyelesaian kepada masalah ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengurangkan jarak antara dua pembesar suara",
+          "textEn": "Decrease the distance between the two loudspeakers"
+        },
+        {
+          "label": "B",
+          "text": "Menambahkan jarak antara dua pembesar suara",
+          "textEn": "Increase the distance between the two loudspeakers"
+        },
+        {
+          "label": "C",
+          "text": "Dinding dewan dilapisi dengan papan lembut",
+          "textEn": "The wall of the hall is layered with softboard"
+        },
+        {
+          "label": "D",
+          "text": "Dinding dewan dilapisi dengan papan lapis",
+          "textEn": "The wall of the hall is layered with plywood"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bunyi yang tidak jelas dalam dewan biasanya disebabkan gema dan interferens bunyi pantulan dinding. Papan lembut menyerap tenaga bunyi, jadi gema dan interferens berkurang dan bunyi asal kedengaran lebih jelas. Papan lapis pula memantulkan bunyi dengan baik, jadi keadaan menjadi lebih teruk. Jawapan: C",
+      "explanations": {
+        "ms": "Bunyi yang tidak jelas dalam dewan biasanya disebabkan gema dan interferens bunyi pantulan dinding. Papan lembut menyerap tenaga bunyi, jadi gema dan interferens berkurang dan bunyi asal kedengaran lebih jelas. Papan lapis pula memantulkan bunyi dengan baik, jadi keadaan menjadi lebih teruk. Jawapan: C",
+        "en": "Unclear sound in a hall is usually caused by echo and interference from sound reflected by the walls. Softboard absorbs sound energy, so the echo and interference are reduced and the original sound is heard more clearly. Plywood, on the other hand, reflects sound well, so the situation gets worse. Answer: C",
+        "zh": "礼堂里听不清，通常是墙面反射造成的回声和干涉。软木板能吸收声能，回声与干涉减弱，原声就听得更清楚；胶合板反射声波很强，反而更糟。调整两个音箱的距离不是根本解法。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "A hall needs to have a rearrangement of equipment and additional features to ensure that sound can be heard clearly.\nWhat is the solution to this problem?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-30",
+      "questionNo": 30,
+      "questionText": "Rajah 19 menunjukkan pandangan atas dua bangunan. Apabila kereta polis membunyikan siren pada kedudukan R, orang yang berada di P boleh mendengar bunyi siren dengan jelas.\nRajah 19: dua bangunan dengan jalan di antaranya, siren di R di satu sudut, pemerhati di P di sebalik sudut bangunan yang lain\nFenomenon ini dikenali sebagai",
+      "options": [
+        {
+          "label": "A",
+          "text": "pantulan",
+          "textEn": "reflection"
+        },
+        {
+          "label": "B",
+          "text": "pembiasan",
+          "textEn": "refraction"
+        },
+        {
+          "label": "C",
+          "text": "pembelauan",
+          "textEn": "diffraction"
+        },
+        {
+          "label": "D",
+          "text": "interferens",
+          "textEn": "interference"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bunyi siren mesti membelok di sekeliling sudut bangunan untuk sampai ke P, sedangkan cahaya tidak membelok dengan cara itu. Pembelauan berlaku apabila gelombang membelok di sekeliling halangan atau melalui celah sempit, jadi orang di P masih mendengar siren dengan jelas. Jawapan: C",
+      "explanations": {
+        "ms": "Bunyi siren mesti membelok di sekeliling sudut bangunan untuk sampai ke P, sedangkan cahaya tidak membelok dengan cara itu. Pembelauan berlaku apabila gelombang membelok di sekeliling halangan atau melalui celah sempit, jadi orang di P masih mendengar siren dengan jelas. Jawapan: C",
+        "en": "The siren sound has to bend around the corner of the building to reach P, something light does not do. Diffraction happens when a wave bends around an obstacle or through a narrow gap, so the person at P still hears the siren clearly. Answer: C",
+        "zh": "警笛声必须绕过建筑物的转角才能传到 P，这是光做不到的。波绕过障碍物或在窄缝后扩散叫衍射（pembelauan），所以 P 处仍能清楚听到警笛；反射、折射、干涉都不解释绕角传播。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 19 shows the top view of two buildings. When a police car activates its siren at position R, a person at P can hear the siren clearly.\n\nDiagram 19: two buildings with a road in between, the siren at R at one corner and the person at P behind the corner of the other building\n\nThis phenomenon is known as"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-31",
+      "questionNo": 31,
+      "questionText": "Rajah 20 menunjukkan suatu pola pinggir dalam eksperimen dwicelah Young yang dihasilkan oleh dua sumber koheren dengan jarak 5.0 × 10⁻⁴ m antara satu sama lain. Skrin diletakkan pada jarak 2.3 m dari celah. Jarak antara dua pinggir gelap berturutan ialah 3.0 × 10⁻⁶ m.\nBerapakah panjang gelombang?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.80 × 10⁻¹ m",
+          "textEn": "3.80 × 10⁻¹ m"
+        },
+        {
+          "label": "B",
+          "text": "7.20 × 10⁻² m",
+          "textEn": "7.20 × 10⁻² m"
+        },
+        {
+          "label": "C",
+          "text": "6.52 × 10⁴ m",
+          "textEn": "6.52 × 10⁴ m"
+        },
+        {
+          "label": "D",
+          "text": "6.52 × 10⁻¹⁰ m",
+          "textEn": "6.52 × 10⁻¹⁰ m"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bagi pinggir gelap berturutan, panjang gelombang λ = ax ÷ D, dengan a = 5.0 × 10⁻⁴ m, x = 3.0 × 10⁻⁶ m dan D = 2.3 m. λ = (5.0 × 10⁻⁴ × 3.0 × 10⁻⁶) ÷ 2.3 = 6.52 × 10⁻¹⁰ m, iaitu nilai dalam julat cahaya nampak. Jawapan: D",
+      "explanations": {
+        "ms": "Bagi pinggir gelap berturutan, panjang gelombang λ = ax ÷ D, dengan a = 5.0 × 10⁻⁴ m, x = 3.0 × 10⁻⁶ m dan D = 2.3 m. λ = (5.0 × 10⁻⁴ × 3.0 × 10⁻⁶) ÷ 2.3 = 6.52 × 10⁻¹⁰ m, iaitu nilai dalam julat cahaya nampak. Jawapan: D",
+        "en": "For successive dark fringes, wavelength λ = ax ÷ D, with a = 5.0 × 10⁻⁴ m, x = 3.0 × 10⁻⁶ m and D = 2.3 m. λ = (5.0 × 10⁻⁴ × 3.0 × 10⁻⁶) ÷ 2.3 = 6.52 × 10⁻¹⁰ m, which is in the visible light range. Answer: D",
+        "zh": "相邻暗纹间距公式 λ = ax ÷ D，其中 a = 5.0 × 10⁻⁴ m，x = 3.0 × 10⁻⁶ m，D = 2.3 m。代入得 λ = (5.0 × 10⁻⁴ × 3.0 × 10⁻⁶) ÷ 2.3 = 6.52 × 10⁻¹⁰ m，正好落在可见光波段。指数放错位置就会选到其他选项。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 20 shows a fringe pattern in a Young's double slit experiment produced by two coherent sources that are 5.0 × 10⁻⁴ m apart. The screen is placed at a distance of 2.3 m from the slit. The successive dark fringes distance is 3.0 × 10⁻⁶ m.\n\nWhat is the wavelength?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-32",
+      "questionNo": 32,
+      "questionText": "Rajah 21 menunjukkan satu siri mampatan dan regangan molekul udara bagi gelombang bunyi yang terhasil apabila gendang dipalu.\nPernyataan manakah yang betul untuk ciri gelombang bunyi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gelombang bunyi boleh merambat melalui vakum",
+          "textEn": "Sound wave can propagate through a vacuum"
+        },
+        {
+          "label": "B",
+          "text": "Gelombang bunyi memindahkan tenaga semasa perambatannya",
+          "textEn": "Sound wave transfers energy during its propagation"
+        },
+        {
+          "label": "C",
+          "text": "Zarah-zarah udara bergetar dalam arah yang berserenjang dengan arah perambatan gelombang bunyi",
+          "textEn": "Air particles vibrate in a direction perpendicular to the direction propagation of sound wave"
+        },
+        {
+          "label": "D",
+          "text": "Panjang gelombang bunyi adalah sama dengan jarak antara mampatan dan regangan",
+          "textEn": "Wavelength of the sound is the same as the distance between a compression and rarefaction"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gelombang bunyi ialah gelombang membujur yang memerlukan medium, jadi ia tidak boleh merambat dalam vakum, dan zarah udara bergetar selari dengan arah perambatan, bukan berserenjang. Semasa merambat, gelombang bunyi memindahkan tenaga; panjang gelombangnya ialah jarak antara dua mampatan berturutan, bukan jarak mampatan ke regangan. Jawapan: B",
+      "explanations": {
+        "ms": "Gelombang bunyi ialah gelombang membujur yang memerlukan medium, jadi ia tidak boleh merambat dalam vakum, dan zarah udara bergetar selari dengan arah perambatan, bukan berserenjang. Semasa merambat, gelombang bunyi memindahkan tenaga; panjang gelombangnya ialah jarak antara dua mampatan berturutan, bukan jarak mampatan ke regangan. Jawapan: B",
+        "en": "A sound wave is a longitudinal wave that needs a medium, so it cannot travel through a vacuum, and the air particles vibrate parallel to the direction of propagation, not perpendicular. While propagating, a sound wave transfers energy; its wavelength is the distance between two successive compressions, not the distance from a compression to a rarefaction. Answer: B",
+        "zh": "声波是纵波，必须有介质，所以不能在真空中传播，空气分子的振动方向与传播方向平行而非垂直；传播过程中声波传递能量；波长是相邻两个密部之间的距离，而不是一个密部到一个疏部的距离。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 21 shows a series of compression and rarefaction of air molecules for sound waves that are produced when a drum is hit.\n\nWhich is the correct statement for the property of sound wave?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-33",
+      "questionNo": 33,
+      "questionText": "Rajah 22 menunjukkan seorang pesakit yang sedang menjalani ujian mamogram.\nGelombang elektromagnet manakah yang digunakan dalam ujian ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sinar-X",
+          "textEn": "X-rays"
+        },
+        {
+          "label": "B",
+          "text": "Inframerah",
+          "textEn": "Infrared"
+        },
+        {
+          "label": "C",
+          "text": "Sinar gama",
+          "textEn": "Gamma rays"
+        },
+        {
+          "label": "D",
+          "text": "Sinar ultraungu",
+          "textEn": "Ultraviolet rays"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Mamogram menggunakan sinar-X kerana sinar-X mempunyai panjang gelombang yang sangat pendek dan tenaga yang cukup untuk menembusi tisu lembut, lalu membentuk imej tisu payudara. Inframerah, ultraungu dan sinar gama tidak digunakan untuk ujian ini. Jawapan: A",
+      "explanations": {
+        "ms": "Mamogram menggunakan sinar-X kerana sinar-X mempunyai panjang gelombang yang sangat pendek dan tenaga yang cukup untuk menembusi tisu lembut, lalu membentuk imej tisu payudara. Inframerah, ultraungu dan sinar gama tidak digunakan untuk ujian ini. Jawapan: A",
+        "en": "A mammogram uses X-rays because X-rays have a very short wavelength and enough energy to pass through soft tissue and form an image of the breast tissue. Infrared, ultraviolet and gamma rays are not used for this test. Answer: A",
+        "zh": "乳房摄影用 X 射线：X 射线波长短、能量足以穿透软组织并形成乳腺影像。红外线能量低、伽马射线穿透力过强，紫外与可见光都不适合，因此只有 X 射线用于这项检查。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 22 shows a patient is undergoing a mammogram test.\n\nWhich electromagnetic wave is used in this test?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-34",
+      "questionNo": 34,
+      "questionText": "Sebuah cerek elektrik berlabel 240 V, 550 W digunakan untuk mendidihkan air selama 5 minit. Jika arus yang mengalir adalah 2.3 A, hitung jumlah cas yang mengalir dalam cerek itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "104.3 C",
+          "textEn": "104.3 C"
+        },
+        {
+          "label": "B",
+          "text": "239.1 C",
+          "textEn": "239.1 C"
+        },
+        {
+          "label": "C",
+          "text": "521.7 C",
+          "textEn": "521.7 C"
+        },
+        {
+          "label": "D",
+          "text": "690.0 C",
+          "textEn": "690.0 C"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cas Q = I × t. Arus 2.3 A mengalir selama 5 minit = 5 × 60 = 300 s, jadi Q = 2.3 × 300 = 690.0 C. Label 240 V, 550 W tidak diperlukan untuk soalan ini kerana arus sudah diberi. Jawapan: D",
+      "explanations": {
+        "ms": "Cas Q = I × t. Arus 2.3 A mengalir selama 5 minit = 5 × 60 = 300 s, jadi Q = 2.3 × 300 = 690.0 C. Label 240 V, 550 W tidak diperlukan untuk soalan ini kerana arus sudah diberi. Jawapan: D",
+        "en": "Charge Q = I × t. A current of 2.3 A flows for 5 minutes = 5 × 60 = 300 s, so Q = 2.3 × 300 = 690.0 C. The label 240 V, 550 W is not needed here because the current is already given. Answer: D",
+        "zh": "电荷量 Q = I × t。2.3 A 持续 5 分钟 = 5 × 60 = 300 s，所以 Q = 2.3 × 300 = 690.0 C。题目已给电流，标签上的 240 V、550 W 在这题用不上。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "An electric kettle that is labelled 240 V, 550 W is used to boil water for 5 minutes. If the current flow is 2.3 A, calculate the amount of charges that flow in the kettle."
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-36",
+      "questionNo": 36,
+      "questionText": "Rajah 24 menunjukkan dua mentol yang serupa disambung secara selari.\nPernyataan manakah yang betul tentang litar ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mentol P lebih cerah daripada mentol Q",
+          "textEn": "Bulb P is brighter than bulb Q"
+        },
+        {
+          "label": "B",
+          "text": "Beza keupayaan merentasi mentol P sama dengan mentol Q",
+          "textEn": "The potential difference across bulb P is equal to bulb Q"
+        },
+        {
+          "label": "C",
+          "text": "Arus yang mengalir melalui mentol P lebih tinggi daripada mentol Q",
+          "textEn": "The current that flows through bulb P is greater than bulb Q"
+        },
+        {
+          "label": "D",
+          "text": "Rintangan berkesan dalam litar adalah sama dengan rintangan setiap mentol",
+          "textEn": "The effective resistance in the circuit is equal to the resistance of each bulb"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam sambungan selari, kedua-dua mentol disambung pada dua titik yang sama, jadi beza keupayaan merentasi setiap mentol adalah sama dengan beza keupayaan bekalan. Mentol yang serupa juga mempunyai rintangan sama, jadi arus dan kecerahannya sama; rintangan berkesan litar lebih kecil daripada rintangan satu mentol. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam sambungan selari, kedua-dua mentol disambung pada dua titik yang sama, jadi beza keupayaan merentasi setiap mentol adalah sama dengan beza keupayaan bekalan. Mentol yang serupa juga mempunyai rintangan sama, jadi arus dan kecerahannya sama; rintangan berkesan litar lebih kecil daripada rintangan satu mentol. Jawapan: B",
+        "en": "In a parallel connection both bulbs are connected across the same two points, so the potential difference across each bulb equals the supply potential difference. Identical bulbs also have equal resistance, so their current and brightness are the same; the effective resistance of the circuit is smaller than one bulb's resistance. Answer: B",
+        "zh": "并联时两个灯泡接在同一对节点上，所以各自两端的电势差都等于电源电势差；两灯相同，电阻相同，电流与亮度也相同；电路等效电阻比单个灯泡的电阻更小。所以只有「P 与 Q 的电势差相等」正确。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 24 shows two identical bulbs connected in parallel.\n\nWhich statement is correct about the circuit?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-37",
+      "questionNo": 37,
+      "questionText": "Rajah 25 menunjukkan satu litar elektrik.\nRajah 25: sel kering dengan d.g.e. E dan rintangan dalam r, ammeter, mentol, titik P dan Q pada wayar dari sel\nJika sel kering yang serupa disambungkan secara selari dengan PQ akan menyebabkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "arus berkurang",
+          "textEn": "current decreases"
+        },
+        {
+          "label": "B",
+          "text": "kuasa mentol berkurang",
+          "textEn": "power of the bulb decreases"
+        },
+        {
+          "label": "C",
+          "text": "kecerahan mentol berkurang",
+          "textEn": "brightness of the bulb decreases"
+        },
+        {
+          "label": "D",
+          "text": "jumlah rintangan dalam bagi sel kering berkurang",
+          "textEn": "total internal resistance of dry cell decreases"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Menyambung sel kering yang serupa secara selari mengurangkan jumlah rintangan dalam bagi sel, kerana dua rintangan dalam yang sama selari memberi nilai yang lebih kecil. Rintangan dalam berkurang menjadikan arus litar bertambah, jadi kuasa dan kecerahan mentol meningkat, bukan berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Menyambung sel kering yang serupa secara selari mengurangkan jumlah rintangan dalam bagi sel, kerana dua rintangan dalam yang sama selari memberi nilai yang lebih kecil. Rintangan dalam berkurang menjadikan arus litar bertambah, jadi kuasa dan kecerahan mentol meningkat, bukan berkurang. Jawapan: D",
+        "en": "Connecting an identical dry cell in parallel reduces the total internal resistance of the cells, because two equal internal resistances in parallel give a smaller value. The lower internal resistance makes the circuit current larger, so the power and brightness of the bulb increase instead of decreasing. Answer: D",
+        "zh": "把同样的干电池并联，两只相同内阻并联后总内阻变小。内阻变小使电路电流变大，灯泡功率和亮度都会上升而不是下降。所以「干电池总内阻减少」才正确。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 25 shows an electrical circuit.\n\nDiagram 25: a dry cell with e.m.f. E and internal resistance r, an ammeter, a bulb, and points P and Q on the wires from the cell\n\nIf an identical dry cell is connected in parallel with PQ will cause"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-38",
+      "questionNo": 38,
+      "questionText": "Rajah 26 menunjukkan sebuah mentol yang mempunyai spesifikasi 240 V, 60 W.\nApakah tenaga elektrik yang digunakan oleh mentol itu dalam masa 5 jam dalam kWj?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.3 kWj",
+          "textEn": "0.3 kWh"
+        },
+        {
+          "label": "B",
+          "text": "1.2 kWj",
+          "textEn": "1.2 kWh"
+        },
+        {
+          "label": "C",
+          "text": "300 kWj",
+          "textEn": "300 kWh"
+        },
+        {
+          "label": "D",
+          "text": "1 200 kWj",
+          "textEn": "1 200 kWh"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tenaga elektrik E = P × t. Kuasa 60 W = 0.06 kW dan masa 5 jam, jadi E = 0.06 × 5 = 0.3 kWj. Menggunakan 60 W secara terus tanpa menukar kepada kW akan memberi 300, iaitu nilai dalam Wj bukan kWj. Jawapan: A",
+      "explanations": {
+        "ms": "Tenaga elektrik E = P × t. Kuasa 60 W = 0.06 kW dan masa 5 jam, jadi E = 0.06 × 5 = 0.3 kWj. Menggunakan 60 W secara terus tanpa menukar kepada kW akan memberi 300, iaitu nilai dalam Wj bukan kWj. Jawapan: A",
+        "en": "Electrical energy E = P × t. The power is 60 W = 0.06 kW and the time is 5 hours, so E = 0.06 × 5 = 0.3 kWh. Using 60 W directly without converting to kW gives 300, which is in Wh rather than kWh. Answer: A",
+        "zh": "电能 E = P × t。功率 60 W = 0.06 kW，时间 5 小时，所以 E = 0.06 × 5 = 0.3 kWj。如果不把 W 换成 kW，就会得到 300，那是以 Wj 为单位而不是 kWj。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 26 shows a bulb that has a specification of 240 V, 60 W.\n\nWhat is the electrical energy consumed by the bulb in 5 hours, in kWh?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-40",
+      "questionNo": 40,
+      "questionText": "Rajah 27 menunjukkan pemesongan penunjuk galvanometer apabila sebatang magnet digerakkan ke arah suatu solenoid.\nHukum atau peraturan manakah yang memerihalkan arah pesongan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hukum Lenz",
+          "textEn": "Lenz law"
+        },
+        {
+          "label": "B",
+          "text": "Hukum Faraday",
+          "textEn": "Faraday's law"
+        },
+        {
+          "label": "C",
+          "text": "Peraturan tangan-kiri Fleming",
+          "textEn": "Fleming's Left-hand rule"
+        },
+        {
+          "label": "D",
+          "text": "Peraturan tangan-kanan Fleming",
+          "textEn": "Fleming's Right-hand rule"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Apabila magnet digerakkan ke arah solenoid, fluks magnet yang melalui solenoid berubah dan arus teraruh dihasilkan. Hukum Lenz menyatakan arus teraruh itu mengalir dalam arah yang menentang perubahan fluks, dan arah tentangan inilah yang menentukan arah pesongan galvanometer. Jawapan: A",
+      "explanations": {
+        "ms": "Apabila magnet digerakkan ke arah solenoid, fluks magnet yang melalui solenoid berubah dan arus teraruh dihasilkan. Hukum Lenz menyatakan arus teraruh itu mengalir dalam arah yang menentang perubahan fluks, dan arah tentangan inilah yang menentukan arah pesongan galvanometer. Jawapan: A",
+        "en": "When the magnet is moved towards the solenoid, the magnetic flux through the solenoid changes and an induced current is produced. Lenz's law states that the induced current flows in a direction that opposes the change in flux, and this opposing direction is what fixes the deflection of the galvanometer. Answer: A",
+        "zh": "磁铁靠近螺线管时穿过它的磁通量发生变化，产生感应电流；楞次定律指出感应电流的方向总是阻碍磁通量的变化，这个阻碍方向决定检流计指针偏转的方向。法拉第定律只给大小，左右手定则用于受力或发电方向判断，不如楞次定律直接。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 27 shows a deflection of a galvanometer pointer when a magnet is moved towards a solenoid.\n\nWhich law or rule describes the direction of the deflection?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-41",
+      "questionNo": 41,
+      "questionText": "Rajah 28 menunjukkan simbol bagi sebuah transformer.\nRajah 28: gegelung primer dengan lilitan lebih sedikit | gegelung sekunder dengan lilitan lebih banyak\nFungsi transformer ini adalah untuk meningkatkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "tenaga output",
+          "textEn": "the output energy"
+        },
+        {
+          "label": "B",
+          "text": "kuasa output",
+          "textEn": "the output power"
+        },
+        {
+          "label": "C",
+          "text": "arus output",
+          "textEn": "the output current"
+        },
+        {
+          "label": "D",
+          "text": "beza keupayaan output",
+          "textEn": "the output potential difference"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Transformer ini ialah transformer injak naik kerana gegelung sekunder mempunyai lilitan lebih banyak daripada gegelung primer. Transformer injak naik menaikkan beza keupayaan output (N_s > N_p), tetapi kuasa dan tenaga output tidak boleh melebihi input, dan arus output sebenarnya berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Transformer ini ialah transformer injak naik kerana gegelung sekunder mempunyai lilitan lebih banyak daripada gegelung primer. Transformer injak naik menaikkan beza keupayaan output (N_s > N_p), tetapi kuasa dan tenaga output tidak boleh melebihi input, dan arus output sebenarnya berkurang. Jawapan: D",
+        "en": "This is a step-up transformer because the secondary coil has more turns than the primary coil. A step-up transformer raises the output potential difference (N_s > N_p), but the output power and energy cannot exceed the input, and the output current actually decreases. Answer: D",
+        "zh": "副线圈匝数比原线圈多，这是升压变压器：它升高输出电压（N_s > N_p），但输出功率和能量不可能超过输入，输出电流反而变小。所以「提高输出电势差」正确。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 41,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 28 shows a symbol of a transformer.\n\nDiagram 28: the primary coil has fewer turns | the secondary coil has more turns\n\nThe function of this transformer is to increase"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-42",
+      "questionNo": 42,
+      "questionText": "Rajah 29 menunjukkan satu model sistem penghantaran kuasa.\nKaedah manakah yang sesuai bagi mengurangkan kehilangan kuasa semasa penghantaran?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gunakan kabel berintangan tinggi",
+          "textEn": "Use high resistance cable"
+        },
+        {
+          "label": "B",
+          "text": "Gunakan tungsten sebagai kabel penghantaran",
+          "textEn": "Use tungsten as a transmission cable"
+        },
+        {
+          "label": "C",
+          "text": "Meningkatkan voltan penghantaran",
+          "textEn": "Increase the voltage of transmission"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan pengaliran arus sepanjang kabel",
+          "textEn": "Increase the current flow along the cable"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kehilangan kuasa dalam kabel penghantaran ialah P = I²R. Untuk kuasa yang sama, menaikkan voltan penghantaran mengurangkan arus, dan arus yang lebih kecil mengurangkan kehilangan kuasa secara kuasa dua. Kabel berintangan tinggi atau arus yang lebih besar hanya menambah kehilangan. Jawapan: C",
+      "explanations": {
+        "ms": "Kehilangan kuasa dalam kabel penghantaran ialah P = I²R. Untuk kuasa yang sama, menaikkan voltan penghantaran mengurangkan arus, dan arus yang lebih kecil mengurangkan kehilangan kuasa secara kuasa dua. Kabel berintangan tinggi atau arus yang lebih besar hanya menambah kehilangan. Jawapan: C",
+        "en": "Power loss in a transmission cable is P = I²R. For the same power, raising the transmission voltage reduces the current, and a smaller current cuts the power loss by the square. A high resistance cable or a larger current only increases the loss. Answer: C",
+        "zh": "输电线上的功率损失是 P = I²R。输送同样功率时提高电压可以减小电流，电流变小，损失按平方减少；用高电阻电缆或加大电流只会让损失更大。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 42,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 29 shows the model of a transmission power system.\n\nWhich method is suitable to reduce power loss during transmission?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-43",
+      "questionNo": 43,
+      "questionText": "Rajah 30 menunjukkan suatu bentuk gelombang pada satu skrin Osiloskop Sinar Katod (OSK). Input Y pada OSK dilaraskan pada 5.0 cm⁻¹.\nRajah 30: gelombang sinus dengan amplitud puncak 3 bahagian dari garis pusat\nBerapakah voltan puncaknya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.0 V",
+          "textEn": "3.0 V"
+        },
+        {
+          "label": "B",
+          "text": "6.0 V",
+          "textEn": "6.0 V"
+        },
+        {
+          "label": "C",
+          "text": "15.0 V",
+          "textEn": "15.0 V"
+        },
+        {
+          "label": "D",
+          "text": "30.0 V",
+          "textEn": "30.0 V"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Voltan puncak = tinggi puncak pada skrin (dalam bahagian) × nilai laras input Y. Puncak gelombang itu 3 bahagian dari garis pusat dan laras Y ialah 5.0 V cm⁻¹, jadi voltan puncak = 3 × 5.0 = 15.0 V. Nilai 30.0 V datang daripada mengambil jarak puncak ke puncak (6 bahagian). Jawapan: C",
+      "explanations": {
+        "ms": "Voltan puncak = tinggi puncak pada skrin (dalam bahagian) × nilai laras input Y. Puncak gelombang itu 3 bahagian dari garis pusat dan laras Y ialah 5.0 V cm⁻¹, jadi voltan puncak = 3 × 5.0 = 15.0 V. Nilai 30.0 V datang daripada mengambil jarak puncak ke puncak (6 bahagian). Jawapan: C",
+        "en": "Peak voltage = the peak height on the screen (in divisions) × the Y input setting. The peak of the wave is 3 divisions from the centre line and the Y setting is 5.0 V cm⁻¹, so the peak voltage = 3 × 5.0 = 15.0 V. The value 30.0 V comes from taking the peak-to-peak distance (6 divisions). Answer: C",
+        "zh": "峰值电压 = 屏上峰值高度（格）× Y 输入档位。波形峰顶距离中心线 3 格，Y 档为 5.0 V cm⁻¹，所以峰值电压 = 3 × 5.0 = 15.0 V。用峰到峰 6 格来算就会得到 30.0 V。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 43,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 30 shows a wave form on a Cathode Ray Oscilloscope (CRO) screen. Input Y on CRO is set at 5.0 cm⁻¹.\n\nDiagram 30: a sine wave whose peak amplitude is 3 divisions from the centre line\n\nWhat is the peak voltage?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-44",
+      "questionNo": 44,
+      "questionText": "Rajah 31 menunjukkan struktur suatu diod semikonduktor.\nRajah 31: jenis p dengan lubang | lapisan susutan | jenis n dengan elektron\nPernyataan manakah yang betul apabila diod semikonduktor ini disambungkan secara pincang hadapan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lapisan susutan menjadi lebih lebar",
+          "textEn": "Depletion layer becomes wider"
+        },
+        {
+          "label": "B",
+          "text": "Lapisan susutan menjadi lebih sempit",
+          "textEn": "Depletion layer becomes narrower"
+        },
+        {
+          "label": "C",
+          "text": "Lohong bergerak ke terminal positif bateri",
+          "textEn": "The holes move to the positive terminal of the battery"
+        },
+        {
+          "label": "D",
+          "text": "Elektron bergerak ke terminal negatif bateri",
+          "textEn": "Electrons move to the negative terminal of the battery"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam pincang hadapan, terminal positif bateri disambung ke bahagian jenis p dan terminal negatif ke jenis n. Lubang dan elektron tertarik ke simpulan, jadi lapisan susutan menjadi lebih sempit dan arus boleh mengalir. Dalam pincang songsang lapisan susutan menjadi lebih lebar. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam pincang hadapan, terminal positif bateri disambung ke bahagian jenis p dan terminal negatif ke jenis n. Lubang dan elektron tertarik ke simpulan, jadi lapisan susutan menjadi lebih sempit dan arus boleh mengalir. Dalam pincang songsang lapisan susutan menjadi lebih lebar. Jawapan: B",
+        "en": "In forward bias the positive terminal of the battery is connected to the p type and the negative terminal to the n type. Holes and electrons are pushed towards the junction, so the depletion layer becomes narrower and current can flow. In reverse bias the depletion layer becomes wider. Answer: B",
+        "zh": "正向偏置时电池正极接 p 型、负极接 n 型，空穴与电子都被推向结区，耗尽层因此变窄而导通；反向偏置时电池把两侧载流子拉走，耗尽层才会变宽、几乎不导通。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 44,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 31 shows the structure of a semiconductor diode.\n\nDiagram 31: p type with holes | depletion layer | n type with electrons\n\nWhich statement is correct when the semiconductor diode is connected in a forward biased?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-45",
+      "questionNo": 45,
+      "questionText": "Rajah 32 menunjukkan suatu litar transistor yang digunakan untuk menghidupkan mentol.\nRajah 32: PPC (LDR) dan perintang R membentuk pembahagi voltan ke tapak transistor, mentol disambung pada pengumpul, bekalan 6 V\nJadual: A Rintangan pada PPC tinggi | Perintang R tinggi; B Tinggi | Rendah; C Rendah | Tinggi; D Rendah | Rendah\nKeadaan manakah yang akan menghidupkan mentol tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rintangan pada PPC tinggi, perintang R tinggi",
+          "textEn": "Resistance of LDR high, resistor R high"
+        },
+        {
+          "label": "B",
+          "text": "Rintangan pada PPC tinggi, perintang R rendah",
+          "textEn": "Resistance of LDR high, resistor R low"
+        },
+        {
+          "label": "C",
+          "text": "Rintangan pada PPC rendah, perintang R tinggi",
+          "textEn": "Resistance of LDR low, resistor R high"
+        },
+        {
+          "label": "D",
+          "text": "Rintangan pada PPC rendah, perintang R rendah",
+          "textEn": "Resistance of LDR low, resistor R low"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mentol menyala apabila transistor mengalir, iaitu apabila voltan tapak cukup tinggi. PPC (LDR) dan perintang R membentuk pembahagi voltan, jadi voltan tapak tinggi apabila rintangan PPC tinggi (gelap) dan rintangan R rendah. Keadaan itu ialah rintangan PPC tinggi dengan perintang R rendah. Jawapan: B",
+      "explanations": {
+        "ms": "Mentol menyala apabila transistor mengalir, iaitu apabila voltan tapak cukup tinggi. PPC (LDR) dan perintang R membentuk pembahagi voltan, jadi voltan tapak tinggi apabila rintangan PPC tinggi (gelap) dan rintangan R rendah. Keadaan itu ialah rintangan PPC tinggi dengan perintang R rendah. Jawapan: B",
+        "en": "The bulb lights when the transistor conducts, i.e. when the base voltage is high enough. The LDR (PPC) and resistor R form a voltage divider, so the base voltage is high when the LDR resistance is high (dark) and the resistance of R is low. That condition is high LDR resistance with a low resistor R. Answer: B",
+        "zh": "晶体管导通、灯泡才亮，前提是基极电压足够高。PPC（光敏电阻）与电阻 R 组成分压器，所以当 PPC 电阻大（环境暗）而 R 电阻小时基极电压最高。也就是「PPC 电阻高 + R 电阻低」。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 45,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 32 shows a transistor circuit used to switch on a bulb.\n\nDiagram 32: the LDR (PPC) and resistor R form a voltage divider to the base of the transistor, the bulb is connected at the collector, supply is 6 V\n\nTable: A resistance of LDR high | resistor R high; B high | low; C low | high; D low | low\n\nWhich condition will turn the light bulb on?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-47",
+      "questionNo": 47,
+      "questionText": "Torium-232 mereput dan memancarkan sinar gama.\nAlat pengesan yang tidak boleh mengesan sinar gama ialah",
+      "options": [
+        {
+          "label": "A",
+          "text": "kebuk awan",
+          "textEn": "cloud chamber"
+        },
+        {
+          "label": "B",
+          "text": "filem fotografi",
+          "textEn": "photograph film"
+        },
+        {
+          "label": "C",
+          "text": "tiub Geiger-Muller",
+          "textEn": "Geiger-Muller tube"
+        },
+        {
+          "label": "D",
+          "text": "pembilang bunga api",
+          "textEn": "spark counter"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sinar gama ialah sinar elektromagnet bertenaga tinggi dan tidak mengionkan udara dengan cara yang menghasilkan banyak ion. Pembilang bunga api hanya bertindak apabila zarah mengionkan udara di antara elektrod, jadi ia tidak sesuai untuk mengesan sinar gama; kebuk awan, filem fotografi dan tiub Geiger-Muller semuanya boleh mengesannya. Jawapan: D",
+      "explanations": {
+        "ms": "Sinar gama ialah sinar elektromagnet bertenaga tinggi dan tidak mengionkan udara dengan cara yang menghasilkan banyak ion. Pembilang bunga api hanya bertindak apabila zarah mengionkan udara di antara elektrod, jadi ia tidak sesuai untuk mengesan sinar gama; kebuk awan, filem fotografi dan tiub Geiger-Muller semuanya boleh mengesannya. Jawapan: D",
+        "en": "A gamma ray is a high energy electromagnetic ray and does not ionise the air strongly enough to produce many ions. A spark counter only works when a particle ionises the air between its electrodes, so it cannot detect gamma rays, whereas the cloud chamber, photographic film and Geiger-Muller tube can. Answer: D",
+        "zh": "伽马射线是高频电磁波，不容易像带电粒子那样在空气中大量电离。火花计数器只有在粒子使电极间空气电离时才动作，所以不能测伽马射线；云室、照相底片、盖革-米勒管都能测。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 47,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Thorium-232 decays and emits gamma ray.\nThe detector that cannot detect gamma ray is"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-48",
+      "questionNo": 48,
+      "questionText": "Radioisotop manakah yang biasa digunakan untuk mengukur penyerapan baja oleh tumbuhan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karbon-14",
+          "textEn": "Carbon-14"
+        },
+        {
+          "label": "B",
+          "text": "Fosforus-32",
+          "textEn": "Phosphorus-32"
+        },
+        {
+          "label": "C",
+          "text": "Iodin-131",
+          "textEn": "Iodine-131"
+        },
+        {
+          "label": "D",
+          "text": "Kobalt-60",
+          "textEn": "Cobalt-60"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fosforus-32 digunakan kerana fosforus ialah unsur yang diserap oleh tumbuhan sebagai baja, dan isotopnya memancarkan sinar beta yang boleh dikesan. Aktiviti dalam tumbuhan menurun apabila baja diserap, jadi jumlah penyerapan dapat diukur. Karbon-14, iodin-131 dan kobalt-60 digunakan untuk tujuan lain. Jawapan: B",
+      "explanations": {
+        "ms": "Fosforus-32 digunakan kerana fosforus ialah unsur yang diserap oleh tumbuhan sebagai baja, dan isotopnya memancarkan sinar beta yang boleh dikesan. Aktiviti dalam tumbuhan menurun apabila baja diserap, jadi jumlah penyerapan dapat diukur. Karbon-14, iodin-131 dan kobalt-60 digunakan untuk tujuan lain. Jawapan: B",
+        "en": "Phosphorus-32 is used because phosphorus is the element that plants absorb as fertiliser, and its isotope emits beta rays that can be detected. The activity in the plant drops as the fertiliser is absorbed, so the amount absorbed can be measured. Carbon-14, iodine-131 and cobalt-60 serve other purposes. Answer: B",
+        "zh": "植物以磷的形式吸收肥料，所以用磷-32 示踪最合适；它放出 β 射线便于探测，植物体内放射性活度随吸收量变化，就能测出吸收了多少肥料。碳-14、碘-131、钴-60 各有其他用途。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 48,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Which radioisotope is usually used to measure the absorption of fertiliser by plants?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-49",
+      "questionNo": 49,
+      "questionText": "Pembelahan nuklear dan pelakuran nuklear membebaskan jumlah tenaga yang besar, E seperti yang ditunjukkan oleh persamaan di bawah:\nE = mc²\nApakah m?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cacat jisim",
+          "textEn": "Mass defect"
+        },
+        {
+          "label": "B",
+          "text": "Jisim genting",
+          "textEn": "Critical mass"
+        },
+        {
+          "label": "C",
+          "text": "Jumlah jisim sebelum tindak balas nuklear",
+          "textEn": "Total mass before nuclear reaction"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah jisim selepas tindak balas nuklear",
+          "textEn": "Total mass after nuclear reaction"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam persamaan E = mc², m ialah cacat jisim, iaitu perbezaan antara jumlah jisim sebelum dan selepas tindak balas nuklear. Jisim yang hilang itu bertukar menjadi tenaga, jadi bukan jisim genting, bukan jumlah jisim sebelum atau selepas. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam persamaan E = mc², m ialah cacat jisim, iaitu perbezaan antara jumlah jisim sebelum dan selepas tindak balas nuklear. Jisim yang hilang itu bertukar menjadi tenaga, jadi bukan jisim genting, bukan jumlah jisim sebelum atau selepas. Jawapan: A",
+        "en": "In the equation E = mc², m is the mass defect, i.e. the difference between the total mass before and after the nuclear reaction. That missing mass is converted into energy, so it is neither the critical mass nor the total mass before or after the reaction. Answer: A",
+        "zh": "E = mc² 中的 m 是质量亏损，即核反应前后总质量之差；亏损的质量转化为释放的能量，不是临界质量，也不是反应前或反应后的总质量。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 49,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "Nuclear fission and nuclear fusion release a huge amount of energy, E as given in the equation below:\nE = mc²\nWhat is m?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-50",
+      "questionNo": 50,
+      "questionText": "Pernyataan berikut merupakan langkah berjaga-jaga semasa menggunakan bahan radioaktif kecuali",
+      "options": [
+        {
+          "label": "A",
+          "text": "sisa radioaktif perlu dikeraskan dan ditanam jauh ke dalam tanah",
+          "textEn": "radioactive waste has to be solidified and buried deep underground"
+        },
+        {
+          "label": "B",
+          "text": "mengendalikan bahan radioaktif menggunakan penyepit",
+          "textEn": "handling radioactive materials with forceps"
+        },
+        {
+          "label": "C",
+          "text": "memakai lencana filem semasa mengendalikan bahan radioaktif",
+          "textEn": "wearing a film badge in handling radioactive materials"
+        },
+        {
+          "label": "D",
+          "text": "menyimpan bahan radioaktif dalam kotak kayu yang dilabel dengan simbol radioaktif",
+          "textEn": "storing radioactive materials in wooden boxes labelled with radioactive symbol"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sisa radioaktif memang perlu dikeraskan dan ditanam jauh di dalam tanah, bahan radioaktif dikendalikan dengan penyepit dan memakai lencana filem ialah amalan keselamatan yang betul. Menyimpan bahan radioaktif dalam kotak kayu yang hanya dilabel simbol radioaktif tidak selamat kerana kotak kayu tidak menahan sinaran; bekas plumbum atau keluli diperlukan. Jawapan: D",
+      "explanations": {
+        "ms": "Sisa radioaktif memang perlu dikeraskan dan ditanam jauh di dalam tanah, bahan radioaktif dikendalikan dengan penyepit dan memakai lencana filem ialah amalan keselamatan yang betul. Menyimpan bahan radioaktif dalam kotak kayu yang hanya dilabel simbol radioaktif tidak selamat kerana kotak kayu tidak menahan sinaran; bekas plumbum atau keluli diperlukan. Jawapan: D",
+        "en": "Radioactive waste does have to be solidified and buried deep underground, and handling radioactive materials with forceps and wearing a film badge are correct safety practices. Storing radioactive materials in wooden boxes that carry only a radioactive label is not safe because wood does not block radiation; a lead or steel container is needed. Answer: D",
+        "zh": "放射性废料固化后深埋、用夹子操作、佩戴胶片佩章都是正确的防护做法；把放射性材料存放在只贴有放射性标签的木箱里并不安全，木头挡不住辐射，要用铅或钢制容器。所以「存放在木箱」这一条不属于安全措施，正是答案。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 50,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF pages 1-12 (Kertas 1)"
+      },
+      "questionTextEn": "The statements below are the safety precautions taken when using radioactive materials except"
+    }
+  ],
+  "packVersion": "2.65.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    8,
+    26,
+    28,
+    35,
+    39,
+    46
+  ],
+  "omittedNote": "6 soalan tidak dimasukkan: Q8 kerana pilihan jawapannya ialah empat gambar eksperimen troli (kepingan besi, span, spring logam dan plastisin) dan yang paling keras itulah jawapannya; Q26 kerana pilihan jawapannya ialah empat gambar laluan sinar, jadi arah pembiasan pada rajah itu jawapannya; Q28 kerana pilihan A, B, C dan D hanyalah kedudukan pemerhati pada rajah kanta cembung, dan jawapannya ditentukan oleh letak imej maya pada rajah; Q35 kerana pilihan jawapannya ialah empat gambar litar elektrik dan susunan ammeter serta voltmeter itulah jawapannya; Q39 kerana pilihan jawapannya ialah empat gambar medan lastik magnet yang perlu dibaca daripada anak panah medan; Q46 kerana susunan get logik (DAN, TAK DAN, DAN) pada rajah mestilah dibaca untuk menentukan LED mana yang menyala. / 6 questions are omitted: Q8 because its options are four pictures of the trolley experiment (metal plate, sponge, metal spring, plasticine) and the hardest one is the answer; Q26 because the options are four pictures of ray paths, so the bending direction in the figure is the answer; Q28 because A, B, C and D are only observer positions on the convex lens diagram and the position of the virtual image decides the answer; Q35 because the options are four circuit pictures and the way the ammeter and voltmeter are arranged is the answer; Q39 because the options are four pictures of a catapult field that must be read from the field arrows; Q46 because the arrangement of the logic gates (AND, NAND, AND) on the diagram must be read to know which LED lights up. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2018, page 25 of the answer booklet)."
+}
