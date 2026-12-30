@@ -61,8 +61,8 @@
   },
   {
     "path": "ms/apps/snapledger/index.html",
-    "bytes": 23236,
-    "sha256": "34a093f09238b53add1b11cd14169169fd1ceb69a00be42170cb767d58fb004e"
+    "bytes": 23202,
+    "sha256": "2f4863edd0ae8c2f0c9db45c1abbb295e1d48dd3ce0e6ff9eb1045f2161f496e"
   },
   {
     "path": "apps/mpos/index.html",
@@ -71,13 +71,18 @@
   },
   {
     "path": "ms/apps/mpos/index.html",
-    "bytes": 24263,
-    "sha256": "d202a1a2bf49940880e888a0550b8472e3270b96f3a7caeed8deeaa23f814f27"
+    "bytes": 24203,
+    "sha256": "40e32b6b917af2a0c9752ca2b2a05902a42d56cf56c272f74dc86545d37de478"
   },
   {
     "path": "apps/kuizku/index.html",
-    "bytes": 23925,
-    "sha256": "e962dd8f8b155e7686717eff8a7e9d58caf52fcc957e579ec21cdce29e8ac181"
+    "bytes": 24354,
+    "sha256": "34417dba9d16bfb561b1550c00327600e7914a339629a9cf93e3cf822c0ef7b4"
+  },
+  {
+    "path": "ms/apps/kuizku/index.html",
+    "bytes": 25187,
+    "sha256": "14d8f133046523a041b52687d5ef9e1a963264ca1e1b7e773fa97ee3d724f019"
   },
   {
     "path": "games/sudoku/index.html",
@@ -111,8 +116,8 @@
   },
   {
     "path": "sitemap.xml",
-    "bytes": 3123,
-    "sha256": "fea7500e034f8629bc7e1b5e56f649d29aa221b4f403b341cb3c6ce0b06f3b39"
+    "bytes": 3185,
+    "sha256": "6a473d805bf4786e2af2908ee45f3982d8fb2ebb4a4aa365a33856c8fc85b9f8"
   },
   {
     "path": "robots.txt",

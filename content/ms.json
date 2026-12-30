@@ -70,6 +70,46 @@
           "a": "Gunakan halaman pemadaman yang dipautkan di bawah, atau pilihan dalam aplikasi yang diterangkan dalam dasar privasi."
         }
       ]
+    },
+    "kuizku": {
+      "type": "Aplikasi",
+      "category": "Pendidikan",
+      "tagline": "Berlatih mata pelajaran sekolah, bersedia untuk peperiksaan dan jejak kemajuan pembelajaran anda.",
+      "intro": "KuizKu ialah aplikasi belajar untuk pelajar sekolah rendah dan menengah di Malaysia. Pilih mata pelajaran dan tahap, berlatih daripada bank soalan yang diterbitkan, duduki peperiksaan percubaan berwaktu, kemudian semak setiap jawapan bersama penjelasannya dan lihat di mana ketepatan anda menurun. Latihan teras berjalan pada peranti anda dan tidak perlukan akaun.",
+      "metaDescription": "Berlatih mata pelajaran sekolah, bersedia untuk peperiksaan dan jejak kemajuan pembelajaran pada telefon atau tablet Android. Bank soalan sekolah rendah dan menengah, peperiksaan percubaan dan analisis kemajuan.",
+      "features": [
+        "Bank soalan untuk Bahasa Melayu, English, Matematik, Sains, Sejarah, Matematik Tambahan, Fizik, Kimia dan Biologi",
+        "Sekolah rendah Tahun 1–6 dan sekolah menengah Tingkatan 1–5, dengan penukar tahap pada skrin utama",
+        "Latihan kuiz mengikut mata pelajaran: jawab, dapat maklum balas serta-merta bersama penjelasan, kemudian terus ke soalan seterusnya",
+        "Peperiksaan percubaan berwaktu untuk kedua-dua tahap: percubaan pantas campuran 10 minit dan percubaan satu mata pelajaran 30 minit",
+        "Sejarah peperiksaan menunjukkan tarikh, skop, bilangan betul dan peratusan bagi setiap percubaan",
+        "Kegemaran, supaya soalan yang perlu diulang hanya satu ketikan jauhnya",
+        "Analisis ketepatan keseluruhan, soalan yang dijawab dan prestasi setiap mata pelajaran",
+        "Trend ketepatan mingguan, jadi kemajuan latihan dapat dilihat dan bukan diagak",
+        "Bank soalan dikemas kini dalam talian tanpa memasang semula aplikasi; latihan teras berjalan pada peranti dan tidak perlukan akaun"
+      ],
+      "faq": [
+        {
+          "q": "Adakah KuizKu perlukan akaun?",
+          "a": "Tidak. Latihan, peperiksaan percubaan, sejarah dan analisis berfungsi tanpa log masuk, dan aktiviti pembelajaran anda kekal pada peranti anda."
+        },
+        {
+          "q": "Adakah KuizKu berfungsi luar talian?",
+          "a": "Latihan berjalan daripada bank soalan yang sudah ada pada peranti. Aplikasi juga menyemak kemas kini bank secara dalam talian, jadi kandungan baharu tiba tanpa memasang semula keseluruhan aplikasi."
+        },
+        {
+          "q": "Tahap dan mata pelajaran apa yang diliputi?",
+          "a": "Sekolah rendah Tahun 1–6 dan sekolah menengah Tingkatan 1–5. Mata pelajaran termasuk Bahasa Melayu, English, Matematik, Sains, Sejarah, Matematik Tambahan, Fizik, Kimia dan Biologi — yang mana satu anda lihat bergantung pada tahap yang anda pilih."
+        },
+        {
+          "q": "Berapa banyak latihan yang ada?",
+          "a": "Bank yang diterbitkan membawa kira-kira 500 soalan bagi setiap mata pelajaran dan tahap, dan aplikasi menambah mata pelajaran serta kertas dari semasa ke semasa melalui kemas kini kandungan."
+        },
+        {
+          "q": "Ada iklan?",
+          "a": "Penyenaraian Google Play menyatakan bahawa aplikasi ini mengandungi iklan."
+        }
+      ]
     }
   }
 }

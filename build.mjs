@@ -917,7 +917,10 @@ function productPage(p, lang = 'en') {
       },
     ],
   };
-  const related = data.products.filter(x => x.slug !== p.slug && x.section === p.section).slice(0, 3);
+  // On a Malay page, prefer siblings that also have Malay copy so the visitor
+  // stays in the same language; the rest keep the catalogue order.
+  const pool = data.products.filter(x => x.slug !== p.slug && x.section === p.section);
+  const related = (lang === 'ms' ? [...pool].sort((x, y) => (y.ms ? 1 : 0) - (x.ms ? 1 : 0)) : pool).slice(0, 3);
 
   return `${head({
     title: `${p.name} — ${copy.type} ${L.forAndroid} · ${BRAND}`,
