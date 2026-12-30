@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": "2.0",
+  "packVersion": "2.76.0",
+  "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
+  "generatedAt": "2026-12-29",
+  "subjects": [
+    {
+      "subjectCode": "sejarah",
+      "nameMs": "Sejarah",
+      "nameEn": "History",
+      "nameZh": "历史",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2015,
+              "file": "sejarah/k1/2015.json",
+              "questionCount": 40,
+              "bytes": 119594,
+              "sha256": "73eb2920c14da0c3664d2684884af437681cc83530ef35b110b0f5fcac7b197f",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "sejarah/k1/2018.json",
+              "questionCount": 39,
+              "bytes": 93579,
+              "sha256": "ba515b3c73bebc7f01940724003f2b30e291b1b13cf6814de9a32d157bc124aa",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "sejarah/k1/2021.json",
+              "questionCount": 40,
+              "bytes": 95202,
+              "sha256": "81771c5bb8c98631bc6bbfadf91ff30ffe0eb648d23a4bec8a3f8577a3ddee83",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "sejarah/k1/2022.json",
+              "questionCount": 40,
+              "bytes": 90287,
+              "sha256": "dac259369edba2d5c936be8e984f9d7aa159c2c27816860ac238d1eb3f27aa0a",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "sejarah/k1/2023.json",
+              "questionCount": 40,
+              "bytes": 95542,
+              "sha256": "080830336314bc01aa550af5faed824ed952e16d2ce3d51481c33b6aad8cda80",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "sejarah/k1/2024.json",
+              "questionCount": 40,
+              "bytes": 112327,
+              "sha256": "26e9b4d9a13c6b5579ee24d7c310afaca1f3061967751a20e72b97c635444f60",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        },
+        {
+          "paperCode": "k1u",
+          "nameMs": "Kertas 1 (SPM Ulangan)",
+          "nameEn": "Paper 1 (SPM Ulangan / repeat sitting)",
+          "nameZh": "试卷一（SPM 重考卷）",
+          "years": [
+            {
+              "year": 2016,
+              "file": "sejarah/k1u/2016.json",
+              "questionCount": 40,
+              "bytes": 91252,
+              "sha256": "2076d7e740464675749e25857df91c6cf6ceeb2e04a7919409e701702e3cb41f",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "sejarah/k1u/2017.json",
+              "questionCount": 39,
+              "bytes": 90868,
+              "sha256": "bba84363a5030242b5bc45f0de4cfc37c06471e7c96f0b6f7c84a199546d23eb",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "sejarah/k1u/2018.json",
+              "questionCount": 40,
+              "bytes": 90715,
+              "sha256": "f27e288381ef55387dc277d3e79adbe55eb60ae44adcc988047a645fac03bdbf",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2019,
+              "file": "sejarah/k1u/2019.json",
+              "questionCount": 40,
+              "bytes": 87491,
+              "sha256": "a2d2012de9300f7a7603e8fd51aca5dc0fe47a711c3b273531a118e99cd3b3bf",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2020,
+              "file": "sejarah/k1u/2020.json",
+              "questionCount": 40,
+              "bytes": 85320,
+              "sha256": "13e8dd083de21cf531295ce5069ccf4a725b141a651c51f4f659c40d15668804",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "sejarah/k1u/2022.json",
+              "questionCount": 40,
+              "bytes": 94165,
+              "sha256": "7784a43a04e063d043b71f9cc91d9a3a6608ee709734da2a5a28e2f8821e62cb",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "sejarah/k1u/2024.json",
+              "questionCount": 40,
+              "bytes": 96669,
+              "sha256": "a2809b1b56f67a94f7aa51319c78f54ec35b56944a35df57ac2b459544e5bfd0",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2025,
+              "file": "sejarah/k1u/2025.json",
+              "questionCount": 40,
+              "bytes": 92192,
+              "sha256": "fff9aabe2cf0dd43147fc3421e61a0a1de0b4db291112d0c00b020ab99bfbaf3",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "prinsip-perakaunan",
+      "nameMs": "Prinsip Perakaunan",
+      "nameEn": "Principles of Accounting",
+      "nameZh": "会计原理",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2015,
+              "file": "prinsip-perakaunan/k1/2015.json",
+              "questionCount": 40,
+              "bytes": 99123,
+              "sha256": "03f83b182ccbd6b1d5ae681a18414e83422d1321c74d0a84b8fcfc7199ee22c3",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2016,
+              "file": "prinsip-perakaunan/k1/2016.json",
+              "questionCount": 40,
+              "bytes": 94013,
+              "sha256": "a23f4b4f14032cd2d10e0ed99547ca2d15ce870f56b56f76bf5290a9474e06e0",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "prinsip-perakaunan/k1/2017.json",
+              "questionCount": 40,
+              "bytes": 103138,
+              "sha256": "c4f9770f7dcd321a2df8bb024b595df09a8552a13313f2ba7e1c4defcd5ca8b9",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "prinsip-perakaunan/k1/2018.json",
+              "questionCount": 40,
+              "bytes": 105605,
+              "sha256": "5c2cecf7d27879a82c7cfea3c94d4db1591dfaee67febd87f2da263e8d01b47b",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2019,
+              "file": "prinsip-perakaunan/k1/2019.json",
+              "questionCount": 40,
+              "bytes": 92139,
+              "sha256": "e56968a75bdcd45f77bbb6026d6bb3422c1342de92dcefe5d24f3356aef27265",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2020,
+              "file": "prinsip-perakaunan/k1/2020.json",
+              "questionCount": 40,
+              "bytes": 106307,
+              "sha256": "dde0f6f4830086d7025b70c6bd7aeb8d145c9c719317d556ab78eda3faa47413",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "prinsip-perakaunan/k1/2021.json",
+              "questionCount": 40,
+              "bytes": 116096,
+              "sha256": "c708ce3aa7cfc9bb477cb9b70ab94ba8e69360fefa1913c7d70888fd783e5487",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "prinsip-perakaunan/k1/2022.json",
+              "questionCount": 40,
+              "bytes": 115573,
+              "sha256": "009ebf2d9053a5d20e479defbb541c2aa86b301773dc3df622ad9bb2c468329d",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "prinsip-perakaunan/k1/2023.json",
+              "questionCount": 40,
+              "bytes": 95640,
+              "sha256": "3022ac27f86075045180ee411d509ca6f96ba5d893549e74de08c947bdac33c2",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "prinsip-perakaunan/k1/2024.json",
+              "questionCount": 40,
+              "bytes": 102938,
+              "sha256": "e13773b9eb9d54135e2986cffdbd8cfa6a629a5ca5e2fcecdb35c93307d30d31",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "geografi",
+      "nameMs": "Geografi",
+      "nameEn": "Geography",
+      "nameZh": "地理",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2021,
+              "file": "geografi/k1/2021.json",
+              "questionCount": 30,
+              "bytes": 73121,
+              "sha256": "3b7b723f1ddf51737c75a8bf1de2a2d8c382804da2032f98fb6c4083e3a71014",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "perniagaan",
+      "nameMs": "Perniagaan",
+      "nameEn": "Business",
+      "nameZh": "商业",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2018,
+              "file": "perniagaan/k1/2018.json",
+              "questionCount": 38,
+              "bytes": 107042,
+              "sha256": "dda5b68e60401b4e811b3ff967a2e49887908eb3d30614f51edc0548da97d8ce",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "biologi",
+      "nameMs": "Biologi",
+      "nameEn": "Biology",
+      "nameZh": "生物",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2018,
+              "file": "biologi/k1/2018.json",
+              "questionCount": 50,
+              "bytes": 160429,
+              "sha256": "f1f0aed802f76dc6f4d7ba66d8717d3f10489d9a1a8754d86c4be27529f5861a",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ],
+              "figureCount": 25
+            },
+            {
+              "year": 2019,
+              "file": "biologi/k1/2019.json",
+              "questionCount": 35,
+              "bytes": 103795,
+              "sha256": "96f616b8e2a47a40dcfb2be7a89a12da4d888d6b70349b7bff0fbb3df0693019",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "biologi/k1/2023.json",
+              "questionCount": 22,
+              "bytes": 59459,
+              "sha256": "03f3a23b96ebc9e83617a231ed2a5682407094c368c4172273f986c0478e076c",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "biologi/k1/2022.json",
+              "questionCount": 23,
+              "bytes": 73886,
+              "sha256": "2452a9d8434ce159b6b8009edbff83336a02ac1e5dee1414990b3abb2de09356",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "biologi/k1/2024.json",
+              "questionCount": 28,
+              "bytes": 73790,
+              "sha256": "66e07c00b776b8ee66502bce0f55e3f35df9722511560b67132d2e6fff937d33",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2016,
+              "file": "biologi/k1/2016.json",
+              "questionCount": 38,
+              "bytes": 109927,
+              "sha256": "68982b005b9e3d85641f26203d0cb6b2f565c0a044986c0802f17aa4e74b2638",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "biologi/k1/2017.json",
+              "questionCount": 27,
+              "bytes": 82641,
+              "sha256": "e987c32ad2af1fd5a9964cb2bdcecb0a71721ecd5dd47cca8a6d6a5c3facb9fc",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "biologi/k1/2021.json",
+              "questionCount": 20,
+              "bytes": 72755,
+              "sha256": "1d4ad0e601945831d9429c4820e1a82c2f98cd62328f65208b1843a758c1106f",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "kimia",
+      "nameMs": "Kimia",
+      "nameEn": "Chemistry",
+      "nameZh": "化学",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2015,
+              "file": "kimia/k1/2015.json",
+              "questionCount": 50,
+              "bytes": 148003,
+              "sha256": "c3d2cad0e30d4d854d424358ca86a2a3847c35e7c33201e0b3bf48e3b0cf2fd1",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2016,
+              "file": "kimia/k1/2016.json",
+              "questionCount": 50,
+              "bytes": 144228,
+              "sha256": "7d20a7b2368d53762e4c4db2ff021fbfd00b9f93572be01b630cc079ca3a3c22",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "kimia/k1/2017.json",
+              "questionCount": 50,
+              "bytes": 144656,
+              "sha256": "98f7f4e660b5016abb0ae5068fe45b48561d3e4e85b45db310c0a155db389cae",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "kimia/k1/2018.json",
+              "questionCount": 50,
+              "bytes": 151961,
+              "sha256": "ff9de3c76b5120117c39397a8ce219cd1034437073864013d48fe849d7d4bbea",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2019,
+              "file": "kimia/k1/2019.json",
+              "questionCount": 50,
+              "bytes": 146916,
+              "sha256": "8a8333be1780410459384820f075195d80232cd483ce922a388d227edb3e4f45",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "kimia/k1/2021.json",
+              "questionCount": 40,
+              "bytes": 134511,
+              "sha256": "d124900383bb1028d731ee11cebdda12cb0b0df9fc54edf5de154ad33813a032",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "kimia/k1/2022.json",
+              "questionCount": 40,
+              "bytes": 128604,
+              "sha256": "8244382ea65b1cbddb0db4a0ab55a4dfa90667ce0ed696c280b52ceef50584b2",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "kimia/k1/2024.json",
+              "questionCount": 39,
+              "bytes": 107070,
+              "sha256": "21f893cda0abbf10dbba6cf8a4bf371dbb3bcdc5fc7eeb886c6deb2dabc44194",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "fizik",
+      "nameMs": "Fizik",
+      "nameEn": "Physics",
+      "nameZh": "物理",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2025,
+              "file": "fizik/k1/2025.json",
+              "questionCount": 31,
+              "bytes": 79169,
+              "sha256": "a80f2aa78aa3ff3596ddb1b3730ab140a2f2848675fa0a29d9e4d5e1e243fc09",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "fizik/k1/2024.json",
+              "questionCount": 30,
+              "bytes": 75370,
+              "sha256": "f0030b830cb771680cf5e5143893cd1319f1a25b918b6e4124f77ba71926f956",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "fizik/k1/2023.json",
+              "questionCount": 32,
+              "bytes": 77776,
+              "sha256": "95134aaeb25d404fb4b4aaed4bd668df4b1f86f39b4ec980f85e259baf714f19",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "fizik/k1/2022.json",
+              "questionCount": 26,
+              "bytes": 76242,
+              "sha256": "e925595d586f0329a6bbb0d01d96c87030829a7c406b8c422a6e6f3f08fb101e",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "fizik/k1/2021.json",
+              "questionCount": 31,
+              "bytes": 93638,
+              "sha256": "91bdadd067c616d5c7cf093f92c76d8ce044bb34312d6cf809a740212920fb3e",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2019,
+              "file": "fizik/k1/2019.json",
+              "questionCount": 44,
+              "bytes": 135936,
+              "sha256": "445aed578948dafbc6ede032b37ae0fd501ef1471bde3dc5fb553e945919c14e",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "fizik/k1/2018.json",
+              "questionCount": 44,
+              "bytes": 133747,
+              "sha256": "4b9ffc996ee5d0963303edcc21719a368b7b14ba6282891a14cb1c3126c76b62",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "fizik/k1/2017.json",
+              "questionCount": 29,
+              "bytes": 78775,
+              "sha256": "edd24292fed74c6f94b5b051811c76497b6b355d3ea07fb44e485cade32a60fd",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2016,
+              "file": "fizik/k1/2016.json",
+              "questionCount": 43,
+              "bytes": 134734,
+              "sha256": "70633b036c7b85f57c4d4c4a4ab3f333b3fb859d2fa158a5fa7c7a63cf81e328",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2015,
+              "file": "fizik/k1/2015.json",
+              "questionCount": 43,
+              "bytes": 132333,
+              "sha256": "8e6f22a32c0bee059a395398bcc02f2a8782ba963423b9770705171713ea6dda",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "matematik",
+      "nameMs": "Matematik",
+      "nameEn": "Mathematics",
+      "nameZh": "数学",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2018,
+              "file": "matematik/k1/2018.json",
+              "questionCount": 25,
+              "bytes": 58427,
+              "sha256": "9b5de57d03c18cf92b5525cf19808a5f4cdb4009533a95c178f49c5cb667e287",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2023,
+              "file": "matematik/k1/2023.json",
+              "questionCount": 22,
+              "bytes": 55551,
+              "sha256": "ac7cad7c33a2244ef89640e25c1caf046be02b340ac0a46a5f55d6bd6e081831",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "matematik/k1/2017.json",
+              "questionCount": 27,
+              "bytes": 56579,
+              "sha256": "d7ed9886c6dc24f409a4be22a604024b2fab93ad099c2ad65e8f8301524bcf56",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2020,
+              "file": "matematik/k1/2020.json",
+              "questionCount": 33,
+              "bytes": 70331,
+              "sha256": "7a720e6ba86b5e3454fc939a47b77455122a3cfa4bfdc08578e41a9010f4acce",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "matematik/k1/2021.json",
+              "questionCount": 29,
+              "bytes": 82796,
+              "sha256": "6e9b83440f6746c6ea6a2ae703763f25bb7b2619448f4d34d397877c199544c9",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2022,
+              "file": "matematik/k1/2022.json",
+              "questionCount": 29,
+              "bytes": 80462,
+              "sha256": "37b8d59af43ae8478047e3548eb05b6d1bbedc1f4198bbe5eb9be3cb858b3630",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2024,
+              "file": "matematik/k1/2024.json",
+              "questionCount": 31,
+              "bytes": 68596,
+              "sha256": "168a7f9ee6b50d24c82a5a5e484fd08c17a83f79bcb939c92995a65b96948ae5",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        },
+        {
+          "paperCode": "k1u",
+          "nameMs": "Kertas 1 (SPM Ulangan)",
+          "nameEn": "Paper 1 (SPM Ulangan / repeat sitting)",
+          "nameZh": "试卷一（SPM 重考卷）",
+          "years": [
+            {
+              "year": 2019,
+              "file": "matematik/k1u/2019.json",
+              "questionCount": 33,
+              "bytes": 68272,
+              "sha256": "f467f483980310f62cf704bba9d77aaf9cf896d5cc9da8742c4c790492fab4ea",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subjectCode": "sains",
+      "nameMs": "Sains",
+      "nameEn": "Science",
+      "nameZh": "科学",
+      "papers": [
+        {
+          "paperCode": "k1",
+          "nameMs": "Kertas 1 (Objektif)",
+          "nameEn": "Paper 1 (Objective)",
+          "nameZh": "试卷一（选择题）",
+          "years": [
+            {
+              "year": 2015,
+              "file": "sains/k1/2015.json",
+              "questionCount": 44,
+              "bytes": 114218,
+              "sha256": "4a6b239ca507e2a0a7ade31cf1257fcb1ebff656cf8bbad53c10f4a144bc9721",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2016,
+              "file": "sains/k1/2016.json",
+              "questionCount": 42,
+              "bytes": 115253,
+              "sha256": "4ee92b3714619c1ee613cd59ebaf0a9c99f6bc959ff4e37c30cbf7f985c24b43",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2017,
+              "file": "sains/k1/2017.json",
+              "questionCount": 44,
+              "bytes": 128253,
+              "sha256": "976e16301704b075355101188a92f971642c4548387f3aca3e2e27aefd43e0a9",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2018,
+              "file": "sains/k1/2018.json",
+              "questionCount": 48,
+              "bytes": 141960,
+              "sha256": "a814ceef92610463be7fa6b72926c75855b8cf8979d8a37e85d95f8724caf5da",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2019,
+              "file": "sains/k1/2019.json",
+              "questionCount": 49,
+              "bytes": 142486,
+              "sha256": "851b4746f81b457b97bc5ac5cdf86a2a93669b5e94e1a426efe12f23fdd4db62",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            },
+            {
+              "year": 2021,
+              "file": "sains/k1/2021.json",
+              "questionCount": 36,
+              "bytes": 101823,
+              "sha256": "bff0912d1848d004e50bbe99a275d11e9483c871895e0cc8d33028813bc71487",
+              "languages": [
+                "ms",
+                "en",
+                "zh"
+              ],
+              "stemLanguages": [
+                "ms",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

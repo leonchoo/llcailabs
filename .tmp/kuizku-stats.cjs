@@ -1,0 +1,10 @@
+const m = require('D:/llcailabs/llcailabs-site/docs/kuizku/v6/sk/v2/manifest.json');
+const all = [...(m.primary?.files || []), ...(m.secondary?.files || [])];
+const total = all.reduce((s, f) => s + (f.questionCount || 0), 0);
+const subj = [...new Set(all.map(f => f.subjectCode))];
+const levelsP = [...new Set((m.primary?.files || []).map(f => f.level))];
+const levelsS = [...new Set((m.secondary?.files || []).map(f => f.level))];
+console.log('files:', all.length, 'questions:', total);
+console.log('subjects:', subj.join(','));
+console.log('primary levels:', levelsP.join(','), 'secondary levels:', levelsS.join(','));
+console.log('langs:', m.supportedLanguages.join(','));

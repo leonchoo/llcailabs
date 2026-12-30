@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2024,
+  "questionCount": 31,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-01",
+      "questionNo": 1,
+      "questionText": "11001₂ + 10111₂ =",
+      "options": [
+        {
+          "label": "A",
+          "text": "110000₂"
+        },
+        {
+          "label": "B",
+          "text": "101110₂"
+        },
+        {
+          "label": "C",
+          "text": "101100₂"
+        },
+        {
+          "label": "D",
+          "text": "100000₂"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "11001₂ = 16 + 8 + 1 = 25 dan 10111₂ = 16 + 4 + 2 + 1 = 23. Hasil tambah 25 + 23 = 48, dan 48 = 32 + 16 = 110000₂. Jawapan: A",
+      "explanations": {
+        "ms": "11001₂ = 16 + 8 + 1 = 25 dan 10111₂ = 16 + 4 + 2 + 1 = 23. Hasil tambah 25 + 23 = 48, dan 48 = 32 + 16 = 110000₂. Jawapan: A",
+        "en": "11001₂ = 16 + 8 + 1 = 25 and 10111₂ = 16 + 4 + 2 + 1 = 23. The sum is 25 + 23 = 48, and 48 = 32 + 16 = 110000₂. Answer: A",
+        "zh": "11001₂ = 16 + 8 + 1 = 25，10111₂ = 16 + 4 + 2 + 1 = 23，相加得 48；48 = 32 + 16，即 110000₂。选项 C 少了一位、D 把末位清零，都是加法错位。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-02",
+      "questionNo": 2,
+      "questionText": "Butik Deemi menjual sebuah dompet dengan harga RM225. Pelanggan akan mendapat diskaun RM15 bagi pembelian itu. Hitung harga, dalam asas 7, yang perlu dibayar oleh pelanggan bagi sebuah dompet itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM405₇"
+        },
+        {
+          "label": "B",
+          "text": "RM420₇"
+        },
+        {
+          "label": "C",
+          "text": "RM441₇"
+        },
+        {
+          "label": "D",
+          "text": "RM462₇"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Harga selepas diskaun = RM225 − RM15 = RM210. Tukarkan 210 kepada asas 7: 210 ÷ 7 = 30 baki 0, 30 ÷ 7 = 4 baki 2, 4 ÷ 7 = 0 baki 4, jadi 210 = 420₇. Jawapan: B",
+      "explanations": {
+        "ms": "Harga selepas diskaun = RM225 − RM15 = RM210. Tukarkan 210 kepada asas 7: 210 ÷ 7 = 30 baki 0, 30 ÷ 7 = 4 baki 2, 4 ÷ 7 = 0 baki 4, jadi 210 = 420₇. Jawapan: B",
+        "en": "Price after the discount = RM225 − RM15 = RM210. Converting 210 to base 7: 210 ÷ 7 = 30 remainder 0, 30 ÷ 7 = 4 remainder 2, 4 ÷ 7 = 0 remainder 4, so 210 = 420₇. Answer: B",
+        "zh": "折后价 = RM225 − RM15 = RM210。把 210 换成 asas 7：210 ÷ 7 = 30 余 0，30 ÷ 7 = 4 余 2，4 ÷ 7 = 0 余 4，得 420₇。RM405₇ 只有 203，RM441₇、RM462₇ 都超过 210。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-03",
+      "questionNo": 3,
+      "questionText": "Ringkaskan: (m⁴ × n⁻⁶)^(1/2) ÷ (m⁻²n)²",
+      "options": [
+        {
+          "label": "A",
+          "text": "m⁻²n⁻²"
+        },
+        {
+          "label": "B",
+          "text": "m⁻²n⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "m⁶n⁻⁷"
+        },
+        {
+          "label": "D",
+          "text": "m⁶n⁻⁵"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "(m⁴n⁻⁶)^(1/2) = m²n⁻³ dan (m⁻²n)² = m⁻⁴n². Bahagi pula bermaksud tolak indeks: m^(2−(−4)) = m⁶ dan n^(−3−2) = n⁻⁵. Jawapan: D",
+      "explanations": {
+        "ms": "(m⁴n⁻⁶)^(1/2) = m²n⁻³ dan (m⁻²n)² = m⁻⁴n². Bahagi pula bermaksud tolak indeks: m^(2−(−4)) = m⁶ dan n^(−3−2) = n⁻⁵. Jawapan: D",
+        "en": "(m⁴n⁻⁶)^(1/2) = m²n⁻³ and (m⁻²n)² = m⁻⁴n². Dividing means subtracting the indices: m^(2−(−4)) = m⁶ and n^(−3−2) = n⁻⁵. Answer: D",
+        "zh": "(m⁴n⁻⁶)^(1/2) = m²n⁻³，(m⁻²n)² = m⁻⁴n²；相除即指数相减：m^(2+4) = m⁶，n^(−3−2) = n⁻⁵。A、B 把 m 的指数算成负数，C 的 n 指数漏了负号。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-04",
+      "questionNo": 4,
+      "questionText": "Rajah 1 menunjukkan satu jujukan nombor. Rajah 1: 3/2, 7/4, 2, x, 5/2, y, ... Hitung nilai bagi x + y.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "7"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tukar semua sebutan kepada penyebut 4: 3/2 = 6/4, 7/4, 2 = 8/4, x = 9/4, 5/2 = 10/4, y = 11/4. Jadi x + y = 9/4 + 11/4 = 20/4 = 5. Jawapan: A",
+      "explanations": {
+        "ms": "Tukar semua sebutan kepada penyebut 4: 3/2 = 6/4, 7/4, 2 = 8/4, x = 9/4, 5/2 = 10/4, y = 11/4. Jadi x + y = 9/4 + 11/4 = 20/4 = 5. Jawapan: A",
+        "en": "Write every term over the denominator 4: 3/2 = 6/4, 7/4, 2 = 8/4, x = 9/4, 5/2 = 10/4, y = 11/4. Hence x + y = 9/4 + 11/4 = 20/4 = 5. Answer: A",
+        "zh": "通分成以 4 为分母：3/2 = 6/4，7/4，2 = 8/4，x = 9/4，5/2 = 10/4，y = 11/4，公差 1/4。x + y = 9/4 + 11/4 = 20/4 = 5。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-05",
+      "questionNo": 5,
+      "questionText": "Seorang petani menyimpan air dalam sebuah tangki tertutup berbentuk kubus yang mempunyai isi padu 1728 m³. Hitung jumlah luas permukaan, dalam m², tangki tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "576"
+        },
+        {
+          "label": "B",
+          "text": "720"
+        },
+        {
+          "label": "C",
+          "text": "864"
+        },
+        {
+          "label": "D",
+          "text": "1152"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Isi padu kubus = sisi³, maka sisi = ∛1728 = 12 m. Luas permukaan = 6 × 12² = 6 × 144 = 864 m². Jawapan: C",
+      "explanations": {
+        "ms": "Isi padu kubus = sisi³, maka sisi = ∛1728 = 12 m. Luas permukaan = 6 × 12² = 6 × 144 = 864 m². Jawapan: C",
+        "en": "Volume of a cube = side³, so the side = ∛1728 = 12 m. Surface area = 6 × 12² = 6 × 144 = 864 m². Answer: C",
+        "zh": "正方体 isi padu = 边长³，所以边长 = ∛1728 = 12 m；表面积 = 6 × 12² = 6 × 144 = 864 m²。576 只算了 4 个面，1152 算了 8 个面。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-06",
+      "questionNo": 6,
+      "questionText": "Jadual 1 menunjukkan perbelanjaan bulanan Zali yang bekerja sebagai seorang jurutera. Gaji Zali pada bulan Mei ialah RM8 000. Jadual 1: Simpanan bulanan tetap: 800 | Ansuran pinjaman rumah: 1 200 | Premium Insurans: 400 | Ansuran pinjaman kereta: 1 000 | Perbelanjaan dapur: 1 500 | Utiliti rumah: 650 | Pendidikan anak-anak: 600 | Petrol: 700. Pada bulan Jun, Zali menerima kenaikan gaji sebanyak 10%. Dia telah meningkatkan simpanan tetap bulanan sebanyak RM200 dan perbelanjaan lain tidak berubah. Hitung aliran tunainya bagi bulan Jun.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM950"
+        },
+        {
+          "label": "B",
+          "text": "RM1 150"
+        },
+        {
+          "label": "C",
+          "text": "RM1 750"
+        },
+        {
+          "label": "D",
+          "text": "RM1 950"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gaji Jun = 8 000 × 110/100 = RM8 800. Jumlah perbelanjaan asal = 800 + 1 200 + 400 + 1 000 + 1 500 + 650 + 600 + 700 = RM6 850, dan simpanan tetap naik RM200 menjadi RM1 000. Aliran tunai = 8 800 − 6 850 − 200 = RM1 750. Jawapan: C",
+      "explanations": {
+        "ms": "Gaji Jun = 8 000 × 110/100 = RM8 800. Jumlah perbelanjaan asal = 800 + 1 200 + 400 + 1 000 + 1 500 + 650 + 600 + 700 = RM6 850, dan simpanan tetap naik RM200 menjadi RM1 000. Aliran tunai = 8 800 − 6 850 − 200 = RM1 750. Jawapan: C",
+        "en": "June salary = 8 000 × 110/100 = RM8 800. The original expenses total 800 + 1 200 + 400 + 1 000 + 1 500 + 650 + 600 + 700 = RM6 850, and fixed savings rise by RM200 to RM1 000. Cash flow = 8 800 − 6 850 − 200 = RM1 750. Answer: C",
+        "zh": "六月薪金 = 8 000 × 110/100 = RM8 800；原有开销合计 800 + 1 200 + 400 + 1 000 + 1 500 + 650 + 600 + 700 = RM6 850，储蓄再加 RM200，故 aliran tunai = 8 800 − 6 850 − 200 = RM1 750。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-07",
+      "questionNo": 7,
+      "questionText": "Fahmi memiliki sebuah rumah. Setiap setengah tahun, dia membayar cukai pintu sebanyak RM184.50 kepada Majlis Bandaraya. Hitung kadar cukai pintu jika nilai tahunan kediamannya ialah RM7 380.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.5%"
+        },
+        {
+          "label": "B",
+          "text": "5.0%"
+        },
+        {
+          "label": "C",
+          "text": "6.0%"
+        },
+        {
+          "label": "D",
+          "text": "10.0%"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cukai setahun = RM184.50 × 2 = RM369. Kadar = 369/7 380 = 0.05, iaitu 5%. Jawapan: B",
+      "explanations": {
+        "ms": "Cukai setahun = RM184.50 × 2 = RM369. Kadar = 369/7 380 = 0.05, iaitu 5%. Jawapan: B",
+        "en": "Annual tax = RM184.50 × 2 = RM369, so the rate = 369/7 380 = 0.05, which is 5%. Answer: B",
+        "zh": "半年 RM184.50，全年 = RM184.50 × 2 = RM369；kadar = 369 / 7 380 = 0.05 = 5%。2.5% 是忘了乘 2，10% 是分子分母颠倒。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-08",
+      "questionNo": 8,
+      "questionText": "Ben membeli polisi insurans motor pihak ketiga. Antara situasi berikut yang manakah dilindungi oleh polisi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kereta Ben dicuri"
+        },
+        {
+          "label": "B",
+          "text": "Kos baik pulih kereta yang dilanggar oleh Ben"
+        },
+        {
+          "label": "C",
+          "text": "Kos baik pulih kereta Ben akibat kemalangan"
+        },
+        {
+          "label": "D",
+          "text": "Kereta Ben terbakar akibat kebocoran tangki minyak"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Polisi pihak ketiga hanya menanggung kerosakan pada harta pihak lain yang berpunca daripada kenderaan insured, jadi kos baik pulih kereta yang dilanggar oleh Ben dilindungi. Kecurian, kebakaran dan kerosakan kereta sendiri memerlukan polisi yang lebih luas. Jawapan: B",
+      "explanations": {
+        "ms": "Polisi pihak ketiga hanya menanggung kerosakan pada harta pihak lain yang berpunca daripada kenderaan insured, jadi kos baik pulih kereta yang dilanggar oleh Ben dilindungi. Kecurian, kebakaran dan kerosakan kereta sendiri memerlukan polisi yang lebih luas. Jawapan: B",
+        "en": "A third party policy covers only damage to other people's property caused by the insured vehicle, so the repair cost of the car hit by Ben is covered. Theft, fire and damage to Ben's own car need a wider policy. Answer: B",
+        "zh": "third party 只赔被保车造成的他人财产损失，所以「Ben 撞坏别人车的修理费」在保障内。自己车被偷（需 Kecurian）、自己车起火、自己车事故修理（需 Komprehensif）都不在third party 范围内。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 8,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-09",
+      "questionNo": 9,
+      "questionText": "Sue tinggal di Kuala Lumpur. Dia ingin memperbaharui polisi insurans keretanya yang berkapasiti enjin 1600 cc dan mempunyai nilai Diskaun Tanpa Tuntutan (NCD) sebanyak 45%. Jadual 2 menunjukkan sebahagian daripada Jadual Tarif Motor 2015. Jadual 2 (Semenanjung Malaysia): kapasiti enjin tidak melebihi 1400 cc → Polisi Komprehensif RM273.80, Polisi Pihak Ketiga RM120.60; kapasiti enjin tidak melebihi 1650 cc → Polisi Komprehensif RM305.50, Polisi Pihak Ketiga RM135.00. Jika Sue memilih polisi pihak ketiga, cari amaun insurans yang perlu dibayarnya.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM54.27"
+        },
+        {
+          "label": "B",
+          "text": "RM60.75"
+        },
+        {
+          "label": "C",
+          "text": "RM66.33"
+        },
+        {
+          "label": "D",
+          "text": "RM74.25"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "1600 cc jatuh pada baris 'tidak melebihi 1650 cc', jadi premium polisi pihak ketiga = RM135.00. NCD 45% = 0.45 × 135 = RM60.75. Amaun dibayar = 135.00 − 60.75 = RM74.25. Jawapan: D",
+      "explanations": {
+        "ms": "1600 cc jatuh pada baris 'tidak melebihi 1650 cc', jadi premium polisi pihak ketiga = RM135.00. NCD 45% = 0.45 × 135 = RM60.75. Amaun dibayar = 135.00 − 60.75 = RM74.25. Jawapan: D",
+        "en": "1600 cc falls in the 'not exceeding 1650 cc' row, so the third party premium is RM135.00. The 45% NCD is 0.45 × 135 = RM60.75, hence the amount payable is 135.00 − 60.75 = RM74.25. Answer: D",
+        "zh": "1600 cc 属「不超过 1650 cc」那一行，pihak ketiga 保费 = RM135.00；NCD 45% 折扣 = 0.45 × 135 = RM60.75，实付 = 135.00 − 60.75 = RM74.25。A、B 用错行或只算折扣额。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-10",
+      "questionNo": 10,
+      "questionText": "Diberi 2 − 3/4 m = 2(m − 1), cari nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5/7"
+        },
+        {
+          "label": "B",
+          "text": "10/11"
+        },
+        {
+          "label": "C",
+          "text": "16/11"
+        },
+        {
+          "label": "D",
+          "text": "9/5"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "2 − (3/4)m = 2m − 2, maka 4 = 2m + (3/4)m = (11/4)m, jadi m = 4 × 4/11 = 16/11. Jawapan: C",
+      "explanations": {
+        "ms": "2 − (3/4)m = 2m − 2, maka 4 = 2m + (3/4)m = (11/4)m, jadi m = 4 × 4/11 = 16/11. Jawapan: C",
+        "en": "2 − (3/4)m = 2m − 2, so 4 = 2m + (3/4)m = (11/4)m and m = 4 × 4/11 = 16/11. Answer: C",
+        "zh": "括号展开得 2 − (3/4)m = 2m − 2，移项 4 = (11/4)m，故 m = 16/11。10/11 是只把 2 移到一边漏了 −2，5/7 是系数加错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-11",
+      "questionNo": 11,
+      "questionText": "Ungkapkan (k + 2)/k − (1 − k)/(3k) sebagai pecahan tunggal dalam bentuk termudah.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(2k + 1)/(3k)"
+        },
+        {
+          "label": "B",
+          "text": "(2k + 5)/(3k)"
+        },
+        {
+          "label": "C",
+          "text": "(4k + 1)/(3k)"
+        },
+        {
+          "label": "D",
+          "text": "(4k + 5)/(3k)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Samakan penyebut 3k: (k + 2)/k = (3k + 6)/(3k). Tolak (1 − k)/(3k) memberi (3k + 6 − 1 + k)/(3k) = (4k + 5)/(3k). Jawapan: D",
+      "explanations": {
+        "ms": "Samakan penyebut 3k: (k + 2)/k = (3k + 6)/(3k). Tolak (1 − k)/(3k) memberi (3k + 6 − 1 + k)/(3k) = (4k + 5)/(3k). Jawapan: D",
+        "en": "Put both over 3k: (k + 2)/k = (3k + 6)/(3k). Subtracting (1 − k)/(3k) gives (3k + 6 − 1 + k)/(3k) = (4k + 5)/(3k). Answer: D",
+        "zh": "通分到 3k：(k + 2)/k = (3k + 6)/(3k)，再减 (1 − k)/(3k) 得 (3k + 6 − 1 + k)/(3k) = (4k + 5)/(3k)。A、B 没把第二个分子乘 3，C 漏了 1 − k 的负号。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-12",
+      "questionNo": 12,
+      "questionText": "Rajah 2 menunjukkan garis lurus GH, pada satu satah Cartes. Rajah 2: titik H(9, 8) dan titik G terletak pada paksi-x. Diberi GH = 10 unit, cari pintasan-x bagi garis lurus GH.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "G terletak pada paksi-x, jadi G(x, 0) dan GH = 10 unit: (9 − x)² + (8 − 0)² = 100, iaitu (9 − x)² = 36. Maka 9 − x = ±6 dan x = 3 atau 15. Kerana x lebih kecil daripada 9, x = 3. Jawapan: C",
+      "explanations": {
+        "ms": "G terletak pada paksi-x, jadi G(x, 0) dan GH = 10 unit: (9 − x)² + (8 − 0)² = 100, iaitu (9 − x)² = 36. Maka 9 − x = ±6 dan x = 3 atau 15. Kerana x lebih kecil daripada 9, x = 3. Jawapan: C",
+        "en": "G lies on the x-axis, so G(x, 0) and GH = 10 gives (9 − x)² + (8 − 0)² = 100, that is (9 − x)² = 36. Hence 9 − x = ±6 and x = 3 or 15; since x is smaller than 9, x = 3. Answer: C",
+        "zh": "G 在 paksi-x 上，设 G(x, 0)；由 GH = 10 得 (9 − x)² + 8² = 100，(9 − x)² = 36，即 9 − x = ±6，x = 3 或 15。因 x 必须小于 9，取 3。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 12,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-13",
+      "questionNo": 13,
+      "questionText": "Rajah 3 menunjukkan satu graf fungsi kuadratik dengan titik maksimum, P. Rajah 3: titik maksimum P(−1, 9) dan graf memotong paksi-y pada 8. Antara fungsi kuadratik berikut, yang manakah mewakili graf tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "f(x) = x² + 2x + 8"
+        },
+        {
+          "label": "B",
+          "text": "f(x) = x² − 2x + 8"
+        },
+        {
+          "label": "C",
+          "text": "f(x) = −x² + 2x + 8"
+        },
+        {
+          "label": "D",
+          "text": "f(x) = −x² − 2x + 8"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Graf terbuka ke bawah, jadi pekali x² negatif. Titik maksimum P(−1, 9) memberi paksi simetri x = −1, iaitu −b/(2a) = −1 dengan a = −1, maka b = −2. Graf memotong paksi-y pada 8, jadi c = 8 dan f(x) = −x² − 2x + 8. Jawapan: D",
+      "explanations": {
+        "ms": "Graf terbuka ke bawah, jadi pekali x² negatif. Titik maksimum P(−1, 9) memberi paksi simetri x = −1, iaitu −b/(2a) = −1 dengan a = −1, maka b = −2. Graf memotong paksi-y pada 8, jadi c = 8 dan f(x) = −x² − 2x + 8. Jawapan: D",
+        "en": "The graph opens downwards, so the x² coefficient is negative. The maximum P(−1, 9) gives the axis x = −1, that is −b/(2a) = −1 with a = −1, so b = −2. The graph cuts the y-axis at 8, so c = 8 and f(x) = −x² − 2x + 8. Answer: D",
+        "zh": "开口向下，x² 系数为负；顶点 P(−1, 9) 给出对称轴 x = −1，即 −b/(2a) = −1，a = −1 得 b = −2；与 paksi-y 交于 8，c = 8，故 f(x) = −x² − 2x + 8。C 的顶点在 x = 1，A、B 开口向上。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 13,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-14",
+      "questionNo": 14,
+      "questionText": "Zara memperuntukkan selebih-lebihnya RM330 bagi membeli beberapa pasang baju kurung, x dan baju kebaya, y dari sebuah butik. Diberi harga sepasang baju kurung dan sepasang baju kebaya masing-masing ialah RM60 dan RM75. Antara ketaksamaan berikut, yang manakah mewakili situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60x + 75y ≤ 330"
+        },
+        {
+          "label": "B",
+          "text": "60x + 75y ≥ 330"
+        },
+        {
+          "label": "C",
+          "text": "60x + 75y < 330"
+        },
+        {
+          "label": "D",
+          "text": "60x + 75y > 330"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "'Selebih-lebihnya' bermaksud jumlah belanja tidak boleh melebihi RM330, jadi 60x + 75y ≤ 330. Tanda ≥, < dan > tidak sepadan dengan maksud itu. Jawapan: A",
+      "explanations": {
+        "ms": "'Selebih-lebihnya' bermaksud jumlah belanja tidak boleh melebihi RM330, jadi 60x + 75y ≤ 330. Tanda ≥, < dan > tidak sepadan dengan maksud itu. Jawapan: A",
+        "en": "'At most' means the spending cannot exceed RM330, so 60x + 75y ≤ 330 holds. The signs ≥, < and > do not carry that meaning. Answer: A",
+        "zh": "「selebih-lebihnya」= 最多，总花费不能超过 RM330，所以是 60x + 75y ≤ 330；≥ 表示至少、< 与 > 是严格不等式，都不符合题意。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 14,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-15",
+      "questionNo": 15,
+      "questionText": "Rajah 4 menunjukkan graf jarak-masa bagi perjalanan sebuah kereta dari bandar P ke bandar Q. Rajah 4: graf jarak (km) melawan masa (jam) bermula pada 120 km ketika 0 jam, turun ke 50 km pada 1 jam, kekal 50 km sehingga 1.2 jam, kemudian turun ke 0 km pada 2 jam. Hitung laju purata, dalam km j⁻¹, bagi keseluruhan perjalanan kereta tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "85.0"
+        },
+        {
+          "label": "B",
+          "text": "60.0"
+        },
+        {
+          "label": "C",
+          "text": "57.5"
+        },
+        {
+          "label": "D",
+          "text": "40.5"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Laju purata = jumlah jarak ÷ jumlah masa. Kereta bergerak dari 120 km ke 0 km dalam 2 jam, jadi laju purata = 120/2 = 60.0 km j⁻¹. Bahagian mendatar 50 km antara 1 dan 1.2 jam tidak menambah jarak. Jawapan: B",
+      "explanations": {
+        "ms": "Laju purata = jumlah jarak ÷ jumlah masa. Kereta bergerak dari 120 km ke 0 km dalam 2 jam, jadi laju purata = 120/2 = 60.0 km j⁻¹. Bahagian mendatar 50 km antara 1 dan 1.2 jam tidak menambah jarak. Jawapan: B",
+        "en": "Average speed = total distance ÷ total time. The car travels from 120 km to 0 km in 2 hours, so the average speed is 120/2 = 60.0 km h⁻¹; the flat part at 50 km between 1 and 1.2 hours adds no distance. Answer: B",
+        "zh": "laju purata = 总距离 ÷ 总时间；车从 120 km 走到 0 km 用 2 小时，120/2 = 60.0 km j⁻¹。1 至 1.2 小时间停在 50 km 只是停驶，不增加距离。85.0 用了 120 + 50，57.5 用错总时间。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 15,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-16",
+      "questionNo": 16,
+      "questionText": "Rajah 5 menunjukkan graf laju-masa bagi gerakan suatu zarah dalam tempoh 15 saat. Rajah 5: laju 8 m s⁻¹ dari 0 hingga 8 saat, naik kepada 20 m s⁻¹ pada 10 saat, kemudian turun kepada 0 m s⁻¹ pada 15 saat. Hitung nyahpecutan, dalam m s⁻², zarah itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nyahpecutan diambil daripada bahagian graf yang menurun, iaitu dari 10 saat ke 15 saat: 20 − 0 = 20 m s⁻¹ dalam 5 s, jadi 20/5 = 4 m s⁻². Jawapan: C",
+      "explanations": {
+        "ms": "Nyahpecutan diambil daripada bahagian graf yang menurun, iaitu dari 10 saat ke 15 saat: 20 − 0 = 20 m s⁻¹ dalam 5 s, jadi 20/5 = 4 m s⁻². Jawapan: C",
+        "en": "The deceleration is read from the falling part of the graph, from 10 s to 15 s: 20 − 0 = 20 m s⁻¹ over 5 s, so 20/5 = 4 m s⁻². Answer: C",
+        "zh": "nyahpecutan 取图中下降段，即 10 秒到 15 秒：速度由 20 降到 0，20 m s⁻¹ ÷ 5 s = 4 m s⁻²。8 是 0 到 8 秒的加速度，6 是 8 到 10 秒的加速度。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 16,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-17",
+      "questionNo": 17,
+      "questionText": "Rajah 6 menunjukkan pemanjangan spring, x apabila beban, F diletakkan pada hujung spring. Rajah 6: tanpa beban pemanjangan spring ialah 0; apabila beban 2 N diletakkan, pemanjangan spring ialah 10 cm. Diberi bahawa hubungan antara pemanjangan spring, x dengan beban, F ialah F ∝ x. Cari nilai F apabila x = 15 cm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 N"
+        },
+        {
+          "label": "B",
+          "text": "7 N"
+        },
+        {
+          "label": "C",
+          "text": "20 N"
+        },
+        {
+          "label": "D",
+          "text": "25 N"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "F ∝ x bermaksud F = kx. Dengan F = 2 N dan x = 10 cm, k = 2/10 = 1/5. Apabila x = 15 cm: F = (1/5) × 15 = 3 N. Jawapan: A",
+      "explanations": {
+        "ms": "F ∝ x bermaksud F = kx. Dengan F = 2 N dan x = 10 cm, k = 2/10 = 1/5. Apabila x = 15 cm: F = (1/5) × 15 = 3 N. Jawapan: A",
+        "en": "F ∝ x means F = kx. With F = 2 N and x = 10 cm, k = 2/10 = 1/5, so when x = 15 cm the load is F = (1/5) × 15 = 3 N. Answer: A",
+        "zh": "F ∝ x 即 F = kx；由 F = 2 N、x = 10 cm 得 k = 1/5，x = 15 cm 时 F = 15/5 = 3 N。7 N 是把 x 当成 35，25 N 是比例弄反。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-18",
+      "questionNo": 18,
+      "questionText": "Jadual 3 menunjukkan nilai pemboleh ubah p dan pemboleh ubah w dengan keadaan p berubah secara songsang dengan punca kuasa dua w. Jadual 3: p: 4 | w: 9. Cari hubungan antara p dan w.",
+      "options": [
+        {
+          "label": "A",
+          "text": "p = 18/√w"
+        },
+        {
+          "label": "B",
+          "text": "p = 12/√w"
+        },
+        {
+          "label": "C",
+          "text": "p = (9/2)√w"
+        },
+        {
+          "label": "D",
+          "text": "p = (4/3)√w"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "p berubah secara songsang dengan √w, jadi p = k/√w. Daripada p = 4 dan w = 9: 4 = k/3, maka k = 12 dan p = 12/√w. Jawapan: B",
+      "explanations": {
+        "ms": "p berubah secara songsang dengan √w, jadi p = k/√w. Daripada p = 4 dan w = 9: 4 = k/3, maka k = 12 dan p = 12/√w. Jawapan: B",
+        "en": "p varies inversely as √w, so p = k/√w. From p = 4 and w = 9: 4 = k/3, hence k = 12 and p = 12/√w. Answer: B",
+        "zh": "p 与 √w 成反比，即 p = k/√w；代入 p = 4、w = 9 得 4 = k/3，k = 12，所以 p = 12/√w。18/√w 是错把常数算成 18，C、D 是正比形式。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-19",
+      "questionNo": 19,
+      "questionText": "Jadual 4 menunjukkan beberapa nilai pemboleh ubah r, s dan t. Diberi r berubah secara langsung dengan s dan secara songsang dengan kuasa tiga t. Jadual 4: r: 6 | 3 ; s: 4 | m ; t: 2 | 8. Hitung nilai m.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/32"
+        },
+        {
+          "label": "B",
+          "text": "1/2"
+        },
+        {
+          "label": "C",
+          "text": "128"
+        },
+        {
+          "label": "D",
+          "text": "512"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "r = ks/t³. Dengan r = 6, s = 4 dan t = 2: 6 = 4k/8 = k/2, jadi k = 12. Apabila r = 3 dan t = 8: 3 = 12m/512, maka m = 3 × 512/12 = 128. Jawapan: C",
+      "explanations": {
+        "ms": "r = ks/t³. Dengan r = 6, s = 4 dan t = 2: 6 = 4k/8 = k/2, jadi k = 12. Apabila r = 3 dan t = 8: 3 = 12m/512, maka m = 3 × 512/12 = 128. Jawapan: C",
+        "en": "r = ks/t³. Using r = 6, s = 4 and t = 2 gives 6 = 4k/8 = k/2, so k = 12. For r = 3 and t = 8: 3 = 12m/512, hence m = 3 × 512/12 = 128. Answer: C",
+        "zh": "r = ks/t³；由 r = 6、s = 4、t = 2 得 6 = k/2，k = 12。r = 3、t = 8 时 3 = 12m/512，m = 3 × 512 / 12 = 128。512 是忘了除 12。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-20",
+      "questionNo": 20,
+      "questionText": "2 [2 3 ; 1 2] − [4 −7 ; −1 3] + [−1 4 ; 5 2] =",
+      "options": [
+        {
+          "label": "A",
+          "text": "[−1 17 ; 8 3]"
+        },
+        {
+          "label": "B",
+          "text": "[−1 17 ; 7 1]"
+        },
+        {
+          "label": "C",
+          "text": "[−1 14 ; 8 1]"
+        },
+        {
+          "label": "D",
+          "text": "[−1 3 ; 6 3]"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "2[2 3 ; 1 2] = [4 6 ; 2 4]. Tolak [4 −7 ; −1 3] memberi [0 13 ; 3 1]. Tambah [−1 4 ; 5 2] memberi [−1 17 ; 8 3]. Jawapan: A",
+      "explanations": {
+        "ms": "2[2 3 ; 1 2] = [4 6 ; 2 4]. Tolak [4 −7 ; −1 3] memberi [0 13 ; 3 1]. Tambah [−1 4 ; 5 2] memberi [−1 17 ; 8 3]. Jawapan: A",
+        "en": "2[2 3 ; 1 2] = [4 6 ; 2 4]. Subtracting [4 −7 ; −1 3] gives [0 13 ; 3 1], then adding [−1 4 ; 5 2] gives [−1 17 ; 8 3]. Answer: A",
+        "zh": "2[2 3 ; 1 2] = [4 6 ; 2 4]；减 [4 −7 ; −1 3] 得 [0 13 ; 3 1]；再加 [−1 4 ; 5 2] 得 [−1 17 ; 8 3]。B、C、D 或漏乘 2，或减号当成加号。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-21",
+      "questionNo": 21,
+      "questionText": "Diberi bahawa matriks K = [(−13 + x)/3 ; 20] dan matriks L = [−3 ; 4y − x]. Cari nilai x dan nilai y jika K = L.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = −4, y = −6"
+        },
+        {
+          "label": "B",
+          "text": "x = −4, y = 4"
+        },
+        {
+          "label": "C",
+          "text": "x = 4, y = 4"
+        },
+        {
+          "label": "D",
+          "text": "x = 4, y = 6"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "K dan L sama saiz, jadi bandingkan unsur sepadan: (−13 + x)/3 = −3 memberi −13 + x = −9, x = 4; dan 4y − x = 20 memberi 4y − 4 = 20, y = 6. Jawapan: D",
+      "explanations": {
+        "ms": "K dan L sama saiz, jadi bandingkan unsur sepadan: (−13 + x)/3 = −3 memberi −13 + x = −9, x = 4; dan 4y − x = 20 memberi 4y − 4 = 20, y = 6. Jawapan: D",
+        "en": "K and L have the same order, so compare matching elements: (−13 + x)/3 = −3 gives −13 + x = −9 and x = 4; 4y − x = 20 gives 4y − 4 = 20 and y = 6. Answer: D",
+        "zh": "K 与 L 同型，逐元素比较：(−13 + x)/3 = −3 → x = 4；4y − x = 20 → 4y − 4 = 20，y = 6。A、B 把 −3 当成除以 −3 处理，C 的 y 算错。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-27",
+      "questionNo": 27,
+      "questionText": "Dalam Rajah 12.1 dan Rajah 12.2, titik P terletak di atas lengkok satu bulatan unit. Rajah 12.1: titik P(0.57, 0.82) pada lengkok bulatan unit dan sudut 55° ialah sudut di antara OP dengan paksi-x positif. Rajah 12.2: titik P yang sama terletak di sukuan kedua dan θ ialah sudut di antara OP dengan paksi-x positif, diukur lawan arah jam. Cari nilai kos θ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.82"
+        },
+        {
+          "label": "B",
+          "text": "0.57"
+        },
+        {
+          "label": "C",
+          "text": "−0.82"
+        },
+        {
+          "label": "D",
+          "text": "−0.57"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "P(0.57, 0.82) berada pada bulatan unit, jadi kos 55° = 0.57 dan sin 55° = 0.82. Dalam Rajah 12.2 titik P yang sama berada di sukuan kedua, maka θ = 180° − 55° = 125° dan kos θ = −kos 55° = −0.57. Jawapan: D",
+      "explanations": {
+        "ms": "P(0.57, 0.82) berada pada bulatan unit, jadi kos 55° = 0.57 dan sin 55° = 0.82. Dalam Rajah 12.2 titik P yang sama berada di sukuan kedua, maka θ = 180° − 55° = 125° dan kos θ = −kos 55° = −0.57. Jawapan: D",
+        "en": "P(0.57, 0.82) lies on the unit circle, so cos 55° = 0.57 and sin 55° = 0.82. In Diagram 12.2 the same point P sits in the second quadrant, so θ = 180° − 55° = 125° and cos θ = −cos 55° = −0.57. Answer: D",
+        "zh": "P(0.57, 0.82) 在单位圆上，故 kos 55° = 0.57、sin 55° = 0.82。Rajah 12.2 里同一 P 落在第二象限，θ = 180° − 55° = 125°，kos θ = −kos 55° = −0.57。正值的 0.57、0.82 没有考虑象限。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-28",
+      "questionNo": 28,
+      "questionText": "Rajah 13 menunjukkan graf bagi y = sin x. Rajah 13: graf y = sin x bagi 0° ≤ x ≤ 360°; titik Q terletak pada bahagian lengkok menurun di antara 180° dan 270° dengan ordinat −0.5. Apakah koordinat titik Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(−0.5, 225°)"
+        },
+        {
+          "label": "B",
+          "text": "(−0.5, 210°)"
+        },
+        {
+          "label": "C",
+          "text": "(225°, −0.5)"
+        },
+        {
+          "label": "D",
+          "text": "(210°, −0.5)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Titik Q berada pada graf y = sin x dengan ordinat −0.5 di antara 180° dan 270°, jadi sin x = −0.5 dan x = 210°. Koordinat titik Q ialah (210°, −0.5). Jawapan: D",
+      "explanations": {
+        "ms": "Titik Q berada pada graf y = sin x dengan ordinat −0.5 di antara 180° dan 270°, jadi sin x = −0.5 dan x = 210°. Koordinat titik Q ialah (210°, −0.5). Jawapan: D",
+        "en": "Q lies on y = sin x with ordinate −0.5 between 180° and 270°, so sin x = −0.5 and x = 210°; the coordinates of Q are (210°, −0.5). Answer: D",
+        "zh": "Q 在 y = sin x 上，纵坐标 −0.5，位于 180° 与 270° 之间，故 sin x = −0.5，x = 210°，坐标为 (210°, −0.5)。225° 的 sin 是 −0.707，A、B 把 x、y 写反。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 28,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-29",
+      "questionNo": 29,
+      "questionText": "Kaji pernyataan berikut: Jika 3 ialah punca bagi x² − 9 = 0, maka 3 bukan punca bagi (x + 3)(x − 3) = 0. Antara berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Implikasi: Jika 3 ialah punca bagi (x + 3)(x − 3) = 0, maka 3 bukan punca bagi x² − 9 = 0."
+        },
+        {
+          "label": "B",
+          "text": "Akas: Jika 3 ialah punca bagi x² − 9 = 0, maka 3 bukan punca bagi (x + 3)(x − 3) = 0."
+        },
+        {
+          "label": "C",
+          "text": "Songsangan: Jika 3 bukan punca bagi x² − 9 = 0, maka 3 ialah punca bagi (x + 3)(x − 3) = 0."
+        },
+        {
+          "label": "D",
+          "text": "Kontrapositif: Jika 3 bukan punca bagi (x + 3)(x − 3) = 0, maka 3 ialah punca bagi x² − 9 = 0."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pernyataan asal ialah p → q dengan p: '3 ialah punca bagi x² − 9 = 0' dan q: '3 bukan punca bagi (x + 3)(x − 3) = 0'. Songsangan ialah ¬p → ¬q, iaitu jika 3 bukan punca bagi x² − 9 = 0, maka 3 ialah punca bagi (x + 3)(x − 3) = 0. Jawapan: C",
+      "explanations": {
+        "ms": "Pernyataan asal ialah p → q dengan p: '3 ialah punca bagi x² − 9 = 0' dan q: '3 bukan punca bagi (x + 3)(x − 3) = 0'. Songsangan ialah ¬p → ¬q, iaitu jika 3 bukan punca bagi x² − 9 = 0, maka 3 ialah punca bagi (x + 3)(x − 3) = 0. Jawapan: C",
+        "en": "The original statement is p → q with p: '3 is a root of x² − 9 = 0' and q: '3 is not a root of (x + 3)(x − 3) = 0'. The inverse is ¬p → ¬q: if 3 is not a root of x² − 9 = 0, then 3 is a root of (x + 3)(x − 3) = 0. Answer: C",
+        "zh": "原命题为 p → q：p 是「3 是 x² − 9 = 0 的根」，q 是「3 不是 (x + 3)(x − 3) = 0 的根」。songsangan（逆命题）是 ¬p → ¬q，即若 3 不是 x² − 9 = 0 的根，则 3 是 (x + 3)(x − 3) = 0 的根。A 写的是 kontrapositif，B 是原命题，D 是 akas。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-30",
+      "questionNo": 30,
+      "questionText": "Rajah 14 menunjukkan tiga susunan pertama kon yang sama saiz. Rajah 14: susunan pertama 3 kon (2 di baris atas, 1 di baris bawah), susunan kedua 5 kon (3 di atas, 2 di bawah), susunan ketiga 7 kon (4 di atas, 3 di bawah). Diberi bahawa diameter dan tinggi bagi setiap kon masing-masing ialah 6 cm dan 7 cm. Hitung jumlah isi padu, dalam cm³, bagi kon pada susunan yang ke-6.",
+      "options": [
+        {
+          "label": "A",
+          "text": "84π"
+        },
+        {
+          "label": "B",
+          "text": "126π"
+        },
+        {
+          "label": "C",
+          "text": "231π"
+        },
+        {
+          "label": "D",
+          "text": "273π"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Susunan kon bertambah 2 setiap kali: 3, 5, 7, ... jadi susunan ke-6 mempunyai 3 + 5 × 2 = 13 kon. Isi padu satu kon = (1/3)π(3²)(7) = 21π cm³, maka jumlah isi padu = 13 × 21π = 273π cm³. Jawapan: D",
+      "explanations": {
+        "ms": "Susunan kon bertambah 2 setiap kali: 3, 5, 7, ... jadi susunan ke-6 mempunyai 3 + 5 × 2 = 13 kon. Isi padu satu kon = (1/3)π(3²)(7) = 21π cm³, maka jumlah isi padu = 13 × 21π = 273π cm³. Jawapan: D",
+        "en": "Each arrangement adds 2 cones: 3, 5, 7, ..., so the 6th arrangement has 3 + 5 × 2 = 13 cones. Volume of one cone = (1/3)π(3²)(7) = 21π cm³, hence the total volume is 13 × 21π = 273π cm³. Answer: D",
+        "zh": "每层比上一层多 2 个：3、5、7……第 6 层有 3 + 5 × 2 = 13 个；单个 kon 体积 = (1/3)π(3²)(7) = 21π cm³，合计 13 × 21π = 273π cm³。126π 只算了 6 个，84π 只算 4 个。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-31",
+      "questionNo": 31,
+      "questionText": "Diberi: Set semesta, ξ = P ∪ Q ∪ R, Set P = {a, b, c, d, e}, Set Q = {c, d, e, f}, Set R = {d, e, f, g}. Senaraikan unsur bagi P ∩ R′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "{d, e}"
+        },
+        {
+          "label": "B",
+          "text": "{a, b, c}"
+        },
+        {
+          "label": "C",
+          "text": "{a, b, f, g}"
+        },
+        {
+          "label": "D",
+          "text": "{a, b, c, d, e}"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Set semesta ξ = P ∪ Q ∪ R = {a, b, c, d, e, f, g}. R′ ialah unsur dalam ξ yang bukan unsur R, jadi R′ = {a, b, c}. Maka P ∩ R′ = {a, b, c}. Jawapan: B",
+      "explanations": {
+        "ms": "Set semesta ξ = P ∪ Q ∪ R = {a, b, c, d, e, f, g}. R′ ialah unsur dalam ξ yang bukan unsur R, jadi R′ = {a, b, c}. Maka P ∩ R′ = {a, b, c}. Jawapan: B",
+        "en": "The universal set ξ = P ∪ Q ∪ R = {a, b, c, d, e, f, g}. R′ holds the elements of ξ that are not in R, so R′ = {a, b, c} and P ∩ R′ = {a, b, c}. Answer: B",
+        "zh": "set semesta ξ = P ∪ Q ∪ R = {a, b, c, d, e, f, g}；R′ 是 ξ 中不属于 R 的元素，R′ = {a, b, c}，故 P ∩ R′ = {a, b, c}。A 是 P ∩ R，D 是整个 P。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 31,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-32",
+      "questionNo": 32,
+      "questionText": "Rajah 15 menunjukkan set G, set M dan set S. Diberi bahawa set semesta, S ∪ G ∪ M, set G = {murid yang meminati subjek Geografi}, set M = {murid yang meminati subjek Matematik} dan set S = {murid yang meminati subjek Sains}. Rajah 15: segi empat tepat mewakili set S, bulatan G terletak di dalamnya tanpa bertindih, dan bujur M bertindih dengan sempadan S. Bilangan murid yang meminati subjek Sains ialah 18 orang. Bilangan murid yang meminati subjek Matematik ialah 15 orang. Bilangan murid yang meminati subjek Geografi ialah 8 orang dan bilangan murid yang meminati subjek Sains atau Matematik ialah 29 orang. Cari bilangan murid yang meminati subjek Sains dan Matematik.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Guna formula kesatuan: n(S ∪ M) = n(S) + n(M) − n(S ∩ M). Maka 29 = 18 + 15 − n(S ∩ M), jadi n(S ∩ M) = 33 − 29 = 4. Jawapan: B",
+      "explanations": {
+        "ms": "Guna formula kesatuan: n(S ∪ M) = n(S) + n(M) − n(S ∩ M). Maka 29 = 18 + 15 − n(S ∩ M), jadi n(S ∩ M) = 33 − 29 = 4. Jawapan: B",
+        "en": "Use the union formula: n(S ∪ M) = n(S) + n(M) − n(S ∩ M), so 29 = 18 + 15 − n(S ∩ M) and n(S ∩ M) = 33 − 29 = 4. Answer: B",
+        "zh": "用并集公式：n(S ∪ M) = n(S) + n(M) − n(S ∩ M)；29 = 18 + 15 − n(S ∩ M)，n(S ∩ M) = 33 − 29 = 4。set G 的 8 人与本题无关。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-34",
+      "questionNo": 34,
+      "questionText": "Min tinggi bagi sekumpulan 5 orang murid ialah 1.52 m. Ain dan Hazra masing-masing dengan tinggi, 1.60 m dan 1.58 m telah menyertai kumpulan itu. Hitung min tinggi baharu, dalam m, murid tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.54"
+        },
+        {
+          "label": "B",
+          "text": "1.56"
+        },
+        {
+          "label": "C",
+          "text": "1.57"
+        },
+        {
+          "label": "D",
+          "text": "1.59"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah tinggi 5 murid = 5 × 1.52 = 7.6 m. Tambah 1.60 dan 1.58 menjadi 10.78 m bagi 7 murid, jadi min baharu = 10.78/7 = 1.54 m. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah tinggi 5 murid = 5 × 1.52 = 7.6 m. Tambah 1.60 dan 1.58 menjadi 10.78 m bagi 7 murid, jadi min baharu = 10.78/7 = 1.54 m. Jawapan: A",
+        "en": "The total height of the 5 students is 5 × 1.52 = 7.6 m. Adding 1.60 and 1.58 gives 10.78 m for 7 students, so the new mean is 10.78/7 = 1.54 m. Answer: A",
+        "zh": "5 人总高 = 5 × 1.52 = 7.6 m；加上 1.60 与 1.58 得 7 人共 10.78 m，新平均 = 10.78/7 = 1.54 m。B 是直接取两人平均，C、D 分母仍用 5。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-35",
+      "questionNo": 35,
+      "questionText": "Tentukan median bagi set data berikut: 76, 62, 90, 35, 50, 76, 35, 68, 90, 40",
+      "options": [
+        {
+          "label": "A",
+          "text": "62"
+        },
+        {
+          "label": "B",
+          "text": "63"
+        },
+        {
+          "label": "C",
+          "text": "65"
+        },
+        {
+          "label": "D",
+          "text": "68"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Susun data menaik: 35, 35, 40, 50, 62, 68, 76, 76, 90, 90. Terdapat 10 nilai, jadi median ialah purata nilai ke-5 dan ke-6: (62 + 68)/2 = 65. Jawapan: C",
+      "explanations": {
+        "ms": "Susun data menaik: 35, 35, 40, 50, 62, 68, 76, 76, 90, 90. Terdapat 10 nilai, jadi median ialah purata nilai ke-5 dan ke-6: (62 + 68)/2 = 65. Jawapan: C",
+        "en": "Sort the data: 35, 35, 40, 50, 62, 68, 76, 76, 90, 90. With 10 values the median is the mean of the 5th and 6th values: (62 + 68)/2 = 65. Answer: C",
+        "zh": "排序：35, 35, 40, 50, 62, 68, 76, 76, 90, 90；共 10 个数，中位数取第 5、6 个的平均 = (62 + 68)/2 = 65。62 是第 5 个（未取两次），68 是第 6 个。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-36",
+      "questionNo": 36,
+      "questionText": "Sebuah persatuan mempunyai sejumlah 24 orang murid Tingkatan Tiga dan murid Tingkatan Lima. Diberi bahawa 5/8 daripada mereka adalah murid Tingkatan Lima. Terdapat 4 orang murid baharu Tingkatan Tiga menyertai persatuan itu. Hitung kebarangkalian seorang murid Tingkatan Tiga dipilih.",
+      "options": [
+        {
+          "label": "A",
+          "text": "9/28"
+        },
+        {
+          "label": "B",
+          "text": "13/28"
+        },
+        {
+          "label": "C",
+          "text": "15/28"
+        },
+        {
+          "label": "D",
+          "text": "19/28"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Murid Tingkatan Lima = (5/8) × 24 = 15, jadi murid Tingkatan Tiga asal = 24 − 15 = 9. Selepas 4 murid baharu menyertai, Tingkatan Tiga = 13 dan jumlah murid = 28, maka kebarangkalian = 13/28. Jawapan: B",
+      "explanations": {
+        "ms": "Murid Tingkatan Lima = (5/8) × 24 = 15, jadi murid Tingkatan Tiga asal = 24 − 15 = 9. Selepas 4 murid baharu menyertai, Tingkatan Tiga = 13 dan jumlah murid = 28, maka kebarangkalian = 13/28. Jawapan: B",
+        "en": "Form Five students = (5/8) × 24 = 15, so the original Form Three students are 24 − 15 = 9. After 4 new students join, Form Three is 13 out of 28, so the probability is 13/28. Answer: B",
+        "zh": "Tingkatan Lima = (5/8) × 24 = 15，原 Tingkatan Tiga = 24 − 15 = 9；新增 4 人后为 13 人、总数 28 人，概率 = 13/28。9/28 是忘了新增的 4 人。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 36,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2024-38",
+      "questionNo": 38,
+      "questionText": "Jadual 5 menunjukkan nilai Σx dan nilai Σx² bagi 9 orang murid dalam satu kuiz. Jadual 5: Σx = 1484 | Σx² = 245 508. Hitung varians bagi data tersebut.",
+      "options": [
+        {
+          "label": "A",
+          "text": "38.59"
+        },
+        {
+          "label": "B",
+          "text": "54.89"
+        },
+        {
+          "label": "C",
+          "text": "55.05"
+        },
+        {
+          "label": "D",
+          "text": "90.32"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Min = Σx/n = 1 484/9. Varians = Σx²/n − (min)² = 245 508/9 − (1 484/9)² = 27 278.67 − 27 188.35 = 90.32. Jawapan: D",
+      "explanations": {
+        "ms": "Min = Σx/n = 1 484/9. Varians = Σx²/n − (min)² = 245 508/9 − (1 484/9)² = 27 278.67 − 27 188.35 = 90.32. Jawapan: D",
+        "en": "Mean = Σx/n = 1 484/9. Variance = Σx²/n − (mean)² = 245 508/9 − (1 484/9)² = 27 278.67 − 27 188.35 = 90.32. Answer: D",
+        "zh": "min = 1 484/9；varians = Σx²/n − min² = 245 508/9 − (1 484/9)² = 27 278.67 − 27 188.35 = 90.32。38.59、54.89 是除以 10 或忘了减 min² 的错算。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2024 SPM Matematik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    33,
+    37,
+    39,
+    40
+  ],
+  "omittedNote": "9 soalan tidak dimasukkan ke dalam pek ini kerana jawapannya hanya boleh ditentukan daripada rajah bercetak yang tidak dapat dipaparkan dalam format teks. / 9 items are left out of this pack because their answer can only be decided from a printed figure that the text-only pack format cannot carry: (1) the four answer options are themselves drawings (Q40 empat plot kotak sebagai pilihan); (2) the answer has to be read off the figure data (Q24 pusat pembesaran pada grid; Q26 translasi dan pantulan daripada dua grid; Q33 jumlah darjah dan pasangan bucu graf; Q37 mod dan nilai terkecil plot titik; Q25 panjang pagar daripada rajah tanah); (3) the answer depends on where a point or an angle sits inside the figure (Q22 sudut x pada Rajah 7 pentagon sekata; Q23 titik persilangan dua lokus dalam rajah empat segi empat sama; Q39 peristiwa tidak saling eksklusif dalam gambar rajah Venn). / (1) 四个选项本身就是图（Q40 四个箱线图）；(2) 答案必须读图上的数据（Q24 方格纸上的放大中心、Q26 两张方格纸上的平移与反射、Q33 图的度数与顶点对、Q37 点图上的众数与最小值、Q25 由土地图取长度）；(3) 答案取决于点或角在图中的位置（Q22 Rajah 7 正五边形中的 x、Q23 四个正方形场地里两条轨迹的交点、Q39 文氏图中不互斥事件）。",
+  "answerKeyNote": "Jawapan Kertas 1 diambil daripada bahagian 'SIJIL PELAJARAN MALAYSIA 2024 KERTAS 1' dalam buku jawapan penerbit (Pustaka Yakin Pelajar), dibaca terus daripada lapisan teks dan disemak dengan pengiraan sendiri bagi setiap soalan; semua 40 item sepadan, tiada percanggahan ditemui, jadi tiada item yang dikeluarkan atas sebab percanggahan jawapan. Jawapan ini ialah kunci penerbit, bukan skema rasmi Lembaga Peperiksaan. / The K1 answer letters come from the publisher's 2024 Kertas 1 section, read straight from the text layer and cross-checked against an independent worked solution for every item; all 40 items agree, no contradiction was found, so no item was dropped for an answer-key conflict. This is a publisher key, not the official Lembaga Peperiksaan scheme. / 本卷答案取自出版社答案册（Pustaka Yakin Pelajar）的 2024 Kertas 1 章节，直接读取文本层，并逐题独立演算对照，40 项全部一致、未发现冲突，因此没有因答案册矛盾而剔除的题；此答案属出版社答案，不是考试局官方答案。",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "SPM 2018-2024 Matematik (soalan+jawapan).pdf — pages 71-77, the 'SIJIL PELAJARAN MALAYSIA 2024 KERTAS 1' section of a publisher answer book (Pustaka Yakin Pelajar) with worked solutions; answer letters read from the text layer, publisher key, not the official Lembaga Peperiksaan answer sheet"
+}

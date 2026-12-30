@@ -4,7 +4,7 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2024,
-  "questionCount": 29,
+  "questionCount": 39,
   "questions": [
     {
       "canonicalQuestionId": "spm-kimia-k1-2024-01",
@@ -60,6 +60,112 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2024-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan perwakilan piawai bagi atom unsur X.\nRajah 1: nombor nukleon 11 ditulis di atas, nombor proton 5 di bawah, sebelah kiri simbol X.\nAntara yang berikut, struktur atom manakah yang mewakili ion X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nukleus 5p 6n dengan satu petala berisi 2 elektron, cas 3+"
+        },
+        {
+          "label": "B",
+          "text": "Nukleus 5p 6n dengan satu petala berisi 2 elektron, cas 3-"
+        },
+        {
+          "label": "C",
+          "text": "Nukleus 11p 5n dengan dua petala berisi 2 dan 8 elektron, cas 1+"
+        },
+        {
+          "label": "D",
+          "text": "Nukleus 16p 6n dengan tiga petala berisi 2, 8 dan 8 elektron, cas 2-"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Atom X mempunyai nombor proton 5 dan nombor nukleon 11. Ion X terbentuk apabila atom X kehilangan 3 elektron, jadi nukleus kekal 5p 6n, hanya 2 elektron tinggal pada satu petala dan cas keseluruhan ialah 3+. Pilihan B mempunyai cas 3- iaitu ion negatif, C mempunyai nukleus 11p 5n dan D mempunyai nukleus 16p 6n, jadi ketiga-tiganya bukan ion X. Jawapan: A",
+      "explanations": {
+        "ms": "Atom X mempunyai nombor proton 5 dan nombor nukleon 11. Ion X terbentuk apabila atom X kehilangan 3 elektron, jadi nukleus kekal 5p 6n, hanya 2 elektron tinggal pada satu petala dan cas keseluruhan ialah 3+. Pilihan B mempunyai cas 3- iaitu ion negatif, C mempunyai nukleus 11p 5n dan D mempunyai nukleus 16p 6n, jadi ketiga-tiganya bukan ion X. Jawapan: A",
+        "en": "Atom X has proton number 5 and nucleon number 11. Ion X forms when atom X loses 3 electrons, so the nucleus stays 5p 6n, only 2 electrons remain in one shell and the overall charge is 3+. Option B carries a 3- charge, that is a negative ion, option C has a nucleus of 11p 5n and option D has a nucleus of 16p 6n, so none of them is ion X. Answer: A",
+        "zh": "原子 X 的 proton 数是 5、nukleon 数是 11。原子 X 失去 3 个 elektron 后形成 ion X，所以 nukleus 仍是 5p 6n，只剩 2 个 elektron 在一个 petala 上，整体 cas 为 3+。选项 B 的 cas 是 3-（负离子），C 的 nukleus 是 11p 5n，D 的 nukleus 是 16p 6n，三者都不是 ion X。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 2,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-03",
+      "questionNo": 3,
+      "questionText": "Rajah 2 menunjukkan formula struktur bagi satu ester.\nRajah 2: formula struktur ester dengan 10 atom karbon, 20 atom hidrogen dan 2 atom oksigen; kumpulan -COO- di tengah menghubungkan bahagian asid yang bercabang dengan bahagian alkohol yang berantai lurus.\nApakah formula empirik bagi ester itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C10H20O2"
+        },
+        {
+          "label": "B",
+          "text": "C5H10O2"
+        },
+        {
+          "label": "C",
+          "text": "C5H10O"
+        },
+        {
+          "label": "D",
+          "text": "CH2O"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Struktur pada Rajah 2 mengandungi 10 atom karbon, 20 atom hidrogen dan 2 atom oksigen, jadi formula molekulnya ialah C10H20O2. Formula empirik ialah nisbah integer terkecil, jadi bahagikan semua nombor dengan 2 dan dapat C5H10O. Pilihan A ialah formula molekul, bukan formula empirik, manakala B dan D tidak sepadan dengan bilangan atom pada struktur. Jawapan: C",
+      "explanations": {
+        "ms": "Struktur pada Rajah 2 mengandungi 10 atom karbon, 20 atom hidrogen dan 2 atom oksigen, jadi formula molekulnya ialah C10H20O2. Formula empirik ialah nisbah integer terkecil, jadi bahagikan semua nombor dengan 2 dan dapat C5H10O. Pilihan A ialah formula molekul, bukan formula empirik, manakala B dan D tidak sepadan dengan bilangan atom pada struktur. Jawapan: C",
+        "en": "The structure in Diagram 2 holds 10 carbon atoms, 20 hydrogen atoms and 2 oxygen atoms, so its molecular formula is C10H20O2. The empirical formula is the smallest whole-number ratio, so divide every number by 2 to get C5H10O. Option A is the molecular formula rather than the empirical formula, while B and D do not match the atoms in the structure. Answer: C",
+        "zh": "Rajah 2 的结构含 10 个 atom karbon、20 个 atom hidrogen 和 2 个 atom oksigen，所以 formula molekul 是 C10H20O2。formula empirik 是最简整数比，把各数字除以 2 得 C5H10O。A 是 formula molekul 而不是 empirik；B 与 D 的原子数也与结构不符。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 3,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2024-05",
       "questionNo": 5,
       "questionText": "J ialah unsur Kumpulan 1 yang bertindak balas dengan unsur M untuk membentuk suatu sebatian.\nAntara yang berikut, formula kimia manakah yang betul bagi sebatian itu?\n[Nombor proton, M = 16]",
@@ -109,6 +215,59 @@
       "sourceRef": {
         "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
         "questionNo": 5,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-06",
+      "questionNo": 6,
+      "questionText": "Rajah 3 menunjukkan graf perubahan suatu sifat bagi unsur dalam Kala 3 Jadual Berkala Unsur melawan nombor proton.\nRajah 3: paksi menegak ialah Sifat X dan paksi mendatar ialah nombor proton 11 hingga 17; titik-titik pada graf menunjukkan sifat X meningkat secara berterusan apabila nombor proton bertambah.\nApakah sifat X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Saiz atom"
+        },
+        {
+          "label": "B",
+          "text": "Takat lebur"
+        },
+        {
+          "label": "C",
+          "text": "Kelogaman"
+        },
+        {
+          "label": "D",
+          "text": "Keelektronegatifan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam Kala 3, daripada natrium (nombor proton 11) ke klorin (nombor proton 17), keelektronegatifan meningkat kerana tarikan nukleus terhadap elektron dalam petala luar bertambah. Graf pada Rajah 3 menaik berterusan, jadi sifat X ialah keelektronegatifan. Saiz atom dan kelogaman menurun merentasi kala, manakala takat lebur naik dahulu kemudian turun, jadi A, B dan C tidak sepadan. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam Kala 3, daripada natrium (nombor proton 11) ke klorin (nombor proton 17), keelektronegatifan meningkat kerana tarikan nukleus terhadap elektron dalam petala luar bertambah. Graf pada Rajah 3 menaik berterusan, jadi sifat X ialah keelektronegatifan. Saiz atom dan kelogaman menurun merentasi kala, manakala takat lebur naik dahulu kemudian turun, jadi A, B dan C tidak sepadan. Jawapan: D",
+        "en": "Across Period 3, from sodium (proton number 11) to chlorine (proton number 17), electronegativity rises because the nucleus pulls the outer-shell electrons more strongly. The graph in Diagram 3 rises steadily, so property X is electronegativity. Atomic size and metallic character fall across the period and melting point first rises then falls, so A, B and C do not match. Answer: D",
+        "zh": "在 Kala 3 中，从 natrium（proton 数 11）到 klorin（proton 数 17），keelektronegatifan 随 nukleus 对外层 elektron 的吸引增强而上升。Rajah 3 的图形持续上升，所以 sifat X 是 keelektronegatifan。saiz atom 与 kelogaman 跨周期下降，takat lebur 先升后降，故 A、B、C 都不符。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 6,
         "file": "2024 SPM Kimia K1.pdf"
       }
     },
@@ -749,6 +908,59 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2024-19",
+      "questionNo": 19,
+      "questionText": "Rajah 6 menunjukkan susunan radas untuk menentukan keupayaan elektrod piawai bagi suatu logam.\nRajah 6: elektrod zink, Zn dalam larutan mengandungi ion zink, Zn2+ 1.0 mol dm-3; elektrod platinum, Pt dalam larutan mengandungi ion hidrogen, H+ 1.0 mol dm-3 dengan gas hidrogen, H2 1 atm; voltmeter menunjukkan bacaan 0.76 V; X ialah tiub berbentuk U yang menyambungkan kedua-dua elektrolit.\nApakah fungsi X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membenarkan pengaliran elektron melalui litar luar"
+        },
+        {
+          "label": "B",
+          "text": "Membenarkan pergerakan ion antara dua elektrolit"
+        },
+        {
+          "label": "C",
+          "text": "Menyambungkan dua elektrod supaya mengalirkan arus elektrik"
+        },
+        {
+          "label": "D",
+          "text": "Melengkapkan litar dengan membenarkan pengaliran arus elektrik melalui wayar penyambung"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "X ialah tiub berbentuk U yang mengandungi elektrolit dan menyambungkan dua larutan. Fungsinya membenarkan ion bergerak antara dua elektrolit supaya litar lengkap dan cas kedua-dua sel setengah diseimbangkan. Pengaliran elektron melalui litar luar berlaku pada wayar dan bukan melalui X, jadi A, C dan D menyatakan fungsi yang salah. Jawapan: B",
+      "explanations": {
+        "ms": "X ialah tiub berbentuk U yang mengandungi elektrolit dan menyambungkan dua larutan. Fungsinya membenarkan ion bergerak antara dua elektrolit supaya litar lengkap dan cas kedua-dua sel setengah diseimbangkan. Pengaliran elektron melalui litar luar berlaku pada wayar dan bukan melalui X, jadi A, C dan D menyatakan fungsi yang salah. Jawapan: B",
+        "en": "X is the U-shaped tube filled with electrolyte that joins the two solutions. Its function is to let ions move between the two electrolytes so the circuit is complete and the charge of both half-cells stays balanced. Electron flow in the external circuit happens along the wires, not through X, so A, C and D describe the wrong function. Answer: B",
+        "zh": "X 是装有 elektrolit 的 U 形管，连接两个 larutan。它的功能是让 ion 在两个 elektrolit 之间移动，使电路完整并平衡两个 sel setengah 的 cas。外电路的 elektron 沿 wayar 流动而不是穿过 X，所以 A、C、D 说的功能都不对。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 19,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2024-20",
       "questionNo": 20,
       "questionText": "Rajah 7 menunjukkan satu sel kimia.\nRajah 7: Elektrod L dalam larutan L nitrat | Elektrod Q dalam larutan Q nitrat, disambungkan dengan voltmeter\nDiberi sebahagian daripada Siri Keupayaan Elektrod Piawai:\nQ^n+ + n e ⇌ Q (-0.76 V) | 2H+ + 2e ⇌ H2 (0.00 V) | L^m+ + m e ⇌ L (+0.80 V)\nApakah terminal positif dan nilai E° bagi sel kimia itu?",
@@ -1014,6 +1226,59 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2024-25",
+      "questionNo": 25,
+      "questionText": "Rajah 9 menunjukkan gambar rajah profil tenaga bagi tindak balas zink dan asid sulfurik.\nRajah 9: bahan tindak balas Zn + H2SO4 berada pada aras tenaga yang tinggi; lengkung menaik ke satu puncak dan menurun ke aras hasil ZnSO4 + H2 yang lebih rendah. W, X, Y dan Z ialah anak panah menegak pada graf: W dari aras hasil ke garis dasar paling bawah, X dari puncak ke aras hasil, Y dari aras bahan tindak balas ke puncak, Z dari aras bahan tindak balas ke garis dasar paling bawah.\nAntara yang berikut, yang manakah tenaga pengaktifan bagi tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "W"
+        },
+        {
+          "label": "B",
+          "text": "X"
+        },
+        {
+          "label": "C",
+          "text": "Y"
+        },
+        {
+          "label": "D",
+          "text": "Z"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tenaga pengaktifan ialah tenaga minimum yang diperlukan untuk memulakan tindak balas, iaitu perbezaan tenaga antara aras bahan tindak balas (Zn + H2SO4) dan puncak lengkung. Pada Rajah 9, anak panah Y menghubungkan aras bahan tindak balas dengan puncak, manakala X, W dan Z mengukur perbezaan tenaga yang lain. Jawapan: C",
+      "explanations": {
+        "ms": "Tenaga pengaktifan ialah tenaga minimum yang diperlukan untuk memulakan tindak balas, iaitu perbezaan tenaga antara aras bahan tindak balas (Zn + H2SO4) dan puncak lengkung. Pada Rajah 9, anak panah Y menghubungkan aras bahan tindak balas dengan puncak, manakala X, W dan Z mengukur perbezaan tenaga yang lain. Jawapan: C",
+        "en": "Activation energy is the minimum energy needed to start the reaction, that is the energy gap between the reactant level (Zn + H2SO4) and the peak of the curve. In Diagram 9 arrow Y joins the reactant level to the peak, while X, W and Z measure other energy gaps. Answer: C",
+        "zh": "tenaga pengaktifan 是启动反应所需的最低能量，即 bahan tindak balas 能级（Zn + H2SO4）与曲线峰值之间的能量差。Rajah 9 中箭头 Y 连接 bahan tindak balas 的能级与峰值，X、W、Z 量的是其他能量差。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2024-26",
       "questionNo": 26,
       "questionText": "Rajah 10 menunjukkan gambar rajah aras tenaga bagi suatu tindak balas.\nRajah 10: X2 + Y2 → 2XY, ΔH = +180 kJ mol-1\nAntara yang berikut, yang manakah betul tentang gambar rajah aras tenaga itu?",
@@ -1173,6 +1438,59 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2024-29",
+      "questionNo": 29,
+      "questionText": "Rajah 11 menunjukkan suatu proses yang berlaku pada sejenis polimer semula jadi.\nRajah 11: Peringkat I menunjukkan zarah-zarah polimer yang tersebar; bahan Z ditambah untuk menghasilkan Peringkat II yang menunjukkan zarah-zarah berkumpul; Peringkat III menunjukkan keadaan yang berlaku pada zarah-zarah dan Peringkat IV menunjukkan zarah-zarah bercantum membentuk gumpalan yang berbelit.\nBahan Z yang mengandungi ion Y ditambah pada polimer di peringkat I untuk menghasilkan peringkat II diikuti keadaan yang berlaku di peringkat III dan peringkat IV.\nApakah ion Y dan keadaan yang berlaku pada zarah-zarah di peringkat III?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OH- | Zarah-zarah berlanggar antara satu sama lain"
+        },
+        {
+          "label": "B",
+          "text": "H+ | Zarah-zarah menolak antara satu sama lain"
+        },
+        {
+          "label": "C",
+          "text": "OH- | Zarah-zarah bergabung antara satu sama lain"
+        },
+        {
+          "label": "D",
+          "text": "H+ | Zarah-zarah berlanggar antara satu sama lain dan pecah"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Lateks getah asli stabil kerana zarah-zarah polimer bercas negatif dan menolak antara satu sama lain. Apabila bahan Z yang mengandungi ion H+ (asid) ditambah, cas negatif itu dineutralkan, zarah-zarah tidak lagi menolak lalu berlanggar antara satu sama lain dan rangkaian polimer terkeluar dan berbelit pada Peringkat IV. Ion OH- menambah cas negatif, jadi A dan C salah, manakala B menyatakan zarah masih menolak iaitu keadaan sebelum asid ditambah. Jawapan: D",
+      "explanations": {
+        "ms": "Lateks getah asli stabil kerana zarah-zarah polimer bercas negatif dan menolak antara satu sama lain. Apabila bahan Z yang mengandungi ion H+ (asid) ditambah, cas negatif itu dineutralkan, zarah-zarah tidak lagi menolak lalu berlanggar antara satu sama lain dan rangkaian polimer terkeluar dan berbelit pada Peringkat IV. Ion OH- menambah cas negatif, jadi A dan C salah, manakala B menyatakan zarah masih menolak iaitu keadaan sebelum asid ditambah. Jawapan: D",
+        "en": "Natural rubber latex is stable because the polymer particles carry negative charges and repel one another. When substance Z containing H+ ions (acid) is added, that negative charge is neutralised, the particles no longer repel and collide with each other, and the polymer chains break out and entangle at Stage IV. OH- ions would add negative charge, so A and C are wrong, while B describes particles still repelling, the state before the acid is added. Answer: D",
+        "zh": "天然胶乳稳定是因为 polimer 粒子带负 cas 而互相排斥。加入含 H+（酸）的 bahan Z 后，负 cas 被中和，粒子不再排斥、互相碰撞，polimer 链在 Peringkat IV 露出并缠绕。OH- 会增加负 cas，故 A、C 错；B 描述的粒子仍在排斥，是加酸之前的状态。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 29,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2024-30",
       "questionNo": 30,
       "questionText": "Rajah 12 menunjukkan perbualan antara seorang ibu dan anaknya.\nRajah 12: Ibu — Mula-mula masukkan sabun ke dalam air, kemudian baru kita masukkan pakaian kotor | Anak — Ibu, kenapa bukan letak baju kotor terlebih dahulu?\nAntara yang berikut, yang manakah menerangkan sebab kepada tindakan ibu itu?",
@@ -1275,6 +1593,59 @@
       "sourceRef": {
         "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
         "questionNo": 31,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-32",
+      "questionNo": 32,
+      "questionText": "Rajah 14 menunjukkan susunan elektron bagi ion X yang mengandungi 14 neutron.\nRajah 14: nukleus X dikelilingi dua petala, 2 elektron pada petala pertama dan 8 elektron pada petala kedua; cas ion itu ialah 3+.\nApakah nombor nukleon bagi atom X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "24"
+        },
+        {
+          "label": "C",
+          "text": "27"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Susunan elektron ion X ialah 2 pada petala pertama dan 8 pada petala kedua, jadi ion itu mengandungi 10 elektron. Oleh sebab cas ion ialah 3+, bilangan proton = 10 + 3 = 13. Nombor nukleon = bilangan proton + bilangan neutron = 13 + 14 = 27. Jawapan: C",
+      "explanations": {
+        "ms": "Susunan elektron ion X ialah 2 pada petala pertama dan 8 pada petala kedua, jadi ion itu mengandungi 10 elektron. Oleh sebab cas ion ialah 3+, bilangan proton = 10 + 3 = 13. Nombor nukleon = bilangan proton + bilangan neutron = 13 + 14 = 27. Jawapan: C",
+        "en": "The electron arrangement of ion X is 2 in the first shell and 8 in the second, so the ion holds 10 electrons. Because the ion charge is 3+, the number of protons is 10 + 3 = 13. Nucleon number = protons + neutrons = 13 + 14 = 27. Answer: C",
+        "zh": "ion X 的 elektron 排布是第一层 2 个、第二层 8 个，共 10 个 elektron。由于 ion 的 cas 是 3+，proton 数 = 10 + 3 = 13。nukleon 数 = proton + neutron = 13 + 14 = 27。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 32,
         "file": "2024 SPM Kimia K1.pdf"
       }
     },
@@ -1438,6 +1809,59 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2024-36",
+      "questionNo": 36,
+      "questionText": "Rajah 16 menunjukkan satu polimer yang digunakan untuk membuat tali sawat.\nRajah 16: unit berulang -CH2-C(Cl)=CH-CH2- dengan satu ikatan ganda dua C=C; monomer mengandungi 4 atom karbon, 5 atom hidrogen dan 1 atom klorin, C4H5Cl.\nBerapakah peratus atom karbon per molekul bagi monomer polimer itu?\n[Jisim atom relatif, H = 1, C = 12, Cl = 35.5]",
+      "options": [
+        {
+          "label": "A",
+          "text": "38.40%"
+        },
+        {
+          "label": "B",
+          "text": "53.04%"
+        },
+        {
+          "label": "C",
+          "text": "54.23%"
+        },
+        {
+          "label": "D",
+          "text": "85.71%"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Unit berulang polimer pada Rajah 16 ialah -CH2-C(Cl)=CH-CH2-, jadi monomernya mengandungi 4 atom karbon, 5 atom hidrogen dan 1 atom klorin, iaitu C4H5Cl. Jisim formula relatif = 4(12) + 5(1) + 35.5 = 88.5 dan jumlah jisim karbon = 4(12) = 48. Peratus karbon = 48/88.5 x 100% = 54.24%, iaitu 54.23% seperti yang dicetak. Jawapan: C",
+      "explanations": {
+        "ms": "Unit berulang polimer pada Rajah 16 ialah -CH2-C(Cl)=CH-CH2-, jadi monomernya mengandungi 4 atom karbon, 5 atom hidrogen dan 1 atom klorin, iaitu C4H5Cl. Jisim formula relatif = 4(12) + 5(1) + 35.5 = 88.5 dan jumlah jisim karbon = 4(12) = 48. Peratus karbon = 48/88.5 x 100% = 54.24%, iaitu 54.23% seperti yang dicetak. Jawapan: C",
+        "en": "The repeat unit in Diagram 16 is -CH2-C(Cl)=CH-CH2-, so its monomer holds 4 carbon atoms, 5 hydrogen atoms and 1 chlorine atom, that is C4H5Cl. Relative formula mass = 4(12) + 5(1) + 35.5 = 88.5 and the total carbon mass = 4(12) = 48. Percentage of carbon = 48/88.5 x 100% = 54.24%, printed as 54.23%. Answer: C",
+        "zh": "Rajah 16 的 polimer 重复单元是 -CH2-C(Cl)=CH-CH2-，所以 monomer 含 4 个 atom karbon、5 个 atom hidrogen 和 1 个 atom klorin，即 C4H5Cl。jisim formula relatif = 4(12) + 5(1) + 35.5 = 88.5，karbon 总质量 = 4(12) = 48。karbon 百分比 = 48/88.5 x 100% = 54.24%，卷面印作 54.23%。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 36,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2024-37",
       "questionNo": 37,
       "questionText": "KClO4 merupakan salah satu bahan yang digunakan untuk menghasilkan bunga api.\nApakah nombor pengoksidaan bagi klorin dalam bahan tersebut?",
@@ -1487,6 +1911,112 @@
       "sourceRef": {
         "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
         "questionNo": 37,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-38",
+      "questionNo": 38,
+      "questionText": "Rajah 17 menunjukkan salah satu prosedur sebelum mendapatkan suntikan vaksin.\nRajah 17 (berlabel Rajah 21 pada kertas asal): tangan memegang kapas dan menyapu kapas itu pada lengan pesakit sebelum suntikan; kapas itu dibasahi alkohol yang meruap dengan cepat.\nAntara yang berikut, yang manakah berkaitan dengan prosedur itu?\nI  Lengan menjadi sejuk\nII  Suhu persekitaran meningkat\nIII  Tindak balas menyerap haba\nIV  Tindak balas eksotermik berlaku",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sebelum suntikan, kapas beralkohol disapu pada lengan pesakit. Alkohol meruap dengan cepat dan proses pemeruapan ini menyerap haba daripada kulit, jadi lengan menjadi sejuk (I) dan tindak balas itu menyerap haba (III). Ini bukan tindak balas eksotermik dan suhu persekitaran tidak meningkat, jadi II dan IV salah. Jawapan: B",
+      "explanations": {
+        "ms": "Sebelum suntikan, kapas beralkohol disapu pada lengan pesakit. Alkohol meruap dengan cepat dan proses pemeruapan ini menyerap haba daripada kulit, jadi lengan menjadi sejuk (I) dan tindak balas itu menyerap haba (III). Ini bukan tindak balas eksotermik dan suhu persekitaran tidak meningkat, jadi II dan IV salah. Jawapan: B",
+        "en": "Before the injection, an alcohol swab is wiped on the patient's arm. The alcohol evaporates quickly and this evaporation absorbs heat from the skin, so the arm becomes cold (I) and the process absorbs heat (III). It is not an exothermic reaction and the surrounding temperature does not rise, so II and IV are wrong. Answer: B",
+        "zh": "注射前用酒精棉擦拭病人手臂。alkohol 迅速 meruap，这个蒸发过程从皮肤吸热，所以手臂变冷（I），且该过程 menyerap haba（III）。这不是 eksotermik 反应，周围温度也不上升，故 II、IV 错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 38,
+        "file": "2024 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2024-39",
+      "questionNo": 39,
+      "questionText": "Rajah 18 menunjukkan graf isi padu gas melawan masa bagi tiga eksperimen yang telah dijalankan untuk mengkaji kadar tindak balas antara ketulan zink dan asid hidroklorik. Lengkung P, Q dan R telah diperoleh daripada eksperimen itu.\nRajah 18: ketiga-tiga lengkung berakhir pada isi padu gas 60 cm3; lengkung R paling curam dan sampai ke 60 cm3 pada 20 s, lengkung P sampai ke 60 cm3 pada 60 s dan lengkung Q paling landai, sampai ke 60 cm3 pada 95 s.\nEksperimen ini telah diulangi dengan menggunakan bahan tindak balas yang sama. Didapati isi padu gas yang terbebas adalah sama dan kadar tindak balas puratanya ialah 0.80 cm3 s-1. Kemudian, lengkung S dilakarkan atas graf itu.\nAntara yang berikut, susunan manakah yang betul bagi kadar tindak balas itu dalam tertib menaik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Q, S, P, R"
+        },
+        {
+          "label": "B",
+          "text": "R, P, S, Q"
+        },
+        {
+          "label": "C",
+          "text": "S, R, P, Q"
+        },
+        {
+          "label": "D",
+          "text": "R, P, Q, S"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kadar tindak balas purata = isi padu gas / masa. Ketiga-tiga lengkung berakhir pada 60 cm3, jadi kadar R = 60/20 = 3.0 cm3 s-1, kadar P = 60/60 = 1.0 cm3 s-1 dan kadar Q = 60/95 = 0.63 cm3 s-1. Lengkung S mempunyai kadar purata 0.80 cm3 s-1 dengan isi padu yang sama, jadi masa S = 60/0.80 = 75 s. Dalam tertib menaik: Q (0.63), S (0.80), P (1.0), R (3.0). Jawapan: A",
+      "explanations": {
+        "ms": "Kadar tindak balas purata = isi padu gas / masa. Ketiga-tiga lengkung berakhir pada 60 cm3, jadi kadar R = 60/20 = 3.0 cm3 s-1, kadar P = 60/60 = 1.0 cm3 s-1 dan kadar Q = 60/95 = 0.63 cm3 s-1. Lengkung S mempunyai kadar purata 0.80 cm3 s-1 dengan isi padu yang sama, jadi masa S = 60/0.80 = 75 s. Dalam tertib menaik: Q (0.63), S (0.80), P (1.0), R (3.0). Jawapan: A",
+        "en": "Average rate of reaction = volume of gas / time. All three curves end at 60 cm3, so the rate of R = 60/20 = 3.0 cm3 s-1, of P = 60/60 = 1.0 cm3 s-1 and of Q = 60/95 = 0.63 cm3 s-1. Curve S has an average rate of 0.80 cm3 s-1 for the same volume, so its time is 60/0.80 = 75 s. In ascending order: Q (0.63), S (0.80), P (1.0), R (3.0). Answer: A",
+        "zh": "kadar tindak balas 平均值 = 气体 isi padu / 时间。三条曲线都停在 60 cm3，所以 R 的kadar = 60/20 = 3.0 cm3 s-1，P = 60/60 = 1.0 cm3 s-1，Q = 60/95 = 0.63 cm3 s-1。lengkung S 在同样 isi padu 下平均 kadar 为 0.80 cm3 s-1，故时间 = 60/0.80 = 75 s。由小到大：Q（0.63）、S（0.80）、P（1.0）、R（3.0）。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Kimia Kertas 1 (4541/1)",
+        "questionNo": 39,
         "file": "2024 SPM Kimia K1.pdf"
       }
     },
@@ -1544,23 +2074,15 @@
       }
     }
   ],
-  "packVersion": "2.55.0",
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms"
+  ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    2,
-    3,
-    4,
-    6,
-    19,
-    25,
-    29,
-    32,
-    36,
-    38,
-    39
+    4
   ],
-  "omittedNote": "Soalan 2, 3, 6, 19, 25, 29, 32, 36, 38 dan 39 memerlukan rajah, graf, gambar rajah aras tenaga, formula struktur atau carta alir bergambar untuk menentukan jawapan, jadi ia tidak dimasukkan ke dalam pek teks ini. Soalan 4 hanya mempunyai tiga pilihan jawapan (A, B dan C) seperti yang tercetak pada kertas asal, manakala format pek ini memerlukan empat pilihan, jadi soalan itu juga ditinggalkan. Semua 40 jawapan rasmi penerbit disimpan dalam ANSWER_ALL untuk rujukan. / Items 2, 3, 6, 19, 25, 29, 32, 36, 38 and 39 need a diagram, graph, energy profile, structural formula or flow chart to answer and are left out of this text pack; item 4 has only three printed options (A, B, C) while this pack format requires four, so it is also left out. All 40 publisher answers are kept in ANSWER_ALL for reference.",
-  "answerKeyNote": null,
+  "omittedNote": "Soalan 4 ditinggalkan kerana kertas asal mencetak tiga pilihan jawapan sahaja (A, B dan C) sementara format pek ini memerlukan empat pilihan; menambah pilihan keempat akan bermakna mengarang pilihan yang tidak ada pada kertas. Sepuluh soalan lain yang asalnya memerlukan rajah, graf, profil tenaga, formula struktur atau gambar (soalan 2, 3, 6, 19, 25, 29, 32, 36, 38 dan 39) kini diterangkan dalam perkataan pada baris yang bermula dengan Rajah N: dan dimasukkan ke dalam pek, jadi pek ini mengandungi 39 daripada 40 soalan. / Item 4 is left out because the paper prints only three options (A, B and C) while this pack format needs four; adding a fourth would mean inventing an option the paper does not have. The other ten figure items (2, 3, 6, 19, 25, 29, 32, 36, 38, 39) are now described in words on lines that start with Rajah N: and are included, so this pack holds 39 of the 40 items.",
   "explanations": {
     "languages": [
       "ms",

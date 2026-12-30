@@ -6,8 +6,10 @@
   <title>Water Sort: Color Journey — not currently available · LLC AI LABS</title>
   <meta name="description" content="Water Sort: Color Journey is not currently published on Google Play. The privacy policy for the app remains available.">
   <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0f1720">
   <link rel="canonical" href="https://llcailabs.com/apps/water-sort/">
   <meta property="og:site_name" content="LLC AI LABS">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Water Sort: Color Journey — not currently available · LLC AI LABS">
   <meta property="og:description" content="Water Sort: Color Journey is not currently published on Google Play. The privacy policy for the app remains available.">
   <meta property="og:type" content="website">
@@ -21,14 +23,17 @@
   <meta name="twitter:description" content="Water Sort: Color Journey is not currently published on Google Play. The privacy policy for the app remains available.">
   <meta name="twitter:image" content="https://llcailabs.com/assets/og/default.png">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/products/age-calculator/icon-512.png">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
   <link rel="stylesheet" href="/assets/styles.css">
-  <!-- Google tag (gtag.js) — GA4 G-TGVF5SEVYD -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TGVF5SEVYD"></script>
+  <!-- Google tag (gtag.js) — GA4 G-GH058JQHYZ -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GH058JQHYZ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-TGVF5SEVYD');
+    gtag('config', 'G-GH058JQHYZ');
   </script>
 </head>
 <body>
@@ -118,6 +123,32 @@
       <span>Apps and games are distributed via Google Play.</span>
     </div>
     <script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+    <script>
+  (function () {
+    function track(name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      var href = a.href, text = (a.textContent || '').trim().slice(0, 90);
+      if (href.indexOf('play.google.com') > -1) {
+        track('store_click', { store: 'google_play', product: (a.dataset && a.dataset.product) || '', package_id: (a.dataset && a.dataset.package) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('chromewebstore.google.com') > -1) {
+        track('store_click', { store: 'chrome_web_store', product: (a.dataset && a.dataset.product) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('mailto:') === 0) {
+        track('contact_click', { link_url: href });
+      } else if (/^https?:/.test(href) && href.indexOf(location.hostname) === -1) {
+        track('outbound_click', { link_text: text, link_url: href });
+      }
+    }, true);
+    document.addEventListener('toggle', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'DETAILS' && t.open) {
+        var s = t.querySelector('summary');
+        track('faq_open', { question: s ? (s.textContent || '').trim().slice(0, 120) : '' });
+      }
+    }, true);
+  })();
+    </script>
   </footer>
 </body>
 </html>

@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2022,
+  "questionCount": 26,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan arahan pada label kotak makanan.\n\nRajah 1: label kotak makanan “SUPER SOUP” — 3 paket di dalam, jumlah 55.2 g; untuk setiap paket, tambah 150 cm³ air panas 80 °C, kacau sehingga pekat, siap dalam masa 3 minit; 9 kJ tenaga dalam setiap hidangan; tarikh tamat tempoh 02/02/2021\n\nI Jisim | II Masa | III Suhu | IV Panjang\n\nAntara kuantiti asas yang berikut, yang manakah dinyatakan dalam label itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I sahaja",
+          "textEn": "I only"
+        },
+        {
+          "label": "B",
+          "text": "I dan III",
+          "textEn": "I and III"
+        },
+        {
+          "label": "C",
+          "text": "I, II dan III",
+          "textEn": "I, II and III"
+        },
+        {
+          "label": "D",
+          "text": "I, II, III dan IV",
+          "textEn": "I, II, III and IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Label itu menyatakan jisim (55.2 g), masa (3 minit) dan suhu (80 °C), iaitu tiga kuantiti asas. Isi padu 150 cm³ dan tenaga 9 kJ ialah kuantiti terbitan, dan panjang tidak dicetak pada label. Jawapan: C",
+      "explanations": {
+        "ms": "Label itu menyatakan jisim (55.2 g), masa (3 minit) dan suhu (80 °C), iaitu tiga kuantiti asas. Isi padu 150 cm³ dan tenaga 9 kJ ialah kuantiti terbitan, dan panjang tidak dicetak pada label. Jawapan: C",
+        "en": "The label states mass (55.2 g), time (3 minutes) and temperature (80 °C), which are all base quantities. The 150 cm³ volume and 9 kJ energy are derived quantities, and length is not printed on the label. Answer: C",
+        "zh": "标签上写了质量（55.2 g）、时间（3 分钟）和温度（80 °C），这三项都是基本量；150 cm³ 是体积、9 kJ 是能量，都属于导出量，长度并没有印在标签上，所以 I、II、III 成立。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 1 shows an instruction on the food box label.\n\nDiagram 1: label of the “SUPER SOUP” food box — 3 packets inside, total 55.2 g; for each packet, add 150 cm³ of 80 °C hot water, stir until thick, ready in 3 minutes; 9 kJ of energy in each serving; expiry date 02/02/2021\n\nI Mass | II Time | III Temperature | IV Length\n\nWhich of the following basic quantities is stated in the label?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-03",
+      "questionNo": 3,
+      "questionText": "Rajah 3: laluan Ahmad berbasikal dari P ke Q sejauh 6 km, kemudian dari Q ke R sejauh 8 km; PQ berserenjang dengan QR.\n\nAhmad mengambil masa 1 jam untuk berbasikal melalui P, Q dan R seperti yang ditunjukkan dalam Rajah 3.\n\nBerapakah halaju Ahmad berbasikal dari P ke R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.67 m s⁻¹",
+          "textEn": "1.67 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "2.22 m s⁻¹",
+          "textEn": "2.22 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "2.78 m s⁻¹",
+          "textEn": "2.78 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "3.89 m s⁻¹",
+          "textEn": "3.89 m s⁻¹"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sesaran dari P ke R ialah 10 km kerana PQ = 6 km dan QR = 8 km berserenjang (segitiga 6-8-10). Masa 1 jam = 3600 s, jadi halaju = 10 000 m ÷ 3600 s = 2.78 m s⁻¹. Jawapan: C",
+      "explanations": {
+        "ms": "Sesaran dari P ke R ialah 10 km kerana PQ = 6 km dan QR = 8 km berserenjang (segitiga 6-8-10). Masa 1 jam = 3600 s, jadi halaju = 10 000 m ÷ 3600 s = 2.78 m s⁻¹. Jawapan: C",
+        "en": "The displacement from P to R is 10 km because PQ = 6 km and QR = 8 km are perpendicular (a 6-8-10 triangle). The time is 1 hour = 3600 s, so the velocity is 10 000 m ÷ 3600 s = 2.78 m s⁻¹. Answer: C",
+        "zh": "P 到 R 的位移是 10 km（6-8-10 勾股，PQ 与 QR 垂直），用时 1 小时＝3600 s，所以速度 = 10 000 m ÷ 3600 s ≈ 2.78 m s⁻¹。注意问的是位移不是路程。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 3: Ahmad cycles from P to Q for 6 km, then from Q to R for 8 km; PQ is perpendicular to QR.\n\nAhmad takes 1 hour to cycle through P, Q and R as shown in Diagram 3.\n\nWhat is the velocity of Ahmad cycling from P to R?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-06",
+      "questionNo": 6,
+      "questionText": "Rajah 6 menunjukkan sebuah roket dilancarkan dari tapak pelancaran.\n\nAntara pernyataan yang berikut, yang manakah betul tentang pelepasan gas panas melalui ekzos roket semasa roket memecut ke atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pengurangan jisim bahan api akibat pembakaran menyebabkan pecutan roket ke atas bertambah",
+          "textEn": "The reduction in fuel mass due to combustion causes the upward acceleration of the rocket increases"
+        },
+        {
+          "label": "B",
+          "text": "Jumlah momentum dalam sistem adalah sifar",
+          "textEn": "The total momentum in the system is zero"
+        },
+        {
+          "label": "C",
+          "text": "Tenaga yang terhasil daripada pembakaran bahan api menyebabkan daya tujah roket bertambah",
+          "textEn": "The energy produced from the burning fuel causes the thrust force of the rocket increases"
+        },
+        {
+          "label": "D",
+          "text": "Pecutan roket ke atas sama dengan pecutan graviti roket",
+          "textEn": "The upward acceleration of the rocket is equal to the gravitational acceleration of the rocket"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Semasa bahan api terbakar, jisim roket berkurang manakala daya tujah hampir kekal, jadi a = F ÷ m bertambah dan pecutan ke atas roket naik. Momentum sistem tidak sifar kerana roket memecut. Jawapan: A",
+      "explanations": {
+        "ms": "Semasa bahan api terbakar, jisim roket berkurang manakala daya tujah hampir kekal, jadi a = F ÷ m bertambah dan pecutan ke atas roket naik. Momentum sistem tidak sifar kerana roket memecut. Jawapan: A",
+        "en": "As the fuel burns the mass of the rocket falls while the thrust stays about the same, so a = F ÷ m grows and the upward acceleration increases. The momentum of the system is not zero because the rocket is accelerating. Answer: A",
+        "zh": "燃料烧掉后火箭质量变小、推力基本不变，由 a = F ÷ m 可知向上加速度会变大。系统总动量并不为零，因为火箭在加速。推力大小由喷气的动量流率决定，说“燃烧产生的能量更多导致推力变大”并不准确；火箭加速度也远大于重力加速度。所以只有 A 对。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 6 shows a rocket that is launched from a launchpad.\n\nWhich of the following statements is correct about hot gas emission through the rocket exhaust as the rocket accelerates upwards?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-07",
+      "questionNo": 7,
+      "questionText": "Rajah 7 menunjukkan sebiji bola berjisim 0.02 kg menghentam dinding dan melantun dalam masa 3 saat.\n\nRajah 7: bola bergerak 5 m s⁻¹ menuju dinding, kemudian melantun 10 m s⁻¹ daripada dinding\n\nBerapakah perubahan momentum bola itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-0.1 kg m s⁻¹",
+          "textEn": "-0.1 kg m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "-0.2 kg m s⁻¹",
+          "textEn": "-0.2 kg m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "0.1 kg m s⁻¹",
+          "textEn": "0.1 kg m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "0.3 kg m s⁻¹",
+          "textEn": "0.3 kg m s⁻¹"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ambil arah laju datang sebagai positif: p awal = 0.02 × 5 dan p akhir = 0.02 × (−10). Perubahan momentum = 0.02 × (−10 − 5) = −0.3 kg m s⁻¹, iaitu 0.3 kg m s⁻¹ ke arah lantunan. Jawapan: D",
+      "explanations": {
+        "ms": "Ambil arah laju datang sebagai positif: p awal = 0.02 × 5 dan p akhir = 0.02 × (−10). Perubahan momentum = 0.02 × (−10 − 5) = −0.3 kg m s⁻¹, iaitu 0.3 kg m s⁻¹ ke arah lantunan. Jawapan: D",
+        "en": "Take the approach velocity as positive: initial p = 0.02 × 5 and final p = 0.02 × (−10). The change of momentum is 0.02 × (−10 − 5) = −0.3 kg m s⁻¹, i.e. 0.3 kg m s⁻¹ away from the wall. Answer: D",
+        "zh": "把撞墙前的速度取为正：初动量 0.02 × 5，末动量 0.02 ×（−10），变化量 = 0.02 ×（−10 − 5）= −0.3 kg m s⁻¹，大小 0.3 kg m s⁻¹、方向朝反弹一侧。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 7 shows a ball with a mass of 0.02 kg hit the wall and bounces in 3 seconds.\n\nDiagram 7: the ball moves at 5 m s⁻¹ towards the wall, then bounces at 10 m s⁻¹ away from the wall\n\nWhat is the change of the momentum of the ball?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-08",
+      "questionNo": 8,
+      "questionText": "Sebuah kapal terbang yang pegun di landasan bersedia untuk berlepas. Kapal terbang tersebut berlepas apabila halajunya mencapai 100 m s⁻¹ pada pecutan 4 m s⁻².\n\nBerapakah sesaran kapal terbang itu sebelum meninggalkan landasan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "400 m",
+          "textEn": "400 m"
+        },
+        {
+          "label": "B",
+          "text": "1250 m",
+          "textEn": "1250 m"
+        },
+        {
+          "label": "C",
+          "text": "2500 m",
+          "textEn": "2500 m"
+        },
+        {
+          "label": "D",
+          "text": "5000 m",
+          "textEn": "5000 m"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Guna v² = u² + 2as dengan u = 0: 100² = 0 + 2(4)s, jadi s = 10 000 ÷ 8 = 1250 m. Jawapan: B",
+      "explanations": {
+        "ms": "Guna v² = u² + 2as dengan u = 0: 100² = 0 + 2(4)s, jadi s = 10 000 ÷ 8 = 1250 m. Jawapan: B",
+        "en": "Use v² = u² + 2as with u = 0: 100² = 0 + 2(4)s, so s = 10 000 ÷ 8 = 1250 m. Answer: B",
+        "zh": "飞机从静止起飞，用 v² = u² + 2as：100² = 2 × 4 × s，得 s = 10 000 ÷ 8 = 1250 m。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "A stationary aeroplane on the runway is ready to take off. The aeroplane takes off when its velocity reaches 100 m s⁻¹ at an acceleration of 4 m s⁻².\n\nWhat is the displacement of the aeroplane before it takes off?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-11",
+      "questionNo": 11,
+      "questionText": "Rajah 8 menunjukkan satu termometer yang diletakkan di bawah lidah pesakit. Selepas beberapa ketika, suhu pesakit ialah 37.8 °C.\n\nAntara berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jumlah haba yang dipindahkan antara pesakit dengan termometer adalah sama",
+          "textEn": "Total heat transfer between the patient and thermometer is the same"
+        },
+        {
+          "label": "B",
+          "text": "Pemindahan bersih haba antara pesakit dengan termometer adalah sifar",
+          "textEn": "Net heat transfer between the patient and thermometer is zero"
+        },
+        {
+          "label": "C",
+          "text": "Suhu termometer akan menurun",
+          "textEn": "The temperature of the thermometer will decrease"
+        },
+        {
+          "label": "D",
+          "text": "Suhu pesakit akan meningkat",
+          "textEn": "The temperature of the patient will increase"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas beberapa ketika suhu termometer sama dengan suhu pesakit, jadi sistem berada dalam keseimbangan terma. Pada keseimbangan terma pemindahan bersih haba ialah sifar, jadi suhu tidak lagi berubah. Jawapan: B",
+      "explanations": {
+        "ms": "Selepas beberapa ketika suhu termometer sama dengan suhu pesakit, jadi sistem berada dalam keseimbangan terma. Pada keseimbangan terma pemindahan bersih haba ialah sifar, jadi suhu tidak lagi berubah. Jawapan: B",
+        "en": "After a while the thermometer reaches the patient's temperature, so the system is in thermal equilibrium. At thermal equilibrium the net heat transfer is zero, so no further temperature change happens. Answer: B",
+        "zh": "过一会儿温度计升到与病人相同的温度，系统达到热平衡。热平衡时净热传递为零，温度不再变化，所以 B 对；A 只说“总量相同”，并未点出净传递为零。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 8 shows a thermometer is placed under a patient's tongue. After a while, the patient's temperature is 37.8 °C.\n\nWhich of the following statements is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-12",
+      "questionNo": 12,
+      "questionText": "Rajah 9 menunjukkan keadaan baju yang digosok menggunakan seterika wap. Baju yang digosok menggunakan seterika wap lebih licin dan rapi.\n\nAntara pernyataan yang berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stim mempunyai suhu yang lebih tinggi",
+          "textEn": "Steam has a higher temperature"
+        },
+        {
+          "label": "B",
+          "text": "Stim mempunyai haba pendam tentu pengewapan yang tinggi",
+          "textEn": "Steam has a higher specific latent heat of vaporisation"
+        },
+        {
+          "label": "C",
+          "text": "Stim mempunyai muatan haba tentu lebih besar",
+          "textEn": "Steam has a higher specific heat capacity"
+        },
+        {
+          "label": "D",
+          "text": "Stim menghilangkan haba lebih cepat",
+          "textEn": "Steam dissipates heat faster"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Stim membawa haba pendam tentu pengewapan yang besar, jadi ia melepaskan banyak haba semasa terkondensasi pada kain. Haba itu melembutkan gentian dan baju jadi licin. Jawapan: B",
+      "explanations": {
+        "ms": "Stim membawa haba pendam tentu pengewapan yang besar, jadi ia melepaskan banyak haba semasa terkondensasi pada kain. Haba itu melembutkan gentian dan baju jadi licin. Jawapan: B",
+        "en": "Steam carries a large specific latent heat of vaporisation, so it releases a lot of heat when it condenses on the cloth. That heat softens the fibres and makes the shirt smooth. Answer: B",
+        "zh": "蒸汽的汽化潜热很大，碰到衣服冷凝时放出大量热，把纤维软化，所以衣服被熨得更平整。关键在于潜热大，而不是蒸汽温度更高，也不是比热容更大。蒸汽冷凝时放出的这份潜热才是把衣服熨平的原因。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 9 shows a condition of a shirt that is ironed with a steam iron. Clothes that are ironed using a steam iron are smoother and neater.\n\nWhich of the following statements is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-14",
+      "questionNo": 14,
+      "questionText": "Rajah 10 menunjukkan seorang nenek yang duduk di atas kerusi goyang. Ayunan kerusi goyang akan berkurang dan akhirnya berhenti.\n\nKonsep manakah yang menerangkan situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Resonans",
+          "textEn": "Resonance"
+        },
+        {
+          "label": "B",
+          "text": "Pelembapan",
+          "textEn": "Damping"
+        },
+        {
+          "label": "C",
+          "text": "Pantulan gelombang",
+          "textEn": "Reflection of waves"
+        },
+        {
+          "label": "D",
+          "text": "Pembiasan gelombang",
+          "textEn": "Refraction of waves"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ayunan kerusi goyang semakin mengecil kerana tenaga ayunan hilang ke udara melalui geseran dan rintangan udara. Kehilangan tenaga ayunan ini dipanggil pelembapan. Jawapan: B",
+      "explanations": {
+        "ms": "Ayunan kerusi goyang semakin mengecil kerana tenaga ayunan hilang ke udara melalui geseran dan rintangan udara. Kehilangan tenaga ayunan ini dipanggil pelembapan. Jawapan: B",
+        "en": "The swing of the rocking chair gets smaller because the oscillation energy is lost to the air through friction and air resistance. This loss of oscillation energy is called damping. Answer: B",
+        "zh": "摇椅摆幅越来越小，是因为振动能量通过摩擦和空气阻力耗散掉了，这个过程叫阻尼（damping），不是共振，也不是波的反射或折射。能量并没有消失，只是变成空气和椅子的内能，所以摆幅渐渐停下。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 10 shows a grandmother is sitting on a rocking chair. The swing of the rocking chair will decrease and eventually stop.\n\nWhich of the following concepts describes the situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-17",
+      "questionNo": 17,
+      "questionText": "Rajah 13 menunjukkan luar busur “bulbous” sebuah kapal yang menghasilkan keadaan air di sekitar kapal lebih tenang dan mengurangkan seretan air.\n\nAntara yang berikut, yang manakah betul mengenai fungsi luar busur “bulbous”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghasilkan gelombang air yang berinterferens memusnah apabila kapal sedang bergerak",
+          "textEn": "Produces water waves with the destructive interference when the ship is moving"
+        },
+        {
+          "label": "B",
+          "text": "Berfungsi sebagai pemecah ombak",
+          "textEn": "Functions as a waves breaker"
+        },
+        {
+          "label": "C",
+          "text": "Bertindak sebagai penstabil kapal",
+          "textEn": "Acts as a ship stabilizer"
+        },
+        {
+          "label": "D",
+          "text": "Meningkatkan daya apungan",
+          "textEn": "Increases the buoyancy force"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Busur bulbous menghasilkan gelombang sendiri yang berinterferens memusnah dengan gelombang hujung kapal, jadi air di sekeliling kapal lebih tenang dan seretan air berkurang. Jawapan: A",
+      "explanations": {
+        "ms": "Busur bulbous menghasilkan gelombang sendiri yang berinterferens memusnah dengan gelombang hujung kapal, jadi air di sekeliling kapal lebih tenang dan seretan air berkurang. Jawapan: A",
+        "en": "The bulbous bow sends out its own waves that interfere destructively with the bow wave of the ship, so the water around the hull is calmer and the water drag is reduced. Answer: A",
+        "zh": "球鼻艏自己产生一组波，与船首波发生相消干涉，使船体周围水面更平静、水阻更小；它不是防波堤，也不负责稳住船身或增加浮力，所以只有 A 对。球鼻艏的作用是把船首波“抵消”掉，而不是把浪打碎。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 13 shows the bulbous bow of a ship which produces calmer water conditions around the ship and reduces water drag.\n\nWhich of the following is correct about the bulbous bow?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-18",
+      "questionNo": 18,
+      "questionText": "Rajah 14 menunjukkan lampu botol air yang digunakan semasa perkhemahan.\n\nI Lajunya berubah | II Frekuensi berubah | III Arahnya berubah | IV Panjang gelombang berubah\n\nAntara yang berikut, yang manakah betul apabila sinar cahaya dibiaskan oleh air dalam botol air tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II",
+          "textEn": "I and II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III",
+          "textEn": "I and III"
+        },
+        {
+          "label": "C",
+          "text": "I, II dan III",
+          "textEn": "I, II and III"
+        },
+        {
+          "label": "D",
+          "text": "I, III dan IV",
+          "textEn": "I, III and IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila cahaya dibiaskan, laju, arah dan panjang gelombang berubah, tetapi frekuensi kekal kerana ia ditentukan oleh sumber cahaya. Jadi I, III dan IV betul. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila cahaya dibiaskan, laju, arah dan panjang gelombang berubah, tetapi frekuensi kekal kerana ia ditentukan oleh sumber cahaya. Jadi I, III dan IV betul. Jawapan: D",
+        "en": "When light is refracted its speed, direction and wavelength change, but the frequency stays the same because it is fixed by the light source. So I, III and IV are correct. Answer: D",
+        "zh": "光折射时速度、方向和波长都会变，频率由光源决定所以保持不变。因此成立的只有 I、III、IV 三项，凡是含 II 的选项都错，因为折射不改变颜色也不改变频率。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 14 shows a water bottle lamp used during camping.\n\nI The speed changes | II The frequency changes | III The direction changes | IV The wavelength changes\n\nWhich of the following is correct when the light rays are refracted by the water in the water bottle?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-20",
+      "questionNo": 20,
+      "questionText": "Rajah 16 menunjukkan susunan radas bagi eksperimen pembentukan imej oleh kanta cembung.\n\nPerubahan pemboleh ubah yang manakah menyebabkan pertambahan saiz imej?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diameter kanta: tiada perubahan | Panjang fokus, f: bertambah",
+          "textEn": "Lens diameter: no changes | Focal length, f: increases"
+        },
+        {
+          "label": "B",
+          "text": "Diameter kanta: bertambah | Panjang fokus, f: tiada perubahan",
+          "textEn": "Lens diameter: increases | Focal length, f: no changes"
+        },
+        {
+          "label": "C",
+          "text": "Diameter kanta: tiada perubahan | Panjang fokus, f: berkurang",
+          "textEn": "Lens diameter: no changes | Focal length, f: decreases"
+        },
+        {
+          "label": "D",
+          "text": "Diameter kanta: berkurang | Panjang fokus, f: tiada perubahan",
+          "textEn": "Lens diameter: decreases | Focal length, f: no changes"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Saiz imej bertambah apabila objek diletakkan lebih dekat dengan kanta atau apabila panjang fokus kanta bertambah. Diameter kanta hanya mengubah kecerahan imej, bukan saiznya. Jawapan: A",
+      "explanations": {
+        "ms": "Saiz imej bertambah apabila objek diletakkan lebih dekat dengan kanta atau apabila panjang fokus kanta bertambah. Diameter kanta hanya mengubah kecerahan imej, bukan saiznya. Jawapan: A",
+        "en": "The image grows when the object is brought closer to the lens or when the focal length of the lens increases. The diameter of the lens only changes the brightness of the image, not its size. Answer: A",
+        "zh": "物体靠近透镜、或透镜焦距变长，成的像都会变大；透镜直径只影响亮度，不影响像的大小。所以直径不变、焦距增加才对应“像变大”。反过来焦距变短只会让像变小，直径变大只让像更亮更清。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 16 shows the arrangement of the apparatus for the experiment of image formation by a convex lens.\n\nWhich change of variable causes the increase of image size?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-21",
+      "questionNo": 21,
+      "questionText": "Rajah 17 menunjukkan sebuah kapal terbang sedang terbang di udara.\n\nAntara pernyataan yang berikut, yang manakah menghasilkan pecutan sifar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "T < D dan L < W",
+          "textEn": "T < D and L < W"
+        },
+        {
+          "label": "B",
+          "text": "T > D dan L = W",
+          "textEn": "T > D and L = W"
+        },
+        {
+          "label": "C",
+          "text": "T = D dan L > W",
+          "textEn": "T = D and L > W"
+        },
+        {
+          "label": "D",
+          "text": "T = D dan L = W",
+          "textEn": "T = D and L = W"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pecutan sifar bermakna daya bersih sifar: daya tujah sama dengan daya seret (T = D) dan daya angkat sama dengan berat (L = W). Jika T > D atau L > W pesawat masih memecut. Jawapan: D",
+      "explanations": {
+        "ms": "Pecutan sifar bermakna daya bersih sifar: daya tujah sama dengan daya seret (T = D) dan daya angkat sama dengan berat (L = W). Jika T > D atau L > W pesawat masih memecut. Jawapan: D",
+        "en": "Zero acceleration means the net force is zero: thrust equals drag (T = D) and lift equals weight (L = W). If T > D or L > W the aeroplane is still accelerating. Answer: D",
+        "zh": "加速度为零就是合力为零：推力等于阻力（T = D），升力等于重力（L = W）。只要 T > D 飞机还在加速，只要 L > W 就还在向上加速，所以两项都必须取等号，也就是 D。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 17 shows an aeroplane flying in the air.\n\nWhich of the following statements produce zero acceleration?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-22",
+      "questionNo": 22,
+      "questionText": "Rajah 18 menunjukkan satu eksperimen tentang leraian daya.\n\nPemboleh ubah manakah yang perlu ditambah untuk meningkatkan bacaan kedua-dua neraca spring?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sudut θ1",
+          "textEn": "Angle θ1"
+        },
+        {
+          "label": "B",
+          "text": "Sudut θ2",
+          "textEn": "Angle θ2"
+        },
+        {
+          "label": "C",
+          "text": "Jisim beban, m",
+          "textEn": "Mass of load, m"
+        },
+        {
+          "label": "D",
+          "text": "Panjang tali, POQ",
+          "textEn": "Length of string, POQ"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Beban yang lebih berat menambah daya ke bawah pada kedua-dua tali, jadi kedua-dua neraca spring perlu menampung daya yang lebih besar dan bacaan keduanya naik. Jawapan: C",
+      "explanations": {
+        "ms": "Beban yang lebih berat menambah daya ke bawah pada kedua-dua tali, jadi kedua-dua neraca spring perlu menampung daya yang lebih besar dan bacaan keduanya naik. Jawapan: C",
+        "en": "A heavier load adds a larger downward force on both strings, so both spring balances have to carry a bigger force and both readings increase. Answer: C",
+        "zh": "加重砝码会让两条绳子承受更大的向下拉力，两个弹簧秤分担的力都变大、读数同时上升；单纯加大角度或加长绳子都不会让两个读数一起变大，因为水平方向的分力反而可能变小。所以 C 对。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 18 shows an experiment about the resolution of force.\n\nWhich variable needs to be added to increase the readings of both spring balances?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-24",
+      "questionNo": 24,
+      "questionText": "Rajah 19 menunjukkan dua orang pendaki sedang mendaki Gunung Kinabalu pada altitud P dan altitud Q.\n\nRajah 19: pendaki di P berada pada altitud yang lebih tinggi daripada pendaki di Q\n\nBandingkan tekanan atmosfera pada altitud P dan altitud Q.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tekanan atmosfera di P lebih tinggi",
+          "textEn": "Atmospheric pressure at P is higher"
+        },
+        {
+          "label": "B",
+          "text": "Tekanan atmosfera di P lebih rendah",
+          "textEn": "Atmospheric pressure at P is lower"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan atmosfera di Q lebih rendah",
+          "textEn": "Atmospheric pressure at Q is lower"
+        },
+        {
+          "label": "D",
+          "text": "Tekanan atmosfera di Q adalah sifar",
+          "textEn": "Atmospheric pressure at Q is zero"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tekanan atmosfera berkurang apabila altitud bertambah kerana kurang udara di atas. Pendaki di P lebih tinggi daripada di Q, jadi tekanan atmosfera di P lebih rendah. Jawapan: B",
+      "explanations": {
+        "ms": "Tekanan atmosfera berkurang apabila altitud bertambah kerana kurang udara di atas. Pendaki di P lebih tinggi daripada di Q, jadi tekanan atmosfera di P lebih rendah. Jawapan: B",
+        "en": "Atmospheric pressure falls as altitude rises because there is less air above. The climber at P is higher than the climber at Q, so the atmospheric pressure at P is lower. Answer: B",
+        "zh": "海拔越高，上方空气柱越短，大气压越低。P 处的登山者位置更高，所以 P 处气压比 Q 处低，B 对；气压只会随海拔变低而不会变成零，所以 D 错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 19 shows two climbers climbing Mount Kinabalu at altitudes P and Q.\n\nDiagram 19: the climber at P is at a higher altitude than the climber at Q\n\nCompare the atmospheric pressure at altitude P and altitude Q."
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-26",
+      "questionNo": 26,
+      "questionText": "Rajah 21(a) menunjukkan sebuah kapal membawa muatan belayar di laut. Rajah 21(b) menunjukkan kapal yang sama membawa muatan yang lebih besar.\n\nBerdasarkan pemerhatian anda, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Berat kapal bertambah, daya apungan berkurang",
+          "textEn": "Weight of the ship increases, buoyant force decreases"
+        },
+        {
+          "label": "B",
+          "text": "Isi padu kapal bertambah, berat air tersesar berkurang",
+          "textEn": "Volume of the ship increases, weight of the displaced water decreases"
+        },
+        {
+          "label": "C",
+          "text": "Berat kapal bertambah, berat air tersesar bertambah",
+          "textEn": "Weight of the ship increases, weight of the displaced water increases"
+        },
+        {
+          "label": "D",
+          "text": "Isi padu kapal berkurang, daya apungan bertambah",
+          "textEn": "Volume of the ship decreases, buoyant force increases"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Muatan bertambah bermakna berat kapal bertambah. Supaya masih terapung ia mesti menyesarkan lebih banyak air, jadi berat air tersesar juga bertambah kerana daya apungan = berat air tersesar. Jawapan: C",
+      "explanations": {
+        "ms": "Muatan bertambah bermakna berat kapal bertambah. Supaya masih terapung ia mesti menyesarkan lebih banyak air, jadi berat air tersesar juga bertambah kerana daya apungan = berat air tersesar. Jawapan: C",
+        "en": "More load means the weight of the ship increases. To stay afloat it must displace more water, so the weight of the displaced water also increases because buoyant force = weight of displaced water. Answer: C",
+        "zh": "载重增加使船的总重变大；要继续浮着就必须排开更多水，所以排开水的重量也变大，因为浮力等于排开水的重量。这就是 C 说的两件事同时增加；船的体积并没有变小。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 21(a) shows a ship with loads sailing on the sea. Diagram 21(b) shows the same ship with more loads.\n\nBased on your observation, which statement is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-27",
+      "questionNo": 27,
+      "questionText": "Rajah 22 menunjukkan garisan kuning di sebuah stesen kereta api. Penumpang dilarang berdiri di atas garisan kuning kerana boleh menyebabkan kemalangan.\n\nAntara prinsip yang berikut, yang manakah menerangkan larangan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip Bernoulli",
+          "textEn": "Bernoulli's principle"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Pascal",
+          "textEn": "Pascal's principle"
+        },
+        {
+          "label": "C",
+          "text": "Prinsip Archimedes",
+          "textEn": "Archimedes' principle"
+        },
+        {
+          "label": "D",
+          "text": "Prinsip Keabadian Momentum",
+          "textEn": "Principle of conservation of momentum"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Udara di antara kereta api yang laju dengan penumpang bergerak lebih cepat, jadi tekanannya lebih rendah mengikut Prinsip Bernoulli. Penumpang boleh tersedut ke arah kereta api. Jawapan: A",
+      "explanations": {
+        "ms": "Udara di antara kereta api yang laju dengan penumpang bergerak lebih cepat, jadi tekanannya lebih rendah mengikut Prinsip Bernoulli. Penumpang boleh tersedut ke arah kereta api. Jawapan: A",
+        "en": "The air between a fast train and the passengers moves faster, so its pressure is lower according to Bernoulli's principle. A passenger can then be pushed towards the train. Answer: A",
+        "zh": "列车与乘客之间的空气流速快、压强低（伯努利原理），人会被压向列车，所以在黄线外等车。这跟帕斯卡、阿基米德和动量守恒都无关，它们分别讲压强传递、浮力和碰撞。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 22 shows a yellow line in a train station. Passengers are prohibited from standing on the yellow line as it could cause an accident.\n\nWhich of the following principles explains the prohibition?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-28",
+      "questionNo": 28,
+      "questionText": "Rajah 23 menunjukkan graf yang diperoleh daripada eksperimen.\n\nRajah 23: graf V (V) melawan I (A) berupa garis lurus melalui titik asalan\n\nAntara berikut, kaedah manakah yang menentukan nilai rintangan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kecerunan",
+          "textEn": "Gradient"
+        },
+        {
+          "label": "B",
+          "text": "Garis Interpolasi",
+          "textEn": "Interpolation line"
+        },
+        {
+          "label": "C",
+          "text": "Pintasan - V",
+          "textEn": "V - intercept"
+        },
+        {
+          "label": "D",
+          "text": "Luas di bawah graf",
+          "textEn": "Area under the graph"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pada graf V melawan I, rintangan R = V ÷ I ialah kecerunan garis lurus, jadi nilai rintangan ditentukan oleh kecerunan graf. Pintasan V dan luas di bawah graf tidak memberi nilai R. Jawapan: A",
+      "explanations": {
+        "ms": "Pada graf V melawan I, rintangan R = V ÷ I ialah kecerunan garis lurus, jadi nilai rintangan ditentukan oleh kecerunan graf. Pintasan V dan luas di bawah graf tidak memberi nilai R. Jawapan: A",
+        "en": "On a graph of V against I the resistance R = V ÷ I is the gradient of the straight line, so the value of resistance comes from the gradient. The V intercept and the area under the graph give no resistance. Answer: A",
+        "zh": "V–I 图中 R = V ÷ I 就是直线的斜率，所以电阻值取自斜率；纵截距给出的是别的量，曲线下面积也没有电阻的量纲。因此 A 对，其余三项都不是求 R 的方法。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 23 shows a graph obtained from an experiment.\n\nDiagram 23: the graph of V (V) against I (A) is a straight line through the origin\n\nWhich of the following is the method for determining the value of resistance?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-29",
+      "questionNo": 29,
+      "questionText": "Rajah 24 menunjukkan penggoreng elektrik dengan unsur pemanas.\n\nApakah pengubahsuaian yang boleh dilakukan pada unsur pemanas supaya lebih banyak haba terhasil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Guna dawai nikrom yang lebih halus",
+          "textEn": "Use finer nichrome wire"
+        },
+        {
+          "label": "B",
+          "text": "Guna dawai nikrom yang pendek",
+          "textEn": "Use shorter nichrome wire"
+        },
+        {
+          "label": "C",
+          "text": "Guna dawai nikrom yang lebih tebal",
+          "textEn": "Use thicker nichrome wire"
+        },
+        {
+          "label": "D",
+          "text": "Guna dawai nikrom yang berlamina",
+          "textEn": "Use laminated nichrome"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dawai nikrom yang lebih halus mempunyai rintangan lebih tinggi. Dengan arus yang sama, P = I²R bertambah, jadi lebih banyak haba terhasil pada unsur pemanas. Jawapan: A",
+      "explanations": {
+        "ms": "Dawai nikrom yang lebih halus mempunyai rintangan lebih tinggi. Dengan arus yang sama, P = I²R bertambah, jadi lebih banyak haba terhasil pada unsur pemanas. Jawapan: A",
+        "en": "Finer nichrome wire has a higher resistance. For the same current P = I²R grows, so the heating element produces more heat. Answer: A",
+        "zh": "镍铬丝越细电阻越大，电流相同时 P = I²R 变大、发热更多；加粗会降低电阻，缩短也会降低电阻，叠片与否则只跟涡流有关。所以 A 对。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 24 shows an electrical fryer with a heating element.\n\nWhat modification can be made to the heating element so that more heat is produced?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-30",
+      "questionNo": 30,
+      "questionText": "Rajah 25(a) dan Rajah 25(b) menunjukkan dua susunan berbeza dua sel kering.\n\nRajah 25(a): dua sel kering disusun secara bersiri | Rajah 25(b): dua sel kering yang sama disusun secara selari\n\nAntara pasangan berikut, yang manakah betul jika sel kering dalam Rajah 25(a) disusun seperti dalam Rajah 25(b)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daya Gerak Elektrik (d.g.e): bertambah | Rintangan dalam, r: bertambah",
+          "textEn": "Electromotive Force (e.m.f): increases | Internal Resistance, r: increases"
+        },
+        {
+          "label": "B",
+          "text": "Daya Gerak Elektrik (d.g.e): bertambah | Rintangan dalam, r: berkurang",
+          "textEn": "Electromotive Force (e.m.f): increases | Internal Resistance, r: decreases"
+        },
+        {
+          "label": "C",
+          "text": "Daya Gerak Elektrik (d.g.e): berkurang | Rintangan dalam, r: bertambah",
+          "textEn": "Electromotive Force (e.m.f): decreases | Internal Resistance, r: increases"
+        },
+        {
+          "label": "D",
+          "text": "Daya Gerak Elektrik (d.g.e): berkurang | Rintangan dalam, r: berkurang",
+          "textEn": "Electromotive Force (e.m.f): decreases | Internal Resistance, r: decreases"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam Rajah 25(a) dua sel disusun bersiri: d.g.e = 2E dan r = 2r. Dalam Rajah 25(b) dua sel yang sama disusun selari: d.g.e = E dan r = r ÷ 2. Jadi d.g.e dan rintangan dalam kedua-duanya berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam Rajah 25(a) dua sel disusun bersiri: d.g.e = 2E dan r = 2r. Dalam Rajah 25(b) dua sel yang sama disusun selari: d.g.e = E dan r = r ÷ 2. Jadi d.g.e dan rintangan dalam kedua-duanya berkurang. Jawapan: D",
+        "en": "In Diagram 25(a) the two cells are in series: e.m.f = 2E and r = 2r. In Diagram 25(b) the same cells are in parallel: e.m.f = E and r = r ÷ 2. So both the e.m.f and the internal resistance decrease. Answer: D",
+        "zh": "25(a) 两节电池串联，电动势 2E、内阻 2r；换成 25(b) 并联后电动势 E、内阻 r ÷ 2，所以电动势和内阻都变得比串联时小，对应 D 的两栏都写“变小”。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 25(a) and Diagram 25(b) show two different arrangements of two dry cells.\n\nDiagram 25(a): two dry cells arranged in series | Diagram 25(b): the same two dry cells arranged in parallel\n\nWhich of the following is correct if the dry cells in Diagram 25(a) are arranged as in Diagram 25(b)?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-31",
+      "questionNo": 31,
+      "questionText": "Rajah 26 menunjukkan sebuah seterika stim yang mempunyai spesifikasi 240 V, 1500 W.\n\nAntara berikut, pernyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggunakan 240 J tenaga elektrik setiap 1 saat",
+          "textEn": "Use 240 J of electrical energy every 1 second"
+        },
+        {
+          "label": "B",
+          "text": "Menggunakan 1500 J tenaga elektrik apabila disambungkan dengan bekalan kuasa 240 V",
+          "textEn": "Use 1500 J of electrical energy when it is connected to a 240 V power supply"
+        },
+        {
+          "label": "C",
+          "text": "Menggunakan 1500 J tenaga elektrik setiap 1 saat",
+          "textEn": "Use 1500 J of electrical energy every 1 second"
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan 1500 J tenaga elektrik setiap 1 saat apabila disambungkan dengan bekalan kuasa 240 V",
+          "textEn": "Use 1500 J of electrical energy every 1 second when connected to a 240 V power supply"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "1500 W bermakna 1500 J tenaga elektrik digunakan setiap 1 saat, dan nilai ini berlaku apabila seterika disambungkan kepada bekalan 240 V. Jawapan: D",
+      "explanations": {
+        "ms": "1500 W bermakna 1500 J tenaga elektrik digunakan setiap 1 saat, dan nilai ini berlaku apabila seterika disambungkan kepada bekalan 240 V. Jawapan: D",
+        "en": "1500 W means 1500 J of electrical energy is used every 1 second, and this value holds when the iron is connected to a 240 V supply. Answer: D",
+        "zh": "1500 W 表示每秒消耗 1500 J 电能，而这个数值是在接上 240 V 电源时才成立；只讲“每秒 1500 J”或只讲“接 240 V 时 1500 J”都不完整。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 26 shows a steam iron that has a specification of 240 V, 1500 W.\n\nWhich of the following statements is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-32",
+      "questionNo": 32,
+      "questionText": "Antara pernyataan yang berikut, yang manakah menghasilkan medan lastik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Interaksi antara konduktor pembawa arus dengan magnet kekal",
+          "textEn": "The interaction between the current-carrying conductor with the permanent magnet"
+        },
+        {
+          "label": "B",
+          "text": "Interaksi antara medan magnet daripada dua magnet kekal",
+          "textEn": "The interaction between the magnetic field from two permanent magnets"
+        },
+        {
+          "label": "C",
+          "text": "Interaksi antara medan magnet daripada dua konduktor pembawa arus",
+          "textEn": "The interaction between the magnetic field from two current-carrying conductors"
+        },
+        {
+          "label": "D",
+          "text": "Interaksi antara medan magnet daripada konduktor pembawa arus dengan medan magnet daripada magnet kekal",
+          "textEn": "The interaction between the magnetic field from a current-carrying conductor and the magnetic field from a permanent magnet"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Medan lastik terhasil daripada interaksi antara medan magnet konduktor pembawa arus dengan medan magnet daripada magnet kekal, bukan interaksi antara dua magnet kekal. Jawapan: D",
+      "explanations": {
+        "ms": "Medan lastik terhasil daripada interaksi antara medan magnet konduktor pembawa arus dengan medan magnet daripada magnet kekal, bukan interaksi antara dua magnet kekal. Jawapan: D",
+        "en": "A catapult field comes from the interaction between the magnetic field of a current-carrying conductor and the magnetic field of a permanent magnet, not from two permanent magnets. Answer: D",
+        "zh": "弹射磁场（catapult field）是载流导线的磁场与永久磁铁的磁场叠加相互作用形成的，不是两块永久磁铁之间的作用，也不是两根载流导线之间的作用。所以只有 D 对。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Which of the following statements produce a catapult field?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-34",
+      "questionNo": 34,
+      "questionText": "Antara pernyataan berikut, manakah kaedah yang betul untuk mengurangkan kehilangan tenaga dalam sebuah transformer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Punca kehilangan tenaga: rintangan gegelung | Kaedah: menggunakan dawai kuprum nipis",
+          "textEn": "Cause of energy loss: resistance of coil | Method: using thin copper wire"
+        },
+        {
+          "label": "B",
+          "text": "Punca kehilangan tenaga: arus pusar | Kaedah: menggunakan teras besi tidak berlamina",
+          "textEn": "Cause of energy loss: eddy current | Method: using a non laminated iron core"
+        },
+        {
+          "label": "C",
+          "text": "Punca kehilangan tenaga: histerisis | Kaedah: menggunakan teras besi keras",
+          "textEn": "Cause of energy loss: hysteresis | Method: using a hard iron core"
+        },
+        {
+          "label": "D",
+          "text": "Punca kehilangan tenaga: kebocoran fluks magnet | Kaedah: lilitkan gegelung sekunder di atas gegelung primer",
+          "textEn": "Cause of energy loss: leakage of magnetic flux | Method: wrap the secondary coil on top of the primary coil"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kebocoran fluks magnet dikurangkan dengan melilitkan gegelung sekunder di atas gegelung primer supaya kedua-dua gegelung berkongsi fluks yang sama. Dawai nipis, teras tidak berlamina dan teras keras menambah kehilangan. Jawapan: D",
+      "explanations": {
+        "ms": "Kebocoran fluks magnet dikurangkan dengan melilitkan gegelung sekunder di atas gegelung primer supaya kedua-dua gegelung berkongsi fluks yang sama. Dawai nipis, teras tidak berlamina dan teras keras menambah kehilangan. Jawapan: D",
+        "en": "Leakage of magnetic flux is reduced by winding the secondary coil on top of the primary coil so both coils share the same flux. Thin wire, a non-laminated core and a hard core all add loss. Answer: D",
+        "zh": "把次级线圈绕在初级线圈上面，两组线圈共用同一条磁通，磁通泄漏就减少；细铜线增加电阻损耗，非叠片铁芯增加涡流，硬铁芯增加磁滞，三个方向全都相反。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Which of the following statements is the correct method to reduce energy loss in a transformer?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-37",
+      "questionNo": 37,
+      "questionText": "Persamaan di bawah menunjukkan pereputan nukleus Uranium yang membebaskan sinaran radioaktif.\n\n²³⁸U₉₂ → ²³⁴U₉₂ + X + 2Y\n\nAntara pasangan yang berikut, yang manakah mewakili X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Alfa | Y: Beta",
+          "textEn": "X: Alpha | Y: Beta"
+        },
+        {
+          "label": "B",
+          "text": "X: Beta | Y: Alfa",
+          "textEn": "X: Beta | Y: Alpha"
+        },
+        {
+          "label": "C",
+          "text": "X: Alfa | Y: Gama",
+          "textEn": "X: Alpha | Y: Gamma"
+        },
+        {
+          "label": "D",
+          "text": "X: Beta | Y: Gama",
+          "textEn": "X: Beta | Y: Gamma"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Nombor jisim berkurang 4 (238 → 234) manakala nombor atom kekal 92, jadi X ialah zarah alfa (4, 2) dan dua zarah Y ialah beta (0, −1) yang memulihkan cas nukleus. Jawapan: A",
+      "explanations": {
+        "ms": "Nombor jisim berkurang 4 (238 → 234) manakala nombor atom kekal 92, jadi X ialah zarah alfa (4, 2) dan dua zarah Y ialah beta (0, −1) yang memulihkan cas nukleus. Jawapan: A",
+        "en": "The mass number drops by 4 (238 → 234) while the atomic number stays 92, so X is an alpha particle (4, 2) and the two Y particles are beta (0, −1) which restore the charge of the nucleus. Answer: A",
+        "zh": "质量数少 4（238 → 234），质子数仍是 92：X 是 α 粒子（4, 2），两个 Y 是 β 粒子（0, −1），正好把电荷补回去。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "The equation below shows the decay of the nucleus of Uranium that releases radioactive rays.\n\n²³⁸U₉₂ → ²³⁴U₉₂ + X + 2Y\n\nWhich of the following pairs represents X and Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-38",
+      "questionNo": 38,
+      "questionText": "Persamaan di bawah menunjukkan suatu tindak balas nuklear.\n\n²³⁵U₉₂ + ¹n₀ → ¹⁴¹Cs₅₅ + ⁹³Rb₃₇ + 2¹n₀ + Tenaga\n\nAntara yang berikut, yang manakah mewakili persamaan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tindak balas berantai",
+          "textEn": "Chain reaction"
+        },
+        {
+          "label": "B",
+          "text": "Pembelahan nukleus",
+          "textEn": "Nuclear fission"
+        },
+        {
+          "label": "C",
+          "text": "Pelakuran nukleus",
+          "textEn": "Nuclear fusion"
+        },
+        {
+          "label": "D",
+          "text": "Reputan radioaktif",
+          "textEn": "Radioactive decay"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Satu neutron perlahan ditangkap oleh nukleus uranium-235, nukleus itu terbelah kepada dua nukleus lebih kecil (Cs dan Rb) sambil membebaskan 2 neutron dan tenaga. Itu pembelahan nukleus, bukan pelakuran. Jawapan: B",
+      "explanations": {
+        "ms": "Satu neutron perlahan ditangkap oleh nukleus uranium-235, nukleus itu terbelah kepada dua nukleus lebih kecil (Cs dan Rb) sambil membebaskan 2 neutron dan tenaga. Itu pembelahan nukleus, bukan pelakuran. Jawapan: B",
+        "en": "A slow neutron is captured by a uranium-235 nucleus, which splits into two smaller nuclei (Cs and Rb) while releasing 2 neutrons and energy. That is nuclear fission, not fusion. Answer: B",
+        "zh": "铀-235 吸收一个慢中子后裂成两块较小的核（Cs 和 Rb），同时放出 2 个中子和能量，这是核裂变（fission），不是核聚变。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "The equation below shows a nuclear reaction.\n\n²³⁵U₉₂ + ¹n₀ → ¹⁴¹Cs₅₅ + ⁹³Rb₃₇ + 2¹n₀ + Energy\n\nWhich of the following represents the equation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-39",
+      "questionNo": 39,
+      "questionText": "Rajah 30 menunjukkan penghasilan fotoelektron daripada kesan fotoelektrik.\n\nAntara yang berikut, yang manakah menerangkan fotoelektron?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pergerakan elektron daripada permukaan logam",
+          "textEn": "The movement of electrons from the surface of the metal"
+        },
+        {
+          "label": "B",
+          "text": "Pancaran elektron daripada suatu permukaan logam yang dipanaskan",
+          "textEn": "The emission of electrons from a heated metal surface"
+        },
+        {
+          "label": "C",
+          "text": "Pergerakan elektron daripada pantulan cahaya",
+          "textEn": "The movement of electrons from the reflection of light"
+        },
+        {
+          "label": "D",
+          "text": "Pancaran elektron daripada permukaan suatu logam apabila permukaan logam disinari suatu alur cahaya pada frekuensi tertentu",
+          "textEn": "The emission of electrons from a metal surface when the metal surface is illuminated by a beam of light at a certain frequency"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Fotoelektron ialah elektron yang terpancar keluar dari permukaan logam apabila permukaan itu disinari cahaya pada frekuensi yang cukup tinggi. Ia bukan kesan pemanasan dan bukan pantulan cahaya. Jawapan: D",
+      "explanations": {
+        "ms": "Fotoelektron ialah elektron yang terpancar keluar dari permukaan logam apabila permukaan itu disinari cahaya pada frekuensi yang cukup tinggi. Ia bukan kesan pemanasan dan bukan pantulan cahaya. Jawapan: D",
+        "en": "A photoelectron is an electron emitted from a metal surface when that surface is illuminated by light of a high enough frequency. It is neither a heating effect nor a reflection of light. Answer: D",
+        "zh": "光电子是金属表面被足够高频率的光照射时飞出的电子，属于光电效应；加热逸出叫热电子发射，光的反射也不会放出电子。所以描述正确的是 D，其余三项都在讲别的现象。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "Diagram 30 shows photoelectron production from the photoelectric effect.\n\nWhich of the following describes the photoelectron?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-40",
+      "questionNo": 40,
+      "questionText": "Rumus di bawah menunjukkan persamaan Teori Fotoelektrik Einstein.\n\nhf = W + ½mv²\n\nh = pemalar Planck | m = jisim elektron | f = frekuensi ambang | v = halaju elektron | W = tenaga minimum\n\nPernyataan yang manakah menerangkan persamaan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "W mewakili tenaga maksimum untuk membebaskan elektron daripada permukaan logam",
+          "textEn": "W represents the maximum energy to release electron from the metal surface"
+        },
+        {
+          "label": "B",
+          "text": "f = Frekuensi tenaga terhasil daripada pembebasan elektron",
+          "textEn": "f = Frequency of energy produced from the release of electrons"
+        },
+        {
+          "label": "C",
+          "text": "½mv² mewakili tenaga kinetik elektron yang terbebas",
+          "textEn": "½mv² represents the kinetic energy of the released electrons"
+        },
+        {
+          "label": "D",
+          "text": "hf = jumlah tenaga minimum untuk membebaskan elektron daripada permukaan logam",
+          "textEn": "hf = total minimum energy to release electrons from the metal surface"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam hf = W + ½mv², W ialah fungsi kerja iaitu tenaga minimum untuk melepaskan elektron, manakala ½mv² ialah tenaga kinetik maksimum elektron yang terbebas. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam hf = W + ½mv², W ialah fungsi kerja iaitu tenaga minimum untuk melepaskan elektron, manakala ½mv² ialah tenaga kinetik maksimum elektron yang terbebas. Jawapan: C",
+        "en": "In hf = W + ½mv², W is the work function, the minimum energy needed to release an electron, while ½mv² is the maximum kinetic energy of the released electron. Answer: C",
+        "zh": "在 hf = W + ½mv² 中，W 是逸出功（放出电子所需的最小能量），½mv² 是逸出电子的最大动能，所以 C 的描述正确；W 是最小能量而不是最大能量，hf 也不是“最小总能量”。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "38-50"
+      },
+      "questionTextEn": "The formula below shows the equation of Einstein's Photoelectric Theory.\n\nhf = W + ½mv²\n\nh = Planck constant | m = mass of electron | f = threshold frequency | v = velocity of electron | W = minimum energy\n\nWhich of the statements describe the equation?"
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    2,
+    4,
+    5,
+    9,
+    10,
+    13,
+    15,
+    16,
+    19,
+    23,
+    25,
+    33,
+    35,
+    36
+  ],
+  "omittedNote": "14 soalan tidak dimasukkan: Q2 dan Q4 kerana jawapannya hanya boleh dibaca daripada bentuk lengkung atau kecerunan graf; Q5 (dua spring keluli) dan Q15/Q16 (perbandingan dua gambar) memerlukan perbandingan visual yang tidak boleh ditulis semula tanpa membocorkan jawapan; Q9 hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q10 kerana kedua-dua C dan D adalah ciri satelit geopegun yang betul sehingga jawapan tidak unik; Q13 dan Q23 memberikan gambar sebagai pilihan jawapan; Q19 kerana sudut pada Rajah 15 (54.8°) tidak sepadan dengan pengiraan kunci penerbit (sin 60° / sin 35.2°), jadi kunci dan rajah bercanggah; Q25 kerana luas omboh pada rajah (200 cm² dan 2 m²) memberi jawapan 1 N manakala kunci penerbit menulis 100 N dan keempat-empat pilihan (10 N, 500 N, 1000 N, 100 000 N) tiada yang betul; Q33 kerana kunci penerbit menjawab A (menambah jarak magnet dengan gegelung) sedangkan jarak yang lebih besar mengurangkan kadar pemotongan fluks, jadi kunci itu bercanggah dengan fizik; Q35 (pilihan berupa bentuk gelombang pada skrin OSK) dan Q36 (litar transistor) hanya boleh dijawab daripada susunan litar yang dicetak. / 14 questions are omitted: Q2 and Q4 can only be answered from the shape or gradient of a graph; Q5, Q15 and Q16 need a visual comparison of two drawings; Q9 prints only three options (A, B, C) while this app requires four; Q10 has two correct options (C and D) so the answer is not unique; Q13 and Q23 offer pictures as the options; Q19's printed angle (54.8°) does not match the publisher's sin 60° / sin 35.2° working, so key and figure disagree; Q25's piston areas (200 cm² and 2 m²) give 1 N while the publisher writes 100 N and none of the four printed options is right; Q33's publisher key (A, increasing the magnet-coil distance) contradicts physics; Q35 offers CRO waveforms and Q36 a transistor circuit. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, \"SPM 2021 - SPM 2025 Fizik K1 + K2 Jawapan\" (pages 13-17 = 2022 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}

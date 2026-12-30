@@ -371,6 +371,17 @@ h1.hero__title {
   background: var(--ok);
 }
 .badge--unpublished { color: var(--warn); background: var(--warn-bg); border-color: #f3dfc4; }
+/* Language switch on product pages: readable sentence, not an uppercase tag. */
+.badge--lang {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--brand-primary-dark);
+  background: var(--canvas-2);
+  text-decoration: none;
+}
+.badge--lang:hover { border-color: var(--brand-primary); text-decoration: underline; }
 .badge-soon { color: var(--ink-500); background: var(--canvas-2); }
 .badges { display: flex; gap: 8px; flex-wrap: wrap; }
 
@@ -449,6 +460,13 @@ body:has(.prose) .page-header__lead { max-width: none; }
   padding: 0;
 }
 .breadcrumbs li { margin: 0; }
+/* The list has a flex gap but no visual cue between crumbs; without this the
+   path reads as one run-together line ("Utama Aplikasi mPOS"). */
+.breadcrumbs li:not(:first-child)::before {
+  content: "›";
+  color: var(--ink-300);
+  margin-right: 6px;
+}
 .breadcrumbs a { color: var(--ink-500); }
 .breadcrumbs span[aria-current] { color: var(--ink-900); font-weight: 600; }
 

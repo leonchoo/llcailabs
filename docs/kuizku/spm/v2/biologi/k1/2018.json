@@ -346,12 +346,12 @@
           "text": "P: Karbohidrat | Q: Protein"
         }
       ],
-      "correctAnswer": "B",
-      "explanation": "Nilai P berubah dengan banyak antara jenis daging: hanya 0.7% pada ikan dan 3.8% pada arnab, tetapi 19.6% pada kambing dan 9.0% pada ayam. Kandungan protein memang berbeza mengikut jenis dan bahagian daging. Nilai Q pula hampir tetap, iaitu antara 17.4% dan 20.7% bagi semua jenis daging, dan kandungan lipid memang lebih kurang sama antara daging. Maka P ialah protein dan Q ialah lipid. Jawapan: B",
+      "correctAnswer": "C",
+      "explanation": "Nilai P berubah dengan banyak antara jenis daging: hanya 0.7% pada ikan dan 3.8% pada arnab, tetapi 19.6% pada kambing dan 9.0% pada ayam. Kandungan lipid memang berbeza mengikut jenis dan bahagian daging. Nilai Q pula hampir tetap, iaitu antara 17.4% dan 20.7% bagi semua jenis daging, dan kandungan protein daging memang lebih kurang sama, iaitu sekitar 18% hingga 20%. Maka P ialah lipid dan Q ialah protein. Jawapan: C",
       "explanations": {
-        "ms": "Nilai P berubah dengan banyak antara jenis daging: hanya 0.7% pada ikan dan 3.8% pada arnab, tetapi 19.6% pada kambing dan 9.0% pada ayam. Kandungan protein memang berbeza mengikut jenis dan bahagian daging. Nilai Q pula hampir tetap, iaitu antara 17.4% dan 20.7% bagi semua jenis daging, dan kandungan lipid memang lebih kurang sama antara daging. Maka P ialah protein dan Q ialah lipid. Jawapan: B",
-        "en": "P changes a lot between meat types: only 0.7% in fish and 3.8% in rabbit, but 19.6% in mutton and 9.0% in chicken. Protein content does vary with the type and cut of meat. Q stays almost constant between 17.4% and 20.7% for every meat, and lipid content is indeed fairly similar across meats. So P is protein and Q is lipid. Answer: B",
-        "zh": "P 的数值在各类肉之间差别很大：鱼肉只有 0.7%、兔肉 3.8%，羊肉却高达 19.6%、鸡肉 9.0%，这正是蛋白质含量随肉类种类与部位变化的特征。Q 的数值几乎稳定在 17.4%–20.7% 之间，脂质含量在各类肉之间本来就比较接近。所以 P 是蛋白质、Q 是脂质。选 B"
+        "ms": "Nilai P berubah dengan banyak antara jenis daging: hanya 0.7% pada ikan dan 3.8% pada arnab, tetapi 19.6% pada kambing dan 9.0% pada ayam. Kandungan lipid memang berbeza mengikut jenis dan bahagian daging. Nilai Q pula hampir tetap, iaitu antara 17.4% dan 20.7% bagi semua jenis daging, dan kandungan protein daging memang lebih kurang sama, iaitu sekitar 18% hingga 20%. Maka P ialah lipid dan Q ialah protein. Jawapan: C",
+        "en": "P changes a lot between meat types: only 0.7% in fish and 3.8% in rabbit, but 19.6% in mutton and 9.0% in chicken. Lipid content does vary with the type and cut of meat. Q stays almost constant between 17.4% and 20.7% for every meat, and protein content is indeed fairly similar across meats, around 18% to 20%. So P is lipid and Q is protein. Answer: C",
+        "zh": "P 的数值在各类肉之间差别很大：鱼肉只有 0.7%、兔肉 3.8%，羊肉却高达 19.6%、鸡肉 9.0%，这正是脂质含量随肉类种类与部位变化的特征。Q 的数值几乎稳定在 17.4%–20.7% 之间，各类肉的蛋白质含量本来就都在 18%–20% 左右。所以 P 是脂质、Q 是蛋白质。选 C"
       },
       "explanationLanguages": [
         "ms",
@@ -362,7 +362,7 @@
       "language": "ms",
       "contentOrigin": "SPM_PAST_PAPER",
       "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "self_determined",
+      "answerBasis": "publisher_key",
       "bankKey": {
         "stage": "spm",
         "level": 0,
@@ -1332,7 +1332,10 @@
       }
     }
   ],
-  "packVersion": "2.55.0",
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms"
+  ],
   "answerBasis": "self_determined",
   "omittedFigureQuestions": [
     2,

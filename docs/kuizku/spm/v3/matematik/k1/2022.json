@@ -1,0 +1,1780 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "matematik",
+  "paperCode": "k1",
+  "year": 2022,
+  "questionCount": 29,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-01",
+      "questionNo": 1,
+      "questionText": "7(−15 + 20) + 3/5 ÷ 2.5 =",
+      "options": [
+        {
+          "label": "A",
+          "text": "73/5",
+          "textEn": "73/5"
+        },
+        {
+          "label": "B",
+          "text": "356/25",
+          "textEn": "356/25"
+        },
+        {
+          "label": "C",
+          "text": "392/25",
+          "textEn": "392/25"
+        },
+        {
+          "label": "D",
+          "text": "881/25",
+          "textEn": "881/25"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kira mengikut tertib operasi. 7(−15 + 20) = 7 × 5 = 35, kemudian 3/5 ÷ 2.5 = 0.6 ÷ 2.5 = 0.24. Jumlahnya 35.24. Dalam bentuk pecahan, 881/25 = 35.24, jadi pilihan D betul dan bukan 73/5, 356/25 atau 392/25. Jawapan: D",
+      "explanations": {
+        "ms": "Kira mengikut tertib operasi. 7(−15 + 20) = 7 × 5 = 35, kemudian 3/5 ÷ 2.5 = 0.6 ÷ 2.5 = 0.24. Jumlahnya 35.24. Dalam bentuk pecahan, 881/25 = 35.24, jadi pilihan D betul dan bukan 73/5, 356/25 atau 392/25. Jawapan: D",
+        "en": "Work in order of operations. 7(−15 + 20) = 7 × 5 = 35, then 3/5 ÷ 2.5 = 0.6 ÷ 2.5 = 0.24, so the sum is 35.24. As a fraction 881/25 = 35.24, which rules out 73/5, 356/25 and 392/25 (392/25 = 15.68). Answer: D",
+        "zh": "按运算顺序计算。先算括号内 −15 + 20 = 5，得 7 × 5 = 35；再算 3/5 ÷ 2.5 = 0.6 ÷ 2.5 = 0.24。两者相加为 35.24，而 881/25 正好等于 35.24，其余 73/5、356/25（=14.24）、392/25（=15.68）都不合。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 1,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Calculate 7(−15 + 20) + 3/5 ÷ 2.5 ="
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan pernyataan tentang suatu pola. Rajah 1: “Mendarab 2 kepada nombor sebelumnya”. Antara urutan nombor berikut yang manakah memuaskan pola tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1, 4, 9, 16, ...",
+          "textEn": "1, 4, 9, 16, ..."
+        },
+        {
+          "label": "B",
+          "text": "2, 4, 6, 8, ...",
+          "textEn": "2, 4, 6, 8, ..."
+        },
+        {
+          "label": "C",
+          "text": "3, 6, 9, 12, ...",
+          "textEn": "3, 6, 9, 12, ..."
+        },
+        {
+          "label": "D",
+          "text": "4, 8, 16, 32, ...",
+          "textEn": "4, 8, 16, 32, ..."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pola “mendarab 2 kepada nombor sebelumnya” bermaksud setiap sebutan ialah dua kali sebutan sebelumnya. Hanya urutan 4, 8, 16, 32, ... yang memenuhi pola itu (4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32). Urutan 1, 4, 9, 16 ialah kuasa dua, 2, 4, 6, 8 dan 3, 6, 9, 12 ialah pola tambah. Jawapan: D",
+      "explanations": {
+        "ms": "Pola “mendarab 2 kepada nombor sebelumnya” bermaksud setiap sebutan ialah dua kali sebutan sebelumnya. Hanya urutan 4, 8, 16, 32, ... yang memenuhi pola itu (4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32). Urutan 1, 4, 9, 16 ialah kuasa dua, 2, 4, 6, 8 dan 3, 6, 9, 12 ialah pola tambah. Jawapan: D",
+        "en": "The pattern “multiply 2 to the previous number” means each term is twice the term before it. Only 4, 8, 16, 32, ... satisfies it (4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32). 1, 4, 9, 16 is a square pattern while 2, 4, 6, 8 and 3, 6, 9, 12 are addition patterns. Answer: D",
+        "zh": "“把前一个数乘以 2”就是每一项都是前一项的两倍。只有 4, 8, 16, 32, ... 符合（4 × 2 = 8，8 × 2 = 16，16 × 2 = 32）。1, 4, 9, 16 是平方数列，2, 4, 6, 8 与 3, 6, 9, 12 都是逐项相加的数列。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 2,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 1 shows a statement about a pattern. Diagram 1: “Multiply 2 to the previous number”. Which of the following number sequences satisfies the pattern?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-03",
+      "questionNo": 3,
+      "questionText": "Ringkaskan: (3⁸ × 2⁴) ÷ 12",
+      "options": [
+        {
+          "label": "A",
+          "text": "3⁷ × 2",
+          "textEn": "3⁷ × 2"
+        },
+        {
+          "label": "B",
+          "text": "3⁷ × 2²",
+          "textEn": "3⁷ × 2²"
+        },
+        {
+          "label": "C",
+          "text": "3⁹ × 2²",
+          "textEn": "3⁹ × 2²"
+        },
+        {
+          "label": "D",
+          "text": "3⁹ × 2⁶",
+          "textEn": "3⁹ × 2⁶"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Nilai 3⁸ = 6 561 dan 2⁴ = 16, jadi 3⁸ × 2⁴ = 104 976. Dibahagi 12: 104 976 ÷ 12 = 8 748. Sekarang 3⁷ × 2² = 2 187 × 4 = 8 748, tepat sama. Pilihan lain tidak sama nilainya. Jawapan: B",
+      "explanations": {
+        "ms": "Nilai 3⁸ = 6 561 dan 2⁴ = 16, jadi 3⁸ × 2⁴ = 104 976. Dibahagi 12: 104 976 ÷ 12 = 8 748. Sekarang 3⁷ × 2² = 2 187 × 4 = 8 748, tepat sama. Pilihan lain tidak sama nilainya. Jawapan: B",
+        "en": "3⁸ = 6 561 and 2⁴ = 16, so 3⁸ × 2⁴ = 104 976. Divide by 12: 104 976 ÷ 12 = 8 748. Check the options: 3⁷ × 2² = 2 187 × 4 = 8 748, an exact match; the other options give different values. Answer: B",
+        "zh": "3⁸ = 6 561，2⁴ = 16，所以 3⁸ × 2⁴ = 104 976；再除以 12 得 104 976 ÷ 12 = 8 748。核对选项：3⁷ × 2² = 2 187 × 4 = 8 748，完全相等；其余选项数值都不同。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 3,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Simplify: (3⁸ × 2⁴) ÷ 12"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-04",
+      "questionNo": 4,
+      "questionText": "Jadual 1 menunjukkan bilangan penduduk bagi beberapa buah bandar raya. Jadual 1: Bandar raya A — bilangan penduduk sebenar 3 029 016, anggaran bilangan penduduk 3.02 juta | Bandar raya B — 2 905 421, 2.90 juta | Bandar raya C — 4 260 572, 4.26 juta | Bandar raya D — 5 118 396, 5.11 juta. Antara bandar raya A, B, C dan D, yang manakah bilangan penduduk telah dibundarkan betul kepada tiga angka bererti?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bandar raya A — 3.02 juta",
+          "textEn": "City A — 3.02 millions"
+        },
+        {
+          "label": "B",
+          "text": "Bandar raya B — 2.90 juta",
+          "textEn": "City B — 2.90 millions"
+        },
+        {
+          "label": "C",
+          "text": "Bandar raya C — 4.26 juta",
+          "textEn": "City C — 4.26 millions"
+        },
+        {
+          "label": "D",
+          "text": "Bandar raya D — 5.11 juta",
+          "textEn": "City D — 5.11 millions"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bundarkan kepada tiga angka bererti bermaksud angka pertama yang bukan sifar hingga angka ketiga, dengan angka keempat menentukan sama ada dibundarkan ke atas. 4 260 572 menjadi 4.26 juta (4 260 000) dan anggaran itu betul. 3 029 016 sepatutnya 3.03 juta (bukan 3.02), 2 905 421 sepatutnya 2.91 juta (bukan 2.90), dan 5 118 396 sepatutnya 5.12 juta (bukan 5.11). Jawapan: C",
+      "explanations": {
+        "ms": "Bundarkan kepada tiga angka bererti bermaksud angka pertama yang bukan sifar hingga angka ketiga, dengan angka keempat menentukan sama ada dibundarkan ke atas. 4 260 572 menjadi 4.26 juta (4 260 000) dan anggaran itu betul. 3 029 016 sepatutnya 3.03 juta (bukan 3.02), 2 905 421 sepatutnya 2.91 juta (bukan 2.90), dan 5 118 396 sepatutnya 5.12 juta (bukan 5.11). Jawapan: C",
+        "en": "Rounding to three significant figures keeps the first three non-zero digits and the fourth digit decides whether the third is raised. 4 260 572 becomes 4.26 juta (4 260 000), which matches the estimate. 3 029 016 should be 3.03 juta, 2 905 421 should be 2.91 juta and 5 118 396 should be 5.12 juta, so their estimates are wrong. Answer: C",
+        "zh": "三位有效数字就是从第一个非零数字起保留三位，由第四位决定是否进位。4 260 572 舍入为 4.26 juta（即 4 260 000），与估计值一致；3 029 016 应为 3.03 juta（卷面写 3.02）、2 905 421 应为 2.91 juta（卷面写 2.90）、5 118 396 应为 5.12 juta（卷面写 5.11），所以 A、B、D 的估计都错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 4,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 1 shows the number of residents of several cities. Table 1: City A — actual number of residents 3 029 016, estimated number of residents 3.02 millions | City B — 2 905 421, 2.90 millions | City C — 4 260 572, 4.26 millions | City D — 5 118 396, 5.11 millions. Which of the number of residents of cities A, B, C or D is rounded off correct to three significant figures?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-05",
+      "questionNo": 5,
+      "questionText": "Ungkapkan 1 × 2³ + 1 × 2² + 1 × 2⁰ sebagai satu nombor dalam asas dua.",
+      "options": [
+        {
+          "label": "A",
+          "text": "110₂",
+          "textEn": "110₂"
+        },
+        {
+          "label": "B",
+          "text": "111₂",
+          "textEn": "111₂"
+        },
+        {
+          "label": "C",
+          "text": "1100₂",
+          "textEn": "1100₂"
+        },
+        {
+          "label": "D",
+          "text": "1101₂",
+          "textEn": "1101₂"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Nilai setiap sebutan ialah kuasa dua: 2³ = 8, 2² = 4, 2⁰ = 1. Jumlahnya 8 + 4 + 1 = 13. Dalam asas dua, 13 = 8 + 4 + 1 = 1101₂ (pangkat 3, 2 dan 0 ditanda 1, pangkat 1 ditanda 0). Jawapan: D",
+      "explanations": {
+        "ms": "Nilai setiap sebutan ialah kuasa dua: 2³ = 8, 2² = 4, 2⁰ = 1. Jumlahnya 8 + 4 + 1 = 13. Dalam asas dua, 13 = 8 + 4 + 1 = 1101₂ (pangkat 3, 2 dan 0 ditanda 1, pangkat 1 ditanda 0). Jawapan: D",
+        "en": "Evaluate the powers of two: 2³ = 8, 2² = 4 and 2⁰ = 1, so the total is 8 + 4 + 1 = 13. In base two 13 = 1101₂ because the 2³, 2² and 2⁰ places are 1 and the 2¹ place is 0. Answer: D",
+        "zh": "先算出各项：2³ = 8，2² = 4，2⁰ = 1，合计 8 + 4 + 1 = 13。换成二进制，13 = 1101₂，即 2³、2²、2⁰ 位为 1，2¹ 位为 0。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 5,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Express 1 × 2³ + 1 × 2² + 1 × 2⁰ as a number in base two."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-06",
+      "questionNo": 6,
+      "questionText": "Shila membeli sebotol minyak wangi dengan harga RM245₈ selepas potongan diskaun sebanyak 40%. Berapakah harga asal minyak wangi itu dalam asas lapan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "423₈",
+          "textEn": "423₈"
+        },
+        {
+          "label": "B",
+          "text": "223₈",
+          "textEn": "223₈"
+        },
+        {
+          "label": "C",
+          "text": "147₈",
+          "textEn": "147₈"
+        },
+        {
+          "label": "D",
+          "text": "103₈",
+          "textEn": "103₈"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tukar RM245₈ kepada asas sepuluh: 2 × 64 + 4 × 8 + 5 = 128 + 32 + 5 = 165. RM165 ialah harga selepas diskaun 40%, jadi harga asal ialah 165 ÷ 0.6 = 275. Tukar 275 ke asas lapan: 275 = 4 × 64 + 2 × 8 + 3, iaitu 423₈. Jawapan: A",
+      "explanations": {
+        "ms": "Tukar RM245₈ kepada asas sepuluh: 2 × 64 + 4 × 8 + 5 = 128 + 32 + 5 = 165. RM165 ialah harga selepas diskaun 40%, jadi harga asal ialah 165 ÷ 0.6 = 275. Tukar 275 ke asas lapan: 275 = 4 × 64 + 2 × 8 + 3, iaitu 423₈. Jawapan: A",
+        "en": "Convert RM245₈ to base ten: 2 × 64 + 4 × 8 + 5 = 165. RM165 is the price after a 40% discount, so the original price is 165 ÷ 0.6 = 275. Convert 275 back to base eight: 275 = 4 × 64 + 2 × 8 + 3 = 423₈. Answer: A",
+        "zh": "先把 RM245₈ 换成十进制：2 × 64 + 4 × 8 + 5 = 165。这 165 是打 40% 折扣后的价钱，原价应为 165 ÷ 0.6 = 275。再把 275 换回八进制：275 = 4 × 64 + 2 × 8 + 3，即 423₈。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 6,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Shila bought a bottle of perfume for RM245₈ after a discount of 40%. What is the original price of the perfume in base eight?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-07",
+      "questionNo": 7,
+      "questionText": "Shahmi berhasrat membeli sebuah kereta yang berharga RM63 000. Dia perlu menyediakan wang pendahuluan kerana bank hanya meluluskan pinjaman sebanyak RM50 000. Berapakah jumlah minimum yang perlu dia simpan setiap bulan selama 5 bulan jika wang simpanannya ketika ini ialah RM10 500?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM300",
+          "textEn": "RM300"
+        },
+        {
+          "label": "B",
+          "text": "RM400",
+          "textEn": "RM400"
+        },
+        {
+          "label": "C",
+          "text": "RM500",
+          "textEn": "RM500"
+        },
+        {
+          "label": "D",
+          "text": "RM600",
+          "textEn": "RM600"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Wang pendahuluan ialah harga kereta tolak pinjaman: RM63 000 − RM50 000 = RM13 000. Dia sudah ada RM10 500, jadi kekurangan ialah RM13 000 − RM10 500 = RM2 500. Simpanan minimum sebulan selama 5 bulan = RM2 500 ÷ 5 = RM500. Jawapan: C",
+      "explanations": {
+        "ms": "Wang pendahuluan ialah harga kereta tolak pinjaman: RM63 000 − RM50 000 = RM13 000. Dia sudah ada RM10 500, jadi kekurangan ialah RM13 000 − RM10 500 = RM2 500. Simpanan minimum sebulan selama 5 bulan = RM2 500 ÷ 5 = RM500. Jawapan: C",
+        "en": "The down payment is the car price minus the loan: RM63 000 − RM50 000 = RM13 000. He already has RM10 500, so he still needs RM13 000 − RM10 500 = RM2 500. Saving over five months means RM2 500 ÷ 5 = RM500 per month. Answer: C",
+        "zh": "首期是车价减去贷款：RM63 000 − RM50 000 = RM13 000；他手上已有 RM10 500，还差 RM13 000 − RM10 500 = RM2 500。分 5 个月存，每月最少 RM2 500 ÷ 5 = RM500。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 7,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Shahmi wants to buy a car which costs RM63 000. He needs to prepare a down payment as the bank only approves a loan of RM50 000. What is the minimum amount that he needs to save every month for 5 months if his saving at the moment is RM10 500?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-08",
+      "questionNo": 8,
+      "questionText": "Jadual 2 menunjukkan kadar cukai pintu yang perlu dibayar oleh penduduk di Bandar S. Jadual 2: Nilai tahunan RM5 820 — kadar cukai pintu 6%. Jika kadar cukai pintu di Bandar T adalah 1.5 kali lebih tinggi daripada kadar cukai pintu di Bandar S bagi nilai tahunan yang sama, hitung jumlah cukai pintu yang perlu dibayar oleh seorang penduduk di Bandar T.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM87.30",
+          "textEn": "RM87.30"
+        },
+        {
+          "label": "B",
+          "text": "RM349.20",
+          "textEn": "RM349.20"
+        },
+        {
+          "label": "C",
+          "text": "RM436.50",
+          "textEn": "RM436.50"
+        },
+        {
+          "label": "D",
+          "text": "RM523.80",
+          "textEn": "RM523.80"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cukai pintu di Bandar S ialah 6% daripada nilai tahunan RM5 820. Kadar di Bandar T adalah 1.5 kali kadar Bandar S bagi nilai tahunan yang sama, jadi cukai = 1.5 × 6/100 × RM5 820 = RM523.80. Jawapan: D",
+      "explanations": {
+        "ms": "Cukai pintu di Bandar S ialah 6% daripada nilai tahunan RM5 820. Kadar di Bandar T adalah 1.5 kali kadar Bandar S bagi nilai tahunan yang sama, jadi cukai = 1.5 × 6/100 × RM5 820 = RM523.80. Jawapan: D",
+        "en": "The property assessment tax in Town S is 6% of the annual value RM5 820. Town T's rate is 1.5 times that rate for the same annual value, so the tax = 1.5 × 6/100 × RM5 820 = RM523.80. Answer: D",
+        "zh": "Bandar S 的 cukai pintu 是年值 RM5 820 的 6%；Bandar T 在同一年值下的税率是它的 1.5 倍，所以税额 = 1.5 × 6/100 × RM5 820 = RM523.80。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 8,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 2 shows the property assessment tax rate that needs to be paid by the residents in Town S. Table 2: Annual value RM5 820 — property assessment tax rate 6%. If the property assessment tax rate in Town T is 1.5 times higher than the property assessment tax rate in Town S for the same annual value, calculate the amount of property assessment tax that needs to be paid by a resident in Town T."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-09",
+      "questionNo": 9,
+      "questionText": "Jadual 3 menunjukkan sebahagian daripada kadar premium bagi polisi motor yang digunakan di Malaysia. Jadual 3: Kapasiti enjin tidak melebihi 1 650 cc — Semenanjung Malaysia RM135.00, Sabah dan Sarawak RM75.60 | 2 200 cc — Semenanjung Malaysia RM151.20, Sabah dan Sarawak RM85.20. Encik Jamil bekerja dan menetap di Perak. Dia ingin membeli polisi insurans pihak ketiga bagi keretanya yang berkapasiti 1 800 cc. Nilai Diskaun Tanpa Tuntutan (NCD) Encik Jamil ialah 45%. Hitung premium kasar yang perlu dibayar oleh Encik Jamil.",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM60.75",
+          "textEn": "RM60.75"
+        },
+        {
+          "label": "B",
+          "text": "RM68.04",
+          "textEn": "RM68.04"
+        },
+        {
+          "label": "C",
+          "text": "RM74.25",
+          "textEn": "RM74.25"
+        },
+        {
+          "label": "D",
+          "text": "RM83.16",
+          "textEn": "RM83.16"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kapasiti 1 800 cc tidak melebihi 2 200 cc, dan Perak terletak di Semenanjung Malaysia, jadi premium asas ialah RM151.20. NCD 45% bermakna dia hanya membayar 55% daripada premium asas: RM151.20 × 55/100 = RM83.16, iaitu premium kasar. Jawapan: D",
+      "explanations": {
+        "ms": "Kapasiti 1 800 cc tidak melebihi 2 200 cc, dan Perak terletak di Semenanjung Malaysia, jadi premium asas ialah RM151.20. NCD 45% bermakna dia hanya membayar 55% daripada premium asas: RM151.20 × 55/100 = RM83.16, iaitu premium kasar. Jawapan: D",
+        "en": "1 800 cc does not exceed 2 200 cc and Perak is in Semenanjung Malaysia, so the basic premium is RM151.20. An NCD of 45% means he pays only 55% of that premium: RM151.20 × 55/100 = RM83.16, the gross premium. Answer: D",
+        "zh": "1 800 cc 不超过 2 200 cc，Perak 属 Semenanjung Malaysia，所以保费基数是 RM151.20。NCD 45% 表示只需付基数的 55%：RM151.20 × 55/100 = RM83.16，即 premium kasar。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 9,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 3 shows a part of premium rate for the motor policy that is used in Malaysia. Table 3: Engine capacity not exceeding 1 650 cc — Peninsular Malaysia RM135.00, Sabah and Sarawak RM75.60 | 2 200 cc — Peninsular Malaysia RM151.20, Sabah and Sarawak RM85.20. Encik Jamil works and lives in Perak. He wants to buy the third party policy for his car with the capacity of 1 800 cc. Encik Jamil's No Claim Discount (NCD) value is 45%. Calculate the gross premium payable by Encik Jamil."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-10",
+      "questionNo": 10,
+      "questionText": "(x + 3y)(y − 3x) =",
+      "options": [
+        {
+          "label": "A",
+          "text": "3y² − 7xy + 3x²",
+          "textEn": "3y² − 7xy + 3x²"
+        },
+        {
+          "label": "B",
+          "text": "3y² − 10xy + 3x²",
+          "textEn": "3y² − 10xy + 3x²"
+        },
+        {
+          "label": "C",
+          "text": "3y² − 5xy + 3x²",
+          "textEn": "3y² − 5xy + 3x²"
+        },
+        {
+          "label": "D",
+          "text": "3y² − 8xy + 3x²",
+          "textEn": "3y² − 8xy + 3x²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kembangkan satu per satu: (x + 3y)(y − 3x) = xy − 3x² + 3y² − 9xy. Kumpulkan sebutan serupa: 3y² − 8xy − 3x². Jawapan: D",
+      "explanations": {
+        "ms": "Kembangkan satu per satu: (x + 3y)(y − 3x) = xy − 3x² + 3y² − 9xy. Kumpulkan sebutan serupa: 3y² − 8xy − 3x². Jawapan: D",
+        "en": "Expand term by term: (x + 3y)(y − 3x) = xy − 3x² + 3y² − 9xy. Collecting like terms gives 3y² − 8xy − 3x², so the coefficient of xy is −8. Answer: D",
+        "zh": "逐项展开：(x + 3y)(y − 3x) = xy − 3x² + 3y² − 9xy；合并同类项得 3y² − 8xy − 3x²，xy 的系数是 −8。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 10,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Expand the product (x + 3y)(y − 3x) ="
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-11",
+      "questionNo": 11,
+      "questionText": "Diberi bahawa V = πr²h, ungkapkan r dalam sebutan h dan V.",
+      "options": [
+        {
+          "label": "A",
+          "text": "r = √(V / πh)",
+          "textEn": "r = √(V / πh)"
+        },
+        {
+          "label": "B",
+          "text": "r = √(πh / V)",
+          "textEn": "r = √(πh / V)"
+        },
+        {
+          "label": "C",
+          "text": "r = √V / (πh)",
+          "textEn": "r = √V / (πh)"
+        },
+        {
+          "label": "D",
+          "text": "r = √(πh) / V",
+          "textEn": "r = √(πh) / V"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jadikan r sebagai subjek: V = πr²h, maka r² = V/(πh). Ambil punca kuasa dua kedua-dua belah, r = √(V/πh). Pilihan C salah kerana punca kuasa dua tidak meliputi πh. Jawapan: A",
+      "explanations": {
+        "ms": "Jadikan r sebagai subjek: V = πr²h, maka r² = V/(πh). Ambil punca kuasa dua kedua-dua belah, r = √(V/πh). Pilihan C salah kerana punca kuasa dua tidak meliputi πh. Jawapan: A",
+        "en": "Make r the subject: from V = πr²h we get r² = V/(πh), then take the square root of both sides, r = √(V/πh). Option C is wrong because there the square root covers only V. Answer: A",
+        "zh": "把 r 变成主项：由 V = πr²h 得 r² = V/(πh)，两边开平方得 r = √(V/πh)。C 项错在根号只包住 V 而没有包住 πh。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 11,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Given that V = πr²h, express r in terms of h and V."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-12",
+      "questionNo": 12,
+      "questionText": "Rajah 2 menunjukkan garis lurus RS pada suatu satah Cartes. Rajah 2: Garis lurus RS dengan R berada pada paksi-y dan S berada pada paksi-x, dengan OS = 8 unit. Diberi bahawa OR = 3/4 OS. Cari kecerunan garis lurus RS.",
+      "options": [
+        {
+          "label": "A",
+          "text": "−4/3",
+          "textEn": "−4/3"
+        },
+        {
+          "label": "B",
+          "text": "−3/4",
+          "textEn": "−3/4"
+        },
+        {
+          "label": "C",
+          "text": "3/4",
+          "textEn": "3/4"
+        },
+        {
+          "label": "D",
+          "text": "4/3",
+          "textEn": "4/3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dari rajah, S berada pada paksi-x dengan OS = 8 dan R berada pada paksi-y. OR = 3/4 × OS = 3/4 × 8 = 6, jadi R ialah (0, 6) dan S ialah (8, 0). Kecerunan = (0 − 6)/(8 − 0) = −6/8 = −3/4. Jawapan: B",
+      "explanations": {
+        "ms": "Dari rajah, S berada pada paksi-x dengan OS = 8 dan R berada pada paksi-y. OR = 3/4 × OS = 3/4 × 8 = 6, jadi R ialah (0, 6) dan S ialah (8, 0). Kecerunan = (0 − 6)/(8 − 0) = −6/8 = −3/4. Jawapan: B",
+        "en": "From the diagram S is on the x-axis with OS = 8 and R is on the y-axis. OR = 3/4 × OS = 3/4 × 8 = 6, so R = (0, 6) and S = (8, 0). The gradient is (0 − 6)/(8 − 0) = −6/8 = −3/4. Answer: B",
+        "zh": "由 Rajah 2 可知 S 在 x 轴上、OS = 8，R 在 y 轴上。OR = 3/4 × OS = 3/4 × 8 = 6，所以 R = (0, 6)、S = (8, 0)。Kecerunan = (0 − 6)/(8 − 0) = −6/8 = −3/4。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 12,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 2 shows a straight line RS on a Cartesian plane. Diagram 2: Straight line RS with R on the y-axis and S on the x-axis, with OS = 8 units. It is given that OR = 3/4 OS. Find the gradient of straight line RS."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-16",
+      "questionNo": 16,
+      "questionText": "Rajah 4 menunjukkan graf laju-masa bagi sebuah kereta dalam tempoh 12 saat. Rajah 4: Laju bertambah dari 0 ke v pada 3 saat, kemudian berkurang ke 0 pada 12 saat. Diberi bahawa kadar perubahan laju dalam tempoh 9 saat yang terakhir ialah −14 2/3 m s⁻², cari nilai v.",
+      "options": [
+        {
+          "label": "A",
+          "text": "102",
+          "textEn": "102"
+        },
+        {
+          "label": "B",
+          "text": "132",
+          "textEn": "132"
+        },
+        {
+          "label": "C",
+          "text": "162",
+          "textEn": "162"
+        },
+        {
+          "label": "D",
+          "text": "176",
+          "textEn": "176"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sembilan saat yang terakhir ialah dari 3 saat ke 12 saat, dengan laju turun dari v ke 0. Kadar perubahan laju = (0 − v)/(12 − 3) = −v/9. Diberi −14 2/3, maka −v/9 = −44/3, iaitu v = 9 × 44/3 = 132 m s⁻¹. Jawapan: B",
+      "explanations": {
+        "ms": "Sembilan saat yang terakhir ialah dari 3 saat ke 12 saat, dengan laju turun dari v ke 0. Kadar perubahan laju = (0 − v)/(12 − 3) = −v/9. Diberi −14 2/3, maka −v/9 = −44/3, iaitu v = 9 × 44/3 = 132 m s⁻¹. Jawapan: B",
+        "en": "The last nine seconds run from 3 s to 12 s, with the speed falling from v to 0. The rate of change is (0 − v)/(12 − 3) = −v/9. Given −14 2/3 = −44/3, we get v/9 = 44/3, so v = 132 m s⁻¹. Answer: B",
+        "zh": "“最后 9 秒”是从 3 s 到 12 s，laju 由 v 降到 0，所以 kadar perubahan laju = (0 − v)/(12 − 3) = −v/9。已知为 −14 2/3 = −44/3，故 v/9 = 44/3，v = 132 m s⁻¹。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 16,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 4 shows a speed-time graph of a car in a period of 12 seconds. Diagram 4: Speed increases from 0 to v in 3 seconds, then decreases to 0 at 12 seconds. Given that the rate of change of speed for the last 9 seconds is −14 2/3 m s⁻², find the value of v."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-17",
+      "questionNo": 17,
+      "questionText": "Diberi bahawa x berubah secara langsung dengan y². Jika x = 2/5 apabila y = 1/2, ungkapkan x dalam sebutan y.",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = 1/5 y²",
+          "textEn": "y = 1/5 y²"
+        },
+        {
+          "label": "B",
+          "text": "y = 1/10 y²",
+          "textEn": "y = 1/10 y²"
+        },
+        {
+          "label": "C",
+          "text": "y = 5/8 y²",
+          "textEn": "y = 5/8 y²"
+        },
+        {
+          "label": "D",
+          "text": "y = 8/5 y²",
+          "textEn": "y = 8/5 y²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ubahan langsung dengan y² ditulis x = ky². Gantikan x = 2/5 dan y = 1/2: 2/5 = k(1/2)² = k/4, jadi k = 8/5. Maka x = 8/5 y². Pilihan dicetak sebagai “y = ...” tetapi maksudnya x dinyatakan dalam sebutan y. Jawapan: D",
+      "explanations": {
+        "ms": "Ubahan langsung dengan y² ditulis x = ky². Gantikan x = 2/5 dan y = 1/2: 2/5 = k(1/2)² = k/4, jadi k = 8/5. Maka x = 8/5 y². Pilihan dicetak sebagai “y = ...” tetapi maksudnya x dinyatakan dalam sebutan y. Jawapan: D",
+        "en": "A direct variation with y² is written x = ky². Substitute x = 2/5 and y = 1/2: 2/5 = k(1/2)² = k/4, so k = 8/5 and x = 8/5 y². The options are printed as “y = ...” although they mean x expressed in terms of y. Answer: D",
+        "zh": "与 y² 成正变写作 x = ky²。代入 x = 2/5、y = 1/2：2/5 = k(1/2)² = k/4，得 k = 8/5，所以 x = 8/5 y²。卷面选项印成“y = ...”，实际意思是以 y 表示 x。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 17,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given that x varies directly as y². If x = 2/5 when y = 1/2, express x in terms of y."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-18",
+      "questionNo": 18,
+      "questionText": "Nilai rintangan, R ohm bagi sejenis dawai berubah secara songsang dengan kuasa dua jejarinya, j cm. Diberi bahawa R = 0.5 ohm apabila j = 0.1 cm, cari nilai j apabila R = 2 ohm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.20",
+          "textEn": "0.20"
+        },
+        {
+          "label": "B",
+          "text": "0.10",
+          "textEn": "0.10"
+        },
+        {
+          "label": "C",
+          "text": "0.05",
+          "textEn": "0.05"
+        },
+        {
+          "label": "D",
+          "text": "0.025",
+          "textEn": "0.025"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "R berubah secara songsang dengan j², jadi R = k/j². Dari R = 0.5 dan j = 0.1: 0.5 = k/0.01, maka k = 0.005. Apabila R = 2: 2 = 0.005/j², j² = 0.0025 dan j = 0.05 cm. Jawapan: C",
+      "explanations": {
+        "ms": "R berubah secara songsang dengan j², jadi R = k/j². Dari R = 0.5 dan j = 0.1: 0.5 = k/0.01, maka k = 0.005. Apabila R = 2: 2 = 0.005/j², j² = 0.0025 dan j = 0.05 cm. Jawapan: C",
+        "en": "R varies inversely as j², so R = k/j². From R = 0.5 and j = 0.1 we get 0.5 = k/0.01, hence k = 0.005. When R = 2: 2 = 0.005/j², so j² = 0.0025 and j = 0.05 cm. Answer: C",
+        "zh": "R 与 j² 成反变，即 R = k/j²。由 R = 0.5、j = 0.1 得 0.5 = k/0.01，k = 0.005。当 R = 2：2 = 0.005/j²，j² = 0.0025，j = 0.05 cm。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 18,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "The value of resistance, R ohms of a wire varies inversely as the square of its radius, r cm. Given that R = 0.5 ohms when r = 0.1 cm, find the value of r when R = 2 ohms."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-19",
+      "questionNo": 19,
+      "questionText": "Tinggi bagi sebuah pepejal berubah secara langsung dengan isi padunya dan secara songsang dengan kuasa dua jejarinya. Diberi bahawa tinggi pepejal itu ialah 7 cm apabila isi padunya ialah 269.5 cm³ dan jejarinya ialah 3.5 cm. Hitung jejari, dalam cm, bagi pepejal yang mempunyai tinggi 21 cm dan isi padu 1996.5 cm³.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.50",
+          "textEn": "5.50"
+        },
+        {
+          "label": "B",
+          "text": "8.64",
+          "textEn": "8.64"
+        },
+        {
+          "label": "C",
+          "text": "16.50",
+          "textEn": "16.50"
+        },
+        {
+          "label": "D",
+          "text": "30.25",
+          "textEn": "30.25"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tinggi berubah secara langsung dengan isi padu dan songsang dengan kuasa dua jejari: t = kv/j². Dari t = 7, v = 269.5 dan j = 3.5: 7 = k(269.5)/12.25, jadi k = 7/22. Untuk t = 21 dan v = 1996.5: 21 = (7/22)(1996.5/j²), j² = 30.25, j = 5.5 cm. Jawapan: A",
+      "explanations": {
+        "ms": "Tinggi berubah secara langsung dengan isi padu dan songsang dengan kuasa dua jejari: t = kv/j². Dari t = 7, v = 269.5 dan j = 3.5: 7 = k(269.5)/12.25, jadi k = 7/22. Untuk t = 21 dan v = 1996.5: 21 = (7/22)(1996.5/j²), j² = 30.25, j = 5.5 cm. Jawapan: A",
+        "en": "The height varies directly as the volume and inversely as the square of the radius: t = kv/j². From t = 7, v = 269.5, j = 3.5: 7 = k(269.5)/12.25, so k = 7/22. For t = 21 and v = 1996.5: 21 = (7/22)(1996.5/j²), giving j² = 30.25 and j = 5.5 cm. Answer: A",
+        "zh": "tinggi 与 isi padu 成正变、与 jejari 平方成反变：t = kv/j²。由 t = 7、v = 269.5、j = 3.5 得 7 = k(269.5)/12.25，k = 7/22。再代入 t = 21、v = 1996.5：21 = (7/22)(1996.5/j²)，得 j² = 30.25，j = 5.5 cm。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 19,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "The height of a solid varies directly as its volume and inversely as the square of its radius. It is given that the height of the solid is 7 cm when its volume is 269.5 cm³ and its radius is 3.5 cm. Calculate the radius, in cm, of a solid which has the height of 21 cm and the volume of 1996.5 cm³."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-20",
+      "questionNo": 20,
+      "questionText": "Diberi M + [4 6 ; −3 −15] = [17 −10 ; 6 −5]. Cari matriks M.",
+      "options": [
+        {
+          "label": "A",
+          "text": "[13 −16 ; 9 10]",
+          "textEn": "[13 −16 ; 9 10]"
+        },
+        {
+          "label": "B",
+          "text": "[21 −4 ; 3 −20]",
+          "textEn": "[21 −4 ; 3 −20]"
+        },
+        {
+          "label": "C",
+          "text": "[13 −4 ; 3 0]",
+          "textEn": "[13 −4 ; 3 0]"
+        },
+        {
+          "label": "D",
+          "text": "[21 −16 ; 9 10]",
+          "textEn": "[21 −16 ; 9 10]"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daripada M + A = B, matriks M = B − A. Tolak unsur mengikut kedudukan: 17 − 4 = 13, −10 − 6 = −16 pada baris pertama; 6 − (−3) = 9 dan −5 − (−15) = 10 pada baris kedua, jadi M = [13 −16 ; 9 10]. Jawapan: A",
+      "explanations": {
+        "ms": "Daripada M + A = B, matriks M = B − A. Tolak unsur mengikut kedudukan: 17 − 4 = 13, −10 − 6 = −16 pada baris pertama; 6 − (−3) = 9 dan −5 − (−15) = 10 pada baris kedua, jadi M = [13 −16 ; 9 10]. Jawapan: A",
+        "en": "From M + A = B we get M = B − A. Subtract element by element: the first row is 17 − 4 = 13 and −10 − 6 = −16; the second row is 6 − (−3) = 9 and −5 − (−15) = 10, so M = [13 −16 ; 9 10]. Answer: A",
+        "zh": "由 M + A = B 得 M = B − A，按对应位置相减：第一行 17 − 4 = 13、−10 − 6 = −16；第二行 6 − (−3) = 9、−5 − (−15) = 10，所以 M = [13 −16 ; 9 10]。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 20,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given M + [4 6 ; −3 −15] = [17 −10 ; 6 −5]. Find matrix M."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-21",
+      "questionNo": 21,
+      "questionText": "Diberi bahawa matriks P = [5 x + y ; x z] dan matriks Q = [5 8 ; 6 x − y]. Jika P = Q, cari nilai x, nilai y dan nilai z.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = 6, y = 2, z = 4",
+          "textEn": "x = 6, y = 2, z = 4"
+        },
+        {
+          "label": "B",
+          "text": "x = 6, y = 2, z = 8",
+          "textEn": "x = 6, y = 2, z = 8"
+        },
+        {
+          "label": "C",
+          "text": "x = −6, y = −2, z = −4",
+          "textEn": "x = −6, y = −2, z = −4"
+        },
+        {
+          "label": "D",
+          "text": "x = −6, y = −2, z = 5",
+          "textEn": "x = −6, y = −2, z = 5"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jika P = Q, unsur yang sepadan mesti sama. Dari kedudukan pertama x = 6; daripada x + y = 8 dengan x = 6, y = 2; dan daripada z = x − y = 6 − 2 = 4. Jadi x = 6, y = 2 dan z = 4. Jawapan: A",
+      "explanations": {
+        "ms": "Jika P = Q, unsur yang sepadan mesti sama. Dari kedudukan pertama x = 6; daripada x + y = 8 dengan x = 6, y = 2; dan daripada z = x − y = 6 − 2 = 4. Jadi x = 6, y = 2 dan z = 4. Jawapan: A",
+        "en": "If P = Q, corresponding elements must be equal: the first position gives x = 6; x + y = 8 then gives y = 2; and z = x − y = 6 − 2 = 4. So x = 6, y = 2, z = 4. Answer: A",
+        "zh": "P = Q 表示对应位置的元素相等：由第一个位置得 x = 6；再由 x + y = 8 得 y = 2；最后 z = x − y = 6 − 2 = 4。所以 x = 6、y = 2、z = 4。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 21,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "It is given that matrix P = [5 x + y ; x z] and matrix Q = [5 8 ; 6 x − y]. If P = Q, find the value of x, value y and value z."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-22",
+      "questionNo": 22,
+      "questionText": "Rajah 5 menunjukkan sebuah bukit dengan tinggi tegak QR. PQ dan SR adalah garis mengufuk. Rajah 5: R ialah puncak bukit, QR ialah tinggi tegak, P dan Q berada pada garis mengufuk yang sama, S berada pada aras yang sama dengan R. Namakan sudut dongakan R dari P.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠QPR",
+          "textEn": "∠QPR"
+        },
+        {
+          "label": "B",
+          "text": "∠QRP",
+          "textEn": "∠QRP"
+        },
+        {
+          "label": "C",
+          "text": "∠PRS",
+          "textEn": "∠PRS"
+        },
+        {
+          "label": "D",
+          "text": "∠RPS",
+          "textEn": "∠RPS"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sudut dongakan R dari P ialah sudut di antara garis penglihatan PR dengan garis mengufuk PQ, iaitu ∠QPR. ∠QRP dan ∠PRS bukan sudut dongakan kerana ∠PRS diukur dari garis mengufuk SR pada aras R, manakala ∠QRP berada di dalam segi tiga. Jawapan: A",
+      "explanations": {
+        "ms": "Sudut dongakan R dari P ialah sudut di antara garis penglihatan PR dengan garis mengufuk PQ, iaitu ∠QPR. ∠QRP dan ∠PRS bukan sudut dongakan kerana ∠PRS diukur dari garis mengufuk SR pada aras R, manakala ∠QRP berada di dalam segi tiga. Jawapan: A",
+        "en": "The angle of elevation of R from P is the angle between the line of sight PR and the horizontal line PQ, that is ∠QPR. ∠PRS is measured at R from the horizontal SR, and ∠QRP is an angle inside the triangle, so neither is the elevation angle at P. Answer: A",
+        "zh": "从 P 看 R 的 sudut dongakan 是视线 PR 与水平线 PQ 的夹角，即 ∠QPR。∠PRS 是在 R 处以 SR 为基准量出的角，∠QRP 是三角形内部的角，都不符合定义。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 22,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 5 shows a hill with the vertical height QR. PQ and SR are horizontal lines. Diagram 5: R is the peak of the hill, QR is the vertical height, P and Q lie on the same horizontal line, S is at the same level as R. Name the angle of elevation of R from P."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-23",
+      "questionNo": 23,
+      "questionText": "Rajah 6 menunjukkan suatu gabungan pepejal bagi sebuah kon dan sebuah hemisfera. Rajah 6: Tinggi kon 7 cm dan jejari hemisfera 3 cm. Menggunakan π = 22/7, hitung isi padu, dalam cm³, bagi gabungan pepejal itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "150 6/7",
+          "textEn": "150 6/7"
+        },
+        {
+          "label": "B",
+          "text": "122 4/7",
+          "textEn": "122 4/7"
+        },
+        {
+          "label": "C",
+          "text": "80 1/7",
+          "textEn": "80 1/7"
+        },
+        {
+          "label": "D",
+          "text": "23 4/7",
+          "textEn": "23 4/7"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Gabungan terdiri daripada kon (tinggi 7 cm) dan hemisfera (jejari 3 cm) yang berkongsi jejari 3 cm. Isi padu kon = 1/3 × 22/7 × 3² × 7 = 66 cm³. Isi padu hemisfera = 2/3 × 22/7 × 3³ = 56 4/7 cm³. Jumlahnya 122 4/7 cm³. Jawapan: B",
+      "explanations": {
+        "ms": "Gabungan terdiri daripada kon (tinggi 7 cm) dan hemisfera (jejari 3 cm) yang berkongsi jejari 3 cm. Isi padu kon = 1/3 × 22/7 × 3² × 7 = 66 cm³. Isi padu hemisfera = 2/3 × 22/7 × 3³ = 56 4/7 cm³. Jumlahnya 122 4/7 cm³. Jawapan: B",
+        "en": "The solid is a cone of height 7 cm joined to a hemisphere of radius 3 cm, sharing the same radius. Cone volume = 1/3 × 22/7 × 3² × 7 = 66 cm³; hemisphere volume = 2/3 × 22/7 × 3³ = 56 4/7 cm³. Total = 122 4/7 cm³. Answer: B",
+        "zh": "这个 pepejal 由一个高 7 cm 的 kon 和一个 jejari 3 cm 的 hemisfera 合成，两者 shared 半径 3 cm。Kon 体积 = 1/3 × 22/7 × 3² × 7 = 66 cm³；hemisfera 体积 = 2/3 × 22/7 × 3³ = 56 4/7 cm³，合计 122 4/7 cm³。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 23,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 6 shows a combined solid of a cone and a hemisphere. Diagram 6: Height of the cone is 7 cm and radius of the hemisphere is 3 cm. Using π = 22/7, calculate the volume, in cm³, of the combined solid."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-27",
+      "questionNo": 27,
+      "questionText": "Rajah 10 menunjukkan sebuah segi tiga bersudut tegak. Rajah 10: m ialah sisi tegak dan n ialah sisi mengufuk, x ialah sudut di antara hipotenus dengan sisi n. Diberi bahawa sin x = −√3/2. Ungkapkan m dalam sebutan n.",
+      "options": [
+        {
+          "label": "A",
+          "text": "m = −n tan 30°",
+          "textEn": "m = −n tan 30°"
+        },
+        {
+          "label": "B",
+          "text": "m = −n tan 60°",
+          "textEn": "m = −n tan 60°"
+        },
+        {
+          "label": "C",
+          "text": "m = n tan 60°",
+          "textEn": "m = n tan 60°"
+        },
+        {
+          "label": "D",
+          "text": "m = n tan 30°",
+          "textEn": "m = n tan 30°"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "sin x = −√3/2 memberi sudut rujukan 60°, jadi x = −60° (atau 120°). Dalam segi tiga, tan bagi sudut itu ialah sisi tegak dibahagi sisi mengufuk, tan 60° = m/n, maka m = n tan 60°. Nilai negatif pada sin hanya menunjukkan arah sudut, jadi m positif. Jawapan: C",
+      "explanations": {
+        "ms": "sin x = −√3/2 memberi sudut rujukan 60°, jadi x = −60° (atau 120°). Dalam segi tiga, tan bagi sudut itu ialah sisi tegak dibahagi sisi mengufuk, tan 60° = m/n, maka m = n tan 60°. Nilai negatif pada sin hanya menunjukkan arah sudut, jadi m positif. Jawapan: C",
+        "en": "sin x = −√3/2 has the reference angle 60°, so x = −60° (or 120°). In the triangle tan of that angle is the vertical side over the horizontal side: tan 60° = m/n, hence m = n tan 60°. The minus sign only shows the direction of the angle, so m stays positive. Answer: C",
+        "zh": "sin x = −√3/2 的参考角是 60°，故 x = −60°（或 120°）。在直角三角形中该角的 tan 等于对边比邻边：tan 60° = m/n，所以 m = n tan 60°。负号只表示角的转向，m 本身取正值。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 27,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 10 shows a right angled triangle. Diagram 10: m is the vertical side and n is the horizontal side, x is the angle between the hypotenuse and the side n. It is given that sin x = −√3/2. Express m in terms of n."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-29",
+      "questionNo": 29,
+      "questionText": "Antara berikut, yang manakah merupakan pernyataan yang benar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(a − b)² = a² − b²",
+          "textEn": "(a − b)² = a² − b²"
+        },
+        {
+          "label": "B",
+          "text": "m − 7 = 4",
+          "textEn": "m − 7 = 4"
+        },
+        {
+          "label": "C",
+          "text": "(−2)² = −4",
+          "textEn": "(−2)² = −4"
+        },
+        {
+          "label": "D",
+          "text": "{3, 6, 9} ∩ {9, 16} = {9}",
+          "textEn": "{3, 6, 9} ∩ {9, 16} = {9}"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Semak setiap pilihan. (a − b)² = a² − 2ab + b², bukan a² − b², jadi A palsu. m − 7 = 4 ialah ayat terbuka, bukan pernyataan, jadi B bukan pernyataan. (−2)² = 4, bukan −4, jadi C palsu. {3, 6, 9} ∩ {9, 16} = {9} betul kerana 9 berada dalam kedua-dua set. Jawapan: D",
+      "explanations": {
+        "ms": "Semak setiap pilihan. (a − b)² = a² − 2ab + b², bukan a² − b², jadi A palsu. m − 7 = 4 ialah ayat terbuka, bukan pernyataan, jadi B bukan pernyataan. (−2)² = 4, bukan −4, jadi C palsu. {3, 6, 9} ∩ {9, 16} = {9} betul kerana 9 berada dalam kedua-dua set. Jawapan: D",
+        "en": "Check each option. (a − b)² = a² − 2ab + b², not a² − b², so A is false. m − 7 = 4 is an open sentence, not a statement, so B is not a statement at all. (−2)² = 4, not −4, so C is false. {3, 6, 9} ∩ {9, 16} = {9} is true because 9 belongs to both sets. Answer: D",
+        "zh": "逐项检查：(a − b)² = a² − 2ab + b²，不是 a² − b²，A 是假命题；m − 7 = 4 是开放句，不算 pernyataan，B 不合格；(−2)² = 4 而非 −4，C 是假命题；{3, 6, 9} ∩ {9, 16} = {9} 成立，因为 9 同属两个集合。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 29,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Which of the following is a true statement?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-30",
+      "questionNo": 30,
+      "questionText": "Rajah 12 menunjukkan suatu hujah yang tidak lengkap. Rajah 12: Premis 1: ……………………… | Premis 2: x + 2 ≠ 5 | Kesimpulan: x ≠ 3. Antara premis 1 berikut, yang manakah menjadikan hujah tersebut hujah deduktif yang sah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jika x + 2 = 5 maka x = 3",
+          "textEn": "If x + 2 = 5 then x = 3"
+        },
+        {
+          "label": "B",
+          "text": "Jika x = 3 maka x + 2 = 5",
+          "textEn": "If x = 3 then x + 2 = 5"
+        },
+        {
+          "label": "C",
+          "text": "Jika x + 2 ≠ 5 maka x ≠ 3",
+          "textEn": "If x + 2 ≠ 5 then x ≠ 3"
+        },
+        {
+          "label": "D",
+          "text": "Jika x ≠ 3 maka x + 2 ≠ 5",
+          "textEn": "If x ≠ 3 then x + 2 ≠ 5"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kesimpulan “x ≠ 3” ialah bukan p (penyangkalan x = 3) dan Premis 2 “x + 2 ≠ 5” ialah bukan q. Hujah yang sah bagi bentuk ini (modus tollens) memerlukan Premis 1: jika x = 3 maka x + 2 = 5. Jawapan: B",
+      "explanations": {
+        "ms": "Kesimpulan “x ≠ 3” ialah bukan p (penyangkalan x = 3) dan Premis 2 “x + 2 ≠ 5” ialah bukan q. Hujah yang sah bagi bentuk ini (modus tollens) memerlukan Premis 1: jika x = 3 maka x + 2 = 5. Jawapan: B",
+        "en": "The conclusion “x ≠ 3” is not p, the negation of x = 3, and Premise 2 “x + 2 ≠ 5” is not q. A valid argument of this form (modus tollens) needs Premise 1 to be “if x = 3 then x + 2 = 5”. Answer: B",
+        "zh": "结论“x ≠ 3”是非 p（x = 3 的否定），Premis 2“x + 2 ≠ 5”是非 q。这种形式（modus tollens）要成立，Premis 1 必须是“ jika x = 3 maka x + 2 = 5”。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 30,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 12 shows an incomplete argument. Diagram 12: Premise 1: ……………………… | Premise 2: x + 2 ≠ 5 | Conclusion: x ≠ 3. Which of the following premises 1 makes the argument a valid deductive argument?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-32",
+      "questionNo": 32,
+      "questionText": "Rajah 13 ialah gambar rajah Venn dengan set semesta ξ = P ∪ Q. Rajah 13: P ialah segi empat tepat dan Q ialah segi tiga yang bertindih. Diberi bahawa n(P) = 34, n(Q) = 54 dan n(P ∪ Q) = 63, cari n(P ∩ Q).",
+      "options": [
+        {
+          "label": "A",
+          "text": "25",
+          "textEn": "25"
+        },
+        {
+          "label": "B",
+          "text": "29",
+          "textEn": "29"
+        },
+        {
+          "label": "C",
+          "text": "38",
+          "textEn": "38"
+        },
+        {
+          "label": "D",
+          "text": "43",
+          "textEn": "43"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Gunakan n(P ∪ Q) = n(P) + n(Q) − n(P ∩ Q). Gantikan nilai yang diberi: 63 = 34 + 54 − n(P ∩ Q), iaitu 63 = 88 − n(P ∩ Q). Jadi n(P ∩ Q) = 88 − 63 = 25. Jawapan: A",
+      "explanations": {
+        "ms": "Gunakan n(P ∪ Q) = n(P) + n(Q) − n(P ∩ Q). Gantikan nilai yang diberi: 63 = 34 + 54 − n(P ∩ Q), iaitu 63 = 88 − n(P ∩ Q). Jadi n(P ∩ Q) = 88 − 63 = 25. Jawapan: A",
+        "en": "Use n(P ∪ Q) = n(P) + n(Q) − n(P ∩ Q). Substituting the given values: 63 = 34 + 54 − n(P ∩ Q), that is 63 = 88 − n(P ∩ Q), so n(P ∩ Q) = 88 − 63 = 25. Answer: A",
+        "zh": "用公式 n(P ∪ Q) = n(P) + n(Q) − n(P ∩ Q)：63 = 34 + 54 − n(P ∩ Q)，即 63 = 88 − n(P ∩ Q)，所以 n(P ∩ Q) = 88 − 63 = 25。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 32,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 13 is a Venn diagram with the universal set ξ = P ∪ Q. Diagram 13: P is a rectangle and Q is a triangle that overlap. Given that n(P) = 34, n(Q) = 54 and n(P ∪ Q) = 63, find n(P ∩ Q)."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-34",
+      "questionNo": 34,
+      "questionText": "Jadual 4 menunjukkan bilangan penduduk sebuah negara pada tahun 2022 mengikut umur. Jadual 4: Umur 0 – 14 tahun 9.18 juta | Umur 15 – 64 tahun 18.42 juta | Umur 65 tahun dan ke atas 1.36 juta. Jika bilangan penduduk tersebut diwakili oleh sebuah carta pai, cari sudut sektor yang mewakili penduduk yang berumur 15 – 64 tahun.",
+      "options": [
+        {
+          "label": "A",
+          "text": "229°",
+          "textEn": "229°"
+        },
+        {
+          "label": "B",
+          "text": "206°",
+          "textEn": "206°"
+        },
+        {
+          "label": "C",
+          "text": "64°",
+          "textEn": "64°"
+        },
+        {
+          "label": "D",
+          "text": "57°",
+          "textEn": "57°"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah penduduk = 9.18 + 18.42 + 1.36 = 28.96 juta. Sudut sektor bagi umur 15 – 64 tahun = 18.42/28.96 × 360° = 228.9°, iaitu kira-kira 229°. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah penduduk = 9.18 + 18.42 + 1.36 = 28.96 juta. Sudut sektor bagi umur 15 – 64 tahun = 18.42/28.96 × 360° = 228.9°, iaitu kira-kira 229°. Jawapan: A",
+        "en": "Total population = 9.18 + 18.42 + 1.36 = 28.96 million. The sector angle for ages 15 – 64 is 18.42/28.96 × 360° = 228.9°, about 229°. Answer: A",
+        "zh": "总人口 = 9.18 + 18.42 + 1.36 = 28.96 juta。15 – 64 岁人口对应的 carta pai 扇形角 = 18.42/28.96 × 360° = 228.9°，约 229°。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 34,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 4 shows the number of population of a country in 2022 according to age. Table 4: Age 0 – 14 years — 9.18 million | 15 – 64 years — 18.42 million | 65 years and above — 1.36 million. If the number of population is represented by a pie chart, find the angle of sector that represents the population aged 15 – 64."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-35",
+      "questionNo": 35,
+      "questionText": "Jadual 5 menunjukkan skor bagi sekumpulan murid dalam suatu kuiz Sains. Jadual 5: Skor 2 — kekerapan 3 | Skor 3 — kekerapan 5 | Skor 4 — kekerapan 7 | Skor 5 — kekerapan 4. Apabila tiga murid baharu mengambil kuiz tersebut, mod berubah menjadi 3. Hitung min skor baharu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.14",
+          "textEn": "3.14"
+        },
+        {
+          "label": "B",
+          "text": "3.55",
+          "textEn": "3.55"
+        },
+        {
+          "label": "C",
+          "text": "3.63",
+          "textEn": "3.63"
+        },
+        {
+          "label": "D",
+          "text": "4.11",
+          "textEn": "4.11"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Asalnya skor 4 ialah mod (kekerapan 7). Selepas tiga murid baharu, mod menjadi 3, bermakna kekerapan skor 3 mesti melebihi 7: 5 + 3 = 8. Kekerapan baharu: 2 → 3, 3 → 8, 4 → 7, 5 → 4. Min = (2 × 3 + 3 × 8 + 4 × 7 + 5 × 4)/22 = 78/22 = 3.55. Jawapan: B",
+      "explanations": {
+        "ms": "Asalnya skor 4 ialah mod (kekerapan 7). Selepas tiga murid baharu, mod menjadi 3, bermakna kekerapan skor 3 mesti melebihi 7: 5 + 3 = 8. Kekerapan baharu: 2 → 3, 3 → 8, 4 → 7, 5 → 4. Min = (2 × 3 + 3 × 8 + 4 × 7 + 5 × 4)/22 = 78/22 = 3.55. Jawapan: B",
+        "en": "Originally score 4 was the mode with frequency 7. After the three new students the mode is 3, so the frequency of 3 must overtake 7: 5 + 3 = 8. New frequencies: 2 → 3, 3 → 8, 4 → 7, 5 → 4. Mean = (2 × 3 + 3 × 8 + 4 × 7 + 5 × 4)/22 = 78/22 = 3.55. Answer: B",
+        "zh": "原本 skor 4 的 kekerapan 是 7，为众数。加入三名新学生后众数变成 3，说明 3 的频数要超过 7：5 + 3 = 8。新的频数为 2 → 3、3 → 8、4 → 7、5 → 4。Min = (2 × 3 + 3 × 8 + 4 × 7 + 5 × 4)/22 = 78/22 = 3.55。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 35,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Table 5 shows the scores of a group of students in a Science quiz. Table 5: Score 2 — frequency 3 | Score 3 — frequency 5 | Score 4 — frequency 7 | Score 5 — frequency 4. When three new students took the quiz, the mode changes to 3. Calculate the new mean score."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-36",
+      "questionNo": 36,
+      "questionText": "Sebuah kotak mengandungi 6 biji guli merah, 4 biji guli biru dan 9 biji guli hijau. Sebiji guli dipilih secara rawak daripada kotak tersebut. Cari kebarangkalian memilih sebiji guli yang bukan berwarna hijau.",
+      "options": [
+        {
+          "label": "A",
+          "text": "13/19",
+          "textEn": "13/19"
+        },
+        {
+          "label": "B",
+          "text": "10/19",
+          "textEn": "10/19"
+        },
+        {
+          "label": "C",
+          "text": "6/19",
+          "textEn": "6/19"
+        },
+        {
+          "label": "D",
+          "text": "4/19",
+          "textEn": "4/19"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jumlah guli = 6 + 4 + 9 = 19. Guli yang bukan hijau ialah guli merah dan biru: 6 + 4 = 10. Kebarangkalian = 10/19. Jawapan: B",
+      "explanations": {
+        "ms": "Jumlah guli = 6 + 4 + 9 = 19. Guli yang bukan hijau ialah guli merah dan biru: 6 + 4 = 10. Kebarangkalian = 10/19. Jawapan: B",
+        "en": "Total marbles = 6 + 4 + 9 = 19. The marbles that are not green are the 6 red and 4 blue ones, 10 in all, so the probability is 10/19. Answer: B",
+        "zh": "guli 总数 = 6 + 4 + 9 = 19；不是绿色的包括 6 粒红和 4 粒蓝，共 10 粒，所以 kebarangkalian = 10/19。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 36,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "A box contains 6 red marbles, 4 blue marbles and 9 green marbles. A marble is chosen at random from the box. Find the probability of choosing a marble that is not green."
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-37",
+      "questionNo": 37,
+      "questionText": "Kotak P mengandungi bola biru dan bola hijau. Kotak Q mengandungi bola merah, bola kuning dan bola hijau. Sebiji bola dipilih secara rawak daripada setiap kotak. Antara berikut, kombinasi manakah yang tidak mungkin diperolehi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(Biru, Merah)",
+          "textEn": "(Blue, Red)"
+        },
+        {
+          "label": "B",
+          "text": "(Biru, Kuning)",
+          "textEn": "(Blue, Yellow)"
+        },
+        {
+          "label": "C",
+          "text": "(Hijau, Merah)",
+          "textEn": "(Green, Red)"
+        },
+        {
+          "label": "D",
+          "text": "(Hijau, Biru)",
+          "textEn": "(Green, Blue)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kotak P hanya mengandungi bola biru dan hijau, manakala kotak Q mengandungi bola merah, kuning dan hijau. Pasangan (Hijau, Biru) memerlukan bola biru daripada kotak Q, sedangkan kotak Q tiada bola biru, jadi kombinasi itu mustahil. Jawapan: D",
+      "explanations": {
+        "ms": "Kotak P hanya mengandungi bola biru dan hijau, manakala kotak Q mengandungi bola merah, kuning dan hijau. Pasangan (Hijau, Biru) memerlukan bola biru daripada kotak Q, sedangkan kotak Q tiada bola biru, jadi kombinasi itu mustahil. Jawapan: D",
+        "en": "Box P holds only blue and green balls while box Q holds red, yellow and green balls. The pair (Green, Blue) would need a blue ball from box Q, and box Q has none, so that combination is impossible. Answer: D",
+        "zh": "Kotak P 只有蓝球和绿球，Kotak Q 只有红球、黄球和绿球。(Hijau, Biru) 这一对要 Q 拿出蓝球，但 Q 里没有蓝球，所以不可能出现。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 37,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Box P consists of blue balls and green balls. Box Q consists of red balls, yellow balls and green balls. A ball is chosen at random from each box. Which of the following combinations is impossible to obtain?"
+    },
+    {
+      "canonicalQuestionId": "spm-matematik-k1-2022-38",
+      "questionNo": 38,
+      "questionText": "Rajah 15 ialah sebuah gambar rajah Venn yang menunjukkan bilangan peserta dalam dua buah kuiz. Rajah 15: M sahaja x + 5, M ∩ G ialah x, G sahaja 2x + 3. Diberi bahawa set semesta, ξ = M ∪ G, Set M = {peserta kuiz Matematik} dan Set G = {peserta kuiz Geografi}. Jumlah bilangan peserta ialah 40 orang. Jika seorang peserta dipilih secara rawak dari set semesta, hitung kebarangkalian peserta itu mengambil bahagian dalam kedua-dua kuiz.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/5",
+          "textEn": "4/5"
+        },
+        {
+          "label": "B",
+          "text": "27/40",
+          "textEn": "27/40"
+        },
+        {
+          "label": "C",
+          "text": "21/40",
+          "textEn": "21/40"
+        },
+        {
+          "label": "D",
+          "text": "1/5",
+          "textEn": "1/5"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jumlah peserta ialah hasil tambah ketiga-tiga bahagian: (x + 5) + x + (2x + 3) = 40, iaitu 4x + 8 = 40, maka x = 8. Peserta yang mengambil kedua-dua kuiz ialah x = 8, jadi kebarangkalian = 8/40 = 1/5. Jawapan: D",
+      "explanations": {
+        "ms": "Jumlah peserta ialah hasil tambah ketiga-tiga bahagian: (x + 5) + x + (2x + 3) = 40, iaitu 4x + 8 = 40, maka x = 8. Peserta yang mengambil kedua-dua kuiz ialah x = 8, jadi kebarangkalian = 8/40 = 1/5. Jawapan: D",
+        "en": "The total is the sum of the three regions: (x + 5) + x + (2x + 3) = 40, that is 4x + 8 = 40, so x = 8. The number taking both quizzes is x = 8, hence the probability is 8/40 = 1/5. Answer: D",
+        "zh": "总人数是三部分之和：(x + 5) + x + (2x + 3) = 40，即 4x + 8 = 40，得 x = 8。两项都参加的人数是 x = 8，所以 kebarangkalian = 8/40 = 1/5。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "matematik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Matematik Kertas 1 (1449/1)",
+        "questionNo": 38,
+        "file": "2022 SPM Matematik.pdf",
+        "fileEn": "2022 SPM Matematik.pdf",
+        "pagesEn": "Kertas 1, pages 2-8"
+      },
+      "questionTextEn": "Diagram 15 is a Venn diagram that shows the number of participants in two quizzes. Diagram 15: M only x + 5, M ∩ G is x, G only 2x + 3. It is given the universal set, ξ = M ∪ G, Set M = {participants of Mathematics quiz} and Set G = {participants of Geography quiz}. The total number of participants is 40. If a participant is chosen at random from the universal set, calculate the probability that the participant takes part in both quizzes."
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    13,
+    14,
+    15,
+    24,
+    25,
+    26,
+    28,
+    31,
+    33,
+    39,
+    40
+  ],
+  "omittedNote": "11 soalan tidak dimasukkan ke dalam pek ini kerana pilihan jawapan atau maklumat pentingnya hanya terdapat pada rajah yang tidak dapat dipaparkan dalam format teks. / 11 items are left out of this pack because their options, or the information needed to answer them, exist only inside a printed figure that the text-only pack format cannot carry: (1) the four answer options are graphs, box plots or Venn diagrams (Q13, Q15, Q31, Q39); (2) the answer needs a value read off a grid, a tessellation, a weighted network or an ogive (Q24, Q25, Q26, Q33, Q40); (3) the figure itself decides the answer and its word description is ambiguous (Q14, Q28).",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar Sdn. Bhd. — SPM 2018-2024 Matematik (soalan+jawapan), pages 36-43 = 'SIJIL PELAJARAN MALAYSIA 2022 / KERTAS 1' (publisher key, not the official Lembaga Peperiksaan answer sheet)"
+}

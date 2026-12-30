@@ -20,11 +20,20 @@ const SRC = path.join(ROOT, 'src');
 const DOMAIN = 'https://llcailabs.com';
 const OG_IMAGE = `${DOMAIN}/assets/og/default.png`;
 const BRAND = 'LLC AI LABS';
-const GA_ID = 'G-TGVF5SEVYD'; // Google Analytics 4 — llcailabs.com (property 568191545)
+const GA_ID = 'G-GH058JQHYZ'; // Google Analytics 4 — llcailabs.com web stream (GA account 176159886 / property 568171559)
 const CHECK = process.argv.includes('--check');
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'products.json'), 'utf8'));
 const written = [];
+
+/* Malay product copy lives in content/ms.json, keyed by product slug. products.json
+   stays the single English source, so translating a page never means editing the
+   English record. A product without an entry simply has no /ms/ page. */
+const MS_PATH = path.join(ROOT, 'content', 'ms.json');
+if (fs.existsSync(MS_PATH)) {
+  const ms = JSON.parse(fs.readFileSync(MS_PATH, 'utf8')).products || {};
+  for (const p of data.products) if (ms[p.slug]) p.ms = ms[p.slug];
+}
 
 /* Contact addresses. Confirmed by the site owner on 2026-11-11; business has
    no confirmed mailbox yet, so it must never be invented. */
@@ -53,22 +62,45 @@ function out(relPath, content) {
   written.push({ path: relPath, bytes: buf.length, sha256: crypto.createHash('sha256').update(buf).digest('hex') });
 }
 
+/* WebP derivatives are produced by scripts/optimize-images.mjs. Every <img>
+   prefers them; originals stay on disk as the fallback and are still used for
+   og:image, which some platforms do not accept as WebP. */
+function webpOf(url) {
+  if (!url) return url;
+  const m = /\.(jpe?g|png)$/i.exec(url);
+  if (!m) return url;
+  const cand = `${url.slice(0, m.index)}.webp`;
+  const abs = path.join(DOCS, cand.replace(/^\//, ''));
+  return fs.existsSync(abs) ? cand : url;
+}
+
 const assetsCache = new Map();
 function productAssets(slug) {
   if (assetsCache.has(slug)) return assetsCache.get(slug);
   const dir = path.join(DOCS, 'assets', 'products', slug);
-  const res = { icon: null, shots: [] };
+  const res = { icon: null, iconCard: null, iconHero: null, shots: [] };
   if (fs.existsSync(dir)) {
     const files = fs.readdirSync(dir).sort();
     for (const f of files) {
       const url = `/assets/products/${slug}/${f}`;
-      if (f.startsWith('icon-512')) { if (!res.icon) res.icon = url; }
-      else if (f.startsWith('shot-')) res.shots.push(url);
+      if (f === 'icon-96.webp') res.iconCard = url;
+      else if (f === 'icon-264.webp') res.iconHero = url;
+      else if (f.startsWith('icon-512')) { if (!res.icon) res.icon = url; }
+      else if (/^shot-\d+\.(jpe?g|png)$/i.test(f)) res.shots.push(url);
     }
   }
+  res.iconCard = res.iconCard || res.icon;
+  res.iconHero = res.iconHero || res.icon;
   assetsCache.set(slug, res);
   return res;
 }
+
+/* FAQ answers may carry <em> emphasis. Encode everything, then restore only the
+   one whitelisted pair, so authored copy can stay readable without opening an
+   escaping hole. Structured data gets the tag-free text. */
+const richText = (s = '') => esc(s)
+  .replace(/&lt;em&gt;/g, '<em>').replace(/&lt;\/em&gt;/g, '</em>');
+const plainText = (s = '') => String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 
 /* Word-safe truncation for meta descriptions: never cut mid-word. */
 function clampText(s, max) {
@@ -103,13 +135,112 @@ function productScreens(p, a) {
 }
 
 /* --------------------------------------------------------------- templates */
-const NAV = [
-  ['/apps/', 'Apps'],
-  ['/games/', 'Games'],
-  ['/extensions/', 'Extensions'],
-  ['/support/', 'Support'],
-  ['/privacy/', 'Privacy'],
-];
+/* Only the pages that carry real Malay copy are translated. Product pages read
+   their own copy from products.json (the `ms` block); every other page is
+   English only, so the shared chrome falls back to English unless a Malay page
+   asks for `ms`. Nav targets stay the English catalogue: a Malay reader is sent
+   to the Malaysian landing page, then the full catalogue in English. */
+const UI = {
+  en: {
+    nav: [['/apps/', 'Apps'], ['/games/', 'Games'], ['/extensions/', 'Extensions'], ['/support/', 'Support'], ['/privacy/', 'Privacy']],
+    navAria: 'Primary',
+    contact: 'Contact',
+    skip: 'Skip to content',
+    home: 'Home',
+    apps: 'Apps',
+    games: 'Games',
+    footerTagline: 'Building small, focused Android apps, games and Chrome extensions that simplify everyday tasks.',
+    products: 'Products',
+    extensionsLink: 'Extensions',
+    playDev: 'Google Play developer page',
+    support: 'Support',
+    help: 'Help &amp; support',
+    dataDeletion: 'Data deletion',
+    legal: 'Legal',
+    privacy: 'Privacy policy',
+    terms: 'Terms of use',
+    appPolicies: 'App-specific policies',
+    rights: 'All rights reserved.',
+    distributed: 'Apps and games are distributed via Google Play.',
+    screenshots: 'Screenshots',
+    about: 'About',
+    whatItDoes: 'What it does',
+    questions: 'Questions',
+    appInfo: 'App info',
+    moreFrom: 'More from',
+    allSection: 'All',
+    privacyPolicy: 'Privacy policy',
+    readIt: 'Read it',
+    requestDeletion: 'Request deletion',
+    dataDeletionShort: 'Data deletion',
+    nameOnPlay: 'Name on Google Play',
+    previously: 'Previously listed as',
+    pkg: 'Package',
+    platform: 'Platform',
+    version: 'Version',
+    requires: 'Requires',
+    category: 'Category',
+    availableOnPlay: 'Available on Google Play',
+    notWorking: 'Something not working?',
+    supportLead: 'See the support page for help options.',
+    supportBtn: 'Support',
+    readInMs: 'Baca dalam Bahasa Melayu',
+    readInEn: 'Read in English',
+    appIcon: 'app icon',
+    forAndroid: 'for Android',
+    details: 'Details',
+  },
+  ms: {
+    nav: [['/apps/', 'Aplikasi'], ['/games/', 'Permainan'], ['/extensions/', 'Sambungan'], ['/support/', 'Sokongan'], ['/privacy/', 'Privasi']],
+    navAria: 'Navigasi utama',
+    contact: 'Hubungi',
+    skip: 'Langkau ke kandungan',
+    home: 'Utama',
+    apps: 'Aplikasi',
+    games: 'Permainan',
+    footerTagline: 'Membina aplikasi Android, permainan dan sambungan Chrome yang kecil dan fokus untuk memudahkan tugasan harian.',
+    products: 'Produk',
+    extensionsLink: 'Sambungan',
+    playDev: 'Halaman pembangun Google Play',
+    support: 'Sokongan',
+    help: 'Bantuan &amp; sokongan',
+    dataDeletion: 'Pemadaman data',
+    legal: 'Perundangan',
+    privacy: 'Dasar privasi',
+    terms: 'Terma penggunaan',
+    appPolicies: 'Dasar khusus aplikasi',
+    rights: 'Hak cipta terpelihara.',
+    distributed: 'Aplikasi dan permainan diedarkan melalui Google Play.',
+    screenshots: 'Tangkapan skrin',
+    about: 'Tentang',
+    whatItDoes: 'Apa yang ia buat',
+    questions: 'Soalan',
+    appInfo: 'Maklumat aplikasi',
+    moreFrom: 'Lagi daripada',
+    allSection: 'Semua',
+    privacyPolicy: 'Dasar privasi',
+    readIt: 'Baca',
+    requestDeletion: 'Minta pemadaman',
+    dataDeletionShort: 'Pemadaman data',
+    nameOnPlay: 'Nama di Google Play',
+    previously: 'Sebelum ini disenaraikan sebagai',
+    pkg: 'Pakej',
+    platform: 'Platform',
+    version: 'Versi',
+    requires: 'Memerlukan',
+    category: 'Kategori',
+    availableOnPlay: 'Tersedia di Google Play',
+    notWorking: 'Ada sesuatu yang tidak berfungsi?',
+    supportLead: 'Lihat halaman sokongan untuk pilihan bantuan.',
+    supportBtn: 'Sokongan',
+    readInMs: 'Baca dalam Bahasa Melayu',
+    readInEn: 'Baca dalam Bahasa Inggeris',
+    appIcon: 'ikon aplikasi',
+    forAndroid: 'untuk Android',
+    details: 'Butiran',
+  },
+};
+const t = lang => UI[lang] || UI.en;
 
 const ICON = {
   check: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -120,19 +251,28 @@ const ICON = {
   puzzle: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3.5a1.8 1.8 0 013.6 0V5h2.2A1.8 1.8 0 0114 6.8h1.3a1.8 1.8 0 010 3.6H14v2.4a1.8 1.8 0 01-1.8 1.8H10v1.3a1.8 1.8 0 01-3.6 0V14H4.8A1.8 1.8 0 013 12.2V9.8h1.3a1.8 1.8 0 000-3.6H3V4.8A1.8 1.8 0 014.8 3H7v.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
 };
 
-function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt, ogImageWidth = 1200, ogImageHeight = 630 }) {
+function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt, ogImageWidth = 1200, ogImageHeight = 630, lang = 'en', alternates }) {
   const canonical = `${DOMAIN}${canonicalPath}`;
   const ogImg = ogImage ? `${DOMAIN}${ogImage}` : OG_IMAGE;
+  const locale = lang === 'ms' ? 'ms_MY' : 'en_US';
+  const altLocale = lang === 'ms' ? 'en_US' : 'ms_MY';
+  const altLinks = (alternates || []).map(a =>
+    `  <link rel="alternate" hreflang="${a.lang}" href="${DOMAIN}${a.path}">`).join('\n');
+  const robots = noindex
+    ? 'noindex, follow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}">
-  <link rel="canonical" href="${canonical}">
+  <meta name="robots" content="${robots}">
+  <meta name="theme-color" content="#0f1720">
+  <link rel="canonical" href="${canonical}">${altLinks ? `\n${altLinks}` : ''}
   <meta property="og:site_name" content="${BRAND}">
+  <meta property="og:locale" content="${locale}">${(alternates || []).length ? `\n  <meta property="og:locale:alternate" content="${altLocale}">` : ''}
   <meta property="og:title" content="${esc(ogTitle || title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${ogType}">
@@ -146,6 +286,9 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${ogImg}">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/products/age-calculator/icon-512.png">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
   <link rel="stylesheet" href="/assets/styles.css">${jsonld ? `\n  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
   <!-- Google tag (gtag.js) — GA4 ${GA_ID} -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
@@ -158,25 +301,27 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
 </head>`;
 }
 
-function header(current) {
+function header(current, lang = 'en') {
+  const L = t(lang);
   return `<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">${L.skip}</a>
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="/" aria-label="${BRAND} home">
+      <a class="site-brand" href="/" aria-label="${BRAND} ${esc(L.home.toLowerCase())}">
         <img class="site-brand__mark" src="/assets/favicon.svg" alt="" width="30" height="30">
         <span class="site-brand__name">${BRAND}</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-${NAV.map(([href, label]) => `        <a href="${href}"${current === href ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
-        <a class="site-nav__cta" href="/contact/"${current === '/contact/' ? ' aria-current="page"' : ''}>Contact</a>
+      <nav class="site-nav" aria-label="${esc(L.navAria)}">
+${L.nav.map(([href, label]) => `        <a href="${href}"${current === href ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
+        <a class="site-nav__cta" href="/contact/"${current === '/contact/' ? ' aria-current="page"' : ''}>${L.contact}</a>
       </nav>
     </div>
   </header>
   <main id="main">`;
 }
 
-function footer() {
+function footer(lang = 'en') {
+  const L = t(lang);
   return `  </main>
   <footer class="site-footer">
     <div class="container site-footer__inner">
@@ -185,57 +330,92 @@ function footer() {
           <img class="site-brand__mark" src="/assets/favicon.svg" alt="" width="30" height="30">
           <span class="site-brand__name">${BRAND}</span>
         </a>
-        <p>${data.brand.positioning}. Building small, focused Android apps, games and Chrome extensions that simplify everyday tasks.</p>
+        <p>${data.brand.positioning}. ${L.footerTagline}</p>
       </div>
       <div class="site-footer__col">
-        <h3>Products</h3>
+        <h3>${L.products}</h3>
         <ul>
-          <li><a href="/apps/">Apps</a></li>
-          <li><a href="/games/">Games</a></li>
-          <li><a href="/extensions/">Extensions</a></li>
-          <li><a href="${data.brand.playDeveloperUrl}" rel="noopener">Google Play developer page</a></li>
+          <li><a href="/apps/">${L.apps}</a></li>
+          <li><a href="/games/">${L.games}</a></li>
+          <li><a href="/extensions/">${L.extensionsLink}</a></li>
+          <li><a href="${data.brand.playDeveloperUrl}" rel="noopener">${L.playDev}</a></li>
         </ul>
       </div>
       <div class="site-footer__col">
-        <h3>Support</h3>
+        <h3>${L.support}</h3>
         <ul>
-          <li><a href="/support/">Help &amp; support</a></li>
-          <li><a href="/data-deletion/">Data deletion</a></li>
-          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/support/">${L.help}</a></li>
+          <li><a href="/data-deletion/">${L.dataDeletion}</a></li>
+          <li><a href="/contact/">${L.contact}</a></li>
         </ul>
       </div>
       <div class="site-footer__col">
-        <h3>Legal</h3>
+        <h3>${L.legal}</h3>
         <ul>
-          <li><a href="/privacy/">Privacy policy</a></li>
-          <li><a href="/terms/">Terms of use</a></li>
-          <li><a href="/privacy/">App-specific policies</a></li>
+          <li><a href="/privacy/">${L.privacy}</a></li>
+          <li><a href="/terms/">${L.terms}</a></li>
+          <li><a href="/privacy/">${L.appPolicies}</a></li>
         </ul>
       </div>
     </div>
     <div class="container site-footer__legal">
-      <span>&copy; <span id="year">2026</span> ${BRAND}. All rights reserved.</span>
-      <span>Apps and games are distributed via Google Play.</span>
+      <span>&copy; <span id="year">2026</span> ${BRAND}. ${L.rights}</span>
+      <span>${L.distributed}</span>
     </div>
     <script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+    <script>
+  (function () {
+    function track(name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      var href = a.href, text = (a.textContent || '').trim().slice(0, 90);
+      if (href.indexOf('play.google.com') > -1) {
+        track('store_click', { store: 'google_play', product: (a.dataset && a.dataset.product) || '', package_id: (a.dataset && a.dataset.package) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('chromewebstore.google.com') > -1) {
+        track('store_click', { store: 'chrome_web_store', product: (a.dataset && a.dataset.product) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('mailto:') === 0) {
+        track('contact_click', { link_url: href });
+      } else if (/^https?:/.test(href) && href.indexOf(location.hostname) === -1) {
+        track('outbound_click', { link_text: text, link_url: href });
+      }
+    }, true);
+    document.addEventListener('toggle', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'DETAILS' && t.open) {
+        var s = t.querySelector('summary');
+        track('faq_open', { question: s ? (s.textContent || '').trim().slice(0, 120) : '' });
+      }
+    }, true);
+  })();
+    </script>
   </footer>
 </body>
 </html>`;
 }
 
-function storeButton(p, size = '') {
-  const cls = `btn btn--store${size ? ' ' + size : ''}`;
-  return `<a class="${cls}" href="${esc(p.playUrl)}" rel="noopener">${ICON.play} Google Play</a>`;
+/* Play links carry an Install Referrer value so a click can be attributed to
+   the page that produced it; store_click in GA4 measures the click itself. */
+function playHref(p) {
+  const ref = `utm_source=llcailabs.com&utm_medium=web&utm_campaign=${p.slug}`;
+  const sep = p.playUrl.includes('?') ? '&' : '?';
+  return `${p.playUrl}${sep}referrer=${encodeURIComponent(ref)}`;
 }
 
-function card(p, { withShot = false } = {}) {
+function storeButton(p, size = '') {
+  const cls = `btn btn--store${size ? ' ' + size : ''}`;
+  return `<a class="${cls}" href="${esc(playHref(p))}" rel="noopener" data-product="${esc(p.slug)}" data-package="${esc(p.packageId)}">${ICON.play} Google Play</a>`;
+}
+
+function card(p, { withShot = false, lang = 'en' } = {}) {
   const a = productAssets(p.slug);
   const cover = productScreens(p, a)[0];
-  const href = `/${p.section}/${p.slug}/`;
+  const L = t(lang);
+  const href = lang === 'ms' && p.ms ? `/ms/${p.section}/${p.slug}/` : `/${p.section}/${p.slug}/`;
   return `        <article class="card${withShot && cover ? ' card--media' : ''}">
-${withShot && cover ? `          <img class="card__shot" src="${cover.url}" alt="${esc(cover.alt)}"${cover.w ? ` width="${cover.w}" height="${cover.h}"` : ''} loading="lazy" decoding="async">` : ''}
+${withShot && cover ? `          <img class="card__shot" src="${webpOf(cover.url)}" alt="${esc(cover.alt)}"${cover.w ? ` width="${cover.w}" height="${cover.h}"` : ''} loading="lazy" decoding="async">` : ''}
           <div class="card__head">
-            <img class="card__icon" src="${a.icon}" alt="${esc(p.name)} app icon" width="54" height="54" loading="lazy" decoding="async">
+            <img class="card__icon" src="${a.iconCard}" alt="${esc(p.name)} app icon" width="54" height="54" loading="lazy" decoding="async">
             <div>
               <h3 class="card__title"><a href="${href}">${esc(p.name)}</a></h3>
               <span class="card__category">${esc(p.type)} &middot; ${esc(p.category)}</span>
@@ -244,7 +424,7 @@ ${withShot && cover ? `          <img class="card__shot" src="${cover.url}" alt=
           <p class="card__desc">${esc(p.tagline)}</p>
           <div class="card__actions">
             ${storeButton(p)}
-            <a class="btn btn--ghost" href="${href}">Details ${ICON.arrow}</a>
+            <a class="btn btn--ghost" href="${href}">${L.details} ${ICON.arrow}</a>
           </div>
         </article>`;
 }
@@ -266,7 +446,7 @@ const featured = ['age-calculator', 'scan2drive', 'number-merge']
 
 const heroShots = ['age-calculator', 'scan2drive', 'number-merge']
   .map(slug => productAssets(slug).shots[0]).filter(Boolean)
-  .map((src, i) => `          <img class="hero__shot" src="${src}" alt="Screenshot from a ${BRAND} app" ${i === 1 ? '' : 'loading="lazy" '}decoding="async">`).join('\n');
+  .map((src, i) => `          <img class="hero__shot" src="${webpOf(src)}" alt="Screenshot from a ${BRAND} app" ${i === 1 ? '' : 'loading="lazy" '}decoding="async">`).join('\n');
 
 const homeLd = {
   '@context': 'https://schema.org',
@@ -293,7 +473,7 @@ const homeLd = {
 
 out('index.html', `${head({
   title: `${BRAND} — Build. Create. Simplify.`,
-  description: 'Independent Android app and game studio. Nine apps and games on Google Play, plus Chrome extensions — small tools that keep your data on your device.',
+  description: `Independent Android app and game studio. ${liveApps.length + liveGames.length} apps and games on Google Play, plus Chrome extensions — small tools that keep your data on your device.`,
   canonicalPath: '/',
   ogTitle: `${BRAND} — Independent App & Game Studio`,
   jsonld: homeLd,
@@ -412,7 +592,7 @@ ${data.extensions.map(e => `          <article class="card">
             </div>
             <p class="card__desc">${e.slug === 'quickshot' ? 'Screenshot and annotate in the browser, without leaving the page.' : 'Switch your browser user agent when you need to test or preview a site.'}</p>
             <div class="card__actions">
-${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
+${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener" data-product="${esc(e.slug)}">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
               <a class="btn btn--ghost" href="${e.pageUrl}">Details ${ICON.arrow}</a>
             </div>
           </article>`).join('\n')}
@@ -423,10 +603,30 @@ ${footer()}`);
 
 /* ------------------------------------------------------------------- apps */
 function collectionPage({ section, title, lead, items, current, intro }) {
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${title} — ${BRAND}`,
+    url: `${DOMAIN}/${section}/`,
+    description: lead,
+    inLanguage: 'en',
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: items.length,
+      itemListElement: items.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: p.name,
+        url: `${DOMAIN}/${p.section}/${p.slug}/`,
+      })),
+    },
+  };
   return `${head({
     title: `${title} — ${BRAND}`,
     description: lead,
     canonicalPath: `/${section}/`,
+    ogTitle: `${title} — ${BRAND}`,
+    jsonld: ld,
   })}
 ${header(current)}
     <section class="page-header">
@@ -447,14 +647,30 @@ ${items.map(p => card(p, { withShot: true })).join('\n')}
 ${footer()}`;
 }
 
+const appsIntro = `        <p class="section__lead">Each app does one job on the phone, without an account and without a server of ours. If you already know what you need, start from the task:</p>
+        <ul class="features" style="margin-bottom:32px;">
+${[
+  ['/apps/scan2drive/', 'Scan a document', 'camera scan, crop, enhance, sign, OCR and PDF export in Scan Tools'],
+  ['/apps/mpos/', 'Sell from a stall or shop', 'offline point of sale with cart, payment method, receipts and a daily report in mPOS'],
+  ['/apps/snapledger/', 'Record a receipt', 'photograph a receipt and let on-device OCR fill in merchant, date and total in SnapLedger'],
+  ['/apps/age-calculator/', 'Work out an age or countdown', 'exact age in years, months and days, next birthday and family ages in My Days'],
+  ['/apps/uconverter/', 'Convert a unit or check BMI', 'length, weight, temperature, area, speed and BMI in uConverter'],
+  ['/apps/quick-qr-scanner/', 'Scan a QR code or barcode', 'camera or gallery scan with history kept on the device in Quick QR Scanner'],
+].map(([href, title, desc]) => `          <li>${ICON.check}<span><a href="${href}">${title}</a> — ${desc}.</span></li>`).join('\n')}
+        </ul>
+        <h2 class="section__title" style="font-size:1.125rem;">All apps</h2>`;
+
 out('apps/index.html', collectionPage({
   section: 'apps',
   title: 'Apps',
-  lead: `Nine Android releases, ${liveApps.length} of them everyday tools. Every app runs its core features on your device and links to its own privacy policy.`,
+  lead: `${liveApps.length + liveGames.length} Android releases, ${liveApps.length} of them everyday tools. Every app runs its core features on your device and links to its own privacy policy.`,
   items: liveApps,
   current: '/apps/',
-  intro: '',
+  intro: appsIntro,
 }));
+
+const gamesIntro = `        <p class="section__lead">Three puzzle games for short breaks — a two-minute round or a twenty-minute one, whichever you have. No timer pressure, no sign-in, no accounts.</p>
+        <h2 class="section__title" style="font-size:1.125rem;">All games</h2>`;
 
 out('games/index.html', collectionPage({
   section: 'games',
@@ -462,7 +678,7 @@ out('games/index.html', collectionPage({
   lead: `Three calm puzzle games — Sudoku, Block Puzzle and Number Merge. Short sessions, no pressure, no sign-in.`,
   items: liveGames,
   current: '/games/',
-  intro: '',
+  intro: gamesIntro,
 }));
 
 /* -------------------------------------------------------------- extensions */
@@ -491,7 +707,7 @@ ${data.extensions.map(e => `          <article class="card">
             </div>
             <p class="card__desc">${e.slug === 'quickshot' ? 'Capture a region of the page and annotate it before saving or sharing.' : 'Change the user agent your browser sends, for previewing or testing sites.'}</p>
             <div class="card__actions">
-${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
+${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener" data-product="${esc(e.slug)}">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
               <a class="btn btn--secondary" href="${e.pageUrl}">Product page ${ICON.arrow}</a>
               <a class="btn btn--ghost" href="${e.privacyUrl}">Privacy</a>
             </div>
@@ -646,9 +862,25 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: 'Contact' }])}
 ${footer()}`);
 
 /* ---------------------------------------------------------- product pages */
-function productPage(p) {
+/* Product pages exist in English for every release, and in Malay for the two
+   releases that carry translated copy in products.json (`ms` block). The Malay
+   page is a real page at /ms/…, not a query string, so both language versions
+   can be canonical for their own URL and cross-reference each other with
+   hreflang. */
+function productPage(p, lang = 'en') {
+  const L = t(lang);
+  const copy = (lang === 'ms' && p.ms) ? Object.assign({}, p, p.ms) : p;
   const a = productAssets(p.slug);
-  const path_ = `/${p.section}/${p.slug}/`;
+  const enPath = `/${p.section}/${p.slug}/`;
+  const path_ = (lang === 'ms' && p.ms) ? `/ms/${enPath.replace(/^\//, '')}` : enPath;
+  const alternates = p.ms ? [
+    { lang: 'en', path: enPath },
+    { lang: 'ms', path: `/ms/${enPath.replace(/^\//, '')}` },
+    { lang: 'x-default', path: enPath },
+  ] : undefined;
+  const langSwitch = p.ms ? (lang === 'ms'
+    ? `<a class="badge badge--lang" href="${enPath}" hreflang="en" lang="en">${UI.ms.readInEn}</a>`
+    : `<a class="badge badge--lang" href="/ms/${enPath.replace(/^\//, '')}" hreflang="ms" lang="ms">${UI.ms.readInMs}</a>`) : '';
   const screens = productScreens(p, a);
   const ld = {
     '@context': 'https://schema.org',
@@ -658,9 +890,11 @@ function productPage(p) {
         name: p.name,
         applicationCategory: p.applicationCategory || (p.type === 'Game' ? 'GameApplication' : 'UtilitiesApplication'),
         operatingSystem: 'Android',
+        softwareVersion: p.version || undefined,
+        inLanguage: lang === 'ms' ? 'ms' : 'en',
         url: `${DOMAIN}${path_}`,
         image: `${DOMAIN}${a.icon}`,
-        description: p.tagline,
+        description: copy.tagline,
         screenshot: screens.length ? screens.map(s => `${DOMAIN}${s.url}`) : undefined,
         publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -668,53 +902,59 @@ function productPage(p) {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
-          { '@type': 'ListItem', position: 2, name: p.section === 'apps' ? 'Apps' : 'Games', item: `${DOMAIN}/${p.section}/` },
+          { '@type': 'ListItem', position: 1, name: L.home, item: `${DOMAIN}/` },
+          { '@type': 'ListItem', position: 2, name: p.section === 'apps' ? L.apps : L.games, item: `${DOMAIN}/${p.section}/` },
           { '@type': 'ListItem', position: 3, name: p.name, item: `${DOMAIN}${path_}` },
         ],
       },
       {
         '@type': 'FAQPage',
-        mainEntity: p.faq.map(f => ({
+        mainEntity: copy.faq.map(f => ({
           '@type': 'Question',
           name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
+          acceptedAnswer: { '@type': 'Answer', text: plainText(f.a) },
         })),
       },
     ],
   };
-  const related = data.products.filter(x => x.slug !== p.slug && x.section === p.section).slice(0, 3);
+  // On a Malay page, prefer siblings that also have Malay copy so the visitor
+  // stays in the same language; the rest keep the catalogue order.
+  const pool = data.products.filter(x => x.slug !== p.slug && x.section === p.section);
+  const related = (lang === 'ms' ? [...pool].sort((x, y) => (y.ms ? 1 : 0) - (x.ms ? 1 : 0)) : pool).slice(0, 3);
 
   return `${head({
-    title: `${p.name} — ${p.type} for Android · ${BRAND}`,
-    description: clampText(`${p.tagline} ${p.intro}`, 158),
+    title: `${p.name} — ${copy.type} ${L.forAndroid} · ${BRAND}`,
+    description: copy.metaDescription || clampText(`${copy.tagline} ${copy.intro}`, 158),
     canonicalPath: path_,
     ogTitle: p.name,
     ogType: 'product',
     ogImage: p.ogImage,
-    ogImageAlt: p.ogImage ? `${p.name} — ${p.tagline}` : undefined,
+    ogImageAlt: p.ogImage ? `${p.name} — ${copy.tagline}` : undefined,
     ogImageWidth: p.ogImageWidth || undefined,
     ogImageHeight: p.ogImageHeight || undefined,
+    lang,
+    alternates,
     jsonld: ld,
   })}
-${header(`/${p.section}/`)}
+${header(`/${p.section}/`, lang)}
     <section class="product-hero">
       <div class="container">
-${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Apps' : 'Games', href: `/${p.section}/` }, { label: p.name }])}
+${breadcrumbs([{ label: L.home, href: '/' }, { label: p.section === 'apps' ? L.apps : L.games, href: `/${p.section}/` }, { label: p.name }])}
         <div class="product-hero__inner">
-          <img class="product-hero__icon" src="${a.icon}" alt="${esc(p.name)} app icon" width="132" height="132">
+          <img class="product-hero__icon" src="${a.iconHero}" alt="${esc(p.name)} ${L.appIcon}" width="132" height="132">
           <div class="product-hero__body">
             <h1>${esc(p.name)}</h1>
-            <p class="product-hero__tagline">${esc(p.tagline)}</p>
+            <p class="product-hero__tagline">${esc(copy.tagline)}</p>
             <div class="product-hero__meta">
-              <span class="badge badge--live">Available on Google Play</span>
-              <span>${esc(p.type)} &middot; ${esc(p.category)}</span>
-              <code>${esc(p.packageId)}</code>
+              <span class="badge badge--live">${L.availableOnPlay}</span>
+              <span>${esc(copy.type)} &middot; ${esc(copy.category)}</span>
+              <code>${esc(p.packageId)}</code>${langSwitch ? `
+              ${langSwitch}` : ''}
             </div>
           </div>
           <div class="product-hero__cta">
             ${storeButton(p, 'btn--lg')}
-            <a class="btn btn--secondary" href="${p.privacyUrl}">Privacy policy</a>
+            <a class="btn btn--secondary" href="${p.privacyUrl}">${L.privacyPolicy}</a>
           </div>
         </div>
       </div>
@@ -722,15 +962,15 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Ap
 ${p.banner ? `
     <section class="section section--tight product-banner-wrap">
       <div class="container">
-        <img class="product-banner" src="${p.banner}" alt="${esc(p.name)} — ${esc(p.tagline)}" width="${p.bannerWidth || 1600}" height="${p.bannerHeight || 900}" fetchpriority="high" decoding="async">
+        <img class="product-banner" src="${webpOf(p.banner)}" alt="${esc(p.name)} — ${esc(copy.tagline)}" width="${p.bannerWidth || 1600}" height="${p.bannerHeight || 900}" fetchpriority="high" decoding="async">
       </div>
     </section>
 ` : ''}${screens.length ? `
     <section class="section section--tight section--surface">
       <div class="container">
-        <h2 class="section__title" style="font-size:1.125rem;">Screenshots</h2>
+        <h2 class="section__title" style="font-size:1.125rem;">${L.screenshots}</h2>
         <div class="shots">
-${screens.map((s, i) => `          <img src="${s.url}" alt="${esc(s.alt)}"${s.w ? ` width="${s.w}" height="${s.h}"` : ''} loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
+${screens.map((s, i) => `          <img src="${webpOf(s.url)}" alt="${esc(s.alt)}"${s.w ? ` width="${s.w}" height="${s.h}"` : ''} loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
         </div>
       </div>
     </section>
@@ -739,36 +979,36 @@ ${screens.map((s, i) => `          <img src="${s.url}" alt="${esc(s.alt)}"${s.w 
       <div class="container">
         <div class="product-body">
           <div>
-            <h2 class="section__title">About ${esc(p.name)}</h2>
-            <p class="section__lead">${esc(p.intro)}</p>
-            <h2 class="section__title" style="margin-top:36px;">What it does</h2>
+            <h2 class="section__title">${L.about} ${esc(p.name)}</h2>
+            <p class="section__lead">${esc(copy.intro)}</p>
+            <h2 class="section__title" style="margin-top:36px;">${L.whatItDoes}</h2>
             <ul class="features">
-${p.features.map(f => `              <li>${ICON.check}<span>${esc(f)}</span></li>`).join('\n')}
+${copy.features.map(f => `              <li>${ICON.check}<span>${esc(f)}</span></li>`).join('\n')}
             </ul>
-            <h2 class="section__title" style="margin-top:40px;">Questions</h2>
+            <h2 class="section__title" style="margin-top:40px;">${L.questions}</h2>
             <div class="faq">
-${p.faq.map(f => `              <details>
+${copy.faq.map(f => `              <details>
                 <summary>${esc(f.q)}</summary>
-                <p>${esc(f.a)}</p>
+                <p>${richText(f.a)}</p>
               </details>`).join('\n')}
             </div>
           </div>
           <aside>
             <div class="aside-card">
-              <h3 class="aside-card__title">App info</h3>
+              <h3 class="aside-card__title">${L.appInfo}</h3>
               <ul class="app-info">
-                <li><strong>Name on Google Play</strong><span>${esc(p.name)}</span></li>
-${p.formerName ? `                <li><strong>Previously listed as</strong><span>${esc(p.formerName)}</span></li>\n` : ''}                <li><strong>Package</strong><span><code>${esc(p.packageId)}</code></span></li>
-                <li><strong>Platform</strong><span>Android</span></li>
-                <li><strong>Category</strong><span>${esc(p.category)}</span></li>
-                <li><strong>Privacy policy</strong><span><a href="${p.privacyUrl}">Read it</a></span></li>
-${p.dataDeletionUrl ? `                <li><strong>Data deletion</strong><span><a href="${p.dataDeletionUrl}">Request deletion</a></span></li>\n` : ''}              </ul>
+                <li><strong>${L.nameOnPlay}</strong><span>${esc(p.name)}</span></li>
+${p.formerName ? `                <li><strong>${L.previously}</strong><span>${esc(p.formerName)}</span></li>\n` : ''}                <li><strong>${L.pkg}</strong><span><code>${esc(p.packageId)}</code></span></li>
+                <li><strong>${L.platform}</strong><span>Android</span></li>
+${p.version ? `                <li><strong>${L.version}</strong><span>${esc(p.version)}</span></li>\n` : ''}${p.minAndroid ? `                <li><strong>${L.requires}</strong><span>${esc(p.minAndroid)}</span></li>\n` : ''}                <li><strong>${L.category}</strong><span>${esc(copy.category)}</span></li>
+                <li><strong>${L.privacyPolicy}</strong><span><a href="${p.privacyUrl}">${L.readIt}</a></span></li>
+${p.dataDeletionUrl ? `                <li><strong>${L.dataDeletionShort}</strong><span><a href="${p.dataDeletionUrl}">${L.requestDeletion}</a></span></li>\n` : ''}              </ul>
               <div style="margin-top:16px;">${storeButton(p)}</div>
             </div>
             <div class="cta-box" style="margin-top:16px;">
-              <p><strong>Something not working?</strong></p>
-              <p class="cta-box__lead">See the support page for help options.</p>
-              <a class="btn btn--secondary" href="/support/">Support ${ICON.arrow}</a>
+              <p><strong>${L.notWorking}</strong></p>
+              <p class="cta-box__lead">${L.supportLead}</p>
+              <a class="btn btn--secondary" href="/support/">${L.supportBtn} ${ICON.arrow}</a>
             </div>
           </aside>
         </div>
@@ -778,19 +1018,20 @@ ${p.dataDeletionUrl ? `                <li><strong>Data deletion</strong><span><
     <section class="section section--surface">
       <div class="container">
         <div class="section__head">
-          <div><h2 class="section__title">More from ${BRAND}</h2></div>
-          <a class="btn btn--secondary" href="/${p.section}/">All ${p.section}</a>
+          <div><h2 class="section__title">${L.moreFrom} ${BRAND}</h2></div>
+          <a class="btn btn--secondary" href="/${p.section}/">${L.allSection} ${(p.section === 'apps' ? L.apps : L.games).toLowerCase()}</a>
         </div>
         <div class="cards">
-${related.map(r => card(r)).join('\n')}
+${related.map(r => card(r, { lang })).join('\n')}
         </div>
       </div>
     </section>
-${footer()}`;
+${footer(lang)}`;
 }
 
 for (const p of data.products) {
-  out(`/${p.section}/${p.slug}/index.html`.replace(/^\//, ''), productPage(p));
+  out(`${p.section}/${p.slug}/index.html`, productPage(p));
+  if (p.ms) out(`ms/${p.section}/${p.slug}/index.html`, productPage(p, 'ms'));
 }
 
 /* -------------------------------------------------- unpublished: water-sort */
@@ -892,6 +1133,7 @@ function legacyHeadFix() {
     'support/index.html', 'data-deletion/index.html', 'contact/index.html',
     'apps/water-sort/index.html',
     ...data.products.map(p => `${p.section}/${p.slug}/index.html`),
+    ...data.products.filter(p => p.ms).map(p => `ms/${p.section}/${p.slug}/index.html`),
   ]);
   const files = [];
   (function walk(dir) {
@@ -958,6 +1200,7 @@ function sitemap() {
     '/', '/apps/', '/games/', '/extensions/', '/support/', '/data-deletion/', '/contact/',
     '/privacy/', '/terms/', '/calendars/',
     ...data.products.map(p => `/${p.section}/${p.slug}/`),
+    ...data.products.filter(p => p.ms).map(p => `/ms/${p.section}/${p.slug}/`),
     '/quickshot/', '/quickshot/about.html', '/quickshot/support.html', '/quickshot/privacy-policy.html',
     '/chrome-extensions/user-agent-switcher/', '/support/ua-switcher/', '/privacy/ua-switcher/',
     '/apps/mathnova/privacy/',
@@ -976,6 +1219,125 @@ ${body}
 `;
 }
 out('sitemap.xml', sitemap());
+
+/* ------------------------------------------- robots.txt, llms.txt (GEO) */
+/* Search crawlers and AI answer engines are both welcome: the whole site is
+   public product documentation and is safe to index, quote and cite. */
+out('robots.txt', `User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: ${DOMAIN}/sitemap.xml
+`);
+
+const storeLine = p => `- [${p.name}](${DOMAIN}/${p.section}/${p.slug}/) — ${p.type}, ${p.category}. ${p.tagline} Google Play: ${p.playUrl}`;
+
+out('llms.txt', `# ${BRAND}
+
+> ${data.brand.positioning}. ${data.brand.tagline} Android apps, games and Chrome extensions whose core features run on the device, with no account required. ${liveApps.length + liveGames.length} Android releases on Google Play: ${liveApps.length} everyday tools and ${liveGames.length} puzzle games, plus ${data.extensions.length} Chrome extensions.
+
+## Key facts
+
+- Studio: ${BRAND} (${data.brand.positioning}), contact ${CONTACT.supportEmail}
+- ${liveApps.length} Android apps: ${liveApps.map(p => p.name).join(', ')}
+- ${liveGames.length} Android games: ${liveGames.map(p => p.name).join(', ')}
+- ${data.extensions.length} Chrome extensions: ${data.extensions.map(e => e.name).join(', ')}
+- None of the apps require registration or sign-in for their main features
+- Core features work on-device; each product page links to its own privacy policy
+- Monetisation: advertising (AdMob). There are no subscriptions on the published products
+- Google Play developer page: ${data.brand.playDeveloperUrl}
+
+## Apps
+
+${liveApps.map(storeLine).join('\n')}
+
+## Games
+
+${liveGames.map(storeLine).join('\n')}
+
+## Chrome extensions
+
+${data.extensions.map(e => `- [${e.name}](${DOMAIN}${e.pageUrl}) — ${e.storeUrl ? `Chrome Web Store: ${e.storeUrl}` : 'Chrome Web Store listing pending'}`).join('\n')}
+
+## Pages
+
+- [Home](${DOMAIN}/)
+- [Apps](${DOMAIN}/apps/)
+- [Games](${DOMAIN}/games/)
+- [Extensions](${DOMAIN}/extensions/)
+- [Support](${DOMAIN}/support/)
+- [Privacy](${DOMAIN}/privacy/)
+- [Terms](${DOMAIN}/terms/)
+- [Full product detail for retrieval](${DOMAIN}/llms-full.txt)
+- [Sitemap](${DOMAIN}/sitemap.xml)
+`);
+
+out('llms-full.txt', `# ${BRAND} — full product reference
+
+${data.brand.positioning}. ${data.brand.tagline}
+Contact: ${CONTACT.supportEmail}
+Google Play developer page: ${data.brand.playDeveloperUrl}
+This file is generated from products.json and mirrors the public product pages at ${DOMAIN}.
+
+${data.products.map(p => `## ${p.name}
+
+- Type: ${p.type} (${p.category})
+- Page: ${DOMAIN}/${p.section}/${p.slug}/
+- Google Play: ${p.playUrl}
+- Package: ${p.packageId}
+- Price: free, ad-supported
+- Privacy policy: ${DOMAIN}${p.privacyUrl}
+- Summary: ${p.tagline}
+- Details: ${p.intro}
+- Features:
+${p.features.map(f => `  - ${f}`).join('\n')}
+- Questions:
+${p.faq.map(f => `  - Q: ${f.q}\n    A: ${f.a}`).join('\n')}
+`).join('\n')}
+
+## Chrome extensions
+
+${data.extensions.map(e => `### ${e.name}
+
+- Page: ${DOMAIN}${e.pageUrl}
+- Chrome Web Store: ${e.storeUrl || 'pending'}
+- Privacy: ${DOMAIN}${e.privacyUrl}
+`).join('\n')}`);
 
 /* ------------------------------------------------------------------ run */
 const touched = CHECK ? 0 : legacyHeadFix();

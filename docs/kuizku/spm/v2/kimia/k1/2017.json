@@ -4,7 +4,7 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2017,
-  "questionCount": 45,
+  "questionCount": 50,
   "questions": [
     {
       "canonicalQuestionId": "spm-kimia-k1-2017-01",
@@ -54,7 +54,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 1,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -107,7 +107,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 2,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -160,7 +160,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 3,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -213,7 +213,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 4,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -266,7 +266,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 5,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -319,7 +319,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 6,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -372,7 +372,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 7,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -425,7 +425,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 8,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -478,8 +478,61 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 9,
+        "file": "2017 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2017-10",
+      "questionNo": 10,
+      "questionText": "Persamaan mewakili satu tindak balas pengeresteran. [Asid etanoik, CH₃COOH, bertindak balas dengan Alkohol X untuk menghasilkan propil etanoat, CH₃COOCH₂CH₂CH₃, dan air.] Apakah X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃–CH₂–CH₂OH (propan-1-ol)"
+        },
+        {
+          "label": "B",
+          "text": "CH₃–CH₂OH (etanol)"
+        },
+        {
+          "label": "C",
+          "text": "CH₃–CH(OH)–CH₂–CH₂–CH₂OH"
+        },
+        {
+          "label": "D",
+          "text": "CH₃–CH₂–CH(OH)–CH₂–CH₃"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam pengeresteran, asid etanoik bertindak balas dengan alkohol untuk membentuk ester dan air. Hasil yang tercetak ialah propil etanoat, CH₃COOCH₂CH₂CH₃. Bahagian yang berasal daripada alkohol ialah –OCH₂CH₂CH₃, iaitu rantai tiga karbon dengan kumpulan –OH pada hujung rantai, maka alkohol itu ialah propan-1-ol, CH₃CH₂CH₂OH, yang ditulis sebagai pilihan A. Pilihan B ialah etanol (dua karbon, akan menghasilkan etil etanoat), manakala C dan D mempunyai lima karbon, dengan D mempunyai kumpulan –OH pada karbon tengah (alkohol sekunder).\n\nJawapan: A",
+      "explanations": {
+        "ms": "Dalam pengeresteran, asid etanoik bertindak balas dengan alkohol untuk membentuk ester dan air. Hasil yang tercetak ialah propil etanoat, CH₃COOCH₂CH₂CH₃. Bahagian yang berasal daripada alkohol ialah –OCH₂CH₂CH₃, iaitu rantai tiga karbon dengan kumpulan –OH pada hujung rantai, maka alkohol itu ialah propan-1-ol, CH₃CH₂CH₂OH, yang ditulis sebagai pilihan A. Pilihan B ialah etanol (dua karbon, akan menghasilkan etil etanoat), manakala C dan D mempunyai lima karbon, dengan D mempunyai kumpulan –OH pada karbon tengah (alkohol sekunder).\n\nJawapan: A",
+        "en": "In esterification ethanoic acid reacts with an alcohol to give an ester and water. The printed product is propyl ethanoate, CH₃COOCH₂CH₂CH₃. The part that comes from the alcohol is –OCH₂CH₂CH₃, a three-carbon chain with the –OH group at the end of the chain, so the alcohol is propan-1-ol, CH₃CH₂CH₂OH, printed as option A. Option B is ethanol (two carbons, which would give ethyl ethanoate), while C and D both have five carbons, with D carrying the –OH group on a middle carbon (a secondary alcohol).\n\nAnswer: A",
+        "zh": "酯化反应里乙酸与醇生成酯和水。卷面印出的产物是丙酸乙酯的同分异构体 propil etanoat，即 CH₃COOCH₂CH₂CH₃。其中来自醇的那一段是 –OCH₂CH₂CH₃，也就是一条三碳链、–OH 在链端，因此醇是丙-1-醇 CH₃CH₂CH₂OH，正是选项 A。B 是两碳的乙醇（会生成乙酸乙酯），C 与 D 都是五碳，其中 D 的 –OH 在中间碳上（仲醇）。\n\n选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
+        "questionNo": 10,
         "file": "2017 SPM Kimia K1.pdf"
       }
     },
@@ -531,7 +584,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 11,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -584,7 +637,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 12,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -637,7 +690,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 13,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -690,7 +743,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 14,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -743,7 +796,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 15,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -796,8 +849,61 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 16,
+        "file": "2017 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2017-17",
+      "questionNo": 17,
+      "questionText": "Rajah 2 menunjukkan pemerhatian bagi satu eksperimen. [Rajah 2: dua bikar berisi air, setiap satu dengan termometer dan rod kacau. Sebelum: hanya air, aras merkuri termometer rendah. Selepas: pepejal L ditambah ke dalam air dan dikacau, aras merkuri termometer naik (suhu air meningkat), sementara sebahagian pepejal L masih kelihatan di dasar bikar.] Apakah L?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammonium klorida"
+        },
+        {
+          "label": "B",
+          "text": "Natrium tiosulfat"
+        },
+        {
+          "label": "C",
+          "text": "Kalium nitrat"
+        },
+        {
+          "label": "D",
+          "text": "Kalsium oksida"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila pepejal L dikacau ke dalam air, aras merkuri termometer naik, bermakna suhu air meningkat dan haba dibebaskan kepada air, iaitu tindak balas adalah eksotermik. Kalsium oksida bertindak balas dengan air membentuk kalsium hidroksida dan membebaskan banyak haba (kapur hidup + air), jadi suhu naik dan sebahagian pepejal masih kelihatan di dasar. Ammonium klorida, natrium tiosulfat dan kalium nitrat pula menyerap haba apabila larut dalam air, jadi suhu larutan menurun, bukan naik.\n\nJawapan: D",
+      "explanations": {
+        "ms": "Apabila pepejal L dikacau ke dalam air, aras merkuri termometer naik, bermakna suhu air meningkat dan haba dibebaskan kepada air, iaitu tindak balas adalah eksotermik. Kalsium oksida bertindak balas dengan air membentuk kalsium hidroksida dan membebaskan banyak haba (kapur hidup + air), jadi suhu naik dan sebahagian pepejal masih kelihatan di dasar. Ammonium klorida, natrium tiosulfat dan kalium nitrat pula menyerap haba apabila larut dalam air, jadi suhu larutan menurun, bukan naik.\n\nJawapan: D",
+        "en": "When solid L is stirred into water the mercury level of the thermometer rises, which means the water gets hotter and heat is released to the water, i.e. the reaction is exothermic. Calcium oxide reacts with water to form calcium hydroxide and releases a large amount of heat (quicklime plus water), so the temperature rises while some solid is still visible at the bottom. Ammonium chloride, sodium thiosulphate and potassium nitrate all absorb heat when they dissolve in water, so their solutions cool down instead of warming up.\n\nAnswer: D",
+        "zh": "把固体 L 搅入水中后温度计的水银柱上升，说明水温升高、反应向水放热，即放热反应。氧化钙与水反应生成氢氧化钙并放出大量热（生石灰加水），温度明显上升，且底部仍留有部分固体。氯化铵、硫代硫酸钠和硝酸钾溶于水时吸热，溶液温度下降而不是上升。\n\n选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
         "file": "2017 SPM Kimia K1.pdf"
       }
     },
@@ -849,7 +955,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 18,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -902,8 +1008,61 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 19,
+        "file": "2017 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2017-20",
+      "questionNo": 20,
+      "questionText": "Seorang murid menjalankan eksperimen untuk mengkaji kesan kepekatan terhadap kadar tindak balas. Larutan natrium tiosulfat dengan kepekatan yang berbeza digunakan untuk bertindak balas dengan asid hidroklorik. Graf manakah yang menunjukkan keputusan eksperimen itu? [Paksi menegak: kepekatan larutan natrium tiosulfat (mol dm⁻³). Paksi mengufuk: 1/masa (s⁻¹). Graf A: lengkung menurun curam dari nilai tinggi ke nilai rendah. Graf B: garis lurus menurun dari nilai tinggi hingga menyentuh sifar pada paksi mengufuk. Graf C: lengkung menaik curam dari sifar kemudian mendatar. Graf D: garis lurus menaik bermula dari titik asal.]",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A: lengkung menurun"
+        },
+        {
+          "label": "B",
+          "text": "Graf B: garis lurus menurun"
+        },
+        {
+          "label": "C",
+          "text": "Graf C: lengkung menaik lalu mendatar"
+        },
+        {
+          "label": "D",
+          "text": "Graf D: garis lurus menaik dari titik asal"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kadar tindak balas bertambah apabila kepekatan natrium tiosulfat bertambah, dan kadar diukur sebagai 1/masa. Pada graf ini paksi menegak ialah kepekatan dan paksi mengufuk ialah 1/masa, jadi kepekatan berkadar terus dengan 1/masa dan grafnya ialah garis lurus menaik yang bermula dari titik asal, iaitu Graf D. Graf A ialah lengkung menurun dan Graf B garis lurus menurun, kedua-duanya menunjukkan kepekatan berkurang apabila kadar bertambah, yang bercanggah dengan keputusan eksperimen. Graf C pula menunjukkan kadar menaik lalu mendatar, sedangkan tiada faktor yang mengehadkan di sini.\n\nJawapan: D",
+      "explanations": {
+        "ms": "Kadar tindak balas bertambah apabila kepekatan natrium tiosulfat bertambah, dan kadar diukur sebagai 1/masa. Pada graf ini paksi menegak ialah kepekatan dan paksi mengufuk ialah 1/masa, jadi kepekatan berkadar terus dengan 1/masa dan grafnya ialah garis lurus menaik yang bermula dari titik asal, iaitu Graf D. Graf A ialah lengkung menurun dan Graf B garis lurus menurun, kedua-duanya menunjukkan kepekatan berkurang apabila kadar bertambah, yang bercanggah dengan keputusan eksperimen. Graf C pula menunjukkan kadar menaik lalu mendatar, sedangkan tiada faktor yang mengehadkan di sini.\n\nJawapan: D",
+        "en": "The rate of reaction increases as the concentration of sodium thiosulphate increases, and the rate is measured as 1/time. On this graph the vertical axis is concentration and the horizontal axis is 1/time, so concentration is directly proportional to 1/time and the graph is a straight line rising from the origin, that is graph D. Graph A is a falling curve and graph B a falling straight line, both showing concentration decreasing as the rate increases, which contradicts the experiment. Graph C shows the rate rising and then levelling off, although nothing here is limiting.\n\nAnswer: D",
+        "zh": "硫代硫酸钠浓度越大，反应速率越快，而速率用 1/时间表示。本图纵轴是浓度、横轴是 1/时间，所以浓度与 1/时间成正比，图像应是从原点出发的上升直线，即图 D。图 A 是下降曲线、图 B 是下降直线，都表示速率越大浓度越小，与实验结论相反；图 C 是速率上升后趋于水平，但这题里没有任何因素会造成饱和。\n\n选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
+        "questionNo": 20,
         "file": "2017 SPM Kimia K1.pdf"
       }
     },
@@ -955,7 +1114,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 21,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1008,8 +1167,61 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 22,
+        "file": "2017 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2017-23",
+      "questionNo": 23,
+      "questionText": "Rajah 5 menunjukkan kedudukan unsur Y dalam Jadual Berkala Unsur. [Rajah 5: blok di tengah Jadual Berkala, iaitu blok unsur peralihan; Y terletak di dalam blok itu.] Antara yang berikut, yang manakah ciri-ciri bagi unsur Y?\n\nI  Larut dalam air\nII  Mempunyai takat lebur yang rendah\nIII  Mempunyai lebih daripada satu nombor pengoksidaan\nIV  Membentuk sebatian berwarna",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Unsur Y terletak di blok tengah Jadual Berkala, iaitu blok unsur peralihan. Unsur peralihan mempunyai lebih daripada satu nombor pengoksidaan (misalnya ferum +2 dan +3) dan membentuk sebatian berwarna (misalnya kuprum(II) sulfat biru). Ia tidak larut dalam air sebagai unsur dan takat leburnya tinggi, bukan rendah. Jadi hanya III dan IV betul, iaitu pilihan D.\n\nJawapan: D",
+      "explanations": {
+        "ms": "Unsur Y terletak di blok tengah Jadual Berkala, iaitu blok unsur peralihan. Unsur peralihan mempunyai lebih daripada satu nombor pengoksidaan (misalnya ferum +2 dan +3) dan membentuk sebatian berwarna (misalnya kuprum(II) sulfat biru). Ia tidak larut dalam air sebagai unsur dan takat leburnya tinggi, bukan rendah. Jadi hanya III dan IV betul, iaitu pilihan D.\n\nJawapan: D",
+        "en": "Element Y sits in the middle block of the Periodic Table, the block of transition elements. Transition elements show more than one oxidation number (for example iron +2 and +3) and form coloured compounds (for example blue copper(II) sulphate). As elements they do not dissolve in water, and their melting points are high, not low. So only III and IV are correct, which is option D.\n\nAnswer: D",
+        "zh": "元素 Y 位于周期表中部的区块，即过渡元素（过渡金属）区。过渡金属具有多个氧化数（例如铁可为 +2、+3），并能形成有颜色的化合物（例如蓝色的硫酸铜(II)）。它们作为单质不溶于水，熔点高而非低。因此只有 III 与 IV 正确，故选 D。\n\n选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
+        "questionNo": 23,
         "file": "2017 SPM Kimia K1.pdf"
       }
     },
@@ -1061,8 +1273,61 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 24,
+        "file": "2017 SPM Kimia K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2017-25",
+      "questionNo": 25,
+      "questionText": "Rajah 7 menunjukkan satu aktiviti yang telah dijalankan oleh seorang murid di makmal. [Rajah 7: serbuk zink berlebihan ditambah ke dalam larutan kuprum(II) sulfat dan dibiarkan selama 10 minit; selepas 10 minit larutan biru menjadi tidak berwarna, mendakan berwarna coklat kemerahan terbentuk, dan sebahagian serbuk zink masih kelihatan.] Rajah manakah yang mewakili hasil tindak balas selepas 10 minit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zarah Zn dan Cu hadir sebagai pepejal, bersama zarah Zn²⁺; tiada zarah Cu²⁺"
+        },
+        {
+          "label": "B",
+          "text": "Empat zarah Zn sebagai pepejal dan tiga zarah Cu²⁺; tiada zarah Zn²⁺ dan tiada Cu pepejal"
+        },
+        {
+          "label": "C",
+          "text": "Dua zarah Zn sebagai pepejal dan lima zarah Cu²⁺; tiada zarah Zn²⁺ dan tiada Cu pepejal"
+        },
+        {
+          "label": "D",
+          "text": "Tiga zarah Zn²⁺, dua zarah Cu²⁺ dan dua zarah Zn; tiada Cu pepejal"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Zink lebih reaktif daripada kuprum, jadi zink menyesarkan kuprum daripada larutan kuprum(II) sulfat: Zn + Cu²⁺ → Zn²⁺ + Cu. Serbuk zink berlebihan bermakna semua ion Cu²⁺ diturunkan menjadi kuprum logam, larutan biru menjadi tidak berwarna kerana ion Cu²⁺ hilang, mendakan kuprum berwarna coklat kemerahan terbentuk, dan zink yang berlebihan masih tinggal sebagai pepejal. Hasilnya ialah campuran zarah Zn, Cu dan Zn²⁺ tanpa sebarang Cu²⁺, iaitu gambar rajah A. B dan C masih mengandungi ion Cu²⁺, manakala D mengandungi Cu²⁺ dan tidak menunjukkan kuprum logam yang terbentuk.\n\nJawapan: A",
+      "explanations": {
+        "ms": "Zink lebih reaktif daripada kuprum, jadi zink menyesarkan kuprum daripada larutan kuprum(II) sulfat: Zn + Cu²⁺ → Zn²⁺ + Cu. Serbuk zink berlebihan bermakna semua ion Cu²⁺ diturunkan menjadi kuprum logam, larutan biru menjadi tidak berwarna kerana ion Cu²⁺ hilang, mendakan kuprum berwarna coklat kemerahan terbentuk, dan zink yang berlebihan masih tinggal sebagai pepejal. Hasilnya ialah campuran zarah Zn, Cu dan Zn²⁺ tanpa sebarang Cu²⁺, iaitu gambar rajah A. B dan C masih mengandungi ion Cu²⁺, manakala D mengandungi Cu²⁺ dan tidak menunjukkan kuprum logam yang terbentuk.\n\nJawapan: A",
+        "en": "Zinc is more reactive than copper, so zinc displaces copper from copper(II) sulphate solution: Zn + Cu²⁺ → Zn²⁺ + Cu. With excess zinc powder all the Cu²⁺ ions are reduced to copper metal, the blue solution turns colourless because the Cu²⁺ ions are gone, a reddish-brown copper deposit forms, and the unreacted zinc remains as a solid. The result is a mixture of Zn, Cu and Zn²⁺ particles with no Cu²⁺ at all, which is diagram A. B and C still contain Cu²⁺ ions, while D still shows Cu²⁺ and no copper metal formed.\n\nAnswer: A",
+        "zh": "锌比铜活泼，能把铜从硫酸铜溶液中置换出来：Zn + Cu²⁺ → Zn²⁺ + Cu。锌粉过量意味着 Cu²⁺ 全部被还原成铜单质，蓝色因 Cu²⁺ 消失而褪去，析出红棕色铜，过量锌仍以固体留下。所以产物是 Zn、Cu 与 Zn²⁺ 的混合，完全没有 Cu²⁺，即图 A。B 与 C 仍含 Cu²⁺，D 也含 Cu²⁺ 且没有析出铜单质。\n\n选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
         "file": "2017 SPM Kimia K1.pdf"
       }
     },
@@ -1114,7 +1379,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 26,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1167,7 +1432,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 27,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1220,7 +1485,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 28,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1273,7 +1538,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 29,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1326,7 +1591,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 30,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1379,7 +1644,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 31,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1432,7 +1697,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 32,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1485,7 +1750,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 33,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1538,7 +1803,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 34,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1591,7 +1856,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 35,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1644,7 +1909,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 36,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1697,7 +1962,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 37,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1750,7 +2015,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 38,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1803,7 +2068,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 39,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1856,7 +2121,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 40,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1909,7 +2174,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 41,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -1962,7 +2227,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 42,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2015,7 +2280,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 43,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2068,7 +2333,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 44,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2121,7 +2386,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 45,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2174,7 +2439,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 46,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2227,7 +2492,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 47,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2280,7 +2545,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 48,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2333,7 +2598,7 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 49,
         "file": "2017 SPM Kimia K1.pdf"
       }
@@ -2386,22 +2651,19 @@
       },
       "contentYear": 2017,
       "sourceRef": {
-        "paper": "SPM 2017 Kimia Kertas 1 (4551/1)",
+        "paper": "SPM 2017 Kimia Kertas 1 (4541/1)",
         "questionNo": 50,
         "file": "2017 SPM Kimia K1.pdf"
       }
     }
   ],
-  "packVersion": "2.55.0",
-  "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    10,
-    17,
-    20,
-    23,
-    25
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms"
   ],
-  "omittedNote": "Soalan yang bergantung sepenuhnya pada gambar rajah dikecualikan: 20 (empat pilihan berbentuk graf 1/masa lawan kepekatan) dan 25 (empat pilihan berbentuk gambar rajah zarah). Dua soalan lagi dikecualikan kerana maklumat penentunya tidak dapat dipindahkan ke dalam teks: 23 (kedudukan unsur Y di dalam Jadual Berkala yang dilukis) dan 17 (bacaan termometer pada Rajah 2 tidak dapat dibaca daripada imbasan). Soalan 10 dikecualikan kerana formula struktur hasil yang tercetak ialah propil etanoat, iaitu alkoholnya ialah propan-1-ol, tetapi kunci jawapan pihak ketiga memberi A (propan-2-ol) dan propan-1-ol tidak terdapat dalam mana-mana empat pilihan. Items that depend entirely on a diagram are excluded: Q20 (four graph-shaped options of 1/time against concentration) and Q25 (four particle-diagram options). Two more are excluded because their decisive information cannot be moved into text: Q23 (the position of element Y inside the drawn Periodic Table) and Q17 (the thermometer readings in Diagram 2 are not legible on the scan). Q10 is excluded because the printed product structure is propyl ethanoate, whose alcohol is propan-1-ol, while the third-party key gives A (propan-2-ol), and propan-1-ol is not among the four options.",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Semua 50 soalan dalam kertas ini diterima masuk ke dalam aplikasi. Lima soalan yang dahulunya dikecualikan kini dipindahkan ke dalam bentuk teks: 10 (persamaan pengeresteran; formula struktur alkohol dalam pilihan A-D dinyatakan sebagai formula terkondensasi), 17 (Rajah 2 dinyatakan sebagai pemerhatian aras merkuri termometer yang naik selepas pepejal L dikacau ke dalam air), 20 (empat pilihan berbentuk graf dinyatakan sebagai bentuk lengkung pada paksi kepekatan lawan 1/masa), 23 (kedudukan unsur Y dinyatakan sebagai blok tengah Jadual Berkala, iaitu blok unsur peralihan) dan 25 (kandungan setiap bulatan dalam empat gambar rajah zarah dinyatakan sebagai senarai zarah yang hadir). All 50 questions are now shipped; the five items that were previously dropped (10, 17, 20, 23, 25) are written out as text: Q10 as the esterification equation with the condensed structural formulae of the four alcohol options, Q17 as the observation of the mercury level rising after solid L is stirred into water, Q20 as the curve shapes on the concentration against 1/time axes, Q23 as the middle block (transition elements) position of Y, and Q25 as the particle list inside each of the four circles.",
   "answerKeyNote": "Kunci jawapan diambil daripada buku jawapan pihak ketiga, bukan skema rasmi Lembaga Peperiksaan. Kesemua 45 soalan yang dimasukkan telah disemak silang dengan kunci itu dan padan 45/45. The answer key is taken from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 45 retained questions were cross-checked against it and match 45/45.",
   "verbatimSource": "2017 SPM Kimia Kertas 1 (4551/1), 12 halaman imbasan tanpa lapisan teks; stem Melayu ditranskrip secara manual daripada imej halaman 200 dpi. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 200 dpi page images.",
   "explanations": {

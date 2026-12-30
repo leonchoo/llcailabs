@@ -100,13 +100,27 @@
       "status": "live",
       "tagline": "Birthdays, countdowns, family ages and date maths in one app.",
       "intro": "My Days keeps track of the dates that matter: your age and next birthday, the days you are counting down to, family birthdays, holiday calendars and date differences.",
+      "version": "0.4.2",
+      "minAndroid": "Android 7.0 or later",
+      "metaDescription": "Your exact age, the countdown to the next birthday, family birthdays with photos or emoji, and important days that repeat every year — one Android app.",
       "features": [
         "Exact age from your date of birth, in years and days",
-        "Next-birthday countdown and a saved birthday for quick access",
-        "Important days — birthdays, anniversaries, trips, exams, holidays and custom events — with countdowns",
+        "Next-birthday countdown, with a birthday card on the home screen that shows the avatar and the days left",
+        "My Days — birthdays, anniversaries, trips, exams, holidays and custom events, each with a countdown",
+        "Repeat every year, so yearly dates roll forward on their own instead of being re-entered",
+        "Photos or emoji for My Days entries, important days and family members — from your gallery or straight from your keyboard",
+        "Make the Important Days card your own: background, text colour and text outline",
         "Family list with birthdays, ages, countdowns and notes",
-        "Calendar view with ICS calendar URL import and public holiday calendars",
+        "Calendar with day, week, month and agenda views, ICS calendar URL import and public holiday calendars",
         "Date calculator for the difference between two dates"
+      ],
+      "screens": [
+        { "file": "shot-1.png", "alt": "My Days home screen: the Important Days card showing New Year's Eve with 1 day left, then the next countdowns" },
+        { "file": "shot-2.png", "alt": "My Days list with emoji avatars, dates and yearly countdowns" },
+        { "file": "shot-3.png", "alt": "Editing a day: category chips and the Repeat every year switch" },
+        { "file": "shot-4.png", "alt": "December 2026 in calendar month view with marked days" },
+        { "file": "shot-5.png", "alt": "Agenda view listing the next marked days" },
+        { "file": "shot-6.png", "alt": "Theme style palettes in Settings" }
       ],
       "privacyUrl": "/agecalculator/privacy-policy.html",
       "supportUrl": "/support/",
@@ -118,11 +132,19 @@
         },
         {
           "q": "Does My Days show advertising?",
-          "a": "The app's own privacy policy documents its advertising behaviour. Advertising is off by default and can be enabled in Settings; see the privacy policy for the current details."
+          "a": "Out of the box the app shows one small promo card of its own, labelled <em>Ad</em>, and does not contact Google's ad network. If you turn on <em>Settings → Privacy consent</em>, Google AdMob may serve third-party ads in that slot instead. You can switch it back off at any time; the privacy policy has the details."
         },
         {
           "q": "Where are the dates I enter stored?",
           "a": "On your device. See the privacy policy for what is stored and how to remove it."
+        },
+        {
+          "q": "Can I add a photo or an emoji to a birthday or an important day?",
+          "a": "Yes. Family members, My Days entries and important days each take a photo from your gallery or an emoji you type. A photo takes priority when both are set."
+        },
+        {
+          "q": "Do yearly dates roll over on their own?",
+          "a": "Yes. Turn on <em>Repeat every year</em> and the entry moves to its next date once the current one passes, which suits birthdays, anniversaries and festivals."
         }
       ]
     },
@@ -298,6 +320,91 @@
       ]
     },
     {
+      "slug": "kuizku",
+      "section": "apps",
+      "type": "App",
+      "category": "Education",
+      "name": "KuizKu",
+      "packageId": "com.llcailabs.kuizku",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.llcailabs.kuizku",
+      "status": "live",
+      "tagline": "Practise school subjects, prepare for exams, and track your learning progress.",
+      "intro": "KuizKu is a study app for primary and secondary school learners in Malaysia. Pick a subject and level, practise from the published question bank, sit a timed mock exam, then review each answer with its explanation and see where your accuracy is slipping. Core practice runs on your device and needs no account.",
+      "applicationCategory": "EducationalApplication",
+      "minAndroid": "Android 7.0 or later",
+      "banner": "/assets/products/kuizku/banner-kuizku.png",
+      "bannerWidth": 1024,
+      "bannerHeight": 500,
+      "screens": [
+        {
+          "file": "shot-1.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "KuizKu cover graphic: the home screen with recent score, the level switcher, an Analysis shortcut and the subject list"
+        },
+        {
+          "file": "shot-2.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "KuizKu exam tab listing Primary Quick Mock, Primary Subject Mock and Secondary Quick Mock with time, question count and scope"
+        },
+        {
+          "file": "shot-3.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "KuizKu quiz screen showing a Bahasa Melayu question answered correctly, with the explanation underneath"
+        },
+        {
+          "file": "shot-4.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "KuizKu history tab listing past quick mock attempts with score, subject scope and date"
+        },
+        {
+          "file": "shot-5.webp",
+          "w": 720,
+          "h": 1280,
+          "alt": "KuizKu analysis screen showing overall accuracy, questions answered, practice stats, subject performance and an accuracy trend"
+        }
+      ],
+      "features": [
+        "Question banks for Bahasa Melayu, English, Mathematics, Science, History, Additional Mathematics, Physics, Chemistry and Biology",
+        "Primary Years 1–6 and Secondary Form 1–5, with the level switchable from the home screen",
+        "Quiz practice per subject: answer, get instant feedback with an explanation, then move to the next question",
+        "Timed mock exams for both levels: a 10-minute mixed quick mock and a 30-minute single-subject mock",
+        "Exam history showing date, scope, correct count and percentage for every attempt",
+        "Favorites, so a question worth redoing is one tap away",
+        "Analysis of overall accuracy, questions answered and per-subject performance",
+        "Weekly accuracy trend, so practice progress is visible rather than guessed",
+        "Question banks update online without reinstalling the app; core practice runs on the device and needs no account"
+      ],
+      "privacyUrl": "/kuizku/privacy-policy.html",
+      "supportUrl": "/support/",
+      "dataDeletionUrl": "/data-deletion/",
+      "faq": [
+        {
+          "q": "Does KuizKu need an account?",
+          "a": "No. Practice, mock exams, history and analysis work without signing in, and your learning activity stays on your device."
+        },
+        {
+          "q": "Does KuizKu work offline?",
+          "a": "Practice runs from the question bank already on the device. The app also checks online for updated banks, so new content arrives without reinstalling the whole app."
+        },
+        {
+          "q": "Which levels and subjects are covered?",
+          "a": "Primary Years 1–6 and Secondary Form 1–5. Subjects include Bahasa Melayu, English, Mathematics, Science, History, Additional Mathematics, Physics, Chemistry and Biology — which ones you see depends on the level you pick."
+        },
+        {
+          "q": "How much practice is there?",
+          "a": "The published bank carries roughly 500 questions per subject and level, and the app adds subjects and papers over time through its content updates."
+        },
+        {
+          "q": "Are there ads?",
+          "a": "The Google Play listing states that the app contains ads."
+        }
+      ]
+    },
+    {
       "slug": "sudoku",
       "section": "games",
       "type": "Game",
@@ -343,10 +450,13 @@
       "playUrl": "https://play.google.com/store/apps/details?id=com.llcailabs.blockpuzzle",
       "status": "live",
       "tagline": "Place blocks, clear lines, beat your best score.",
-      "intro": "A classic block puzzle: drag pieces onto the grid, fill rows and columns to clear them, and keep space open for the next move.",
+      "intro": "A classic block puzzle: drag pieces onto the grid, fill rows and columns to clear them, and keep space open for the next move. Every piece lands with a solid drop and a light bounce, and cleared lines sweep away row by row with sound and haptic feedback.",
       "features": [
         "Classic block puzzle gameplay",
         "Simple drag-and-place controls",
+        "Pieces drop into place with a satisfying bounce",
+        "Cleared lines sweep away row by row, with sound and haptics",
+        "Clear two or more lines at once for a bigger combo",
         "Easy to learn, with room to plan ahead",
         "Short sessions or longer runs",
         "High-score chasing with a clean, simple board"
@@ -357,7 +467,11 @@
       "faq": [
         {
           "q": "How does clearing work?",
-          "a": "Complete a full row or column and it clears, freeing space for the next blocks."
+          "a": "Complete a full row or column and it clears, freeing space for the next blocks. Clear more than one line at once and you get a bigger combo."
+        },
+        {
+          "q": "Does the game give feedback when I place or clear blocks?",
+          "a": "Yes — pieces drop into place with a short bounce, and cleared lines sweep away row by row with sound and a matching vibration."
         },
         {
           "q": "Is there a time limit?",

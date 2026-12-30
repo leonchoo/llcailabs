@@ -1,0 +1,2616 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2016,
+  "questionCount": 43,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-01",
+      "questionNo": 1,
+      "questionText": "Pasangan kuantiti manakah adalah benar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuantiti skalar: mempunyai magnitud sahaja | Kuantiti vektor: mempunyai magnitud sahaja",
+          "textEn": "Scalar quantity: Has magnitude only | Vector quantity: Has magnitude only"
+        },
+        {
+          "label": "B",
+          "text": "Kuantiti skalar: mempunyai arah sahaja | Kuantiti vektor: mempunyai magnitude sahaja",
+          "textEn": "Scalar quantity: Has direction only | Vector quantity: Has magnitude only"
+        },
+        {
+          "label": "C",
+          "text": "Kuantiti skalar: mempunyai magnitud sahaja | Kuantiti vektor: mempunyai magnitud dan arah",
+          "textEn": "Scalar quantity: Has magnitude only | Vector quantity: Has magnitude and direction"
+        },
+        {
+          "label": "D",
+          "text": "Kuantiti skalar: mempunyai magnitud dan arah | Kuantiti vektor: mempunyai arah sahaja",
+          "textEn": "Scalar quantity: Has magnitude and direction | Vector quantity: Has direction only"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kuantiti skalar hanya mempunyai magnitud, manakala kuantiti vektor mempunyai magnitud dan arah. Baris A menyatakan kedua-duanya magnitud sahaja, baris B dan D pula memberi arah kepada kuantiti skalar, jadi semuanya salah. Jawapan: C",
+      "explanations": {
+        "ms": "Kuantiti skalar hanya mempunyai magnitud, manakala kuantiti vektor mempunyai magnitud dan arah. Baris A menyatakan kedua-duanya magnitud sahaja, baris B dan D pula memberi arah kepada kuantiti skalar, jadi semuanya salah. Jawapan: C",
+        "en": "A scalar quantity carries magnitude only, while a vector quantity carries both magnitude and direction. Row A gives magnitude only to both, and rows B and D give direction to the scalar quantity, so only row C is correct. Answer: C",
+        "zh": "标量只有大小，矢量同时有大小和方向。A 行把两者都写成「只有大小」，B 行说标量只有方向，D 行又把标量写成有方向，三行都违背定义；只有 C 行「标量—只有大小；矢量—有大小和方向」配对正确。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Which pair of quantities is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-02",
+      "questionNo": 2,
+      "questionText": "Penyataan di bawah merujuk kepada\n\n\"Semua nilai pengukuran adalah hampir antara satu sama lain.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "Konsisten",
+          "textEn": "Consistency"
+        },
+        {
+          "label": "B",
+          "text": "Kecekapan",
+          "textEn": "Efficiency"
+        },
+        {
+          "label": "C",
+          "text": "Kepekaan",
+          "textEn": "Sensitivity"
+        },
+        {
+          "label": "D",
+          "text": "Kejituan",
+          "textEn": "Accuracy"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Konsisten bermaksud semua bacaan pengukuran hampir antara satu sama lain, iaitu serakan bacaan kecil. Kejituan pula ialah kedekatan bacaan dengan nilai sebenar, manakala kepekaan ialah keupayaan alat mengesan perubahan kecil. Jawapan: A",
+      "explanations": {
+        "ms": "Konsisten bermaksud semua bacaan pengukuran hampir antara satu sama lain, iaitu serakan bacaan kecil. Kejituan pula ialah kedekatan bacaan dengan nilai sebenar, manakala kepekaan ialah keupayaan alat mengesan perubahan kecil. Jawapan: A",
+        "en": "Consistency means all the measurement readings are close to one another, i.e. the spread of readings is small. Accuracy is the closeness of a reading to the true value, while sensitivity is the ability of the instrument to detect a small change. Answer: A",
+        "zh": "「所有测量值彼此接近」讲的是读数的分散程度小，也就是一致性（konsisten）。准确度（kejituan）指读数接近真值，灵敏度（kepekaan）指仪器能察觉微小变化，效率不是测量术语，所以只有 A 正确。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "The statement below refer to\n\n\"All values of the measurement are close to each other.\""
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-03",
+      "questionNo": 3,
+      "questionText": "Rajah 1 menunjukkan jalan yang diambil oleh sebuah kereta peronda untuk memantau keselamatan satu kawasan kejiranan. Kereta peronda mula bergerak pada titik P.\n\nRajah 1: Kereta peronda bergerak 1 km ke kiri dari P, kemudian 3 km ke bawah, kemudian 5 km ke kanan dan berhenti di hujung jalan itu pada 9.30 pm; jalan itu terletak 3 km di bawah jalan P\n\nBerapakah sesaran kereta peronda pada 9.30 pm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 km",
+          "textEn": "0 km"
+        },
+        {
+          "label": "B",
+          "text": "5.0 km",
+          "textEn": "5.0 km"
+        },
+        {
+          "label": "C",
+          "text": "7.5 km",
+          "textEn": "7.5 km"
+        },
+        {
+          "label": "D",
+          "text": "16.0 km",
+          "textEn": "16.0 km"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sesaran ialah jarak lurus dari titik mula P ke kedudukan akhir, bukan jumlah laluan. Kereta bergerak 1 km ke kiri dan 5 km ke kanan, jadi kedudukan akhirnya 4 km ke kanan P; jalan itu pula 3 km di bawah jalan P. Sesaran = √(4² + 3²) = 5.0 km. Jawapan: B",
+      "explanations": {
+        "ms": "Sesaran ialah jarak lurus dari titik mula P ke kedudukan akhir, bukan jumlah laluan. Kereta bergerak 1 km ke kiri dan 5 km ke kanan, jadi kedudukan akhirnya 4 km ke kanan P; jalan itu pula 3 km di bawah jalan P. Sesaran = √(4² + 3²) = 5.0 km. Jawapan: B",
+        "en": "Displacement is the straight-line distance from the starting point P to the final position, not the total route. The car goes 1 km left and 5 km right, so it ends 4 km to the right of P, and that road is 3 km below the road at P. Displacement = √(4² + 3²) = 5.0 km. Answer: B",
+        "zh": "位移是起点 P 到终点的直线距离，不是走过的总路程。车先向左 1 km 再向右 5 km，相当于在 P 右侧 4 km；终点所在那条路又在 P 所在路下方 3 km，所以位移 = √(4²+3²) = 5.0 km。总路程 1+3+5 = 9 km 与位移无关。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 1 shows the route taken by a radio car to monitor the security of a neighbourhood. The radio car started moving at point P.\n\nDiagram 1: The radio car moves 1 km to the left from P, then 3 km down, then 5 km to the right and stops at the end of that road at 9.30 pm; that road is 3 km below the road at P\n\nWhat is the displacement of the radio car at 9.30 pm?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-04",
+      "questionNo": 4,
+      "questionText": "Rajah 2 menunjukkan graf halaju-masa objek yang dijatuhkan ke dalam air.\n\nRajah 2: Graf halaju melawan masa — halaju bertambah dari 0 melalui P ke Q, kemudian kekal malar dari Q ke R\n\nAntara yang berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OP: pecutan seragam | QR: pegun",
+          "textEn": "OP: Uniform acceleration | QR: At rest"
+        },
+        {
+          "label": "B",
+          "text": "OP: nyahpecutan seragam | QR: pegun",
+          "textEn": "OP: Uniform deceleration | QR: At rest"
+        },
+        {
+          "label": "C",
+          "text": "OP: pecutan seragam | QR: halaju seragam",
+          "textEn": "OP: Uniform acceleration | QR: Uniform velocity"
+        },
+        {
+          "label": "D",
+          "text": "OP: nyahpecutan seragam | QR: halaju seragam",
+          "textEn": "OP: Uniform deceleration | QR: Uniform velocity"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dari O ke P ke Q halaju bertambah dengan kadar tetap, jadi gerakan itu ialah pecutan seragam. Dari Q ke R halaju tidak berubah (garis mendatar) tetapi bukan sifar, jadi gerakan itu halaju seragam, bukan pegun. Jawapan: C",
+      "explanations": {
+        "ms": "Dari O ke P ke Q halaju bertambah dengan kadar tetap, jadi gerakan itu ialah pecutan seragam. Dari Q ke R halaju tidak berubah (garis mendatar) tetapi bukan sifar, jadi gerakan itu halaju seragam, bukan pegun. Jawapan: C",
+        "en": "From O through P to Q the velocity rises at a steady rate, so the motion is uniform acceleration. From Q to R the velocity stays the same (a horizontal line) but it is not zero, so the motion is uniform velocity, not at rest. Answer: C",
+        "zh": "O 经 P 到 Q 这一段速度随时间均匀增加，是匀加速运动；Q 到 R 这一段速度保持不变（水平线）但不是零，所以是匀速运动，而不是静止。把 QR 说成静止就会选错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 2 shows the velocity-time graph of an object being dropped into the water.\n\nDiagram 2: Velocity-time graph — the velocity increases from 0 through P to Q, then stays constant from Q to R\n\nWhich of the following is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-05",
+      "questionNo": 5,
+      "questionText": "Rajah 3 menunjukkan sebuah troli yang digunakan di sebuah pasar raya.\n\nRajah 3: Troli pasar raya biasa dengan bakul dan 4 roda kecil\n\nPengubahsuaian manakah yang meningkatkan inersia troli itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kurangkan bilangan roda",
+          "textEn": "Reduce the number of wheels"
+        },
+        {
+          "label": "B",
+          "text": "Rendahkan pusat graviti",
+          "textEn": "Reduce the centre of gravity"
+        },
+        {
+          "label": "C",
+          "text": "Guna roda lebih besar dan lebih berat",
+          "textEn": "Use bigger and heavier wheels"
+        },
+        {
+          "label": "D",
+          "text": "Guna penyerap hentakan pada roda",
+          "textEn": "Use absorbers on the wheels"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Inersia hanya bergantung kepada jisim: semakin besar jisim, semakin besar inersia. Roda yang lebih besar dan lebih berat menambah jisim troli. Mengurangkan bilangan roda mengubah geseran, merendahkan pusat graviti mengubah kestabilan dan penyerap hentakan mengurangkan getaran. Jawapan: C",
+      "explanations": {
+        "ms": "Inersia hanya bergantung kepada jisim: semakin besar jisim, semakin besar inersia. Roda yang lebih besar dan lebih berat menambah jisim troli. Mengurangkan bilangan roda mengubah geseran, merendahkan pusat graviti mengubah kestabilan dan penyerap hentakan mengurangkan getaran. Jawapan: C",
+        "en": "Inertia depends only on mass: the larger the mass, the greater the inertia. Bigger and heavier wheels add mass to the trolley. Fewer wheels change friction, a lower centre of gravity changes stability, and absorbers only damp vibration. Answer: C",
+        "zh": "惯性只由质量决定，质量越大惯性越大。更大更重的轮子直接增加推车的质量，因此惯性变大。减少轮子只改变摩擦，降低重心只改变稳定性，装避震器只是减震，都不改变质量。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 3 shows a trolley used in a supermarket.\n\nDiagram 3: An ordinary supermarket trolley with a basket and 4 small wheels\n\nWhich modification increases the inertia of the trolley?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-06",
+      "questionNo": 6,
+      "questionText": "Situasi manakah menunjukkan momentum tidak terabadi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Roket memecut di angkasa lepas",
+          "textEn": "Rocket accelerating in outer space"
+        },
+        {
+          "label": "B",
+          "text": "Telur jatuh ke atas lantai dan pecah",
+          "textEn": "Egg falling onto the floor and breaking"
+        },
+        {
+          "label": "C",
+          "text": "Kren mengangkat beban yang berminyak",
+          "textEn": "Crane lifting an oily load"
+        },
+        {
+          "label": "D",
+          "text": "Bola boling menghentam pin di atas permukaan licin",
+          "textEn": "Bowling ball hitting the pin on a smooth surface"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Momentum hanya terabadi apabila tiada daya luar bertindak. Telur yang jatuh dan pecah di lantai mengalami daya luar yang besar daripada lantai dalam masa singkat, jadi momentum sistem telur–lantai tidak terabadi. Roket di angkasa, beban kren yang licin dan bola boling di permukaan licin masih boleh dianggap tiada daya luar. Jawapan: B",
+      "explanations": {
+        "ms": "Momentum hanya terabadi apabila tiada daya luar bertindak. Telur yang jatuh dan pecah di lantai mengalami daya luar yang besar daripada lantai dalam masa singkat, jadi momentum sistem telur–lantai tidak terabadi. Roket di angkasa, beban kren yang licin dan bola boling di permukaan licin masih boleh dianggap tiada daya luar. Jawapan: B",
+        "en": "Momentum is conserved only when no external force acts. An egg that falls and breaks on the floor receives a large external force from the floor in a very short time, so the momentum of the egg-floor system is not conserved. A rocket in space, a smooth crane load and a ball on a smooth surface can be treated as free of external force. Answer: B",
+        "zh": "只有当外力为零时动量才守恒。鸡蛋落到地面破裂的瞬间，地面给鸡蛋一个很大的外力，所以鸡蛋—地面系统的动量不守恒。太空中的火箭、光滑面上的钢球碰撞等情形外力可忽略，动量仍守恒。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Which situation shows the momentum is not conserved?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-07",
+      "questionNo": 7,
+      "questionText": "Rajah 4 menunjukkan sebuah kereta berjisim 900 kg sedang memecut di atas jalan raya.\n\nRajah 4: Daya 10 000 N ke kiri dan daya 12 000 N ke kanan bertindak ke atas kereta itu\n\nBerapakah pecutan kereta itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.22 m s⁻²",
+          "textEn": "2.22 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "11.11 m s⁻²",
+          "textEn": "11.11 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "13.33 m s⁻²",
+          "textEn": "13.33 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "24.44 m s⁻²",
+          "textEn": "24.44 m s⁻²"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya bersih = 12 000 N − 10 000 N = 2 000 N ke arah hadapan. Pecutan a = F/m = 2 000 ÷ 900 = 2.22 m s⁻². Pilihan 11.11 dan 13.33 timbul jika daya dijumlahkan atau dibahagi dengan jisim yang salah. Jawapan: A",
+      "explanations": {
+        "ms": "Daya bersih = 12 000 N − 10 000 N = 2 000 N ke arah hadapan. Pecutan a = F/m = 2 000 ÷ 900 = 2.22 m s⁻². Pilihan 11.11 dan 13.33 timbul jika daya dijumlahkan atau dibahagi dengan jisim yang salah. Jawapan: A",
+        "en": "Net force = 12 000 N − 10 000 N = 2 000 N forwards. Acceleration a = F/m = 2 000 ÷ 900 = 2.22 m s⁻². The 11.11 and 13.33 distractors come from adding the forces instead of subtracting them. Answer: A",
+        "zh": "合力 = 12 000 N − 10 000 N = 2 000 N（指向前方）。加速度 a = F/m = 2 000 ÷ 900 = 2.22 m s⁻²。若把两个力相加就得 24.44，方向搞错也会得到别的值，正解只有一个。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 4 shows a car of mass 900 kg accelerating on a road.\n\nDiagram 4: A force of 10 000 N to the left and a force of 12 000 N to the right act on the car\n\nWhat is the acceleration of the car?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-08",
+      "questionNo": 8,
+      "questionText": "Seorang atlet berjisim 50 kg jatuh ke atas tilam dalam suatu pertandingan lompat tinggi. Dia menghentam tilam pada halaju 10 m s⁻¹ dan berhenti selepas 0.5 s.\n\nApakah magnitud daya impuls?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 000 N",
+          "textEn": "1 000 N"
+        },
+        {
+          "label": "B",
+          "text": "250 N",
+          "textEn": "250 N"
+        },
+        {
+          "label": "C",
+          "text": "2.5 N",
+          "textEn": "2.5 N"
+        },
+        {
+          "label": "D",
+          "text": "0 N",
+          "textEn": "0 N"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daya impuls F = m(v − u)/t. Di sini u = 10 m s⁻¹, v = 0 dan t = 0.5 s, jadi F = 50 × (0 − 10) ÷ 0.5 = −1 000 N; magnitudnya 1 000 N. Jawapan: A",
+      "explanations": {
+        "ms": "Daya impuls F = m(v − u)/t. Di sini u = 10 m s⁻¹, v = 0 dan t = 0.5 s, jadi F = 50 × (0 − 10) ÷ 0.5 = −1 000 N; magnitudnya 1 000 N. Jawapan: A",
+        "en": "Impulsive force F = m(v − u)/t. Here u = 10 m s⁻¹, v = 0 and t = 0.5 s, so F = 50 × (0 − 10) ÷ 0.5 = −1 000 N; its magnitude is 1 000 N. Answer: A",
+        "zh": "冲力 F = m(v − u)/t，其中 u = 10 m s⁻¹、v = 0、t = 0.5 s，代入得 F = 50 × (0 − 10) ÷ 0.5 = −1 000 N，大小为 1 000 N。250 N 是把时间当成 2 s 算出的错误结果。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "An athlete of mass 50 kg falling on a mattress in a high jump competition. He hits the mattress at a velocity of 10 m s⁻¹ and stop after 0.5 s.\n\nWhat is the magnitude of impulsive force?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-09",
+      "questionNo": 9,
+      "questionText": "Zon mudah remuk pada bahagian hadapan kereta adalah penting daripada segi keselamatan kerana dapat mengurangkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "masa perlanggaran",
+          "textEn": "the time of impact"
+        },
+        {
+          "label": "B",
+          "text": "daya impuls",
+          "textEn": "the impulsive force"
+        },
+        {
+          "label": "C",
+          "text": "kerosakan enjin",
+          "textEn": "the damage of the engine"
+        },
+        {
+          "label": "D",
+          "text": "tenaga kinetik bagi kereta",
+          "textEn": "the kinetic energy of the car"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Zon mudah remuk memanjangkan masa perlanggaran. Oleh sebab F = Δp/t, masa t yang lebih panjang dengan perubahan momentum yang sama menghasilkan daya impuls yang lebih kecil, jadi penumpang tidak menerima daya yang besar. Jawapan: B",
+      "explanations": {
+        "ms": "Zon mudah remuk memanjangkan masa perlanggaran. Oleh sebab F = Δp/t, masa t yang lebih panjang dengan perubahan momentum yang sama menghasilkan daya impuls yang lebih kecil, jadi penumpang tidak menerima daya yang besar. Jawapan: B",
+        "en": "The crumple zone lengthens the collision time. Because F = Δp/t, a longer time t with the same change of momentum gives a smaller impulsive force, so the passenger does not receive a large force. Answer: B",
+        "zh": "溃缩区的作用是把碰撞时间拉长。由 F = Δp/t 可知，动量变化相同而时间变长，冲力就变小，乘客受到的力随之减小。它并不改变碰撞时的动能总量，也不直接保护引擎。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "The crumple zone in front of the car is important for safety because it could reduce"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-10",
+      "questionNo": 10,
+      "questionText": "Satu meteor yang bergerak 100 m s⁻¹ ke arah Marikh telah dikesan pada ketinggian 207.2 m dari permukaannya. Meteor itu tiba di permukaan Marikh selepas 2 s.\n\nBerapakah pecutan graviti Marikh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.90 m s⁻²",
+          "textEn": "0.90 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "3.60 m s⁻²",
+          "textEn": "3.60 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "53.55 m s⁻²",
+          "textEn": "53.55 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "103.60 m s⁻²",
+          "textEn": "103.60 m s⁻²"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Guna s = ut + ½gt²: 207.2 = 100 × 2 + ½ × g × 2², iaitu 207.2 = 200 + 2g, maka g = 3.60 m s⁻². Nilai 103.60 diperoleh jika jarak dibahagi masa tanpa mengambil halaju awal. Jawapan: B",
+      "explanations": {
+        "ms": "Guna s = ut + ½gt²: 207.2 = 100 × 2 + ½ × g × 2², iaitu 207.2 = 200 + 2g, maka g = 3.60 m s⁻². Nilai 103.60 diperoleh jika jarak dibahagi masa tanpa mengambil halaju awal. Jawapan: B",
+        "en": "Use s = ut + ½gt²: 207.2 = 100 × 2 + ½ × g × 2², i.e. 207.2 = 200 + 2g, so g = 3.60 m s⁻². The 103.60 distractor comes from dividing the height by time and ignoring the initial velocity. Answer: B",
+        "zh": "用 s = ut + ½gt²：207.2 = 100 × 2 + ½ × g × 2²，即 207.2 = 200 + 2g，解得 g = 3.60 m s⁻²。若忘记初速度 100 m s⁻¹，直接拿高度除时间会得到 103.60 的错误值。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "A meteor which is moving at a speed of 100 m s⁻¹ towards Mars is detected at a height of 207.2 m from its surface. The meteor reaches the surface of Mars after 2 s.\n\nWhat is the gravitational acceleration of Mars?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-11",
+      "questionNo": 11,
+      "questionText": "Rajah 5 menunjukkan tiga daya, F₁, F₂, dan F₃ bertindak ke atas sekelit bata. Bata itu bergerak dengan pecutan, a m s⁻², pada arah seperti ditunjukkan.\n\nRajah 5: Bata di atas meja; F₁ menyerong ke kanan-atas, F₂ menyerong ke kanan-bawah, F₃ menegak ke kiri; pecutan a menghala ke kanan\n\nManakah yang betul tentang daya-daya tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "F₁ + F₂ = F₃",
+          "textEn": "F₁ + F₂ = F₃"
+        },
+        {
+          "label": "B",
+          "text": "F₁ + F₂ > F₃",
+          "textEn": "F₁ + F₂ > F₃"
+        },
+        {
+          "label": "C",
+          "text": "F₂ + F₃ > F₁",
+          "textEn": "F₂ + F₃ > F₁"
+        },
+        {
+          "label": "D",
+          "text": "F₁ + F₃ > F₂",
+          "textEn": "F₁ + F₃ > F₂"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bata memecut ke kanan, jadi daya bersih mesti menghala ke kanan. F₁ dan F₂ mempunyai komponen ke kanan manakala F₃ menghala ke kiri, maka F₁ + F₂ > F₃. Kesamaan hanya berlaku jika bata bergerak pada halaju seragam. Jawapan: B",
+      "explanations": {
+        "ms": "Bata memecut ke kanan, jadi daya bersih mesti menghala ke kanan. F₁ dan F₂ mempunyai komponen ke kanan manakala F₃ menghala ke kiri, maka F₁ + F₂ > F₃. Kesamaan hanya berlaku jika bata bergerak pada halaju seragam. Jawapan: B",
+        "en": "The brick accelerates to the right, so the net force must point to the right. F₁ and F₂ have rightward components while F₃ points to the left, hence F₁ + F₂ > F₃. Equality would hold only if the brick moved at uniform velocity. Answer: B",
+        "zh": "砖块向右加速，说明合力必须指向右。F₁ 和 F₂ 都有向右的分量，F₃ 指向左，所以合力向右的条件是 F₁ + F₂ > F₃。若三者相等则合力为零，砖块只能匀速运动。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 5 shows three forces, F₁, F₂, and F₃ acting on a brick. The brick moves with an acceleration, a m s⁻², in the direction shown.\n\nDiagram 5: Brick on a table; F₁ slanted up-right, F₂ slanted down-right, F₃ vertically to the left; acceleration a points to the right\n\nWhich is correct about the forces?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-12",
+      "questionNo": 12,
+      "questionText": "Apakah yang tidak berubah apabila suatu spring dimampatkan dan dilepaskan berulangkali?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kekerasan spring",
+          "textEn": "Stiffness of the spring"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga keupayaan",
+          "textEn": "Potential energy"
+        },
+        {
+          "label": "C",
+          "text": "Sesaran",
+          "textEn": "Displacement"
+        },
+        {
+          "label": "D",
+          "text": "Daya",
+          "textEn": "Force"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kekerasan spring (pemalar spring) bergantung hanya kepada bahan dan ukuran spring, jadi ia tidak berubah walaupun spring dimampatkan dan dilepaskan berulangkali. Tenaga keupayaan, sesaran dan daya semuanya berubah dalam setiap kitaran. Jawapan: A",
+      "explanations": {
+        "ms": "Kekerasan spring (pemalar spring) bergantung hanya kepada bahan dan ukuran spring, jadi ia tidak berubah walaupun spring dimampatkan dan dilepaskan berulangkali. Tenaga keupayaan, sesaran dan daya semuanya berubah dalam setiap kitaran. Jawapan: A",
+        "en": "The stiffness (spring constant) depends only on the material and the dimensions of the spring, so it does not change however often the spring is compressed and released. Potential energy, displacement and force all change in every cycle. Answer: A",
+        "zh": "弹簧的劲度（弹簧常数）只由材料和尺寸决定，反复压缩、松手都不会改变它。弹性势能、形变位移和弹力的大小在每一个循环里都在变化，所以只有劲度保持不变。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "What is unchanged when a spring is compressed and released repeatedly?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-14",
+      "questionNo": 14,
+      "questionText": "Kumar dan Abu sedang memancing ikan di sebuah tasik. Umpan yang digunakan tenggelam 7 m ke dalam tasik.\n\nBerapakah tekanan air yang dikenakan kepada umpan itu?\n\n[Ketumpatan air = 1 000 kg m⁻³]",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.0 × 10⁴ Pa",
+          "textEn": "7.0 × 10⁴ Pa"
+        },
+        {
+          "label": "B",
+          "text": "7.0 × 10³ Pa",
+          "textEn": "7.0 × 10³ Pa"
+        },
+        {
+          "label": "C",
+          "text": "1.4 × 10³ Pa",
+          "textEn": "1.4 × 10³ Pa"
+        },
+        {
+          "label": "D",
+          "text": "1.4 × 10¹ Pa",
+          "textEn": "1.4 × 10¹ Pa"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tekanan bendalir p = ρgh = 1 000 × 10 × 7 = 70 000 Pa = 7.0 × 10⁴ Pa (g diambil 10 m s⁻²). Kedalaman sahaja yang menentukan tekanan; luas umpan tidak terlibat. Jawapan: A",
+      "explanations": {
+        "ms": "Tekanan bendalir p = ρgh = 1 000 × 10 × 7 = 70 000 Pa = 7.0 × 10⁴ Pa (g diambil 10 m s⁻²). Kedalaman sahaja yang menentukan tekanan; luas umpan tidak terlibat. Jawapan: A",
+        "en": "Fluid pressure p = ρgh = 1 000 × 10 × 7 = 70 000 Pa = 7.0 × 10⁴ Pa (taking g as 10 m s⁻²). Only the depth decides the pressure; the area of the bait does not matter. Answer: A",
+        "zh": "液体压强 p = ρgh = 1 000 × 10 × 7 = 70 000 Pa = 7.0 × 10⁴ Pa（取 g = 10 m s⁻²）。压强只与深度有关，与饵料表面积无关；把 h 当成 1 m 或把公式换成 p = F/A 都会算错。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Kumar and Abu are fishing in a lake. The bait used sinks 7 m into the lake.\n\nWhat is the water pressure exerted on the bait?\n\n[Density of water = 1 000 kg m⁻³]"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-15",
+      "questionNo": 15,
+      "questionText": "Rajah 6 menunjukkan model sebuah sayap kapal terbang.\n\nRajah 6: Aliran udara melalui sayap; A di tepi hadapan sayap, B di atas permukaan atas sayap, C di tepi belakang sayap, D di bawah permukaan bawah sayap\n\nAntara bahagian A, B, C dan D, yang manakah mengalami tekanan paling tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahagian A (tepi hadapan sayap)",
+          "textEn": "Part A (leading edge of the wing)"
+        },
+        {
+          "label": "B",
+          "text": "Bahagian B (atas permukaan atas sayap)",
+          "textEn": "Part B (above the upper surface of the wing)"
+        },
+        {
+          "label": "C",
+          "text": "Bahagian C (tepi belakang sayap)",
+          "textEn": "Part C (trailing edge of the wing)"
+        },
+        {
+          "label": "D",
+          "text": "Bahagian D (bawah permukaan bawah sayap)",
+          "textEn": "Part D (below the lower surface of the wing)"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Menurut prinsip Bernoulli, udara yang mengalir lebih laju mempunyai tekanan lebih rendah. Di atas sayap (B) udara mengalir lebih laju kerana permukaan atas lebih panjang, manakala di bawah sayap (D) udara mengalir lebih perlahan, jadi tekanan di D paling tinggi. Jawapan: D",
+      "explanations": {
+        "ms": "Menurut prinsip Bernoulli, udara yang mengalir lebih laju mempunyai tekanan lebih rendah. Di atas sayap (B) udara mengalir lebih laju kerana permukaan atas lebih panjang, manakala di bawah sayap (D) udara mengalir lebih perlahan, jadi tekanan di D paling tinggi. Jawapan: D",
+        "en": "By Bernoulli's principle, faster-moving air has lower pressure. Above the wing (B) the air moves faster because the upper surface is longer, while below the wing (D) the air moves slower, so the pressure at D is the highest. Answer: D",
+        "zh": "按伯努利原理，流速越快的地方压强越低。机翼上表面路程较长，气流在 B 处流速快、压强低；下表面气流较慢，D 处压强最高，正是这个压强差产生升力。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 6 shows a model of an aeroplane wing.\n\nDiagram 6: Air flow over the wing; A at the leading edge, B above the upper surface, C at the trailing edge, D below the lower surface\n\nWhich part A, B, C or D experiences the highest pressure?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-16",
+      "questionNo": 16,
+      "questionText": "Rajah 7 menunjukkan sebuah jek hidraulik digunakan untuk menaikkan sebuah kereta pada ketinggian tertentu.\n\nRajah 7: Jek hidraulik jenis gunting dengan kereta di atas pelantar\n\nPernyataan manakah yang menerangkan prinsip kerja bagi jek hidraulik ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tekanan berubah dengan kedalaman",
+          "textEn": "Pressure changes with depth"
+        },
+        {
+          "label": "B",
+          "text": "Tekanan berubah dengan halaju bendalir",
+          "textEn": "Pressure changes with fluid velocity"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan dipindahkan secara seragam dalam bendalir",
+          "textEn": "Pressure is transmitted equally in the fluid"
+        },
+        {
+          "label": "D",
+          "text": "Tekanan dipindahkan secara seragam dalam salur berongga",
+          "textEn": "Pressure is transmitted equally in a hollow tube"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jek hidraulik menggunakan prinsip Pascal: tekanan yang dikenakan pada bendalir tertutup dipindahkan secara seragam ke seluruh bahagian bendalir itu, sehingga daya kecil pada omboh kecil dapat mengangkat kereta yang berat. Jawapan: C",
+      "explanations": {
+        "ms": "Jek hidraulik menggunakan prinsip Pascal: tekanan yang dikenakan pada bendalir tertutup dipindahkan secara seragam ke seluruh bahagian bendalir itu, sehingga daya kecil pada omboh kecil dapat mengangkat kereta yang berat. Jawapan: C",
+        "en": "The hydraulic jack uses Pascal's principle: pressure applied to an enclosed fluid is transmitted equally throughout the fluid, so a small force on the small piston can raise the heavy car. Answer: C",
+        "zh": "液压千斤顶用的是帕斯卡原理：加在密闭液体上的压强会大小不变地传到液体各处，因此小活塞上的小力可以顶起重车。「压强随深度变化」说的是液体内部压强，不是千斤顶的工作原理。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 7 shows a hydraulic jack is used to raise a car to a certain height.\n\nDiagram 7: A scissor-type hydraulic jack with a car on the platform\n\nWhich statement explains the working principle of the hydraulic jack?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-17",
+      "questionNo": 17,
+      "questionText": "Rajah 8 menunjukkan dua kapal yang serupa terapung di sungai dan di laut.\n\nRajah 8: Dua kapal serupa; kapal di sungai tenggelam lebih dalam daripada kapal di laut\n\nMengapakah kapal tenggelam lebih dalam di dalam air sungai berbanding dengan air laut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketumpatan kapal < ketumpatan air sungai",
+          "textEn": "Density of the ship < density of the river water"
+        },
+        {
+          "label": "B",
+          "text": "Ketumpatan kapal > ketumpatan air sungai",
+          "textEn": "Density of the ship > density of the river water"
+        },
+        {
+          "label": "C",
+          "text": "Ketumpatan air sungai < ketumpatan air laut",
+          "textEn": "Density of river water < density of the sea water"
+        },
+        {
+          "label": "D",
+          "text": "Ketumpatan kapal di sungai > ketumpatan kapal di laut",
+          "textEn": "Density of the ship in the river > density of the ship in the sea"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kapal terapung apabila berat air yang disesarkan sama dengan berat kapal. Air sungai kurang tumpat daripada air laut, jadi isi padu air yang perlu disesarkan lebih besar, iaitu kapal tenggelam lebih dalam di sungai. Jawapan: C",
+      "explanations": {
+        "ms": "Kapal terapung apabila berat air yang disesarkan sama dengan berat kapal. Air sungai kurang tumpat daripada air laut, jadi isi padu air yang perlu disesarkan lebih besar, iaitu kapal tenggelam lebih dalam di sungai. Jawapan: C",
+        "en": "A ship floats when the weight of the water displaced equals the weight of the ship. River water is less dense than sea water, so a larger volume of water must be displaced, which means the ship sinks deeper in the river. Answer: C",
+        "zh": "船浮起来是因为排开水的重量等于船重。河水密度比海水小，要排开同样重量的水就需要更大的体积，所以船在河里沉得更深。船的密度本身没有改变，改变的是水的密度。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 17,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 8 shows two identical ships floating in a river and in a sea.\n\nDiagram 8: Two identical ships; the ship in the river sinks deeper than the ship in the sea\n\nWhy does the ship sink deeper in the river water compared to the sea water?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-18",
+      "questionNo": 18,
+      "questionText": "Rajah 9 menunjukkan sebiji bola pingpong tertarik ke arah aliran air yang laju.\n\nRajah 9: Air mengalir laju keluar dari paip; bola pingpong yang tergantung pada benang tertarik ke arah aliran air itu\n\nPrinsip manakah menerangkan situasi di atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prinsip Pascal",
+          "textEn": "Pascal's principle"
+        },
+        {
+          "label": "B",
+          "text": "Prinsip Bernoulli",
+          "textEn": "Bernoulli's principle"
+        },
+        {
+          "label": "C",
+          "text": "Prinsip Archimedes",
+          "textEn": "Archimedes's principle"
+        },
+        {
+          "label": "D",
+          "text": "Prinsip keabadian tenaga",
+          "textEn": "Principle of conservation of energy"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Air yang mengalir laju di antara paip dan bola mempunyai tekanan yang lebih rendah daripada udara di sekeliling. Perbezaan tekanan ini menolak bola ke arah aliran laju, iaitu kesan prinsip Bernoulli. Jawapan: B",
+      "explanations": {
+        "ms": "Air yang mengalir laju di antara paip dan bola mempunyai tekanan yang lebih rendah daripada udara di sekeliling. Perbezaan tekanan ini menolak bola ke arah aliran laju, iaitu kesan prinsip Bernoulli. Jawapan: B",
+        "en": "The fast-moving water between the tap and the ball has a lower pressure than the surrounding air. This pressure difference pushes the ball towards the fast flow, which is the effect described by Bernoulli's principle. Answer: B",
+        "zh": "水流在管口附近流速快、压强低，周围静止空气压强较高，压强差把球推向流速快的区域，这正是伯努利原理的体现。帕斯卡讲压强传递，阿基米德讲浮力，都不能解释这个现象。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 9 shows a ping-pong ball being pulled towards fast flowing water.\n\nDiagram 9: Water flowing fast out of a tap; the ping-pong ball hanging on a thread is pulled towards the water flow\n\nWhich principle explains this situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-19",
+      "questionNo": 19,
+      "questionText": "Rajah 10 menunjukkan secawan kopi panas dibiarkan sejuk sehingga mencapai suhu bilik.\n\nRajah 10: Secawan kopi panas di atas piring\n\nPenyataan manakah yang betul tentang kopi itu pada suhu bilik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kehilangan haba oleh kopi panas adalah sama dengan kehilangan haba oleh persekitaran",
+          "textEn": "Heat loss by hot coffee is equal to heat loss by the surrounding"
+        },
+        {
+          "label": "B",
+          "text": "Kehilangan haba oleh kopi panas adalah lebih rendah daripada penerimaan haba oleh persekitaran",
+          "textEn": "Heat loss by hot coffee is less than heat gain by the surrounding"
+        },
+        {
+          "label": "C",
+          "text": "Kehilangan haba oleh kopi panas adalah lebih besar daripada penerimaan haba oleh persekitaran",
+          "textEn": "Heat loss by hot coffee is greater than heat gain by the surrounding"
+        },
+        {
+          "label": "D",
+          "text": "Kehilangan haba oleh kopi panas adalah sama dengan penerimaan haba oleh persekitaran",
+          "textEn": "Heat loss by hot coffee is equal to heat gain by the surrounding"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila kopi sudah mencapai suhu bilik, ia berada dalam keseimbangan terma dengan persekitaran: kadar kehilangan haba oleh kopi sama dengan kadar penerimaan haba daripada persekitaran, jadi suhu tidak berubah lagi. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila kopi sudah mencapai suhu bilik, ia berada dalam keseimbangan terma dengan persekitaran: kadar kehilangan haba oleh kopi sama dengan kadar penerimaan haba daripada persekitaran, jadi suhu tidak berubah lagi. Jawapan: D",
+        "en": "Once the coffee reaches room temperature it is in thermal equilibrium with the surroundings: the rate of heat loss by the coffee equals the rate of heat gain from the surroundings, so the temperature no longer changes. Answer: D",
+        "zh": "咖啡降到室温后与周围环境达到热平衡：它向外散热的速率等于从环境吸收热量的速率，净热流为零，温度不再下降。此时并不是「散热结束」，而是得失相等。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 10 shows a cup of hot coffee is left to cool until it achieves room temperature.\n\nDiagram 10: A cup of hot coffee on a saucer\n\nWhich statement is correct about the coffee at room temperature?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-20",
+      "questionNo": 20,
+      "questionText": "Dua blok logam yang berlainan jenis, X dan Y yang berjisim sama dipanaskan dengan jumlah haba yang sama. Kadar peningkatan suhu blok logam Y lebih lambat daripada blok logam X.\n\nPenyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Muatan haba tentu blok logam X lebih kecil daripada muatan haba tentu blok logam Y",
+          "textEn": "Specific heat capacity of metal block X is smaller than that of metal block Y"
+        },
+        {
+          "label": "B",
+          "text": "Blok logam X boleh menyimpan haba lebih banyak daripada blok logam Y",
+          "textEn": "Metal block X stores more heat energy than metal block Y"
+        },
+        {
+          "label": "C",
+          "text": "Haba pendam blok logam X sama dengan blok logam Y",
+          "textEn": "The latent heat of metal block X is the same with metal block Y"
+        },
+        {
+          "label": "D",
+          "text": "Kadar penyejukan blok logam X lebih lambat daripada blok logam Y",
+          "textEn": "The cooling rate of metal block X is slower than that of block Y"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Q = mcΔθ. Jisim dan haba yang dibekalkan sama, jadi kadar kenaikan suhu berkadar songsang dengan muatan haba tentu. Blok Y naik lebih lambat, maka c_Y lebih besar daripada c_X, iaitu muatan haba tentu X lebih kecil. Jawapan: A",
+      "explanations": {
+        "ms": "Q = mcΔθ. Jisim dan haba yang dibekalkan sama, jadi kadar kenaikan suhu berkadar songsang dengan muatan haba tentu. Blok Y naik lebih lambat, maka c_Y lebih besar daripada c_X, iaitu muatan haba tentu X lebih kecil. Jawapan: A",
+        "en": "Q = mcΔθ. The mass and the heat supplied are the same, so the rate of temperature rise is inversely proportional to the specific heat capacity. Block Y rises slower, so c_Y is larger than c_X, i.e. the specific heat capacity of X is smaller. Answer: A",
+        "zh": "由 Q = mcΔθ 可知，质量与吸热相同时，比热容越大升温越慢。Y 升温较慢说明 c_Y 较大，反过来说 X 的比热容（muatan haba tentu）比 Y 小。两者吸热总量相同，谈不上谁储热更多。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Two different types of metal blocks, X and Y of the same mass are heated with the same amount of heat. The rate of temperature rise of metal block Y is slower than that of metal block X.\n\nWhich statement is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-21",
+      "questionNo": 21,
+      "questionText": "1 cm³ etanol dan 1 cm³ air dituangkan ke atas sebuah meja. Etanol tersejat lebih cepat berbanding dengan air sebab",
+      "options": [
+        {
+          "label": "A",
+          "text": "ketumpatan etanol lebih rendah daripada ketumpatan air",
+          "textEn": "the density of ethanol is lower than the density of water"
+        },
+        {
+          "label": "B",
+          "text": "jisim etanol lebih kecil daripada jisim air",
+          "textEn": "the mass of ethanol is smaller than the mass of water"
+        },
+        {
+          "label": "C",
+          "text": "haba pendam tentu etanol lebih rendah daripada haba pendam tentu air",
+          "textEn": "the specific latent heat of ethanol is lower than the specific latent heat of water"
+        },
+        {
+          "label": "D",
+          "text": "muatan haba tentu etanol lebih rendah daripada muatan haba tentu air",
+          "textEn": "the specific heat capacity of ethanol is lower than the specific heat capacity of water"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Penyejatan memerlukan haba pendam tentu pengewapan. Etanol mempunyai haba pendam tentu yang lebih rendah daripada air, jadi setiap molekul etanol memerlukan tenaga yang lebih sedikit untuk terlepas ke udara dan ia tersejat lebih cepat. Jawapan: C",
+      "explanations": {
+        "ms": "Penyejatan memerlukan haba pendam tentu pengewapan. Etanol mempunyai haba pendam tentu yang lebih rendah daripada air, jadi setiap molekul etanol memerlukan tenaga yang lebih sedikit untuk terlepas ke udara dan ia tersejat lebih cepat. Jawapan: C",
+        "en": "Evaporation needs the specific latent heat of vaporisation. Ethanol has a lower specific latent heat than water, so each ethanol molecule needs less energy to escape into the air and it evaporates faster. Answer: C",
+        "zh": "蒸发需要吸收汽化潜热。乙醇的比潜热比水低，分子逃逸到空气中所需要的能量较少，所以在同样条件下蒸发得更快。密度低、质量小都不是蒸发快慢的原因，比热容也不决定蒸发速率。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "1 cm³ of ethanol and 1 cm³ of water are poured onto a table. Ethanol evaporates faster compared to water because"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-22",
+      "questionNo": 22,
+      "questionText": "Rajah 11 menunjukkan satu picagari disambungkan ke Tolok Bourdon.\n\nRajah 11: Picagari dengan omboh dan udara di dalamnya, disambung melalui tiub ke Tolok Bourdon\n\nBacaan pada Tolok Bourdon ialah 1.0 × 10⁵ Pa apabila isi padu udara dalam picagari ialah 40 cm³.\n\nBerapakah bacaan baharu apabila isi padu udara ialah 10 cm³?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.0 × 10⁵ Pa",
+          "textEn": "4.0 × 10⁵ Pa"
+        },
+        {
+          "label": "B",
+          "text": "2.5 × 10⁴ Pa",
+          "textEn": "2.5 × 10⁴ Pa"
+        },
+        {
+          "label": "C",
+          "text": "1.0 × 10⁻⁵ Pa",
+          "textEn": "1.0 × 10⁻⁵ Pa"
+        },
+        {
+          "label": "D",
+          "text": "4.0 × 10⁻⁵ Pa",
+          "textEn": "4.0 × 10⁻⁵ Pa"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Suhu malar, jadi hukum Boyle: p₁V₁ = p₂V₂. 1.0 × 10⁵ × 40 = p₂ × 10, maka p₂ = 4.0 × 10⁵ Pa. Isi padu mengecil 4 kali ganda bermakna tekanan menjadi 4 kali ganda. Jawapan: A",
+      "explanations": {
+        "ms": "Suhu malar, jadi hukum Boyle: p₁V₁ = p₂V₂. 1.0 × 10⁵ × 40 = p₂ × 10, maka p₂ = 4.0 × 10⁵ Pa. Isi padu mengecil 4 kali ganda bermakna tekanan menjadi 4 kali ganda. Jawapan: A",
+        "en": "The temperature is constant, so Boyle's law applies: p₁V₁ = p₂V₂. 1.0 × 10⁵ × 40 = p₂ × 10, hence p₂ = 4.0 × 10⁵ Pa. The volume shrinks to a quarter, so the pressure becomes four times larger. Answer: A",
+        "zh": "温度不变，用玻意耳定律 p₁V₁ = p₂V₂：1.0 × 10⁵ × 40 = p₂ × 10，得 p₂ = 4.0 × 10⁵ Pa。体积缩小到原来的四分之一，压强就变为四倍；2.5 × 10⁴ 是把关系反过来的错误答案。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 11 shows a syringe connected to a Bourdon Gauge.\n\nDiagram 11: A syringe with a piston and air inside, connected by a tube to the Bourdon Gauge\n\nThe reading on Bourdon Gauge is 1.0 × 10⁵ Pa when the volume of air in the syringe is 40 cm³.\n\nWhat is the new reading when the volume of air is 10 cm³?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-25",
+      "questionNo": 25,
+      "questionText": "Rajah 13 menunjukkan seorang budak lelaki sedang memerhati seekor ikan dalam sebuah kolam. Ikan itu kelihatan lebih dekat dengan permukaan air.\n\nRajah 13: Budak lelaki berdiri di tepi kolam memerhati ikan di dalam air\n\nAlasan manakah yang betul untuk menerangkan situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Indeks biasan udara > indeks biasan air",
+          "textEn": "The refractive index of air > the refractive index of water"
+        },
+        {
+          "label": "B",
+          "text": "Laju cahaya dalam udara > laju cahaya dalam air",
+          "textEn": "The speed of light in air > the speed of light in water"
+        },
+        {
+          "label": "C",
+          "text": "Ketumpatan udara > ketumpatan air",
+          "textEn": "The density of air > the density of water"
+        },
+        {
+          "label": "D",
+          "text": "Frekuensi cahaya dalam udara > frekuensi cahaya dalam air",
+          "textEn": "The frequency of light in air > the frequency of light in water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cahaya dari ikan bergerak dari air ke udara, iaitu dari medium lebih tumpat ke medium kurang tumpat, lalu membias menjauhi garis normal. Mata memanjangkan sinar itu secara lurus, jadi ikan kelihatan lebih dekat dengan permukaan air. Punca asasnya ialah laju cahaya dalam udara lebih besar daripada dalam air. Jawapan: B",
+      "explanations": {
+        "ms": "Cahaya dari ikan bergerak dari air ke udara, iaitu dari medium lebih tumpat ke medium kurang tumpat, lalu membias menjauhi garis normal. Mata memanjangkan sinar itu secara lurus, jadi ikan kelihatan lebih dekat dengan permukaan air. Punca asasnya ialah laju cahaya dalam udara lebih besar daripada dalam air. Jawapan: B",
+        "en": "Light from the fish travels from water to air, i.e. from the denser to the less dense medium, and bends away from the normal. The eye extends those rays straight back, so the fish appears closer to the surface. The underlying cause is that light travels faster in air than in water. Answer: B",
+        "zh": "鱼反射的光从水进入空气，是由光密介质进入光疏介质，折射后远离法线；眼睛把光线反向直线延长，就看到鱼的位置比实际浅。根本原因是光在空气中的速度大于在水中。选项 A 把折射率大小写反了。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 13 shows a boy observing a fish in a pond. The fish appears to be closer to the surface of the water.\n\nDiagram 13: A boy standing at the edge of a pond observing a fish in the water\n\nWhich reason is correct to explain this situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-26",
+      "questionNo": 26,
+      "questionText": "Rajah 14 menunjukkan sinar cahaya bergerak melalui suatu kanta cembung.\n\nRajah 14: Anak panah objek berdiri di A pada paksi utama; B ialah titik pada paksi utama di antara objek dan kanta; C ialah pusat kanta; sinar selari dengan paksi utama dan sinar melalui pusat optik menumpu di sebelah kanan kanta; D ialah titik pada paksi utama di sebelah kanan kanta, di tempat sinar-sinar itu menumpu\n\nAntara titik A, B, C dan D, yang manakah adalah titik fokus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Titik A (pangkal anak panah objek)",
+          "textEn": "Point A (base of the object arrow)"
+        },
+        {
+          "label": "B",
+          "text": "Titik B (pada paksi utama di antara objek dan kanta)",
+          "textEn": "Point B (on the principal axis between the object and the lens)"
+        },
+        {
+          "label": "C",
+          "text": "Titik C (pusat kanta)",
+          "textEn": "Point C (centre of the lens)"
+        },
+        {
+          "label": "D",
+          "text": "Titik D (pada paksi utama di sebelah kanan kanta, tempat sinar menumpu)",
+          "textEn": "Point D (on the principal axis on the right of the lens, where the rays converge)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Titik fokus ialah titik pada paksi utama yang berjarak satu panjang fokus dari pusat optik kanta. Dalam Rajah 14, sinar selari dengan paksi utama menumpu pada paksi di sebelah kanan kanta pada jarak yang sama dengan jarak kanta ke B di sebelah kiri, jadi B ialah titik fokus. A ialah kedudukan objek (2f), C pusat optik dan D tempat imej terbentuk. Jawapan: B",
+      "explanations": {
+        "ms": "Titik fokus ialah titik pada paksi utama yang berjarak satu panjang fokus dari pusat optik kanta. Dalam Rajah 14, sinar selari dengan paksi utama menumpu pada paksi di sebelah kanan kanta pada jarak yang sama dengan jarak kanta ke B di sebelah kiri, jadi B ialah titik fokus. A ialah kedudukan objek (2f), C pusat optik dan D tempat imej terbentuk. Jawapan: B",
+        "en": "The focal point is the point on the principal axis one focal length away from the optical centre. In Diagram 14 the ray parallel to the principal axis crosses the axis on the right of the lens at the same distance as the lens-to-B distance on the left, so B is the focal point. A is the object position (2f), C the optical centre and D where the image forms. Answer: B",
+        "zh": "焦点是主光轴上距光心一个焦距的点。图 14 中，与主光轴平行的光线经透镜后交主光轴于右侧，其到透镜的距离与左侧 B 到透镜的距离相等，所以 B 才是焦点。A 是物体位置（约 2f），C 是光心，D 是成像位置。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 14 shows light rays passing through a convex lens.\n\nDiagram 14: An object arrow standing at A on the principal axis; B is a point on the principal axis between the object and the lens; C is the centre of the lens; a ray parallel to the principal axis and a ray through the optical centre converge on the right of the lens; D is a point on the principal axis on the right of the lens, where those rays converge\n\nWhich point, A, B, C or D, is the focal point?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-28",
+      "questionNo": 28,
+      "questionText": "Rajah 16 menunjukkan bandul Barton. Bandul Q ditolak supaya berayun.\n\nRajah 16: Bandul Barton dengan bandul P, Q, R, S dan T tergantung pada satu tali; bandul Q berayun\n\nBandul S didapati berayun dengan amplitud maksimum kerana",
+      "options": [
+        {
+          "label": "A",
+          "text": "frekuensi asli bandul Q adalah sama dengan frekuensi asli bandul S",
+          "textEn": "the natural frequency of pendulum Q is equal to the natural frequency of pendulum S"
+        },
+        {
+          "label": "B",
+          "text": "jisim bandul Q adalah sama dengan jisim bandul S",
+          "textEn": "the mass of pendulum Q is equal to the mass of pendulum S"
+        },
+        {
+          "label": "C",
+          "text": "bandul Q memindahkan daya ke bandul S",
+          "textEn": "pendulum Q transfers force to pendulum S"
+        },
+        {
+          "label": "D",
+          "text": "bandul Q memindahkan tenaga hanya ke bandul S",
+          "textEn": "pendulum Q transfers energy only to pendulum S"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bandul S berayun dengan amplitud maksimum kerana resonans: bandul Q dan bandul S mempunyai panjang tali yang sama, jadi frekuensi asli kedua-duanya sama. Tenaga daripada Q dipindahkan dengan paling berkesan kepada S. Jisim bandul tidak menentukan frekuensi asli. Jawapan: A",
+      "explanations": {
+        "ms": "Bandul S berayun dengan amplitud maksimum kerana resonans: bandul Q dan bandul S mempunyai panjang tali yang sama, jadi frekuensi asli kedua-duanya sama. Tenaga daripada Q dipindahkan dengan paling berkesan kepada S. Jisim bandul tidak menentukan frekuensi asli. Jawapan: A",
+        "en": "Pendulum S oscillates with maximum amplitude because of resonance: pendulum Q and pendulum S have the same string length, so their natural frequencies are equal. Energy from Q is transferred most effectively to S. The mass of a pendulum does not set its natural frequency. Answer: A",
+        "zh": "S 振幅最大是共振的结果：Q 与 S 的摆长相同，固有频率相等，能量最有效地从 Q 传给 S。单摆的固有频率由摆长决定，与质量无关，所以「质量相等」不是原因。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 16 shows a Barton's pendulum. Pendulum Q is pushed to oscillate.\n\nDiagram 16: A Barton's pendulum with pendulums P, Q, R, S and T hanging from one string; pendulum Q oscillates\n\nPendulum S is found to oscillate with maximum amplitude because"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-29",
+      "questionNo": 29,
+      "questionText": "Rajah 17 menunjukkan suatu susunan radas untuk menyiasat pantulan gelombang bunyi.\n\nRajah 17: Tiub kadbod dengan hujung terbuka menghala ke permukaan X; tiub kadbod kedua dengan hujung terbuka menghala ke permukaan Y; jam randik pada hujung tertutup tiub pertama; kertas putih pada kedua-dua permukaan\n\nSyarat manakah yang betul untuk membolehkan pelajar itu mendengar bunyi jam randik yang lebih jelas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "i > r | X: papan lapis | Y: papan lembut",
+          "textEn": "i > r | X: plywood | Y: softboard"
+        },
+        {
+          "label": "B",
+          "text": "i > r | X: papan lembut | Y: papan lapis",
+          "textEn": "i > r | X: softboard | Y: plywood"
+        },
+        {
+          "label": "C",
+          "text": "i = r | X: papan lembut | Y: papan lapis",
+          "textEn": "i = r | X: softboard | Y: plywood"
+        },
+        {
+          "label": "D",
+          "text": "i = r | X: papan lapis | Y: papan lembut",
+          "textEn": "i = r | X: plywood | Y: softboard"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bunyi yang dipantulkan paling jelas apabila sudut tuju sama dengan sudut pantulan, iaitu i = r, dan permukaan pemantul mestilah keras serta licin. Papan lapis adalah pemantul bunyi yang baik, manakala papan lembut menyerap bunyi. Jawapan: D",
+      "explanations": {
+        "ms": "Bunyi yang dipantulkan paling jelas apabila sudut tuju sama dengan sudut pantulan, iaitu i = r, dan permukaan pemantul mestilah keras serta licin. Papan lapis adalah pemantul bunyi yang baik, manakala papan lembut menyerap bunyi. Jawapan: D",
+        "en": "Sound is reflected most clearly when the angle of incidence equals the angle of reflection, i.e. i = r, and the reflecting surface must be hard and smooth. Plywood reflects sound well, while softboard absorbs sound. Answer: D",
+        "zh": "声音反射最清晰的条件是入射角等于反射角（i = r），并且反射面要坚硬光滑。三夹板（papan lapis）反射声波好，软板（papan lembut）会吸收声波。所以要把三夹板放在反射的那一面。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 17 shows an apparatus set-up to investigate the reflection of sound wave.\n\nDiagram 17: A cardboard tube with an open end facing surface X; a second cardboard tube with an open end facing surface Y; a stopwatch at the closed end of the first tube; white paper on both surfaces\n\nWhich condition is correct so that the student can hear a clearer sound of the stopwatch?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-30",
+      "questionNo": 30,
+      "questionText": "Rajah 18 menunjukkan gelombang air merambat dari laut ke pantai.\n\nRajah 18: Gelombang air merambat dari laut yang dalam ke pantai yang cetek\n\nManakah ciri-ciri gelombang bagi situasi di atas adalah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laju: berkurang | Panjang gelombang: bertambah",
+          "textEn": "Speed: decrease | Wave length: increase"
+        },
+        {
+          "label": "B",
+          "text": "Laju: bertambah | Panjang gelombang: berkurang",
+          "textEn": "Speed: increase | Wave length: decrease"
+        },
+        {
+          "label": "C",
+          "text": "Laju: bertambah | Panjang gelombang: bertambah",
+          "textEn": "Speed: increase | Wave length: increase"
+        },
+        {
+          "label": "D",
+          "text": "Laju: berkurang | Panjang gelombang: berkurang",
+          "textEn": "Speed: decrease | Wave length: decrease"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Apabila gelombang air bergerak dari laut yang dalam ke pantai yang cetek, halaju gelombang berkurang kerana kedalaman berkurang. Frekuensi ditentukan oleh sumber dan tidak berubah, jadi v = fλ memberi panjang gelombang yang juga berkurang. Jawapan: D",
+      "explanations": {
+        "ms": "Apabila gelombang air bergerak dari laut yang dalam ke pantai yang cetek, halaju gelombang berkurang kerana kedalaman berkurang. Frekuensi ditentukan oleh sumber dan tidak berubah, jadi v = fλ memberi panjang gelombang yang juga berkurang. Jawapan: D",
+        "en": "As water waves move from the deep sea to the shallow beach, the wave speed falls because the depth falls. The frequency is set by the source and stays the same, so v = fλ gives a shorter wavelength as well. Answer: D",
+        "zh": "水波由深海进入浅滩时，水深变小使波速降低；频率由波源决定、保持不变，由 v = fλ 可知波长也随之变短。速度与波长同时减小，所以必须选两个都「减少」的那一行。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 18 shows water waves propagating from sea to beach.\n\nDiagram 18: Water waves propagating from the deep sea to the shallow beach\n\nWhich characteristics of wave for above situation is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-31",
+      "questionNo": 31,
+      "questionText": "Rajah 19 menunjukkan satu penghadang ombak.\n\nRajah 19: Penghadang ombak di laut dengan satu bukaan menghala ke jeti di daratan\n\nApakah fungsi bukaan di antara penghadang ombak?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Untuk mengurangkan panjang gelombang",
+          "textEn": "To reduce wave length"
+        },
+        {
+          "label": "B",
+          "text": "Untuk mengurangkan halaju gelombang",
+          "textEn": "To reduce wave velocity"
+        },
+        {
+          "label": "C",
+          "text": "Untuk mengurangkan amplitud gelombang",
+          "textEn": "To reduce wave amplitude"
+        },
+        {
+          "label": "D",
+          "text": "Untuk mengurangkan frekuensi gelombang",
+          "textEn": "To reduce wave frequency"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Bukaan pada penghadang ombak membolehkan gelombang melalui dan membelau (difraksi), tersebar ke kawasan yang luas. Tenaga gelombang itu tersebar, jadi amplitud gelombang di seberang berkurang dan jeti dilindungi. Frekuensi, halaju dan panjang gelombang tidak diubah oleh bukaan itu. Jawapan: C",
+      "explanations": {
+        "ms": "Bukaan pada penghadang ombak membolehkan gelombang melalui dan membelau (difraksi), tersebar ke kawasan yang luas. Tenaga gelombang itu tersebar, jadi amplitud gelombang di seberang berkurang dan jeti dilindungi. Frekuensi, halaju dan panjang gelombang tidak diubah oleh bukaan itu. Jawapan: C",
+        "en": "The gap in the wave barrier lets the waves pass through and diffract, spreading over a wide area. The wave energy is spread out, so the wave amplitude beyond the gap falls and the jetty is protected. Frequency, speed and wavelength are not changed by the gap. Answer: C",
+        "zh": "防波堤的开口让波浪通过并发生衍射，能量散布到更宽的海面，堤后波的振幅因此减小，码头得到保护。开口不改变频率、波速和波长，只让能量分散、振幅变小。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 19 shows a wave barrier.\n\nDiagram 19: A wave barrier in the sea with one gap facing a jetty on the land\n\nWhat is the function of the gap between the wave barrier?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-32",
+      "questionNo": 32,
+      "questionText": "Rajah 20 menunjukkan corak gelombang di atas permukaan air sejurus selepas seorang lelaki masuk ke dalam kolam.\n\nRajah 20: Lelaki di dalam kolam; dua corak gelombang bulat bertindan dari kedua-dua tangannya\n\nCorak gelombang air yang terhasil itu adalah disebabkan oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "pantulan gelombang",
+          "textEn": "reflection of wave"
+        },
+        {
+          "label": "B",
+          "text": "pembiasan gelombang",
+          "textEn": "refraction of wave"
+        },
+        {
+          "label": "C",
+          "text": "pembelauan gelombang",
+          "textEn": "diffraction of wave"
+        },
+        {
+          "label": "D",
+          "text": "interferens gelombang",
+          "textEn": "interference of waves"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dua corak gelombang bulat yang berasal dari kedua-dua tangan lelaki itu bertindan. Pertindihan dua gelombang koheren menghasilkan corak interferens, iaitu kawasan gelombang bertambah kuat dan kawasan gelombang saling membatalkan. Jawapan: D",
+      "explanations": {
+        "ms": "Dua corak gelombang bulat yang berasal dari kedua-dua tangan lelaki itu bertindan. Pertindihan dua gelombang koheren menghasilkan corak interferens, iaitu kawasan gelombang bertambah kuat dan kawasan gelombang saling membatalkan. Jawapan: D",
+        "en": "The two circular wave patterns coming from the man's hands overlap. The superposition of two coherent waves produces an interference pattern, with regions where the waves reinforce and regions where they cancel. Answer: D",
+        "zh": "两只手各自产生圆形波，两列波在水面叠加：有的地方相互加强、有的地方相互抵消，这就是干涉（interferens）。它既不是遇到障碍物的反射，也不是深浅变化引起的折射。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 20 shows a wave pattern on a surface of water just after a man enters the pool.\n\nDiagram 20: A man in a pool; two circular wave patterns overlapping from both his hands\n\nThe wave pattern produced is due to"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-33",
+      "questionNo": 33,
+      "questionText": "Rajah 21 menunjukkan kedudukan penembak dan dinding konkrit apabila penembak melepaskan tembakan.\n\nRajah 21: Penembak berdiri 330 m dari dinding konkrit dan melepaskan tembakan\n\nApakah sela masa antara bunyi tembakan dengan gemanya yang didengar oleh penembak?\n\n[Halaju bunyi di udara ialah 330 m s⁻¹]",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.0 s",
+          "textEn": "0.0 s"
+        },
+        {
+          "label": "B",
+          "text": "0.5 s",
+          "textEn": "0.5 s"
+        },
+        {
+          "label": "C",
+          "text": "1.0 s",
+          "textEn": "1.0 s"
+        },
+        {
+          "label": "D",
+          "text": "2.0 s",
+          "textEn": "2.0 s"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bunyi bergerak ke dinding dan kembali, jadi jumlah jarak = 2 × 330 m = 660 m. Sela masa = jarak ÷ halaju = 660 ÷ 330 = 2.0 s. Pilihan 1.0 s hanya mengambil jarak sehala. Jawapan: D",
+      "explanations": {
+        "ms": "Bunyi bergerak ke dinding dan kembali, jadi jumlah jarak = 2 × 330 m = 660 m. Sela masa = jarak ÷ halaju = 660 ÷ 330 = 2.0 s. Pilihan 1.0 s hanya mengambil jarak sehala. Jawapan: D",
+        "en": "The sound travels to the wall and back, so the total distance = 2 × 330 m = 660 m. Time interval = distance ÷ speed = 660 ÷ 330 = 2.0 s. The 1.0 s distractor uses the one-way distance only. Answer: D",
+        "zh": "枪声先到墙再反射回来，总路程 = 2 × 330 m = 660 m；时间间隔 = 660 ÷ 330 = 2.0 s。若只用单程 330 m 就会得到 1.0 s 的错误答案。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 21 shows the position of a shooter and a concrete wall when the shooter shoots.\n\nDiagram 21: The shooter stands 330 m from the concrete wall and shoots\n\nWhat is the time interval between the shooting sound and its echo heard by the shooter?\n\n[The speed of the sound in air is 330 m s⁻¹]"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-34",
+      "questionNo": 34,
+      "questionText": "Rajah 22 menunjukkan suatu spektrum gelombang elektromagnet.\n\nRajah 22: Sinar gama | Sinar X | Ultra ungu | Cahaya tampak | Inframerah | Gelombang mikro | Gelombang radio\n\nKuantiti fizik manakah bertambah daripada sinar gama ke gelombang radio?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tenaga",
+          "textEn": "Energy"
+        },
+        {
+          "label": "B",
+          "text": "Frekuensi",
+          "textEn": "Frequency"
+        },
+        {
+          "label": "C",
+          "text": "Laju gelombang",
+          "textEn": "Wave speed"
+        },
+        {
+          "label": "D",
+          "text": "Panjang gelombang",
+          "textEn": "Wave length"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Daripada sinar gama ke gelombang radio, panjang gelombang bertambah dan frekuensi serta tenaga berkurang. Laju semua gelombang elektromagnet dalam vakum adalah sama, jadi laju tidak berubah. Jawapan: D",
+      "explanations": {
+        "ms": "Daripada sinar gama ke gelombang radio, panjang gelombang bertambah dan frekuensi serta tenaga berkurang. Laju semua gelombang elektromagnet dalam vakum adalah sama, jadi laju tidak berubah. Jawapan: D",
+        "en": "From gamma ray to radio wave, the wavelength increases while the frequency and the energy decrease. All electromagnetic waves travel at the same speed in a vacuum, so the wave speed does not change. Answer: D",
+        "zh": "从伽马射线到无线电波，波长越来越长，频率和能量越来越小；所有电磁波在真空中的速度都相同，所以波速不变。题目问「增加」的量，只有波长符合。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 22 shows an electromagnet spectrum of wave.\n\nDiagram 22: Gamma ray | X-ray | Ultra violet | Visible light | Infrared | Microwave | Radio wave\n\nWhich physical quantity increases from gamma ray to radio wave?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-35",
+      "questionNo": 35,
+      "questionText": "Rajah 23 menunjukkan litar elektrik mengandungi dua wayar yang sama bahan dan panjang tetapi berlainan ketebalan disambung kepada bateri.\n\nRajah 23: Dua wayar selari; wayar atas lebih tebal dan disambung dengan ammeter A₁ dan voltmeter V₁; wayar bawah lebih nipis dan disambung dengan ammeter A₂ dan voltmeter V₂\n\nBacaan ammeter dan voltmeter manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A₁: lebih rendah | A₂: lebih tinggi | V₁: sama | V₂: sama",
+          "textEn": "A₁: lower | A₂: higher | V₁: same | V₂: same"
+        },
+        {
+          "label": "B",
+          "text": "A₁: lebih rendah | A₂: lebih tinggi | V₁: lebih tinggi | V₂: lebih rendah",
+          "textEn": "A₁: lower | A₂: higher | V₁: higher | V₂: lower"
+        },
+        {
+          "label": "C",
+          "text": "A₁: lebih tinggi | A₂: lebih rendah | V₁: sama | V₂: sama",
+          "textEn": "A₁: higher | A₂: lower | V₁: same | V₂: same"
+        },
+        {
+          "label": "D",
+          "text": "A₁: lebih tinggi | A₂: lebih rendah | V₁: lebih rendah | V₂: lebih tinggi",
+          "textEn": "A₁: higher | A₂: lower | V₁: lower | V₂: higher"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kedua-dua wayar sama bahan dan sama panjang, tetapi wayar atas lebih tebal berbanding wayar bawah. Wayar yang lebih tebal mempunyai rintangan lebih kecil, jadi arusnya lebih besar: A₁ > A₂. Kedua-duanya disambung selari pada bateri yang sama, jadi beza keupayaan merentasi setiap wayar adalah sama: V₁ = V₂. Jawapan: C",
+      "explanations": {
+        "ms": "Kedua-dua wayar sama bahan dan sama panjang, tetapi wayar atas lebih tebal berbanding wayar bawah. Wayar yang lebih tebal mempunyai rintangan lebih kecil, jadi arusnya lebih besar: A₁ > A₂. Kedua-duanya disambung selari pada bateri yang sama, jadi beza keupayaan merentasi setiap wayar adalah sama: V₁ = V₂. Jawapan: C",
+        "en": "Both wires are of the same material and length, but the upper wire is thicker than the lower one. A thicker wire has smaller resistance, so its current is larger: A₁ > A₂. Both are connected in parallel to the same battery, so the potential difference across each wire is the same: V₁ = V₂. Answer: C",
+        "zh": "两根导线材料与长度相同，上面的较粗、下面的较细。越粗的导线电阻越小，通过的电流越大，所以 A₁ > A₂。两段导线并联在同一电池上，电压相同，故 V₁ = V₂。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 23 shows an electric circuit consists of two wires of the same material and length but different in thickness connected to a battery.\n\nDiagram 23: Two parallel wires; the upper wire is thicker and connected with ammeter A₁ and voltmeter V₁; the lower wire is thinner and connected with ammeter A₂ and voltmeter V₂\n\nWhich reading of ammeter and voltmeter is correct?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-36",
+      "questionNo": 36,
+      "questionText": "Rajah 24 menunjukkan satu litar yang lengkap.\n\nRajah 24: Bateri, ammeter membaca I = 0.5 A, perintang 2 Ω dan 4 Ω disambung secara siri; voltmeter disambung merentasi perintang 4 Ω\n\nApakah nilai beza keupayaan merentasi perintang 4 Ω?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 V",
+          "textEn": "1.0 V"
+        },
+        {
+          "label": "B",
+          "text": "1.5 V",
+          "textEn": "1.5 V"
+        },
+        {
+          "label": "C",
+          "text": "2.0 V",
+          "textEn": "2.0 V"
+        },
+        {
+          "label": "D",
+          "text": "3.0 V",
+          "textEn": "3.0 V"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perintang 2 Ω dan 4 Ω disambung siri, jadi arus yang sama 0.5 A mengalir melalui kedua-duanya. V = IR = 0.5 × 4 = 2.0 V merentasi perintang 4 Ω. Pilihan 3.0 V ialah jumlah beza keupayaan bagi kedua-dua perintang. Jawapan: C",
+      "explanations": {
+        "ms": "Perintang 2 Ω dan 4 Ω disambung siri, jadi arus yang sama 0.5 A mengalir melalui kedua-duanya. V = IR = 0.5 × 4 = 2.0 V merentasi perintang 4 Ω. Pilihan 3.0 V ialah jumlah beza keupayaan bagi kedua-dua perintang. Jawapan: C",
+        "en": "The 2 Ω and 4 Ω resistors are in series, so the same current of 0.5 A flows through both. V = IR = 0.5 × 4 = 2.0 V across the 4 Ω resistor. The 3.0 V distractor is the total potential difference across both resistors. Answer: C",
+        "zh": "2 Ω 与 4 Ω 串联，通过两者的电流都是 0.5 A。对 4 Ω 电阻用 V = IR = 0.5 × 4 = 2.0 V。3.0 V 是两个电阻上的总电压，1.0 V 是 2 Ω 电阻上的电压。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 24 shows a complete circuit.\n\nDiagram 24: Battery, ammeter reading I = 0.5 A, resistors 2 Ω and 4 Ω connected in series; a voltmeter connected across the 4 Ω resistor\n\nWhat is the potential difference across 4 Ω resistor?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-37",
+      "questionNo": 37,
+      "questionText": "Rajah 25.1 menunjukkan litar elektrik untuk menentukan nilai daya gerak elektrik (d.g.e) dan rintangan dalam bagi sel kering. Rajah 25.2 menunjukkan keputusan berbentuk graf beza keupayaan, V melawan arus, I.\n\nRajah 25.1: Sel kering disambung dengan reostat, perintang dan ammeter; voltmeter disambung merentasi sel kering\n\nRajah 25.2: Graf V melawan I berupa garis lurus menurun yang memintas paksi V dan paksi I\n\nD.g.e boleh ditentukan daripada",
+      "options": [
+        {
+          "label": "A",
+          "text": "pintasan pada V",
+          "textEn": "V-intercept"
+        },
+        {
+          "label": "B",
+          "text": "pintasan pada I",
+          "textEn": "I-intercept"
+        },
+        {
+          "label": "C",
+          "text": "kecerunan graf",
+          "textEn": "gradient of the graph"
+        },
+        {
+          "label": "D",
+          "text": "luas di bawah graf",
+          "textEn": "area under the graph"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bagi sel kering, V = E − Ir. Apabila arus I = 0, bacaan voltmeter V sama dengan d.g.e E, iaitu pintasan pada paksi V. Kecerunan graf yang negatif memberi rintangan dalam r, dan pintasan paksi I ialah arus litar pintas. Jawapan: A",
+      "explanations": {
+        "ms": "Bagi sel kering, V = E − Ir. Apabila arus I = 0, bacaan voltmeter V sama dengan d.g.e E, iaitu pintasan pada paksi V. Kecerunan graf yang negatif memberi rintangan dalam r, dan pintasan paksi I ialah arus litar pintas. Jawapan: A",
+        "en": "For a dry cell, V = E − Ir. When the current I = 0, the voltmeter reading V equals the e.m.f E, i.e. the intercept on the V axis. The negative gradient gives the internal resistance r, and the intercept on the I axis is the short-circuit current. Answer: A",
+        "zh": "干电池满足 V = E − Ir。当电流 I = 0 时，伏特计读数 V 就等于电动势 E，也就是图线与 V 轴的交点。斜率的绝对值是内阻 r，与 I 轴的交点是短路电流。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 25.1 shows an electric circuit to determine the electromotive force (e.m.f) and internal resistance of a dry cell. Diagram 25.2 shows the results of a graph of potential difference, V against current, I.\n\nDiagram 25.1: A dry cell connected with a rheostat, a resistor and an ammeter; a voltmeter connected across the dry cell\n\nDiagram 25.2: The graph of V against I is a straight line sloping down and cutting the V axis and the I axis\n\nE.m.f could be determined from"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-38",
+      "questionNo": 38,
+      "questionText": "Rajah 26 menunjukkan sebuah seterika elektrik, sebuah penyaman udara dan sebuah ketuhar gelombang mikro dengan spesifikasi masing-masing.\n\nRajah 26: Seterika elektrik 240 V 1 000 W | Penyaman udara 240 V 1 000 W | Ketuhar gelombang mikro 240 V 1 000 W\n\nAlat elektrik manakah menggunakan tenaga elektrik paling tinggi bila diguna selama 1 jam setiap satunya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Seterika",
+          "textEn": "Iron"
+        },
+        {
+          "label": "B",
+          "text": "Penyaman udara",
+          "textEn": "Air conditioner"
+        },
+        {
+          "label": "C",
+          "text": "Ketuhar gelombang mikro",
+          "textEn": "Microwave oven"
+        },
+        {
+          "label": "D",
+          "text": "Kesemuanya sama",
+          "textEn": "All the same"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ketiga-tiga alat berkuasa 1 000 W dan digunakan selama 1 jam, jadi tenaga elektrik E = Pt adalah sama untuk semuanya: 1 000 W × 1 jam = 1 kWj. Jenis alat tidak mengubah jumlah tenaga yang digunakan. Jawapan: D",
+      "explanations": {
+        "ms": "Ketiga-tiga alat berkuasa 1 000 W dan digunakan selama 1 jam, jadi tenaga elektrik E = Pt adalah sama untuk semuanya: 1 000 W × 1 jam = 1 kWj. Jenis alat tidak mengubah jumlah tenaga yang digunakan. Jawapan: D",
+        "en": "All three appliances are rated 1 000 W and are used for 1 hour, so the electrical energy E = Pt is the same for each: 1 000 W × 1 hour = 1 kWh. The type of appliance does not change the amount of energy used. Answer: D",
+        "zh": "三件电器的功率都是 1 000 W，使用时间都是 1 小时，由 E = Pt 得电能都是 1 kWh，完全相同。电熨斗、空调、微波炉只是把电能转换成不同形式的能量，耗电量一样。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 26 shows an iron, an air conditioner and a microwave with its respective specifications.\n\nDiagram 26: Electrical iron 240 V 1 000 W | Air conditioner 240 V 1 000 W | Microwave oven 240 V 1 000 W\n\nWhich electrical appliance uses the highest electrical energy when used for 1 hour each?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-39",
+      "questionNo": 39,
+      "questionText": "Rajah 27 menunjukkan corak medan magnet.\n\nRajah 27: Bulatan-bulatan medan magnet mengelilingi satu titik; tanda anak panah pada pusat bulatan bermaksud arus masuk ke dalam satah kertas\n\nArah medan magnet ditentukan dengan menggunakan",
+      "options": [
+        {
+          "label": "A",
+          "text": "peraturan tangan kanan Fleming",
+          "textEn": "Fleming's right hand rule"
+        },
+        {
+          "label": "B",
+          "text": "peraturan tangan kiri Fleming",
+          "textEn": "Fleming's left hand rule"
+        },
+        {
+          "label": "C",
+          "text": "peraturan genggaman tangan kiri",
+          "textEn": "left hand grip rule"
+        },
+        {
+          "label": "D",
+          "text": "peraturan genggaman tangan kanan",
+          "textEn": "right hand grip rule"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Corak medan magnet berupa bulatan mengelilingi konduktor, dan tanda anak panah pada pusat menunjukkan arus masuk ke dalam satah kertas. Arah medan magnet ditentukan dengan peraturan genggaman tangan kanan: ibu jari menunjuk arah arus, jari-jari melingkar menunjukkan arah medan. Jawapan: D",
+      "explanations": {
+        "ms": "Corak medan magnet berupa bulatan mengelilingi konduktor, dan tanda anak panah pada pusat menunjukkan arus masuk ke dalam satah kertas. Arah medan magnet ditentukan dengan peraturan genggaman tangan kanan: ibu jari menunjuk arah arus, jari-jari melingkar menunjukkan arah medan. Jawapan: D",
+        "en": "The magnetic field forms circles around the conductor, and the arrow mark at the centre means the current goes into the plane of the paper. The field direction is found with the right hand grip rule: the thumb points along the current and the curled fingers show the field direction. Answer: D",
+        "zh": "通电直导线周围的磁场是一圈圈同心圆，中心的箭头记号表示电流垂直纸面向里。判断磁场方向要用右手握拳定则：拇指指电流方向，四指弯曲方向就是磁场方向。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 27 shows a magnetic field pattern.\n\nDiagram 27: Circles of magnetic field around a point; the arrow mark at the centre means the current goes into the plane of the paper\n\nThe direction of the magnetic field is determined by using"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-41",
+      "questionNo": 41,
+      "questionText": "\"Arah arus aruhan yang terhasil sentiasa menentang arah daya yang menghasilkannya\".\n\nPenyataan di atas menerangkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "peraturan tangan kiri Fleming",
+          "textEn": "Fleming's left hand rule"
+        },
+        {
+          "label": "B",
+          "text": "peraturan tangan kanan Fleming",
+          "textEn": "Fleming's right hand rule"
+        },
+        {
+          "label": "C",
+          "text": "hukum Faraday",
+          "textEn": "Faraday's law"
+        },
+        {
+          "label": "D",
+          "text": "hukum Lenz",
+          "textEn": "Lenz's law"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Penyataan itu ialah hukum Lenz: arus aruhan sentiasa mengalir pada arah yang menentang perubahan fluks magnet yang menghasilkannya. Hukum Faraday pula memberi magnitud d.g.e aruhan, manakala peraturan tangan kiri dan kanan digunakan untuk daya dan arus aruhan dalam situasi tertentu. Jawapan: D",
+      "explanations": {
+        "ms": "Penyataan itu ialah hukum Lenz: arus aruhan sentiasa mengalir pada arah yang menentang perubahan fluks magnet yang menghasilkannya. Hukum Faraday pula memberi magnitud d.g.e aruhan, manakala peraturan tangan kiri dan kanan digunakan untuk daya dan arus aruhan dalam situasi tertentu. Jawapan: D",
+        "en": "That statement is Lenz's law: the induced current always flows in a direction that opposes the change of magnetic flux producing it. Faraday's law gives the magnitude of the induced e.m.f, while the left and right hand rules are used for force and induced current in specific arrangements. Answer: D",
+        "zh": "这句话讲的是楞次定律：感应电流的方向总是阻碍产生它的磁通量变化。法拉第定律给出感应电动势的大小，左右手定则用于判断力与感应电流的方向，都不对应这句「阻碍变化」的表述。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 41,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "\"The direction of the induced current is such that the change producing it will be opposed\".\n\nThe above statement describes"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-42",
+      "questionNo": 42,
+      "questionText": "Rajah 29 menunjukkan satu telefon bimbit dan pengecasnya.\n\nRajah 29: Pengecas dengan label INPUT AC 240 V 120 mA, OUTPUT DC 5.3 V 500 mA; telefon bimbit disambung ke pengecas itu\n\nPasangan manakah yang betul berkenaan transformer dalam pengecas ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Injak turun | V_s > V_p",
+          "textEn": "Step-down | V_s > V_p"
+        },
+        {
+          "label": "B",
+          "text": "Injak naik | V_s < V_p",
+          "textEn": "Step-up | V_s < V_p"
+        },
+        {
+          "label": "C",
+          "text": "Injak turun | N_s < N_p",
+          "textEn": "Step-down | N_s < N_p"
+        },
+        {
+          "label": "D",
+          "text": "Injak naik | N_s > N_p",
+          "textEn": "Step-up | N_s > N_p"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pengecas menurunkan 240 V a.u. kepada 5.3 V a.t., jadi ia transformer injak turun dengan bilangan lilitan sekunder lebih kecil daripada lilitan primer: N_s < N_p dan V_s < V_p. Pilihan A betul tentang jenis tetapi salah tentang hubungan voltan. Jawapan: C",
+      "explanations": {
+        "ms": "Pengecas menurunkan 240 V a.u. kepada 5.3 V a.t., jadi ia transformer injak turun dengan bilangan lilitan sekunder lebih kecil daripada lilitan primer: N_s < N_p dan V_s < V_p. Pilihan A betul tentang jenis tetapi salah tentang hubungan voltan. Jawapan: C",
+        "en": "The charger steps 240 V a.c. down to 5.3 V d.c., so it is a step-down transformer with fewer secondary turns than primary turns: N_s < N_p and V_s < V_p. Option A names the right type but states the wrong voltage relation. Answer: C",
+        "zh": "充电器把 240 V 交流降到 5.3 V 直流，属于降压变压器：副线圈匝数比原线圈少，N_s < N_p，同时 V_s < V_p。A 选项类型对但把电压关系写反了，B、D 连类型都错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 42,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 29 shows a handphone and its charger.\n\nDiagram 29: A charger labelled INPUT AC 240 V 120 mA, OUTPUT DC 5.3 V 500 mA; a handphone connected to the charger\n\nWhich pair is correct about the transformer in the charger?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-43",
+      "questionNo": 43,
+      "questionText": "Fungsi transformer dalam sistem penghantaran tenaga elektrik adalah untuk",
+      "options": [
+        {
+          "label": "A",
+          "text": "mempercepatkan masa penghantaran",
+          "textEn": "speed up the time of transmission"
+        },
+        {
+          "label": "B",
+          "text": "mengubah beza keupayaan",
+          "textEn": "change the potential difference"
+        },
+        {
+          "label": "C",
+          "text": "merendahkan rintangan",
+          "textEn": "reduce the resistance"
+        },
+        {
+          "label": "D",
+          "text": "meninggikan kuasa",
+          "textEn": "increase the power"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Transformer mengubah beza keupayaan (dan arus) supaya tenaga elektrik boleh dihantar pada voltan tinggi dan arus kecil, sekali gus mengurangkan kehilangan tenaga dalam kabel. Ia tidak mempercepatkan penghantaran, tidak merendahkan rintangan kabel dan tidak menambah kuasa. Jawapan: B",
+      "explanations": {
+        "ms": "Transformer mengubah beza keupayaan (dan arus) supaya tenaga elektrik boleh dihantar pada voltan tinggi dan arus kecil, sekali gus mengurangkan kehilangan tenaga dalam kabel. Ia tidak mempercepatkan penghantaran, tidak merendahkan rintangan kabel dan tidak menambah kuasa. Jawapan: B",
+        "en": "A transformer changes the potential difference (and the current) so that electrical energy can be transmitted at high voltage and low current, which cuts the energy loss in the cables. It does not speed up transmission, does not lower the cable resistance and does not increase the power. Answer: B",
+        "zh": "变压器的作用是改变电压（同时改变电流），使电能以高电压、小电流输送，从而减少电缆上的能量损失。它不会加快输送速度，不会降低电缆电阻，也不会增加功率，所以只有「改变电压」正确。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 43,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "The function of a transformer in an electrical energy transmission system is to"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-45",
+      "questionNo": 45,
+      "questionText": "Rajah 31 menunjukkan litar bertransistor digunakan untuk menghidupkan penyaman udara 240 V.\n\nRajah 31: Termistor dan perintang membentuk pembahagi voltan pada tapak transistor; geganti mengawal penyaman udara 240 V; bekalan 9 V\n\nKeadaan manakah yang menghidupkan penyaman udara itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suhu termistor: rendah | Voltan tapak: rendah",
+          "textEn": "Thermistor's temperature: low | Base voltage: low"
+        },
+        {
+          "label": "B",
+          "text": "Suhu termistor: rendah | Voltan tapak: tinggi",
+          "textEn": "Thermistor's temperature: low | Base voltage: high"
+        },
+        {
+          "label": "C",
+          "text": "Suhu termistor: tinggi | Voltan tapak: tinggi",
+          "textEn": "Thermistor's temperature: high | Base voltage: high"
+        },
+        {
+          "label": "D",
+          "text": "Suhu termistor: tinggi | Voltan tapak: rendah",
+          "textEn": "Thermistor's temperature: high | Base voltage: low"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Termistor dalam litar ini ialah termistor NTC: apabila suhu tinggi, rintangannya menjadi kecil. Dalam pembahagi voltan, rintangan termistor yang kecil memberi voltan tapak yang tinggi, transistor dihidupkan, geganti menarik dan penyaman udara 240 V dihidupkan. Jawapan: C",
+      "explanations": {
+        "ms": "Termistor dalam litar ini ialah termistor NTC: apabila suhu tinggi, rintangannya menjadi kecil. Dalam pembahagi voltan, rintangan termistor yang kecil memberi voltan tapak yang tinggi, transistor dihidupkan, geganti menarik dan penyaman udara 240 V dihidupkan. Jawapan: C",
+        "en": "The thermistor in this circuit is an NTC thermistor: at high temperature its resistance becomes small. In the voltage divider a small thermistor resistance gives a high base voltage, the transistor turns on, the relay pulls in and the 240 V air conditioner starts. Answer: C",
+        "zh": "图中热敏电阻是负温度系数（NTC）：温度升高时电阻变小。在分压电路中，热敏电阻变小使晶体管基极电压升高，晶体管导通、继电器吸合，240 V 空调才启动。所以需要「温度高、基极电压高」。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 45,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 31 shows a transistor circuit used to operate a 240 V air conditioner.\n\nDiagram 31: A thermistor and a resistor form a voltage divider at the base of the transistor; a relay controls the 240 V air conditioner; 9 V supply\n\nWhich condition turns on the air conditioner?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-46",
+      "questionNo": 46,
+      "questionText": "Rajah 32 menunjukkan sistem get logik bagi lampu amaran tali pinggang keledar. Lampu amaran akan menyala jika pemandu tidak memakai tali pinggang keledar.\n\nRajah 32: Input P daripada tempat duduk pemandu dan input Q daripada pengunci tali pinggang keledar melalui get TIDAK disambung ke get DAN; output get DAN ke lampu amaran\n\nKunci: Jika duduk: input '1'; Jika tidak duduk: input '0'; Jika pasang tali pinggang keledar: input '1'; Jika tidak pasang tali pinggang keledar: input '0'\n\nInput manakah yang menyalakan lampu amaran?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: 0 | Q: 0",
+          "textEn": "P: 0 | Q: 0"
+        },
+        {
+          "label": "B",
+          "text": "P: 0 | Q: 1",
+          "textEn": "P: 0 | Q: 1"
+        },
+        {
+          "label": "C",
+          "text": "P: 1 | Q: 0",
+          "textEn": "P: 1 | Q: 0"
+        },
+        {
+          "label": "D",
+          "text": "P: 1 | Q: 1",
+          "textEn": "P: 1 | Q: 1"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lampu amaran menyala apabila pemandu duduk (P = 1) dan tali pinggang keledar tidak dipasang. Isyarat tali pinggang melalui get TIDAK, jadi tidak memasang tali pinggang (Q = 0) menjadi 1 di input get DAN. Get DAN memberi output 1 hanya apabila P = 1 dan Q = 0. Jawapan: C",
+      "explanations": {
+        "ms": "Lampu amaran menyala apabila pemandu duduk (P = 1) dan tali pinggang keledar tidak dipasang. Isyarat tali pinggang melalui get TIDAK, jadi tidak memasang tali pinggang (Q = 0) menjadi 1 di input get DAN. Get DAN memberi output 1 hanya apabila P = 1 dan Q = 0. Jawapan: C",
+        "en": "The warning light turns on when the driver is seated (P = 1) and the seat belt is not fastened. The belt signal passes through a NOT gate, so not fastening the belt (Q = 0) becomes 1 at the AND gate input. The AND gate outputs 1 only when P = 1 and Q = 0. Answer: C",
+        "zh": "报警灯亮需要两个条件同时成立：有人坐在驾驶位（P = 1），以及安全带没扣上。安全带信号先经过非门，所以「没扣上」（Q = 0）进来后变成 1；与门只有在 P = 1、Q = 0 时才输出 1 点亮灯泡。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 46,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 32 shows a logic gate system for a seat belt warning light. The warning light turns on if the driver does not fasten the seat belt.\n\nDiagram 32: Input P from the driver's seat and input Q from the seat belt lock through a NOT gate are connected to an AND gate; the output of the AND gate goes to the warning light\n\nKey: If sit: input '1'; If not sit: input '0'; If fasten seat belt: input '1'; If does not fasten seat belt: input '0'\n\nWhich input turns on the warning light?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-48",
+      "questionNo": 48,
+      "questionText": "Rajah 33 menunjukkan persamaan pereputan bagi Thorium-232.\n\nPersamaan: ²³²₉₀Th → ²³²₉₂U + □⁰₋₁e → ²²⁸₉₀Th + □⁴₂He\n\nBerapakah bilangan zarah beta dan zarah alfa yang dibebaskan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zarah beta: 1 | Zarah alfa: 1",
+          "textEn": "Beta particle: 1 | Alpha particle: 1"
+        },
+        {
+          "label": "B",
+          "text": "Zarah beta: 1 | Zarah alfa: 2",
+          "textEn": "Beta particle: 1 | Alpha particle: 2"
+        },
+        {
+          "label": "C",
+          "text": "Zarah beta: 2 | Zarah alfa: 1",
+          "textEn": "Beta particle: 2 | Alpha particle: 1"
+        },
+        {
+          "label": "D",
+          "text": "Zarah beta: 2 | Zarah alfa: 2",
+          "textEn": "Beta particle: 2 | Alpha particle: 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Th-232 (Z = 90) menjadi U-232 (Z = 92) tanpa perubahan nombor jisim, jadi dua zarah beta dibebaskan (setiap beta menambah satu proton). U-232 kemudian menjadi Th-228: nombor jisim turun 4 dan nombor atom turun 2, jadi satu zarah alfa dibebaskan. Jawapan: C",
+      "explanations": {
+        "ms": "Th-232 (Z = 90) menjadi U-232 (Z = 92) tanpa perubahan nombor jisim, jadi dua zarah beta dibebaskan (setiap beta menambah satu proton). U-232 kemudian menjadi Th-228: nombor jisim turun 4 dan nombor atom turun 2, jadi satu zarah alfa dibebaskan. Jawapan: C",
+        "en": "Th-232 (Z = 90) becomes U-232 (Z = 92) with no change in mass number, so two beta particles are emitted (each beta adds one proton). U-232 then becomes Th-228: the mass number drops by 4 and the atomic number drops by 2, so one alpha particle is emitted. Answer: C",
+        "zh": "Th-232（Z = 90）变成 U-232（Z = 92），质量数不变、原子序数加 2，说明放出 2 个 β 粒子；接着 U-232 变成 Th-228，质量数减 4、原子序数减 2，说明放出 1 个 α 粒子。所以是 2 个 β、1 个 α。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 48,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 33 shows the decay equation for Thorium-232.\n\nEquation: ²³²₉₀Th → ²³²₉₂U + □⁰₋₁e → ²²⁸₉₀Th + □⁴₂He\n\nWhat is the number of beta particle and alpha particle released?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-49",
+      "questionNo": 49,
+      "questionText": "Dalam bidang pertanian, radioisotop digunakan untuk menyiasat keberkesanan baja.\n\nAlat manakah yang sesuai digunakan untuk mengukur paras radioaktif dalam tumbuhan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tiub Geiger-Muller",
+          "textEn": "Geiger-Muller tube"
+        },
+        {
+          "label": "B",
+          "text": "Lencana radioaktif",
+          "textEn": "Radioactive badge"
+        },
+        {
+          "label": "C",
+          "text": "Kebuk wasap",
+          "textEn": "Vacuum chamber"
+        },
+        {
+          "label": "D",
+          "text": "Elektroskop",
+          "textEn": "Electroscope"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tiub Geiger-Muller mengesan dan mengira setiap zarah radioaktif yang melaluinya, jadi ia sesuai untuk mengukur paras radioaktif dalam tumbuhan. Lencana radioaktif hanya memantau dos yang diterima pekerja, kebuk wasap memaparkan jejak zarah dan elektroskop mengesan cas, bukan kadar radioaktif. Jawapan: A",
+      "explanations": {
+        "ms": "Tiub Geiger-Muller mengesan dan mengira setiap zarah radioaktif yang melaluinya, jadi ia sesuai untuk mengukur paras radioaktif dalam tumbuhan. Lencana radioaktif hanya memantau dos yang diterima pekerja, kebuk wasap memaparkan jejak zarah dan elektroskop mengesan cas, bukan kadar radioaktif. Jawapan: A",
+        "en": "The Geiger-Muller tube detects and counts each radioactive particle passing through it, so it is suitable for measuring the level of radioactivity in a plant. A radioactive badge only monitors the dose received by a worker, a cloud chamber shows particle tracks and an electroscope detects charge, not the radioactivity level. Answer: A",
+        "zh": "盖革-米勒管（Tiub Geiger-Muller）能逐个探测并计数穿过的放射性粒子，适合测量植物体内的放射性强弱。放射性徽章只记录工作人员接受的剂量，云室显示粒子径迹，验电器只能检测电荷，都不能定量测放射性水平。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 49,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "In the field of agriculture, radioisotope is used to investigate the effectiveness of fertilizer.\n\nWhich device is suitable for measuring the level of radioactive in plant?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-50",
+      "questionNo": 50,
+      "questionText": "Seorang pesakit mengadu kepada doktor bahawa dia mengalami keguguran rambut, letih dan loya. Dia telah bekerja di sebuah kilang selama 3 tahun dan mempunyai seorang anak yang cacat. Doktor mengesyaki dia mengidap leukemia akibat kesan negatif sinaran radioaktif.\n\nKlasifikasi manakah yang betul berkenaan kesan negatif sinaran radioaktif ke atas pesakit itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kesan somatik: leukemia | Kesan genetik: letih dan loya",
+          "textEn": "Somatic effect: leukemia | Genetic effect: fatigue and nausea"
+        },
+        {
+          "label": "B",
+          "text": "Kesan somatik: letih dan loya | Kesan genetik: leukemia",
+          "textEn": "Somatic effect: fatigue and nausea | Genetic effect: leukemia"
+        },
+        {
+          "label": "C",
+          "text": "Kesan somatik: kecacatan bayi | Kesan genetik: keguguran rambut",
+          "textEn": "Somatic effect: handicapped child | Genetic effect: hair loss"
+        },
+        {
+          "label": "D",
+          "text": "Kesan somatik: keguguran rambut | Kesan genetik: kecacatan bayi",
+          "textEn": "Somatic effect: hair loss | Genetic effect: handicapped child"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kesan somatik berlaku pada sel badan pesakit sendiri, contohnya keguguran rambut, letih, loya dan leukemia. Kesan genetik pula berlaku pada bahan genetik sel pembiakan dan diwarisi oleh anak, contohnya kecacatan bayi. Jadi keguguran rambut ialah somatik dan kecacatan bayi ialah genetik. Jawapan: D",
+      "explanations": {
+        "ms": "Kesan somatik berlaku pada sel badan pesakit sendiri, contohnya keguguran rambut, letih, loya dan leukemia. Kesan genetik pula berlaku pada bahan genetik sel pembiakan dan diwarisi oleh anak, contohnya kecacatan bayi. Jadi keguguran rambut ialah somatik dan kecacatan bayi ialah genetik. Jawapan: D",
+        "en": "Somatic effects occur in the body cells of the patient, for example hair loss, fatigue, nausea and leukemia. Genetic effects occur in the genetic material of the reproductive cells and are passed to the children, for example a handicapped child. So hair loss is somatic and a handicapped child is genetic. Answer: D",
+        "zh": "躯体效应（somatik）发生在病人自身的体细胞上，如脱发、疲倦、恶心、白血病；遗传效应（genetik）发生在生殖细胞的遗传物质上并传给下一代，如婴儿先天残疾。所以脱发属躯体效应，婴儿残疾属遗传效应，两栏不能对调。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 50,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF pages 1-13 (Kertas 1)"
+      },
+      "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    13,
+    23,
+    24,
+    27,
+    40,
+    44,
+    47
+  ],
+  "omittedNote": "7 soalan tidak dimasukkan: Q13 kerana pilihan jawapannya hanya empat beg yang dilukis dan huruf pilihan keempat tercetak \"A\" (bukan \"D\"), jadi jawapannya hanya boleh dibaca daripada keluasan tapak setiap beg pada rajah; Q23 kerana buku jawapan rasmi memberi B (cermin cembung, u < f) sedangkan fizik hanya membenarkan imej besar dan tegak pada cermin cekung dengan u < f (baris D) — kunci bercanggah dengan buku teks, jadi soalan ini dikeluarkan dan tidak disalin; Q24 (laluan cahaya melalui dua lapisan udara) dan Q44 (paparan osiloskop selepas diod) kerana pilihan jawapannya sendiri ialah gambar laluan sinar dan bentuk gelombang, dan arah biasan atau bilangan separuh kitaran itulah jawapannya; Q27 (titik-titik sambungan muka gelombang) dan Q40 (konduktor dalam medan magnet kekal) kerana pilihan jawapan hanya berupa huruf atau gambar corak medan yang perlu dibaca daripada rajah; Q47 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. / 7 questions are omitted: Q13 because the four options are drawn bags and the fourth option letter is printed \"A\" instead of \"D\", so only the base area in the picture decides the answer; Q23 because the publisher key gives B (convex, u < f) while physics only allows a magnified upright image from a concave mirror with u < f (row D), so the key contradicts the textbook and the item is left out instead of copied; Q24 (light path through two air layers) and Q44 (oscilloscope trace after a diode) because the options themselves are ray-path and waveform pictures, and the bending direction or half-cycle count is the answer; Q27 (wave-front joining points) and Q40 (conductor in a permanent magnetic field) because the options are bare letters or field patterns that must be read off the diagram; Q47 because the paper prints only three options while this app requires four. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2016, page 9 of the answer booklet)."
+}

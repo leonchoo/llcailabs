@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "fizik",
+  "paperCode": "k1",
+  "year": 2017,
+  "questionCount": 29,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-01",
+      "questionNo": 1,
+      "questionText": "Newton (N) ialah unit bagi berat. Unit lain bagi berat ialah kilogram meter per saat per saat (kg m s-2).\nPenyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1000 N = 1 kg m s-2"
+        },
+        {
+          "label": "B",
+          "text": "100 N = 1 kg m s-2"
+        },
+        {
+          "label": "C",
+          "text": "10 N = 1 kg m s-2"
+        },
+        {
+          "label": "D",
+          "text": "1 N = 1 kg m s-2"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Newton ialah unit terbitan yang ditakrifkan daripada F = ma: satu newton ialah daya yang memberikan pecutan 1 m s-2 kepada jisim 1 kg. Oleh itu 1 N = 1 kg m s-2 tanpa sebarang pekali. Pilihan A, B dan C meletakkan pekali 1000, 100 dan 10 yang tidak ada asas dalam takrif ini. Jawapan: D",
+      "explanations": {
+        "ms": "Newton ialah unit terbitan yang ditakrifkan daripada F = ma: satu newton ialah daya yang memberikan pecutan 1 m s-2 kepada jisim 1 kg. Oleh itu 1 N = 1 kg m s-2 tanpa sebarang pekali. Pilihan A, B dan C meletakkan pekali 1000, 100 dan 10 yang tidak ada asas dalam takrif ini. Jawapan: D",
+        "en": "Newton is a derived unit defined from F = ma: one newton is the force that gives a 1 kg mass an acceleration of 1 m s-2. Hence 1 N = 1 kg m s-2 with no extra coefficient. Options A, B and C attach coefficients 1000, 100 and 10 that play no part in this definition. Answer: D",
+        "zh": "Newton（牛顿）是由 F = ma 推出的导出单位：使 1 kg 的质量产生 1 m s-2 加速度的力就是 1 N。所以 1 N = 1 kg m s-2，前面不带任何系数。A、B、C 分别加了 1000、100、10 的系数，在这个定义里没有依据。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 1,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-04",
+      "questionNo": 4,
+      "questionText": "Rajah 2: Graf garis lurus P melawan 1/V yang bermula dari asalan.\nPasangan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pemboleh ubah bergerak balas: 1/V | Hubungan: P berkadar terus dengan 1/V"
+        },
+        {
+          "label": "B",
+          "text": "Pemboleh ubah bergerak balas: 1/V | Hubungan: P bertambah secara linear dengan 1/V"
+        },
+        {
+          "label": "C",
+          "text": "Pemboleh ubah bergerak balas: P | Hubungan: P berkadar terus dengan 1/V"
+        },
+        {
+          "label": "D",
+          "text": "Pemboleh ubah bergerak balas: P | Hubungan: P bertambah secara linear dengan 1/V"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Graf ialah garis lurus yang bermula dari asalan, dengan paksi-y P dan paksi-x 1/V. Garis lurus melalui asalan bermaksud P berkadar terus dengan 1/V, bukan sekadar bertambah secara linear (yang membenarkan pintasan bukan sifar). Kuantiti yang diubah oleh penyiasat ialah 1/V, maka pemboleh ubah bergerak balas ialah P. Pasangan yang betul ialah C. Jawapan: C",
+      "explanations": {
+        "ms": "Graf ialah garis lurus yang bermula dari asalan, dengan paksi-y P dan paksi-x 1/V. Garis lurus melalui asalan bermaksud P berkadar terus dengan 1/V, bukan sekadar bertambah secara linear (yang membenarkan pintasan bukan sifar). Kuantiti yang diubah oleh penyiasat ialah 1/V, maka pemboleh ubah bergerak balas ialah P. Pasangan yang betul ialah C. Jawapan: C",
+        "en": "The graph is a straight line starting from the origin, with P on the y-axis and 1/V on the x-axis. A line through the origin means P is directly proportional to 1/V, not merely increasing linearly (which would allow a non-zero intercept). The quantity changed by the investigator is 1/V, so the responding variable is P. The correct pair is C. Answer: C",
+        "zh": "图是一条从原点出发的直线，纵轴是 P、横轴是 1/V。过原点的直线代表 P 与 1/V 成正比（berkadar terus），而不只是「线性增加」——后者允许有非零截距。实验中被改变的量是 1/V，所以 pemboleh ubah bergerak balas（应变量）是 P。正确配对是 C。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-06",
+      "questionNo": 6,
+      "questionText": "Hukum Gerakan Newton Pertama juga dikenali sebagai",
+      "options": [
+        {
+          "label": "A",
+          "text": "inersia"
+        },
+        {
+          "label": "B",
+          "text": "tekanan"
+        },
+        {
+          "label": "C",
+          "text": "momentum"
+        },
+        {
+          "label": "D",
+          "text": "daya impuls"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hukum Gerakan Newton Pertama menyatakan objek kekal dalam keadaan rehat atau gerakan seragam jika tiada daya bersih bertindak ke atasnya. Sifat objek yang mengekalkan keadaan ini dipanggil inersia, jadi hukum ini juga dikenali sebagai hukum inersia. Tekanan, momentum dan daya impuls ialah kuantiti lain dan bukan nama hukum ini. Jawapan: A",
+      "explanations": {
+        "ms": "Hukum Gerakan Newton Pertama menyatakan objek kekal dalam keadaan rehat atau gerakan seragam jika tiada daya bersih bertindak ke atasnya. Sifat objek yang mengekalkan keadaan ini dipanggil inersia, jadi hukum ini juga dikenali sebagai hukum inersia. Tekanan, momentum dan daya impuls ialah kuantiti lain dan bukan nama hukum ini. Jawapan: A",
+        "en": "Newton's First Law states that an object stays at rest or in uniform motion unless a net force acts on it. The property that keeps it in that state is called inertia, so the law is also known as the law of inertia. Pressure, momentum and impulsive force are different quantities and do not name this law. Answer: A",
+        "zh": "Newton 第一定律说：没有净力作用时，物体保持静止或匀速运动。使物体维持原状态的性质叫 inersia（惯性），所以这条定律又称惯性定律（hukum inersia）。tekanan（压强）、momentum（动量）、daya impuls（冲量力）都是别的量，不是这条定律的名称。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 6,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-08",
+      "questionNo": 8,
+      "questionText": "Rajah 5: Satu aktiviti tarik tali. Ali berada dalam keadaan pegun apabila ditarik oleh rakan-rakannya yang lain.\nSituasi ini berlaku kerana",
+      "options": [
+        {
+          "label": "A",
+          "text": "tiada perbezaan berat"
+        },
+        {
+          "label": "B",
+          "text": "tiada tindak balas normal"
+        },
+        {
+          "label": "C",
+          "text": "ada daya bersih"
+        },
+        {
+          "label": "D",
+          "text": "daya-daya dalam keseimbangan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ali kekal pegun walaupun ditarik, bermakna daya bersih yang bertindak ke atas dirinya ialah sifar. Tarikan rakan-rakannya diimbangi oleh daya lain pada badan dan kakinya, jadi daya-daya itu dalam keseimbangan. Pilihan A dan B menyebut ketiadaan berat atau tindak balas normal yang tidak benar, manakala C menyebut ada daya bersih yang bercanggah dengan keadaan pegun. Jawapan: D",
+      "explanations": {
+        "ms": "Ali kekal pegun walaupun ditarik, bermakna daya bersih yang bertindak ke atas dirinya ialah sifar. Tarikan rakan-rakannya diimbangi oleh daya lain pada badan dan kakinya, jadi daya-daya itu dalam keseimbangan. Pilihan A dan B menyebut ketiadaan berat atau tindak balas normal yang tidak benar, manakala C menyebut ada daya bersih yang bercanggah dengan keadaan pegun. Jawapan: D",
+        "en": "Ali stays stationary although he is being pulled, which means the net force on him is zero. The pull from his friends is balanced by other forces on his body and feet, so the forces are in equilibrium. Options A and B claim there is no weight or no normal reaction, which is false, while C claims a net force that contradicts his stationary state. Answer: D",
+        "zh": "Ali 虽然被拉却仍然静止，说明作用在他身上的净力为零；朋友的拉力被身体与脚上的其他力抵消，所以这些力处于平衡（daya-daya dalam keseimbangan）。A、B 说没有重量或没有tindak balas normal，都不成立；C 说有 daya bersih，与静止状态矛盾。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-09",
+      "questionNo": 9,
+      "questionText": "Rajah 6: Kawasan mendarat bagi acara lompat jauh. Pasir diratakan selepas suatu lompatan dibuat.\nPasir digunakan untuk mengurangkan",
+      "options": [
+        {
+          "label": "A",
+          "text": "impuls"
+        },
+        {
+          "label": "B",
+          "text": "momentum"
+        },
+        {
+          "label": "C",
+          "text": "daya impuls"
+        },
+        {
+          "label": "D",
+          "text": "kesan inersia"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Pasir menyerap hentakan dengan memanjangkan masa sentuhan antara pelompat dan permukaan mendarat. Oleh sebab F = impuls / masa, masa yang lebih panjang menghasilkan daya impuls yang lebih kecil, jadi kaki pelompat tidak cedera. Impuls dan momentum tetap berubah dalam proses ini; yang dikurangkan ialah daya impuls. Jawapan: C",
+      "explanations": {
+        "ms": "Pasir menyerap hentakan dengan memanjangkan masa sentuhan antara pelompat dan permukaan mendarat. Oleh sebab F = impuls / masa, masa yang lebih panjang menghasilkan daya impuls yang lebih kecil, jadi kaki pelompat tidak cedera. Impuls dan momentum tetap berubah dalam proses ini; yang dikurangkan ialah daya impuls. Jawapan: C",
+        "en": "The sand cushions the landing by lengthening the contact time between the jumper and the landing surface. Because F = impulse / time, a longer time gives a smaller impulsive force, so the jumper's legs are not injured. Both impulse and momentum still change in this process; what is reduced is the impulsive force. Answer: C",
+        "zh": "沙坑靠延长落地接触时间来缓冲。因为 F = impuls / masa，时间越长，daya impuls（冲量力）越小，落地的腿才不受伤。这个过程中 impuls 和 momentum 照样改变，真正被减小的是daya impuls（冲量力）。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 9,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-11",
+      "questionNo": 11,
+      "questionText": "Rajah 8: Seorang budak perempuan berada di atas papan gelongsor. X ialah kedudukan di bahagian atas papan gelongsor dan Y ialah kedudukan di bahagian bawahnya.\nPernyataan manakah yang benar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tenaga kinetik adalah maksimum di Y"
+        },
+        {
+          "label": "B",
+          "text": "Tenaga keupayaan adalah minimum di X"
+        },
+        {
+          "label": "C",
+          "text": "Tenaga kinetik dan tenaga keupayaan adalah maksimum di Y"
+        },
+        {
+          "label": "D",
+          "text": "Tenaga kinetik dan tenaga keupayaan adalah minimum di X"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "X berada di bahagian atas papan gelongsor dan Y di bahagian bawah. Semasa menurun, tenaga keupayaan graviti berkurang dan bertukar menjadi tenaga kinetik, jadi tenaga kinetik paling besar di Y (paling rendah) manakala tenaga keupayaan paling besar di X, bukan minimum. Hanya pilihan A betul; B, C dan D menyatakan tenaga keupayaan minimum di X atau kedua-dua tenaga maksimum di Y, yang tidak mungkin. Jawapan: A",
+      "explanations": {
+        "ms": "X berada di bahagian atas papan gelongsor dan Y di bahagian bawah. Semasa menurun, tenaga keupayaan graviti berkurang dan bertukar menjadi tenaga kinetik, jadi tenaga kinetik paling besar di Y (paling rendah) manakala tenaga keupayaan paling besar di X, bukan minimum. Hanya pilihan A betul; B, C dan D menyatakan tenaga keupayaan minimum di X atau kedua-dua tenaga maksimum di Y, yang tidak mungkin. Jawapan: A",
+        "en": "X is at the top of the slide and Y at the bottom. Going down, gravitational potential energy falls and converts into kinetic energy, so kinetic energy is greatest at Y (lowest point) while potential energy is greatest at X, not minimum. Only A is correct; B, C and D claim potential energy is minimum at X or both energies are maximum at Y, which is impossible. Answer: A",
+        "zh": "X 在滑梯顶端、Y 在底端。下滑时重力势能减少并转成动能，所以动能在最低点 Y 最大，而势能在 X 最大、不是最小。只有 A 对；B、C、D 说势能在 X 最小，或两种能量在 Y 都最大，都不成立。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 11,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-12",
+      "questionNo": 12,
+      "questionText": "Rajah 9: Sebuah spring dengan panjang asal 20 cm. Apabila beban 400 g digantung pada spring itu, panjang spring menjadi 25 cm.\nBerapakah tenaga keupayaan kenyal bagi spring itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.005 N m"
+        },
+        {
+          "label": "B",
+          "text": "0.010 N m"
+        },
+        {
+          "label": "C",
+          "text": "0.100 N m"
+        },
+        {
+          "label": "D",
+          "text": "0.500 N m"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Beban 400 g memberi daya F = 0.4 × 10 = 4 N dan spring memanjang x = 25 - 20 = 5 cm = 0.05 m, maka pemalar spring k = F/x = 4/0.05 = 80 N m-1. Tenaga keupayaan kenyal ialah E = 1/2 k x2 = 1/2 × 80 × 0.0025 = 0.1 J, iaitu 0.100 N m. Pilihan lain terlalu kecil atau terlalu besar. Jawapan: C",
+      "explanations": {
+        "ms": "Beban 400 g memberi daya F = 0.4 × 10 = 4 N dan spring memanjang x = 25 - 20 = 5 cm = 0.05 m, maka pemalar spring k = F/x = 4/0.05 = 80 N m-1. Tenaga keupayaan kenyal ialah E = 1/2 k x2 = 1/2 × 80 × 0.0025 = 0.1 J, iaitu 0.100 N m. Pilihan lain terlalu kecil atau terlalu besar. Jawapan: C",
+        "en": "The 400 g load gives F = 0.4 × 10 = 4 N and the spring stretches x = 25 - 20 = 5 cm = 0.05 m, so the spring constant is k = F/x = 4/0.05 = 80 N m-1. The elastic potential energy is E = 1/2 k x2 = 1/2 × 80 × 0.0025 = 0.1 J, that is 0.100 N m. The other options are far too small or too large. Answer: C",
+        "zh": "400 g 的负载给出 F = 0.4 × 10 = 4 N，弹簧伸长 x = 25 - 20 = 5 cm = 0.05 m，所以弹簧常数 k = F/x = 4/0.05 = 80 N m-1。弹性势能 E = 1/2 k x2 = 1/2 × 80 × 0.0025 = 0.1 J，即 0.100 N m。其他选项不是太小就是太大。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 12,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-13",
+      "questionNo": 13,
+      "questionText": "Rajah 10: Sebuah kereta berjisim 1 340 kg. Setiap tayar menyentuh tanah dengan keluasan 0.03 m2.\nBerapakah tekanan yang dikenakan oleh kereta ke atas permukaan tanah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.02 × 102 N m-2"
+        },
+        {
+          "label": "B",
+          "text": "1.61 × 103 N m-2"
+        },
+        {
+          "label": "C",
+          "text": "1.12 × 105 N m-2"
+        },
+        {
+          "label": "D",
+          "text": "4.47 × 105 N m-2"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Berat kereta F = mg = 1 340 × 10 = 13 400 N dan jumlah luas sentuhan empat tayar A = 4 × 0.03 = 0.12 m2. Tekanan P = F/A = 13 400/0.12 = 1.12 × 105 N m-2. Pilihan A ialah tekanan jika hanya satu tayar dikira, B dan D tidak berpadanan dengan pengiraan ini. Jawapan: C",
+      "explanations": {
+        "ms": "Berat kereta F = mg = 1 340 × 10 = 13 400 N dan jumlah luas sentuhan empat tayar A = 4 × 0.03 = 0.12 m2. Tekanan P = F/A = 13 400/0.12 = 1.12 × 105 N m-2. Pilihan A ialah tekanan jika hanya satu tayar dikira, B dan D tidak berpadanan dengan pengiraan ini. Jawapan: C",
+        "en": "The car's weight is F = mg = 1 340 × 10 = 13 400 N and the total contact area of four tyres is A = 4 × 0.03 = 0.12 m2. The pressure is P = F/A = 13 400/0.12 = 1.12 × 105 N m-2. Option A is what one tyre alone would give, while B and D do not match this calculation. Answer: C",
+        "zh": "车重 F = mg = 1 340 × 10 = 13 400 N，四条轮胎的总接触面积 A = 4 × 0.03 = 0.12 m2，压强 P = F/A = 13 400/0.12 = 1.12 × 105 N m-2。A 是只算一条轮胎的结果，B、D 与本计算不符。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-14",
+      "questionNo": 14,
+      "questionText": "Rajah 11: Sebuah kapal selam berada dalam laut pada kedalaman h di bawah permukaan air.\nBerapakah kedalaman, h bagi kapal selam apabila jumlah tekanan ialah 2.06 × 107 Pa?\n[Ketumpatan air laut = 1.03 × 103 kg m-3]",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.00 × 103 m"
+        },
+        {
+          "label": "B",
+          "text": "2.00 × 104 m"
+        },
+        {
+          "label": "C",
+          "text": "2.12 × 109 m"
+        },
+        {
+          "label": "D",
+          "text": "2.12 × 1011 m"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jumlah tekanan di kedalaman h ialah tekanan atmosfera ditambah tekanan air: 2.06 × 107 = 1.0 × 105 + ρ g h dengan ρ = 1.03 × 103 kg m-3 dan g = 10 m s-2. Maka ρ g h = 2.05 × 107 dan h = 2.05 × 107 / 1.03 × 104 = 1 990 m, iaitu 2.00 × 103 m. Jika tekanan atmosfera diabaikan hasilnya juga 2 000 m, jadi A tetap betul. Jawapan: A",
+      "explanations": {
+        "ms": "Jumlah tekanan di kedalaman h ialah tekanan atmosfera ditambah tekanan air: 2.06 × 107 = 1.0 × 105 + ρ g h dengan ρ = 1.03 × 103 kg m-3 dan g = 10 m s-2. Maka ρ g h = 2.05 × 107 dan h = 2.05 × 107 / 1.03 × 104 = 1 990 m, iaitu 2.00 × 103 m. Jika tekanan atmosfera diabaikan hasilnya juga 2 000 m, jadi A tetap betul. Jawapan: A",
+        "en": "The total pressure at depth h is atmospheric pressure plus water pressure: 2.06 × 107 = 1.0 × 105 + ρ g h with ρ = 1.03 × 103 kg m-3 and g = 10 m s-2. So ρ g h = 2.05 × 107 and h = 2.05 × 107 / 1.03 × 104 = 1 990 m, that is 2.00 × 103 m. Ignoring the atmospheric term still gives about 2 000 m, so A remains correct. Answer: A",
+        "zh": "深度 h 处的总压强等于大气压加水压：2.06 × 107 = 1.0 × 105 + ρ g h，其中 ρ = 1.03 × 103 kg m-3、g = 10 m s-2。于是 ρ g h = 2.05 × 107，h = 2.05 × 107 / 1.03 × 104 = 1 990 m，即 2.00 × 103 m。即使忽略大气压项结果也约 2 000 m，A 仍成立。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 14,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-15",
+      "questionNo": 15,
+      "questionText": "Rajah 12: Dua ekor penyu dalam sebuah akuarium. Penyu besar berada lebih dekat dengan permukaan air, penyu kecil berada lebih dalam di bawahnya.\nBandingkan tekanan atmosfera dan tekanan air untuk penyu besar dan penyu kecil itu.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tekanan atmosfera: Kedua-dua sama | Tekanan air: Lebih tinggi pada penyu kecil"
+        },
+        {
+          "label": "B",
+          "text": "Tekanan atmosfera: Lebih tinggi pada penyu kecil | Tekanan air: Kedua-dua sama"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan atmosfera: Kedua-dua sama | Tekanan air: Lebih tinggi pada penyu besar"
+        },
+        {
+          "label": "D",
+          "text": "Tekanan atmosfera: Lebih tinggi pada penyu besar | Tekanan air: Kedua-dua sama"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tekanan atmosfera dipindahkan sama rata ke seluruh air, jadi kedua-dua penyu menerima tekanan atmosfera yang sama tidak kira kedalamannya. Tekanan air pula bergantung pada kedalaman melalui p = ρ g h, dan penyu kecil berada lebih dalam, maka tekanan air pada penyu kecil lebih tinggi. Pasangan yang betul ialah A. Jawapan: A",
+      "explanations": {
+        "ms": "Tekanan atmosfera dipindahkan sama rata ke seluruh air, jadi kedua-dua penyu menerima tekanan atmosfera yang sama tidak kira kedalamannya. Tekanan air pula bergantung pada kedalaman melalui p = ρ g h, dan penyu kecil berada lebih dalam, maka tekanan air pada penyu kecil lebih tinggi. Pasangan yang betul ialah A. Jawapan: A",
+        "en": "Atmospheric pressure is transmitted equally through the water, so both turtles receive the same atmospheric pressure regardless of depth. Water pressure depends on depth through p = ρ g h, and the small turtle is deeper, so the water pressure on the small turtle is higher. The correct pair is A. Answer: A",
+        "zh": "大气压会均匀传到水里，所以两只龟不论深浅受到的大气压相同。水压则按 p = ρ g h 随深度增加，小龟位置更深，因此水压更高。正确配对是 A（大气压相同、水压在小龟较高）。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-18",
+      "questionNo": 18,
+      "questionText": "Rajah 15: Sebiji bola pingpong yang diikat dengan benang tertarik ke arah aliran air laju yang keluar dari paip.\nSituasi di atas disebabkan oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "tekanan atmosfera yang tinggi"
+        },
+        {
+          "label": "B",
+          "text": "tekanan atmosfera yang sama dalam sinki"
+        },
+        {
+          "label": "C",
+          "text": "kawasan bertekanan rendah di antara bola pingpong dan aliran air"
+        },
+        {
+          "label": "D",
+          "text": "kawasan bertekanan tinggi di antara bola pingpong dan aliran air"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Aliran air yang laju di antara muncung paip dan bola pingpong menghasilkan kawasan bertekanan rendah di situ (prinsip Bernoulli). Tekanan udara di sekeliling bola lebih tinggi, jadi udara menolak bola ke arah aliran air. Pilihan A, B dan D menyebut tekanan tinggi atau tekanan yang sama, yang tidak menghasilkan tarikan ini. Jawapan: C",
+      "explanations": {
+        "ms": "Aliran air yang laju di antara muncung paip dan bola pingpong menghasilkan kawasan bertekanan rendah di situ (prinsip Bernoulli). Tekanan udara di sekeliling bola lebih tinggi, jadi udara menolak bola ke arah aliran air. Pilihan A, B dan D menyebut tekanan tinggi atau tekanan yang sama, yang tidak menghasilkan tarikan ini. Jawapan: C",
+        "en": "The fast water stream between the tap outlet and the ping-pong ball creates a low-pressure region there (Bernoulli's principle). The surrounding air is at a higher pressure, so it pushes the ball towards the stream. Options A, B and D mention high or equal pressures, which would not produce this attraction. Answer: C",
+        "zh": "水龙头与乒乓球之间的快速水流形成一个低压区（Bernoulli 原理）。周围空气压强较高，把球推向水流。A、B、D 说的是高压或压强相同，都不会产生这种吸引。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 18,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-19",
+      "questionNo": 19,
+      "questionText": "Rajah 16: Suatu ladung logam yang panas direndam ke dalam air pada suhu 30 °C.\nJika suhu awal ladung logam ialah 60 °C, apakah suhu air apabila keseimbangan terma tercapai antara ladung logam dan air?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lebih tinggi daripada 60 °C"
+        },
+        {
+          "label": "B",
+          "text": "Lebih rendah daripada 30 °C"
+        },
+        {
+          "label": "C",
+          "text": "Antara 30 °C dan 60 °C"
+        },
+        {
+          "label": "D",
+          "text": "Sama dengan suhu bilik"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ladung logam pada 60 °C menyerahkan haba kepada air pada 30 °C sehingga keseimbangan terma tercapai. Suhu akhir mesti terletak antara suhu awal kedua benda, iaitu antara 30 °C dan 60 °C; ia tidak boleh melebihi 60 °C, tidak boleh turun di bawah 30 °C dan bukan semestinya suhu bilik. Jawapan: C",
+      "explanations": {
+        "ms": "Ladung logam pada 60 °C menyerahkan haba kepada air pada 30 °C sehingga keseimbangan terma tercapai. Suhu akhir mesti terletak antara suhu awal kedua benda, iaitu antara 30 °C dan 60 °C; ia tidak boleh melebihi 60 °C, tidak boleh turun di bawah 30 °C dan bukan semestinya suhu bilik. Jawapan: C",
+        "en": "The metal bob at 60 °C transfers heat to the water at 30 °C until thermal equilibrium is reached. The final temperature must lie between the two initial temperatures, that is between 30 °C and 60 °C; it can neither exceed 60 °C nor fall below 30 °C, and it is not necessarily room temperature. Answer: C",
+        "zh": "60 °C 的金属块把热量传给 30 °C 的水，直到达到 keseimbangan terma（热平衡）。最终温度必定落在两者初温之间，即 30 °C 与 60 °C 之间；不可能高于 60 °C，也不会低于 30 °C，更不必等于室温。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-20",
+      "questionNo": 20,
+      "questionText": "Rajah 17: Sebuah kuali yang digunakan untuk menggoreng lempeng.\nApakah ciri bahan yang sesuai digunakan pada permukaan bawah kuali?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Takat lebur rendah"
+        },
+        {
+          "label": "B",
+          "text": "Takat didih rendah"
+        },
+        {
+          "label": "C",
+          "text": "Muatan haba tentu rendah"
+        },
+        {
+          "label": "D",
+          "text": "Kekonduksian haba rendah"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Permukaan bawah kuali perlu menghantar haba dengan cepat kepada makanan, jadi bahan itu mesti mempunyai kekonduksian haba yang tinggi, bukan rendah. Ia juga perlu muatan haba tentu yang rendah supaya cepat panas dengan tenaga yang kurang, dan takat lebur yang tinggi supaya tidak melebur semasa menggoreng. Oleh itu C betul dan A, B, D salah. Jawapan: C",
+      "explanations": {
+        "ms": "Permukaan bawah kuali perlu menghantar haba dengan cepat kepada makanan, jadi bahan itu mesti mempunyai kekonduksian haba yang tinggi, bukan rendah. Ia juga perlu muatan haba tentu yang rendah supaya cepat panas dengan tenaga yang kurang, dan takat lebur yang tinggi supaya tidak melebur semasa menggoreng. Oleh itu C betul dan A, B, D salah. Jawapan: C",
+        "en": "The bottom surface of the pan must conduct heat quickly into the food, so the material needs high heat conductivity, not low. It also needs a low specific heat capacity so it heats up quickly with less energy, and a high melting point so it does not melt while frying. Therefore C is correct and A, B, D are wrong. Answer: C",
+        "zh": "锅底要快速把热量传进食物，材料必须有高的 kekonduksian haba（导热率），而不是低。同时 muatan haba tentu（比热容）要低，才能用较少能量快速升温；takat lebur（熔点）要高，煎的时候才不会熔化。所以 C 对，A、B、D 错。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 20,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-25",
+      "questionNo": 25,
+      "questionText": "Logamaya dilihat di atas jalan raya pada suatu hari yang panas.\nFenomena manakah menyebabkan kemunculan logamaya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembiasan dan pantulan"
+        },
+        {
+          "label": "B",
+          "text": "Pembiasan dan pantulan dalam penuh"
+        },
+        {
+          "label": "C",
+          "text": "Pantulan dan pantulan dalam penuh"
+        },
+        {
+          "label": "D",
+          "text": "Pantulan, pembiasan dan pantulan dalam penuh"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Logamaya terbentuk apabila cahaya dari langit melalui lapisan udara panas di atas jalan yang ketumpatannya berkurang ke atas. Cahaya itu dibiaskan sedikit demi sedikit sehingga sudut datang melebihi sudut kritikal, kemudian mengalami pantulan dalam penuh dan masuk ke mata pemerhati. Jadi fenomenanya ialah pembiasan bersama pantulan dalam penuh, bukan pantulan biasa sahaja. Jawapan: B",
+      "explanations": {
+        "ms": "Logamaya terbentuk apabila cahaya dari langit melalui lapisan udara panas di atas jalan yang ketumpatannya berkurang ke atas. Cahaya itu dibiaskan sedikit demi sedikit sehingga sudut datang melebihi sudut kritikal, kemudian mengalami pantulan dalam penuh dan masuk ke mata pemerhati. Jadi fenomenanya ialah pembiasan bersama pantulan dalam penuh, bukan pantulan biasa sahaja. Jawapan: B",
+        "en": "A mirage forms when light from the sky passes through the hot air layers above the road whose density decreases upwards. The light is refracted gradually until the angle of incidence exceeds the critical angle, then undergoes total internal reflection and reaches the observer's eye. The phenomena are refraction together with total internal reflection, not plain reflection alone. Answer: B",
+        "zh": "logamaya（海市蜃楼）的形成是：天空的光穿过路面上方密度向上递减的热空气层，被逐层折射（pembiasan），入射角超过临界角后发生 pantulan dalam penuh（全反射），再进入观察者的眼睛。所以成因是折射加全反射，而不是单纯反射。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 25,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-27",
+      "questionNo": 27,
+      "questionText": "Cahaya merah dengan panjang gelombang 7.0 × 10-7 m melalui kaca dengan laju 2.0 × 108 m s-1.\nBerapakah frekuensi cahaya merah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.5 × 10-15 Hz"
+        },
+        {
+          "label": "B",
+          "text": "3.5 × 1014 Hz"
+        },
+        {
+          "label": "C",
+          "text": "2.9 × 1015 Hz"
+        },
+        {
+          "label": "D",
+          "text": "2.9 × 1014 Hz"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Frekuensi gelombang tidak berubah apabila cahaya masuk ke dalam medium lain, jadi frekuensi boleh dikira dengan laju dalam kaca: f = v / λ = 2.0 × 108 / 7.0 × 10-7 = 2.86 × 1014 Hz, iaitu kira-kira 2.9 × 1014 Hz. Pilihan A dan B menggunakan angka 3.5 yang tidak berpadanan, dan C salah urutan magnitud. Jawapan: D",
+      "explanations": {
+        "ms": "Frekuensi gelombang tidak berubah apabila cahaya masuk ke dalam medium lain, jadi frekuensi boleh dikira dengan laju dalam kaca: f = v / λ = 2.0 × 108 / 7.0 × 10-7 = 2.86 × 1014 Hz, iaitu kira-kira 2.9 × 1014 Hz. Pilihan A dan B menggunakan angka 3.5 yang tidak berpadanan, dan C salah urutan magnitud. Jawapan: D",
+        "en": "The frequency of a wave does not change when light enters another medium, so it can be calculated with the speed inside the glass: f = v / λ = 2.0 × 108 / 7.0 × 10-7 = 2.86 × 1014 Hz, about 2.9 × 1014 Hz. Options A and B use 3.5 which does not fit, and C has the wrong order of magnitude. Answer: D",
+        "zh": "波的频率在光进入另一种介质时不会改变，因此可用玻璃中的速度算：f = v / λ = 2.0 × 108 / 7.0 × 10-7 = 2.86 × 1014 Hz，约 2.9 × 1014 Hz。A、B 用了不合的 3.5，C 数量级不对。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-28",
+      "questionNo": 28,
+      "questionText": "Kuantiti manakah yang akan berubah apabila gelombang air dipantulkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laju"
+        },
+        {
+          "label": "B",
+          "text": "Frekuensi"
+        },
+        {
+          "label": "C",
+          "text": "Panjang gelombang"
+        },
+        {
+          "label": "D",
+          "text": "Arah perambatan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Semasa pantulan, gelombang kekal dalam medium yang sama, maka laju, frekuensi dan panjang gelombang tidak berubah. Yang berubah ialah arah perambatan gelombang, iaitu sudut pantulan sama dengan sudut datang. Oleh itu D betul dan A, B, C salah. Jawapan: D",
+      "explanations": {
+        "ms": "Semasa pantulan, gelombang kekal dalam medium yang sama, maka laju, frekuensi dan panjang gelombang tidak berubah. Yang berubah ialah arah perambatan gelombang, iaitu sudut pantulan sama dengan sudut datang. Oleh itu D betul dan A, B, C salah. Jawapan: D",
+        "en": "During reflection the wave stays in the same medium, so its speed, frequency and wavelength do not change. What changes is the direction of propagation, with the angle of reflection equal to the angle of incidence. Hence D is correct and A, B, C are wrong. Answer: D",
+        "zh": "反射时波仍在同一介质中，所以 laju（速度）、frekuensi（频率）、panjang gelombang（波长）都不变。改变的是 perambatan（传播方向），且反射角等于入射角。因此 D 对，A、B、C 错。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-30",
+      "questionNo": 30,
+      "questionText": "Rajah 23: Kedudukan sebuah stesen radio dan suatu penerima, dipisahkan oleh sebuah gunung.\nPenerima boleh menerima gelombang dari stesen radio kerana",
+      "options": [
+        {
+          "label": "A",
+          "text": "gelombang boleh dipantulkan"
+        },
+        {
+          "label": "B",
+          "text": "gelombang boleh dibiaskan"
+        },
+        {
+          "label": "C",
+          "text": "gelombang boleh dibelaukan"
+        },
+        {
+          "label": "D",
+          "text": "gelombang mengalami interferens"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gunung menghalang lintasan lurus antara stesen radio dan penerima, tetapi gelombang radio masih sampai kerana gelombang boleh dibelaukan di sekeliling halangan itu. Pantulan, pembiasan dan interferens tidak menerangkan bagaimana isyarat sampai ke kawasan di sebalik gunung. Jawapan: C",
+      "explanations": {
+        "ms": "Gunung menghalang lintasan lurus antara stesen radio dan penerima, tetapi gelombang radio masih sampai kerana gelombang boleh dibelaukan di sekeliling halangan itu. Pantulan, pembiasan dan interferens tidak menerangkan bagaimana isyarat sampai ke kawasan di sebalik gunung. Jawapan: C",
+        "en": "The mountain blocks the straight path between the radio station and the receiver, yet the radio wave still arrives because the wave can be diffracted around that obstacle. Reflection, refraction and interference do not explain how the signal reaches the region behind the mountain. Answer: C",
+        "zh": "山挡住了电台与接收机之间的直线路径，电波却仍然到达，因为波能绕过障碍发生dibelaukan（衍射）。pantulan（反射）、pembiasan（折射）、interferens（干涉）都不能解释信号如何到达山后。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 30,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-31",
+      "questionNo": 31,
+      "questionText": "Rajah 24: Corak interferens yang terbentuk dalam eksperimen dwicelah Young, dengan a = 2.0 × 10-2 m, D = 3.0 m dan λ = 6.8 × 10-7 m.\nBerapakah nilai x?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.5 × 10-9 m"
+        },
+        {
+          "label": "B",
+          "text": "1.1 × 10-5 m"
+        },
+        {
+          "label": "C",
+          "text": "1.0 × 10-4 m"
+        },
+        {
+          "label": "D",
+          "text": "6.0 × 10-2 m"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jarak antara dua pinggir berturutan bagi dwicelah Young ialah x = λ D / a. Dengan λ = 6.8 × 10-7 m, D = 3.0 m dan a = 2.0 × 10-2 m, x = 6.8 × 10-7 × 3.0 / 2.0 × 10-2 = 1.02 × 10-4 m, iaitu 1.0 × 10-4 m. Pilihan A, B dan D berbeza beberapa urutan magnitud. Jawapan: C",
+      "explanations": {
+        "ms": "Jarak antara dua pinggir berturutan bagi dwicelah Young ialah x = λ D / a. Dengan λ = 6.8 × 10-7 m, D = 3.0 m dan a = 2.0 × 10-2 m, x = 6.8 × 10-7 × 3.0 / 2.0 × 10-2 = 1.02 × 10-4 m, iaitu 1.0 × 10-4 m. Pilihan A, B dan D berbeza beberapa urutan magnitud. Jawapan: C",
+        "en": "The spacing between two consecutive fringes in Young's double slit is x = λ D / a. With λ = 6.8 × 10-7 m, D = 3.0 m and a = 2.0 × 10-2 m, x = 6.8 × 10-7 × 3.0 / 2.0 × 10-2 = 1.02 × 10-4 m, that is 1.0 × 10-4 m. Options A, B and D differ by several orders of magnitude. Answer: C",
+        "zh": "dwicelah Young（杨氏双缝）中相邻两条纹的间距为 x = λ D / a。代入 λ = 6.8 × 10-7 m、D = 3.0 m、a = 2.0 × 10-2 m，得 x = 6.8 × 10-7 × 3.0 / 2.0 × 10-2 = 1.02 × 10-4 m，即 1.0 × 10-4 m。A、B、D 相差好几个数量级。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 31,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-33",
+      "questionNo": 33,
+      "questionText": "Gelombang elektromagnet manakah mempunyai frekuensi paling rendah dan panjang gelombang paling besar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gelombang radio"
+        },
+        {
+          "label": "B",
+          "text": "Gelombang mikro"
+        },
+        {
+          "label": "C",
+          "text": "Sinar gama"
+        },
+        {
+          "label": "D",
+          "text": "Sinar ultra ungu"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dalam spektrum gelombang elektromagnet, gelombang radio mempunyai frekuensi paling rendah dan panjang gelombang paling besar, diikuti gelombang mikro, infra merah, cahaya nampak, ultra ungu, sinar-X dan sinar gama. Sinar gama berada di hujung yang bertentangan kerana frekuensinya paling tinggi. Jawapan: A",
+      "explanations": {
+        "ms": "Dalam spektrum gelombang elektromagnet, gelombang radio mempunyai frekuensi paling rendah dan panjang gelombang paling besar, diikuti gelombang mikro, infra merah, cahaya nampak, ultra ungu, sinar-X dan sinar gama. Sinar gama berada di hujung yang bertentangan kerana frekuensinya paling tinggi. Jawapan: A",
+        "en": "In the electromagnetic spectrum the radio wave has the lowest frequency and the longest wavelength, followed by microwave, infrared, visible light, ultraviolet, X-ray and gamma ray. Gamma ray sits at the opposite end because its frequency is the highest. Answer: A",
+        "zh": "在电磁波谱里，gelombang radio（无线电波）频率最低、波长最长，之后依次是gelombang mikro、infra merah、可见光、ultra ungu、X 射线和 sinar gama。sinar gama 在相反的一端，因为频率最高。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-34",
+      "questionNo": 34,
+      "questionText": "Arus elektrik sebanyak 600 mA mengalir melalui satu perintang dalam 3 saat.\nBerapakah bilangan elektron yang melalui perintang itu?\n(Cas satu elektron = 1.60 × 10-19 C)",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.750 × 1018"
+        },
+        {
+          "label": "B",
+          "text": "1.125 × 1019"
+        },
+        {
+          "label": "C",
+          "text": "3.750 × 1021"
+        },
+        {
+          "label": "D",
+          "text": "1.125 × 1022"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cas yang mengalir ialah Q = I t = 0.6 × 3 = 1.8 C. Bilangan elektron pula n = Q / e = 1.8 / 1.60 × 10-19 = 1.125 × 1019 elektron. Pilihan A dan C menggunakan cas 0.6 C tanpa faktor masa, manakala D salah urutan magnitud. Jawapan: B",
+      "explanations": {
+        "ms": "Cas yang mengalir ialah Q = I t = 0.6 × 3 = 1.8 C. Bilangan elektron pula n = Q / e = 1.8 / 1.60 × 10-19 = 1.125 × 1019 elektron. Pilihan A dan C menggunakan cas 0.6 C tanpa faktor masa, manakala D salah urutan magnitud. Jawapan: B",
+        "en": "The charge that flows is Q = I t = 0.6 × 3 = 1.8 C. The number of electrons is n = Q / e = 1.8 / 1.60 × 10-19 = 1.125 × 1019 electrons. Options A and C use 0.6 C without the time factor, while D has the wrong order of magnitude. Answer: B",
+        "zh": "流过的电荷量 Q = I t = 0.6 × 3 = 1.8 C，电子数 n = Q / e = 1.8 / 1.60 × 10-19 = 1.125 × 1019 个。A、C 用 0.6 C 而漏了时间，D 数量级不对。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-35",
+      "questionNo": 35,
+      "questionText": "Rajah 26: Dua sel kering bernilai 1.5 V setiap satu disambung secara selari, dan dua perintang bernilai 2 Ω setiap satu juga disambung secara selari dalam satu litar elektrik.\nBerapakah jumlah beza keupayaan dan rintangan dalam litar itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Beza keupayaan: 1.5 V | Rintangan: 2 Ω"
+        },
+        {
+          "label": "B",
+          "text": "Beza keupayaan: 1.5 V | Rintangan: 1 Ω"
+        },
+        {
+          "label": "C",
+          "text": "Beza keupayaan: 3.0 V | Rintangan: 4 Ω"
+        },
+        {
+          "label": "D",
+          "text": "Beza keupayaan: 3.0 V | Rintangan: 2 Ω"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dua sel kering 1.5 V yang disambung secara selari memberikan beza keupayaan jumlah yang sama dengan satu sel, iaitu 1.5 V, bukan 3.0 V. Dua perintang 2 Ω yang disambung secara selari pula memberikan rintangan berkesan 1/R = 1/2 + 1/2 = 1, jadi R = 1 Ω. Gabungan yang betul ialah 1.5 V dengan 1 Ω. Jawapan: B",
+      "explanations": {
+        "ms": "Dua sel kering 1.5 V yang disambung secara selari memberikan beza keupayaan jumlah yang sama dengan satu sel, iaitu 1.5 V, bukan 3.0 V. Dua perintang 2 Ω yang disambung secara selari pula memberikan rintangan berkesan 1/R = 1/2 + 1/2 = 1, jadi R = 1 Ω. Gabungan yang betul ialah 1.5 V dengan 1 Ω. Jawapan: B",
+        "en": "Two 1.5 V dry cells connected in parallel give a total potential difference equal to that of one cell, that is 1.5 V, not 3.0 V. Two 2 Ω resistors in parallel give an effective resistance from 1/R = 1/2 + 1/2 = 1, so R = 1 Ω. The correct combination is 1.5 V with 1 Ω. Answer: B",
+        "zh": "两节 1.5 V 干电池并联，总电动势仍等于一节的 1.5 V，不是 3.0 V；两个 2 Ω 电阻并联，由 1/R = 1/2 + 1/2 = 1 得 R = 1 Ω。正确组合是 1.5 V 配 1 Ω。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-36",
+      "questionNo": 36,
+      "questionText": "Rajah 27: Satu sel kering dengan E = 9 V dan rintangan dalam r = 0.4 Ω disambung kepada sebiji mentol, dan arus yang mengalir melaluinya ialah 0.5 A.\nBerapakah beza keupayaan merentasi mentol?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.1 V"
+        },
+        {
+          "label": "B",
+          "text": "8.8 V"
+        },
+        {
+          "label": "C",
+          "text": "9.0 V"
+        },
+        {
+          "label": "D",
+          "text": "9.2 V"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Beza keupayaan merentasi mentol ialah V = E - I r kerana sebahagian daya gerak elektrik hilang dalam rintangan dalam sel. Dengan E = 9 V, I = 0.5 A dan r = 0.4 Ω, V = 9 - 0.5 × 0.4 = 9 - 0.2 = 8.8 V. Pilihan C ialah E tanpa mengira rintangan dalam, D menambah nilai itu dan A terlalu kecil. Jawapan: B",
+      "explanations": {
+        "ms": "Beza keupayaan merentasi mentol ialah V = E - I r kerana sebahagian daya gerak elektrik hilang dalam rintangan dalam sel. Dengan E = 9 V, I = 0.5 A dan r = 0.4 Ω, V = 9 - 0.5 × 0.4 = 9 - 0.2 = 8.8 V. Pilihan C ialah E tanpa mengira rintangan dalam, D menambah nilai itu dan A terlalu kecil. Jawapan: B",
+        "en": "The potential difference across the bulb is V = E - I r because part of the electromotive force is dropped across the internal resistance of the cell. With E = 9 V, I = 0.5 A and r = 0.4 Ω, V = 9 - 0.5 × 0.4 = 9 - 0.2 = 8.8 V. Option C is E with no internal drop, D adds the drop instead of subtracting and A is far too small. Answer: B",
+        "zh": "灯泡两端电压为 V = E - I r，因为有一部分电动势消耗在电池的 rintangan dalam（内阻）上。代入 E = 9 V、I = 0.5 A、r = 0.4 Ω，得 V = 9 - 0.5 × 0.4 = 9 - 0.2 = 8.8 V。C 是不扣内阻的 E，D 反而加上压降，A 太小。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-37",
+      "questionNo": 37,
+      "questionText": "Rajah 28.1: Mentol P 12 V, 12 W | Rajah 28.2: Mentol Q 12 V, 24 W. Kedua-dua mentol disambungkan ke bekalan kuasa 12 V.\nMentol Q lebih terang daripada mentol P kerana",
+      "options": [
+        {
+          "label": "A",
+          "text": "mentol P menghasilkan lebih pembaziran tenaga"
+        },
+        {
+          "label": "B",
+          "text": "mentol Q menghasilkan kurang pembaziran tenaga"
+        },
+        {
+          "label": "C",
+          "text": "mentol Q menggunakan lebih tenaga dalam 1 saat"
+        },
+        {
+          "label": "D",
+          "text": "mentol P menggunakan lebih tenaga dalam 1 saat"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kedua-dua mentol disambung pada 12 V, jadi kuasa setiap mentol sama dengan kadar yang tercetak: P = 12 W dan Q = 24 W. Kuasa ialah tenaga yang digunakan dalam satu saat, maka mentol Q menggunakan lebih tenaga dalam 1 saat dan bersinar lebih terang. Pilihan A dan B membincangkan pembaziran tenaga yang tidak menentukan kecerahan di sini, dan D terbalik. Jawapan: C",
+      "explanations": {
+        "ms": "Kedua-dua mentol disambung pada 12 V, jadi kuasa setiap mentol sama dengan kadar yang tercetak: P = 12 W dan Q = 24 W. Kuasa ialah tenaga yang digunakan dalam satu saat, maka mentol Q menggunakan lebih tenaga dalam 1 saat dan bersinar lebih terang. Pilihan A dan B membincangkan pembaziran tenaga yang tidak menentukan kecerahan di sini, dan D terbalik. Jawapan: C",
+        "en": "Both bulbs are connected to 12 V, so each runs at its rated power: P = 12 W and Q = 24 W. Power is the energy used per second, so bulb Q consumes more energy in 1 second and glows brighter. Options A and B discuss energy wastage which does not decide brightness here, and D has the comparison reversed. Answer: C",
+        "zh": "两只灯泡都接在 12 V，所以各自按额定功率工作：P 为 12 W、Q 为 24 W。功率就是每秒消耗的能量，因此 Q 每秒用的能量更多、更亮。A、B 谈能量浪费，不是这里决定亮度的因素；D 把比较颠倒了。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-39",
+      "questionNo": 39,
+      "questionText": "Rajah 30: Suatu gelung dawai dalam suatu medan magnet, dengan putaran gelung itu.\nKadar putaran gelung bertambah apabila",
+      "options": [
+        {
+          "label": "A",
+          "text": "arus ditambah"
+        },
+        {
+          "label": "B",
+          "text": "panjang tegak gelung ditambah"
+        },
+        {
+          "label": "C",
+          "text": "jarak antara magnet ditambah"
+        },
+        {
+          "label": "D",
+          "text": "ketebalan kedua-dua magnet ditambah"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Putaran gelung dalam medan magnet didorong oleh daya magnet F = B I L pada konduktor. Menambah arus I menambah daya itu, jadi kadar putaran bertambah. Menambah jarak antara magnet melemahkan medan B dan memperlahankan putaran, manakala menambah panjang tegak gelung sudah pun menambah daya tetapi bukan pilihan yang paling berkesan di sini. Jawapan: A",
+      "explanations": {
+        "ms": "Putaran gelung dalam medan magnet didorong oleh daya magnet F = B I L pada konduktor. Menambah arus I menambah daya itu, jadi kadar putaran bertambah. Menambah jarak antara magnet melemahkan medan B dan memperlahankan putaran, manakala menambah panjang tegak gelung sudah pun menambah daya tetapi bukan pilihan yang paling berkesan di sini. Jawapan: A",
+        "en": "The rotation of the coil in the magnetic field is driven by the magnetic force F = B I L on the conductors. Increasing the current I increases that force, so the rate of rotation rises. Increasing the distance between the magnets weakens B and slows the rotation, while lengthening the vertical side of the coil also adds force but is not the factor listed. Answer: A",
+        "zh": "线圈在磁场中的转动由导体所受的磁力 F = B I L 驱动。增大电流 I 就增大这个力，转速随之提高。加大两块磁铁的距离会削弱 B、让转动变慢；加长线圈的竖直边虽然也增大受力，但不在本题列出的最佳选项里。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-42",
+      "questionNo": 42,
+      "questionText": "Rajah 32: Sistem Rangkaian Grid Nasional. X berada di stesen kuasa, Y berada pada penghujung talian penghantaran yang menuju ke industri berat, Z berada pada kawasan perumahan dan pejabat.\nApakah jenis transformer yang digunakan di X, Y dan Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Injak naik | Y: Injak naik | Z: Injak turun"
+        },
+        {
+          "label": "B",
+          "text": "X: Injak turun | Y: Injak turun | Z: Injak naik"
+        },
+        {
+          "label": "C",
+          "text": "X: Injak turun | Y: Injak naik | Z: Injak naik"
+        },
+        {
+          "label": "D",
+          "text": "X: Injak naik | Y: Injak turun | Z: Injak turun"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Di X, iaitu di stesen kuasa sebelum talian penghantaran, voltan dinaikkan supaya arus kecil dan kehilangan kuasa I2R dalam kabel dapat dikurangkan, jadi X ialah transformer injak naik. Di Y dan Z, iaitu di hujung talian sebelum bekalan kepada industri berat serta kawasan perumahan dan pejabat, voltan diturunkan kepada aras yang selamat, jadi kedua-duanya transformer injak turun. Jawapan: D",
+      "explanations": {
+        "ms": "Di X, iaitu di stesen kuasa sebelum talian penghantaran, voltan dinaikkan supaya arus kecil dan kehilangan kuasa I2R dalam kabel dapat dikurangkan, jadi X ialah transformer injak naik. Di Y dan Z, iaitu di hujung talian sebelum bekalan kepada industri berat serta kawasan perumahan dan pejabat, voltan diturunkan kepada aras yang selamat, jadi kedua-duanya transformer injak turun. Jawapan: D",
+        "en": "At X, in the power station before the transmission line, the voltage is stepped up so that the current is small and the I2R power loss in the cables is reduced, so X is a step-up transformer. At Y and Z, at the far end of the line before supply to heavy industry and to the residential and office areas, the voltage is stepped down to a safe level, so both are step-down transformers. Answer: D",
+        "zh": "X 在发电站、位于输电线路之前，把电压升高使电流变小，从而减少电缆里的 I2R 功率损耗，所以 X 是 injak naik（升压）变压器。Y 和 Z 位于线路末端、在供给重工业与住宅办公区之前，把电压降到安全水平，所以两者都是 injak turun（降压）变压器。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 42,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-43",
+      "questionNo": 43,
+      "questionText": "Rajah 33: Suatu tiub palang Maltese, dengan sinar katod dan bayang yang terbentuk atas skrin.\nBayang terbentuk atas skrin menunjukkan bahawa sinar katod",
+      "options": [
+        {
+          "label": "A",
+          "text": "bergerak dari katod ke anod"
+        },
+        {
+          "label": "B",
+          "text": "boleh dihentikan oleh sekeping logam"
+        },
+        {
+          "label": "C",
+          "text": "bergerak dengan laju tinggi"
+        },
+        {
+          "label": "D",
+          "text": "bercas negatif"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bayang yang tajam pada skrin menunjukkan sinar katod bergerak lurus dari katod ke anod dan dihalang oleh palang Maltese yang diperbuat daripada logam. Sifat yang terbukti di sini ialah sinar katod boleh dihentikan oleh sekeping logam; kelajuan tinggi dan cas negatif dibuktikan oleh eksperimen lain seperti pesongan dalam medan elektrik dan magnet. Jawapan: B",
+      "explanations": {
+        "ms": "Bayang yang tajam pada skrin menunjukkan sinar katod bergerak lurus dari katod ke anod dan dihalang oleh palang Maltese yang diperbuat daripada logam. Sifat yang terbukti di sini ialah sinar katod boleh dihentikan oleh sekeping logam; kelajuan tinggi dan cas negatif dibuktikan oleh eksperimen lain seperti pesongan dalam medan elektrik dan magnet. Jawapan: B",
+        "en": "The sharp shadow on the screen shows that cathode rays travel in straight lines from the cathode to the anode and are blocked by the metal Maltese cross. The property proved here is that cathode rays can be stopped by a piece of metal; high speed and negative charge come from other experiments such as deflection in electric and magnetic fields. Answer: B",
+        "zh": "屏上出现清晰阴影，说明 sinar katod（阴极射线）从阴极沿直线射向阳极，并被金属做的palang Maltese（马耳他十字）挡住。这里证明的性质是射线可被金属挡住；高速与带负电要靠电场、磁场中的偏转等其他实验才证明。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 43,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-48",
+      "questionNo": 48,
+      "questionText": "Rajah 37: Proses pereputan bagi Plumbum-214, iaitu 214/82 Pb —X→ 214/83 Bi —Y→ 214/84 Po.\nZarah X dan zarah Y manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: γ | Y: γ"
+        },
+        {
+          "label": "B",
+          "text": "X: β | Y: γ"
+        },
+        {
+          "label": "C",
+          "text": "X: γ | Y: β"
+        },
+        {
+          "label": "D",
+          "text": "X: β | Y: β"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Daripada 214/82 Pb kepada 214/83 Bi, nombor jisim kekal 214 tetapi nombor atom bertambah satu, jadi zarah X ialah zarah beta kerana pereputan beta menukar neutron menjadi proton sambil memancarkan elektron. Langkah 214/83 Bi ke 214/84 Po juga menambah nombor atom satu dengan nombor jisim yang sama, maka Y juga zarah beta. Jawapan: D",
+      "explanations": {
+        "ms": "Daripada 214/82 Pb kepada 214/83 Bi, nombor jisim kekal 214 tetapi nombor atom bertambah satu, jadi zarah X ialah zarah beta kerana pereputan beta menukar neutron menjadi proton sambil memancarkan elektron. Langkah 214/83 Bi ke 214/84 Po juga menambah nombor atom satu dengan nombor jisim yang sama, maka Y juga zarah beta. Jawapan: D",
+        "en": "From 214/82 Pb to 214/83 Bi the mass number stays 214 while the atomic number increases by one, so X is a beta particle because beta decay turns a neutron into a proton and emits an electron. The step 214/83 Bi to 214/84 Po also raises the atomic number by one at constant mass number, so Y is a beta particle too. Answer: D",
+        "zh": "从 214/82 Pb 到 214/83 Bi，质量数仍是 214，原子序数加一，说明 X 是 zarah beta（β 粒子）：β 衰变把中子变成质子并放出电子。214/83 Bi 到 214/84 Po 同样是质量数不变、原子序数加一，所以 Y 也是 β 粒子。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 48,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-49",
+      "questionNo": 49,
+      "questionText": "Unsur surih manakah yang digunakan untuk mengesan tiroid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Torium-234"
+        },
+        {
+          "label": "B",
+          "text": "Iodin-131"
+        },
+        {
+          "label": "C",
+          "text": "Kobalt-60"
+        },
+        {
+          "label": "D",
+          "text": "Natrium-24"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Iodin-131 ialah unsur surih radioaktif yang diserap oleh kelenjar tiroid, jadi ia digunakan untuk mengesan dan merawat masalah tiroid. Torium-234 digunakan dalam kajian pereputan, Kobalt-60 untuk merawat kanser dan Natrium-24 untuk mengesan kebocoran paip bawah tanah. Jawapan: B",
+      "explanations": {
+        "ms": "Iodin-131 ialah unsur surih radioaktif yang diserap oleh kelenjar tiroid, jadi ia digunakan untuk mengesan dan merawat masalah tiroid. Torium-234 digunakan dalam kajian pereputan, Kobalt-60 untuk merawat kanser dan Natrium-24 untuk mengesan kebocoran paip bawah tanah. Jawapan: B",
+        "en": "Iodine-131 is a radioactive tracer taken up by the thyroid gland, so it is used to detect and treat thyroid problems. Thorium-234 is used in decay studies, Cobalt-60 for cancer treatment and Sodium-24 for tracing leaks in underground pipes. Answer: B",
+        "zh": "Iodin-131 会被甲状腺吸收，是用于检查与治疗甲状腺问题的放射性示踪元素。Torium-234 用于衰变研究，Kobalt-60 用于治癌，Natrium-24 用于探测地下管道泄漏。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 49,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-50",
+      "questionNo": 50,
+      "questionText": "Rajah 38: Sebuah reaktor nuklear. Bahan X digunakan untuk memperlahankan neutron semasa tindak balas rantai dalam sebuah reaktor nuklear.\nApakah bahan X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Boron"
+        },
+        {
+          "label": "B",
+          "text": "Grafit"
+        },
+        {
+          "label": "C",
+          "text": "Uranium"
+        },
+        {
+          "label": "D",
+          "text": "Gas sejuk"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bahan X mesti memperlahankan neutron tanpa menyerapnya, dan grafit memainkan peranan moderator kerana jisim nukleus karbonnya hampir sama dengan neutron supaya neutron cepat kehilangan tenaga dalam perlanggaran. Boron pula digunakan sebagai rod kawalan untuk menyerap neutron, uranium ialah bahan api dan gas sejuk hanya menyerap haba. Jawapan: B",
+      "explanations": {
+        "ms": "Bahan X mesti memperlahankan neutron tanpa menyerapnya, dan grafit memainkan peranan moderator kerana jisim nukleus karbonnya hampir sama dengan neutron supaya neutron cepat kehilangan tenaga dalam perlanggaran. Boron pula digunakan sebagai rod kawalan untuk menyerap neutron, uranium ialah bahan api dan gas sejuk hanya menyerap haba. Jawapan: B",
+        "en": "Material X must slow the neutrons down without absorbing them, and graphite acts as the moderator because its carbon nuclei have about the same mass as a neutron, so the neutrons lose energy quickly in collisions. Boron is used in control rods to absorb neutrons, uranium is the fuel and cold gas only carries heat away. Answer: B",
+        "zh": "材料 X 要把中子减速而不吸收它们，grafit（石墨）充当 moderator（慢化剂）：碳核质量与中子相近，碰撞时中子能迅速失去能量。Boron 用作 rod kawalan（控制棒）吸收中子，Uranium 是燃料，冷气体只带走热量。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 50,
+        "file": "2017 SPM Fizik K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    2,
+    3,
+    5,
+    7,
+    10,
+    16,
+    17,
+    21,
+    22,
+    23,
+    24,
+    26,
+    29,
+    32,
+    38,
+    40,
+    41,
+    44,
+    45,
+    46,
+    47
+  ],
+  "omittedNote": "21 soalan tidak dimasukkan. Q2 (pilihan jawapan berupa gambar alat pengukur), Q7 (graf halaju-masa dengan bahagian A, B, C, D), Q10 (empat graf g melawan m sebagai pilihan), Q23 (empat rajah sinar sebagai pilihan), Q26 (empat rajah sinar kanta sebagai pilihan), Q29 (empat corak gelombang sebagai pilihan), Q32 (anak panah K, L, M, N pada rajah gelombang bunyi), Q38 (empat corak medan magnet sebagai pilihan), Q41 (empat rajah transformer sebagai pilihan), Q45 (empat simbol sebagai pilihan), Q46 (empat simbol get logik sebagai pilihan) dan Q47 (empat struktur atom sebagai pilihan) — jawapannya hanya boleh dibaca daripada gambar. Q3 (angkup vernier) dan Q24 (lintasan sinar dalam dua bongkah kaca) bergantung pada bacaan rajah. Q5 (pita detik) memerlukan perbandingan jarak titik yang tidak dapat ditulis sebagai ayat. Q21 (Rajah 18, arah anak panah proses P, Q, R, S) dan Q40 (arah gerakan dawai PQ melawan arah arus) bergantung pada arah anak panah dalam rajah. Q44 bergantung pada orientasi diod dalam litar. Q16 dan Q17 hanya mencetak tiga pilihan (A, B, C) sedangkan app memerlukan empat, dan Q22 juga hanya mencetak tiga pilihan (Hukum Boyle, Hukum Charles, Hukum Tekanan). / 21 questions are omitted: 12 of them offer pictures, graphs, ray diagrams, field patterns, transformer layouts or symbols as the four options; Q3 and Q24 need a reading of the drawing; Q5 (ticker tape) cannot be expressed as a sentence; Q21 and Q40 depend on printed arrow directions; Q44 depends on the diode orientation in the circuit; Q16, Q17 and Q22 print only three options while this app requires four. 题干照抄原卷，不补画、不改写成文字。",
+  "answerKeyNote": null,
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "Pustaka Yakin Pelajar, \"2017 SPM Fizik K1 Jawapan\" (satu halaman, grid PAPER 1 soalan 1-50) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+}

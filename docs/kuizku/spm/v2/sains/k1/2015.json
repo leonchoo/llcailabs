@@ -1,0 +1,2675 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "sains",
+  "paperCode": "k1",
+  "year": 2015,
+  "questionCount": 44,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan struktur otak manusia. Bahagian berlabel M pada rajah itu ialah serebelum.\n\nFungsi M adalah untuk mengawal",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pendengaran",
+          "textEn": "Hearing"
+        },
+        {
+          "label": "B",
+          "text": "Pemikiran",
+          "textEn": "Thinking"
+        },
+        {
+          "label": "C",
+          "text": "Denyutan jantung",
+          "textEn": "Heart beat"
+        },
+        {
+          "label": "D",
+          "text": "Keseimbangan badan",
+          "textEn": "Body balance"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Serebelum mengawal keseimbangan badan dan menyelaras pergerakan. Serebrum pula mengendalikan pemikiran, pendengaran berlaku di telinga dan denyutan jantung dikawal oleh sistem peredaran darah. Jawapan: D",
+      "explanations": {
+        "ms": "Serebelum mengawal keseimbangan badan dan menyelaras pergerakan. Serebrum pula mengendalikan pemikiran, pendengaran berlaku di telinga dan denyutan jantung dikawal oleh sistem peredaran darah. Jawapan: D",
+        "en": "The cerebellum controls body balance and coordinates movement. The cerebrum handles thinking, hearing takes place in the ear and the heart beat is controlled by the circulatory system. Answer: D",
+        "zh": "serebelum（小脑）负责身体平衡并协调动作。serebrum（大脑）管思考，pendengaran（听觉）在耳朵发生，denyutan jantung（心跳）由循环系统控制。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 1,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 1 shows structure of a human brain. The part labelled M is the cerebellum.\n\nThe function of M is to control"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-02",
+      "questionNo": 2,
+      "questionText": "Kelenjar manakah yang menyebabkan pembengkakan di bahagian leher?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Testis",
+          "textEn": "Testis"
+        },
+        {
+          "label": "B",
+          "text": "Pankreas",
+          "textEn": "Pancreas"
+        },
+        {
+          "label": "C",
+          "text": "Kelenjar tiroid",
+          "textEn": "Thyroid gland"
+        },
+        {
+          "label": "D",
+          "text": "Kelenjar pituitari",
+          "textEn": "Pituitary gland"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kelenjar tiroid terletak di bahagian leher; kekurangan iodin menyebabkan kelenjar ini membengkak, iaitu penyakit beguk. Testis dan pankreas berada di bahagian lain badan, manakala kelenjar pituitari berada di dalam tengkorak. Jawapan: C",
+      "explanations": {
+        "ms": "Kelenjar tiroid terletak di bahagian leher; kekurangan iodin menyebabkan kelenjar ini membengkak, iaitu penyakit beguk. Testis dan pankreas berada di bahagian lain badan, manakala kelenjar pituitari berada di dalam tengkorak. Jawapan: C",
+        "en": "The thyroid gland sits in the neck; a lack of iodine makes it swell, which is goitre. The testis and pancreas lie elsewhere in the body, while the pituitary gland is inside the skull. Answer: C",
+        "zh": "kelenjar tiroid（甲状腺）位于颈部，缺碘会使它肿大，即 beguk（甲状腺肿）。testis（睾丸）与 pankreas（胰）在身体其他部位，kelenjar pituitari（垂体）在颅内。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 2,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which gland causes the swelling in the neck?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-03",
+      "questionNo": 3,
+      "questionText": "Antara yang berikut, yang manakah terlibat dalam arka refleks bagi sentakan lutut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Serebrum",
+          "textEn": "Cerebrum"
+        },
+        {
+          "label": "B",
+          "text": "Serebelum",
+          "textEn": "Cerebellum"
+        },
+        {
+          "label": "C",
+          "text": "Saraf tunjang",
+          "textEn": "Spinal cord"
+        },
+        {
+          "label": "D",
+          "text": "Neuron perantaraan",
+          "textEn": "Relay neurone"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam sentakan lutut, impuls dari saraf deria dihantar ke saraf tunjang dan dipulangkan terus ke otot melalui saraf motor. Serebrum dan serebelum tidak terlibat dalam arka refleks ini. Jawapan: C",
+      "explanations": {
+        "ms": "Dalam sentakan lutut, impuls dari saraf deria dihantar ke saraf tunjang dan dipulangkan terus ke otot melalui saraf motor. Serebrum dan serebelum tidak terlibat dalam arka refleks ini. Jawapan: C",
+        "en": "In a knee jerk, the impulse from the sensory nerve travels to the spinal cord and is sent straight back to the muscle through the motor nerve. The cerebrum and cerebellum are not part of this reflex arc. Answer: C",
+        "zh": "在 sentakan lutut（膝跳）中，感觉神经的冲动传到 saraf tunjang（脊髓），再经运动神经直接回到肌肉。serebrum 与 serebelum 不参与这条反射弧。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 3,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following involves in reflex arc of a knee jerk?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-04",
+      "questionNo": 4,
+      "questionText": "Rajah 2 menunjukkan sejenis neuron. Bahagian berlabel R pada rajah itu ialah sarung mielin pada akson.\n\nApakah fungsi R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membawa impuls ke badan sel",
+          "textEn": "Carry impulse to cell body"
+        },
+        {
+          "label": "B",
+          "text": "Mengkoordinasi aktiviti badan",
+          "textEn": "Coordinate the body activities"
+        },
+        {
+          "label": "C",
+          "text": "Menghantar impuls dari badan sel",
+          "textEn": "Transmit impulse from cell body"
+        },
+        {
+          "label": "D",
+          "text": "Mempercepatkan penghantaran impuls",
+          "textEn": "Speed up the transmission of impulse"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sarung mielin ialah lapisan lemak yang menyelaputi akson. Ia melindungi akson dan mempercepatkan penghantaran impuls, bukan membawa atau menghasilkan impuls. Jawapan: D",
+      "explanations": {
+        "ms": "Sarung mielin ialah lapisan lemak yang menyelaputi akson. Ia melindungi akson dan mempercepatkan penghantaran impuls, bukan membawa atau menghasilkan impuls. Jawapan: D",
+        "en": "The myelin sheath is the fatty layer wrapping the axon. It protects the axon and speeds up impulse transmission; it does not carry or generate impulses. Answer: D",
+        "zh": "sarung mielin（髓鞘）是包住 akson（轴突）的脂肪层，起保护作用并加快 impulsi（冲动）传导；它本身不携带也不产生冲动。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 4,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 2 shows a type of neurone. The part labelled R is the myelin sheath on the axon.\n\nWhat is the function of R?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-05",
+      "questionNo": 5,
+      "questionText": "Seorang pelajar telah pergi ke sebuah salon rambut untuk mengkerintingkan rambutnya yang lurus. Selepas beberapa bulan, rambutnya kembali lurus.\n\nFaktor yang manakah mempengaruhi keadaan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Genetik",
+          "textEn": "Genetic"
+        },
+        {
+          "label": "B",
+          "text": "Persekitaran",
+          "textEn": "Environment"
+        },
+        {
+          "label": "C",
+          "text": "Mutasi gen",
+          "textEn": "Gene mutation"
+        },
+        {
+          "label": "D",
+          "text": "Mutasi kromosom",
+          "textEn": "Chromosome mutation"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bentuk rambut ditentukan oleh gen. Pengeritingan di salon hanya mengubah struktur sementara rambut yang sudah tumbuh, jadi rambut baru yang tumbuh semula kembali lurus mengikut maklumat genetik. Jawapan: A",
+      "explanations": {
+        "ms": "Bentuk rambut ditentukan oleh gen. Pengeritingan di salon hanya mengubah struktur sementara rambut yang sudah tumbuh, jadi rambut baru yang tumbuh semula kembali lurus mengikut maklumat genetik. Jawapan: A",
+        "en": "Hair form is determined by genes. Perming at the salon only changes the structure of hair that has already grown, so the new hair grows back straight according to the genetic information. Answer: A",
+        "zh": "发型由 gen（基因）决定，这也是 genetik（遗传）因素。沙龙烫发只改变已经长出的发干的化学键，并非改变体内基因；数月后新长出的头发仍按原有遗传信息生长，所以恢复 lurus（直发）。persekitaran（环境）只能造成暂时变化。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 5,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "A student went to a hair saloon to perm his straight hair to curly hair. After several months, his hair become straight again.\n\nWhich factor influence the situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-06",
+      "questionNo": 6,
+      "questionText": "Rajah 3 menunjukkan satu proses dalam badan manusia. Testis menghasilkan sperma melalui proses L.\n\nApakah proses L?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meiosis",
+          "textEn": "Meiosis"
+        },
+        {
+          "label": "B",
+          "text": "Mitosis",
+          "textEn": "Mitosis"
+        },
+        {
+          "label": "C",
+          "text": "Mutasi",
+          "textEn": "Mutation"
+        },
+        {
+          "label": "D",
+          "text": "Persenyawaan",
+          "textEn": "Fertilisation"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sperma ialah sel pembiakan lelaki yang haploid, jadi ia dihasilkan melalui meiosis yang mengurangkan bilangan kromosom kepada separuh. Mitosis menghasilkan sel somatik yang diploid. Jawapan: A",
+      "explanations": {
+        "ms": "Sperma ialah sel pembiakan lelaki yang haploid, jadi ia dihasilkan melalui meiosis yang mengurangkan bilangan kromosom kepada separuh. Mitosis menghasilkan sel somatik yang diploid. Jawapan: A",
+        "en": "Sperms are haploid male gametes, so they are produced by meiosis, which halves the chromosome number. Mitosis produces diploid body cells. Answer: A",
+        "zh": "sperma（精子）是单倍体的男性生殖细胞，因此由 meiosis（减数分裂）产生，染色体数目减半。mitosis（有丝分裂）产生双倍体体细胞。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 6,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 3 shows a process in human body. The testes produce sperms through process L.\n\nWhat is process L?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-07",
+      "questionNo": 7,
+      "questionText": "Maklumat berikut menunjukkan gejala suatu penyakit baka:\n\nKehadiran kromosom seks XXY\nLelaki yang mempunyai testis kecil\n\nApakah penyakit itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Albinisme",
+          "textEn": "Albinism"
+        },
+        {
+          "label": "B",
+          "text": "Sindrom Turner",
+          "textEn": "Turner's syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Sindrom Down",
+          "textEn": "Down's syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Sindrom Klinefelter",
+          "textEn": "Klinefelter's syndrome"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kehadiran kromosom seks XXY bersama testis kecil ialah ciri sindrom Klinefelter, iaitu lelaki dengan satu kromosom X tambahan. Sindrom Turner melibatkan XO, Sindrom Down melibatkan trisomi 21 dan albinisme ialah penyakit gen resesif. Jawapan: D",
+      "explanations": {
+        "ms": "Kehadiran kromosom seks XXY bersama testis kecil ialah ciri sindrom Klinefelter, iaitu lelaki dengan satu kromosom X tambahan. Sindrom Turner melibatkan XO, Sindrom Down melibatkan trisomi 21 dan albinisme ialah penyakit gen resesif. Jawapan: D",
+        "en": "The presence of sex chromosomes XXY together with small testes is the hallmark of Klinefelter's syndrome, a male with one extra X chromosome. Turner's syndrome is XO, Down's syndrome is trisomy 21 and albinism is a recessive gene disease. Answer: D",
+        "zh": "性染色体为 XXY 加 testis kecil 是 Sindrom Klinefelter（克氏综合征）的特征，即多出一条 X 染色体的男性。Sindrom Turner 为 XO，Sindrom Down 为 21 三体，albinisme 为隐性基因病。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 7,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The following information shows the symptoms of an inherited disease:\n\nPresence of sex chromosomes XXY\nMen with small testes\n\nWhat is the disease?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-08",
+      "questionNo": 8,
+      "questionText": "Rajah 4 menunjukkan satu proses yang melibatkan perubahan keadaan jirim. Hablur iodin dipanaskan dan menghasilkan wap ungu tanpa melalui keadaan cecair.\n\nApakah proses yang terlibat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peleburan",
+          "textEn": "Melting"
+        },
+        {
+          "label": "B",
+          "text": "Pemejalwapan",
+          "textEn": "Sublimation"
+        },
+        {
+          "label": "C",
+          "text": "Penyejatan",
+          "textEn": "Evaporation"
+        },
+        {
+          "label": "D",
+          "text": "Kondensasi",
+          "textEn": "Condensation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pemejalwapan ialah perubahan terus daripada pepejal kepada gas tanpa melalui keadaan cecair, seperti hablur iodin yang menghasilkan wap ungu. Peleburan dan penyejatan melibatkan keadaan cecair. Jawapan: B",
+      "explanations": {
+        "ms": "Pemejalwapan ialah perubahan terus daripada pepejal kepada gas tanpa melalui keadaan cecair, seperti hablur iodin yang menghasilkan wap ungu. Peleburan dan penyejatan melibatkan keadaan cecair. Jawapan: B",
+        "en": "Sublimation is a direct change from solid to gas without passing through the liquid state, as when iodine crystals give off purple vapour. Melting and evaporation both involve the liquid state. Answer: B",
+        "zh": "pemejalwapan（升华）是固体直接变气体、不经液态，例如 iodin（碘）晶体放出紫色蒸气。peleburan（熔化）与 penyejatan（蒸发）都经过液态。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 8,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 4 shows a process involving the changes in the state of matter. Iodine crystal is heated and gives off purple vapour without passing through the liquid state.\n\nWhat is the process involved?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-09",
+      "questionNo": 9,
+      "questionText": "Maklumat menunjukkan ciri-ciri satu zarah subatom:\n\nBergerak mengelilingi nukleus\nJisim relatif 1/1840\n\nApakah zarah subatom itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Proton",
+          "textEn": "Proton"
+        },
+        {
+          "label": "B",
+          "text": "Elektron",
+          "textEn": "Electron"
+        },
+        {
+          "label": "C",
+          "text": "Nukleon",
+          "textEn": "Nucleon"
+        },
+        {
+          "label": "D",
+          "text": "Neutron",
+          "textEn": "Neutron"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Elektron bergerak mengelilingi nukleus dan jisim relatifnya hanya 1/1840 daripada jisim proton. Proton dan neutron berada di dalam nukleus dengan jisim relatif 1. Jawapan: B",
+      "explanations": {
+        "ms": "Elektron bergerak mengelilingi nukleus dan jisim relatifnya hanya 1/1840 daripada jisim proton. Proton dan neutron berada di dalam nukleus dengan jisim relatif 1. Jawapan: B",
+        "en": "The electron moves around the nucleus and its relative mass is only 1/1840 of a proton. Protons and neutrons sit inside the nucleus with a relative mass of 1. Answer: B",
+        "zh": "elektron（电子）绕核运动，相对质量仅为质子的 1/1840。proton（质子）与 neutron（中子）位于核内，相对质量为 1。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 9,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The information shows the characteristics of a subatomic particle:\n\nMoving around the nucleus\nRelative mass 1/1840\n\nWhat is the subatomic particle?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-10",
+      "questionNo": 10,
+      "questionText": "Jadual 1 menunjukkan bilangan proton dan bilangan neutron bagi zarah P, Q, R dan S.\n\nP — bilangan proton 15, bilangan neutron 16\nQ — bilangan proton 17, bilangan neutron 18\nR — bilangan proton 17, bilangan neutron 20\nS — bilangan proton 19, bilangan neutron 20\n\nUnsur-unsur manakah adalah isotop?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P dan Q",
+          "textEn": "P and Q"
+        },
+        {
+          "label": "B",
+          "text": "P dan S",
+          "textEn": "P and S"
+        },
+        {
+          "label": "C",
+          "text": "Q dan R",
+          "textEn": "Q and R"
+        },
+        {
+          "label": "D",
+          "text": "R dan S",
+          "textEn": "R and S"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Isotop ialah atom unsur yang sama, iaitu bilangan proton sama tetapi bilangan neutron berbeza. Q dan R kedua-duanya mempunyai 17 proton, manakala neutronnya 18 dan 20. Jawapan: C",
+      "explanations": {
+        "ms": "Isotop ialah atom unsur yang sama, iaitu bilangan proton sama tetapi bilangan neutron berbeza. Q dan R kedua-duanya mempunyai 17 proton, manakala neutronnya 18 dan 20. Jawapan: C",
+        "en": "Isotopes are atoms of the same element: same number of protons but different numbers of neutrons. Q and R both have 17 protons while their neutrons are 18 and 20. Answer: C",
+        "zh": "isotop（同位素）是同一元素、质子数相同而 neutron 数不同的原子。Q 与 R 均为 17 个 proton，neutron 分别为 18 与 20。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 10,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Table 1 shows the number of proton and neutron of particles P, Q, R and S.\n\nP — number of proton 15, number of neutron 16\nQ — number of proton 17, number of neutron 18\nR — number of proton 17, number of neutron 20\nS — number of proton 19, number of neutron 20\n\nWhich elements are isotopes?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-11",
+      "questionNo": 11,
+      "questionText": "Rajah 5 menunjukkan Jadual Berkala Unsur yang tidak lengkap. M terletak di kumpulan 1, kala 2, manakala Q, R dan T terletak di kala 2 pada kumpulan 13, 14 dan 16.\n\nUnsur yang manakah mempunyai nombor proton 6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "M",
+          "textEn": "M"
+        },
+        {
+          "label": "B",
+          "text": "Q",
+          "textEn": "Q"
+        },
+        {
+          "label": "C",
+          "text": "R",
+          "textEn": "R"
+        },
+        {
+          "label": "D",
+          "text": "T",
+          "textEn": "T"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nombor proton 6 ialah karbon, yang terletak di kumpulan 14, kala 2. Dalam rajah, R berada di kumpulan 14 kala 2, manakala M di kumpulan 1, Q di kumpulan 13 dan T di kumpulan 15. Jawapan: C",
+      "explanations": {
+        "ms": "Nombor proton 6 ialah karbon, yang terletak di kumpulan 14, kala 2. Dalam rajah, R berada di kumpulan 14 kala 2, manakala M di kumpulan 1, Q di kumpulan 13 dan T di kumpulan 15. Jawapan: C",
+        "en": "Proton number 6 is carbon, which sits in group 14, period 2. In the diagram R is at group 14 period 2, while M is at group 1, Q at group 13 and T at group 15. Answer: C",
+        "zh": "质子数 6 是 karbon（碳），位于第 14 族、第 2 周期。图中 R 在第 14 族第 2 周期，M 在第 1 族，Q 在第 13 族，T 在第 15 族。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 11,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 5 shows an incomplete Periodic Table of Elements. M is in group 1, period 2, while Q, R and T are in period 2 at groups 13, 14 and 16.\n\nWhich element has the number of proton 6?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-12",
+      "questionNo": 12,
+      "questionText": "Maklumat berikut menunjukkan tiga bahan:\n\nNatrium klorida\nPlumbum(II) bromida\nKuprum(II) sulfat\n\nApakah sifat bahan-bahan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Daya tarikan yang lemah antara zarah-zarah",
+          "textEn": "Weak attractive force between particles"
+        },
+        {
+          "label": "B",
+          "text": "Boleh mengkonduksikan elektrik dalam keadaan leburan",
+          "textEn": "Can conduct electricity in molten state"
+        },
+        {
+          "label": "C",
+          "text": "Konduktor haba yang baik",
+          "textEn": "Good heat conductor"
+        },
+        {
+          "label": "D",
+          "text": "Takat lebur yang rendah",
+          "textEn": "Low melting point"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Natrium klorida, plumbum(II) bromida dan kuprum(II) sulfat ialah sebatian ion. Ion-ionnya tidak bebas bergerak dalam keadaan pepejal, tetapi boleh mengkonduksikan elektrik apabila lebur atau dalam larutan. Jawapan: B",
+      "explanations": {
+        "ms": "Natrium klorida, plumbum(II) bromida dan kuprum(II) sulfat ialah sebatian ion. Ion-ionnya tidak bebas bergerak dalam keadaan pepejal, tetapi boleh mengkonduksikan elektrik apabila lebur atau dalam larutan. Jawapan: B",
+        "en": "Sodium chloride, lead(II) bromide and copper(II) sulphate are ionic compounds. Their ions cannot move freely as solids but conduct electricity when molten or in solution. Answer: B",
+        "zh": "natrium klorida（氯化钠）、plumbum(II) bromida（溴化铅）与 kuprum(II) sulfat（硫酸铜）都是离子化合物；固态时离子不能自由移动，但 lebur（熔融）或溶于水后可导电。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 12,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The following information shows three substances:\n\nSodium chloride\nLead (II) bromide\nCopper (II) sulphate\n\nWhat is the property of the substances?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-13",
+      "questionNo": 13,
+      "questionText": "Apakah kaedah yang digunakan untuk memperoleh garam tulen daripada air laut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penghabluran",
+          "textEn": "Crystallisation"
+        },
+        {
+          "label": "B",
+          "text": "Peneutralan",
+          "textEn": "Neutralisation"
+        },
+        {
+          "label": "C",
+          "text": "Penyulingan",
+          "textEn": "Distillation"
+        },
+        {
+          "label": "D",
+          "text": "Penurasan",
+          "textEn": "Filtration"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Air laut dipekatkan melalui penyejatan air, kemudian garam tulen diperoleh melalui penghabluran. Penurasan hanya memisahkan pepejal tak larut dan penyulingan memberi air tulen, bukan garam. Jawapan: A",
+      "explanations": {
+        "ms": "Air laut dipekatkan melalui penyejatan air, kemudian garam tulen diperoleh melalui penghabluran. Penurasan hanya memisahkan pepejal tak larut dan penyulingan memberi air tulen, bukan garam. Jawapan: A",
+        "en": "Sea water is concentrated by evaporating the water, then pure salt is obtained by crystallisation. Filtration only separates insoluble solids and distillation gives pure water, not salt. Answer: A",
+        "zh": "海水先蒸发浓缩，再以 penghabluran（结晶）取得纯盐。penurasan（过滤）只分离不溶固体，penyulingan（蒸馏）得到的是纯水而不是盐。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 13,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "What is the method used to obtain pure salt from sea water?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-14",
+      "questionNo": 14,
+      "questionText": "Antara yang berikut, yang manakah contoh perubahan fizikal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Telur mengeras apabila direbus",
+          "textEn": "Egg harden when boiled"
+        },
+        {
+          "label": "B",
+          "text": "Kertas terbakar dengan lengkap dalam udara",
+          "textEn": "Paper burnt completely in air"
+        },
+        {
+          "label": "C",
+          "text": "Jus anggur berubah kepada wain melalui penapaian",
+          "textEn": "Grape juice changes to wine by fermentation"
+        },
+        {
+          "label": "D",
+          "text": "Sekeping besi ditempa untuk membuat pisau",
+          "textEn": "A piece of iron is tempered to make a knife"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Menempa besi hanya mengubah bentuk dan saiz, tanpa menghasilkan bahan baharu, jadi ia perubahan fizikal. Telur mengeras, kertas terbakar dan penapaian jus anggur menghasilkan bahan baharu. Jawapan: D",
+      "explanations": {
+        "ms": "Menempa besi hanya mengubah bentuk dan saiz, tanpa menghasilkan bahan baharu, jadi ia perubahan fizikal. Telur mengeras, kertas terbakar dan penapaian jus anggur menghasilkan bahan baharu. Jawapan: D",
+        "en": "Forging iron only changes its shape and size without forming a new substance, so it is a physical change. A hardening egg, burning paper and fermenting grape juice all form new substances. Answer: D",
+        "zh": "锻造铁只改变形状与大小、不产生新物质，原子排列没变，属 perubahan fizikal（物理变化）；蛋变硬、纸燃烧、葡萄汁发酵都生成新物质，属化学变化。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 14,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following is an example of a physical change?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-15",
+      "questionNo": 15,
+      "questionText": "Rajah 6 menunjukkan tindak balas antara logam J, K dan L dengan asid sulfurik. Tabung uji J menghasilkan gelembung gas paling sedikit, tabung uji K menghasilkan gelembung gas paling banyak dan tabung uji L menghasilkan gelembung gas sederhana.\n\nPilih urutan yang betul bagi kereaktifan logam dalam tertib menaik.",
+      "options": [
+        {
+          "label": "A",
+          "text": "J, L, K",
+          "textEn": "J, L, K"
+        },
+        {
+          "label": "B",
+          "text": "J, K, L",
+          "textEn": "J, K, L"
+        },
+        {
+          "label": "C",
+          "text": "K, L, J",
+          "textEn": "K, L, J"
+        },
+        {
+          "label": "D",
+          "text": "L, J, K",
+          "textEn": "L, J, K"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kadar gelembung gas menunjukkan kereaktifan logam: makin banyak gelembung, makin reaktif. J menghasilkan paling sedikit, K paling banyak dan L sederhana, jadi urutan menaik ialah J, L, K. Jawapan: A",
+      "explanations": {
+        "ms": "Kadar gelembung gas menunjukkan kereaktifan logam: makin banyak gelembung, makin reaktif. J menghasilkan paling sedikit, K paling banyak dan L sederhana, jadi urutan menaik ialah J, L, K. Jawapan: A",
+        "en": "The rate of gas bubbles shows the reactivity of the metal: more bubbles means more reactive. J gives the fewest, K the most and L a moderate number, so the ascending order is J, L, K. Answer: A",
+        "zh": "气泡多少反映金属的反应性：气泡越多越活泼，这与 kereaktifan logam（金属活动性）顺序一致。J 气泡最少、K 最多、L 居中，故按递增顺序排列为 J、L、K。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 15,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 6 shows the reaction of metal J, K and L with sulphuric acid. Test tube J produces the fewest gas bubbles, test tube K produces the most gas bubbles and test tube L produces a moderate number of gas bubbles.\n\nChoose the correct sequence of the reactivity of metals in ascending order."
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-16",
+      "questionNo": 16,
+      "questionText": "Persamaan perkataan berikut menunjukkan suatu tindak balas kimia:\n\nNatrium + Air → Natrium hidroksida + Gas P\n\nApakah P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oksigen",
+          "textEn": "Oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Hidrogen",
+          "textEn": "Hydrogen"
+        },
+        {
+          "label": "C",
+          "text": "Karbon dioksida",
+          "textEn": "Carbon dioxide"
+        },
+        {
+          "label": "D",
+          "text": "Nitrogen dioksida",
+          "textEn": "Nitrogen dioxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Natrium bertindak balas dengan air menghasilkan natrium hidroksida dan gas hidrogen. Natrium juga bergerak di permukaan air dan kadang-kadang terbakar. Jawapan: B",
+      "explanations": {
+        "ms": "Natrium bertindak balas dengan air menghasilkan natrium hidroksida dan gas hidrogen. Natrium juga bergerak di permukaan air dan kadang-kadang terbakar. Jawapan: B",
+        "en": "Sodium reacts with water to give sodium hydroxide and hydrogen gas. The sodium also moves over the water surface and may burn. Answer: B",
+        "zh": "natrium（钠）与水反应生成 natrium hidroksida（氢氧化钠）和 hidrogen（氢气），钠还会在水面游动甚至燃烧。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 16,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The following word equation shows a chemical reaction:\n\nSodium + Water → Sodium hydroxide + Gas P\n\nWhat is P?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-17",
+      "questionNo": 17,
+      "questionText": "Apakah fungsi klorofil dalam tumbuhan hijau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membekalkan mineral",
+          "textEn": "Supply mineral"
+        },
+        {
+          "label": "B",
+          "text": "Menyerap tenaga cahaya",
+          "textEn": "Absorb light energy"
+        },
+        {
+          "label": "C",
+          "text": "Memecahkan molekul air",
+          "textEn": "Split water molecule"
+        },
+        {
+          "label": "D",
+          "text": "Membebaskan karbon dioksida",
+          "textEn": "Release carbon dioxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Klorofil menyerap tenaga cahaya untuk fotosintesis. Mineral dibekalkan oleh akar, pemecahan molekul air berlaku semasa fotosintesis tetapi bukan fungsi klorofil, dan tumbuhan membebaskan oksigen, bukan karbon dioksida. Jawapan: B",
+      "explanations": {
+        "ms": "Klorofil menyerap tenaga cahaya untuk fotosintesis. Mineral dibekalkan oleh akar, pemecahan molekul air berlaku semasa fotosintesis tetapi bukan fungsi klorofil, dan tumbuhan membebaskan oksigen, bukan karbon dioksida. Jawapan: B",
+        "en": "Chlorophyll absorbs light energy for photosynthesis. Minerals come from the roots, water molecules are split during photosynthesis but that is not the role of chlorophyll, and plants release oxygen, not carbon dioxide. Answer: B",
+        "zh": "klorofil（叶绿素）吸收光能以进行光合作用。矿物质由根吸收；分解水分子是光合作用过程但不是 klorofil 的职能；植物释放的是 oksigen 而非 karbon dioksida。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 17,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "What is the function of chlorophyll in green plant?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-18",
+      "questionNo": 18,
+      "questionText": "Rajah 7 menunjukkan susunan radas bagi penghasilan arus elektrik. Elektrod logam M dan elektrod zink dicelup dalam larutan M sulfat dan disambungkan kepada ammeter.\n\nSekiranya jarum ammeter tidak terpesong, apakah M?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Besi",
+          "textEn": "Iron"
+        },
+        {
+          "label": "B",
+          "text": "Plumbum",
+          "textEn": "Lead"
+        },
+        {
+          "label": "C",
+          "text": "Zink",
+          "textEn": "Zinc"
+        },
+        {
+          "label": "D",
+          "text": "Kuprum",
+          "textEn": "Copper"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jika elektrod M dan elektrod zink diperbuat daripada logam yang sama, tiada perbezaan keupayaan elektrod, maka tiada arus dan jarum ammeter tidak terpesong. Jadi M ialah zink. Jawapan: C",
+      "explanations": {
+        "ms": "Jika elektrod M dan elektrod zink diperbuat daripada logam yang sama, tiada perbezaan keupayaan elektrod, maka tiada arus dan jarum ammeter tidak terpesong. Jadi M ialah zink. Jawapan: C",
+        "en": "If the M electrode and the zinc electrode are the same metal there is no difference in electrode potential, so no current flows and the ammeter needle does not deflect. Hence M is zinc. Answer: C",
+        "zh": "若 M 电极与 zink 电极是同一种金属，两极之间就没有 keupayaan elektrod（电极电位）差，不会产生电流，ammeter 指针自然不动。若 M 是 besi、plumbum 或 kuprum，与 zink 电位不同，指针会偏转。所以 M 是 zink。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 18,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 7 shows the apparatus set-up to produce electric current. Metal M electrode and zinc electrode are dipped in M sulphate solution and connected to an ammeter.\n\nIf the needle of the ammeter does not deflect, what is M?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-19",
+      "questionNo": 19,
+      "questionText": "Rajah 8 menunjukkan kegunaan bahan radioaktif dalam industri. Pembilang Geiger-Muller digunakan untuk mengesan kebocoran pada paip.\n\nSinaran manakah yang paling sesuai digunakan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ultraungu",
+          "textEn": "Ultraviolet"
+        },
+        {
+          "label": "B",
+          "text": "Sinar-X",
+          "textEn": "X-ray"
+        },
+        {
+          "label": "C",
+          "text": "Sinar alfa",
+          "textEn": "Alpha ray"
+        },
+        {
+          "label": "D",
+          "text": "Sinar gama",
+          "textEn": "Gamma ray"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sinar gama mempunyai kuasa penembusan paling tinggi, jadi ia dapat menembusi tanah dan dinding paip lalu dikesan oleh pembilang Geiger-Muller. Sinar alfa tidak menembusi tanah dan sinar-X diserap oleh bahan pejal. Jawapan: D",
+      "explanations": {
+        "ms": "Sinar gama mempunyai kuasa penembusan paling tinggi, jadi ia dapat menembusi tanah dan dinding paip lalu dikesan oleh pembilang Geiger-Muller. Sinar alfa tidak menembusi tanah dan sinar-X diserap oleh bahan pejal. Jawapan: D",
+        "en": "Gamma rays have the highest penetrating power, so they pass through soil and the pipe wall and are picked up by the Geiger-Muller counter. Alpha rays cannot penetrate soil and X-rays are absorbed by solid material. Answer: D",
+        "zh": "sinar gama（γ 射线）穿透力最强，能穿过泥土与管壁被 Geiger-Muller 计数管探测到；sinar alfa 穿不过泥土，sinar-X 会被固体吸收。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 19,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 8 shows the use of radioactive substance in industry. A Geiger-Muller counter is used to detect a leakage in a pipe.\n\nWhich radiation is most suitable to be used?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-20",
+      "questionNo": 20,
+      "questionText": "Sinaran radioaktif manakah yang mempunyai cas positif?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sinar-X",
+          "textEn": "X-ray"
+        },
+        {
+          "label": "B",
+          "text": "Sinar alfa",
+          "textEn": "Alpha ray"
+        },
+        {
+          "label": "C",
+          "text": "Sinar beta",
+          "textEn": "Beta ray"
+        },
+        {
+          "label": "D",
+          "text": "Sinar gama",
+          "textEn": "Gamma ray"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Sinar alfa terdiri daripada ion helium, iaitu dua proton dan dua neutron, jadi ia bercas positif. Sinar beta bercas negatif, manakala sinar gama dan sinar-X tidak bercas. Jawapan: B",
+      "explanations": {
+        "ms": "Sinar alfa terdiri daripada ion helium, iaitu dua proton dan dua neutron, jadi ia bercas positif. Sinar beta bercas negatif, manakala sinar gama dan sinar-X tidak bercas. Jawapan: B",
+        "en": "Alpha rays consist of helium ions, that is two protons and two neutrons, so they carry a positive charge. Beta rays are negative while gamma rays and X-rays carry no charge. Answer: B",
+        "zh": "sinar alfa（α 射线）由氦离子（两个质子两个中子）组成，带正电；sinar beta 带负电，sinar gama 与 sinar-X 不带电。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 20,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which radioactive radiation has positive charge?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-21",
+      "questionNo": 21,
+      "questionText": "Alatan optik manakah yang menggunakan cermin satah?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kamera",
+          "textEn": "Camera"
+        },
+        {
+          "label": "B",
+          "text": "Binokular",
+          "textEn": "Binocular"
+        },
+        {
+          "label": "C",
+          "text": "Periskop",
+          "textEn": "Periscope"
+        },
+        {
+          "label": "D",
+          "text": "Kanta pembesar",
+          "textEn": "Magnifying lens"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Periskop menggunakan dua cermin satah pada sudut 45 darjah untuk memantulkan cahaya kepada mata, misalnya di dalam kapal selam. Kamera, binokular dan kanta pembesar menggunakan kanta. Jawapan: C",
+      "explanations": {
+        "ms": "Periskop menggunakan dua cermin satah pada sudut 45 darjah untuk memantulkan cahaya kepada mata, misalnya di dalam kapal selam. Kamera, binokular dan kanta pembesar menggunakan kanta. Jawapan: C",
+        "en": "A periscope uses two plane mirrors set at 45 degrees to reflect light into the eye, for example inside a submarine. A camera, binoculars and a magnifying lens all use lenses. Answer: C",
+        "zh": "periskop（潜望镜）用两面成 45 度的平面镜把光反射到眼睛，例如用于潜水艇。kamera、binokular 与 kanta pembesar 都用透镜。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 21,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which optical instrument uses plane mirror?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-22",
+      "questionNo": 22,
+      "questionText": "Rajah 9 menunjukkan pertindihan cahaya berwarna merah dan biru.\n\nApakah warna cahaya di kawasan berlorek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magenta",
+          "textEn": "Magenta"
+        },
+        {
+          "label": "B",
+          "text": "Kuning",
+          "textEn": "Yellow"
+        },
+        {
+          "label": "C",
+          "text": "Putih",
+          "textEn": "White"
+        },
+        {
+          "label": "D",
+          "text": "Sian",
+          "textEn": "Cyan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pertindihan cahaya merah dan cahaya biru menghasilkan magenta, kerana kedua-dua warna utama ini dicampur di kawasan berlorek. Jawapan: A",
+      "explanations": {
+        "ms": "Pertindihan cahaya merah dan cahaya biru menghasilkan magenta, kerana kedua-dua warna utama ini dicampur di kawasan berlorek. Jawapan: A",
+        "en": "Overlapping red light and blue light gives magenta, because these two primary colours are added together in the shaded region. Answer: A",
+        "zh": "红色光与蓝色光叠加时两种原色相加，产生 magenta（品红）。红色加绿色得 kuning，三原色全加得 putih，绿色加蓝色得 sian，都不符合本图。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 22,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 9 shows overlapping of red and blue coloured lights.\n\nWhat is the colour of light at shaded area?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-23",
+      "questionNo": 23,
+      "questionText": "Apakah yang menyebabkan langit kelihatan biru pada waktu tengah hari?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pantulan cahaya",
+          "textEn": "Light reflection"
+        },
+        {
+          "label": "B",
+          "text": "Pembiasan cahaya",
+          "textEn": "Light refraction"
+        },
+        {
+          "label": "C",
+          "text": "Penyebaran cahaya",
+          "textEn": "Light dispersion"
+        },
+        {
+          "label": "D",
+          "text": "Penyerakan cahaya",
+          "textEn": "Light scattering"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pada waktu tengah hari cahaya matahari melalui lapisan atmosfera yang pendek dan molekul udara menyerakkan panjang gelombang pendek, iaitu cahaya biru, ke semua arah. Jawapan: D",
+      "explanations": {
+        "ms": "Pada waktu tengah hari cahaya matahari melalui lapisan atmosfera yang pendek dan molekul udara menyerakkan panjang gelombang pendek, iaitu cahaya biru, ke semua arah. Jawapan: D",
+        "en": "At noon sunlight passes through a short path of atmosphere and air molecules scatter the short wavelengths, that is blue light, in all directions. Answer: D",
+        "zh": "正午阳光穿过的大气层较薄，空气分子把短波长的 cahaya biru（蓝光）向各方向 penyerakan（散射），进入眼睛的散射蓝光最多，天空因此显蓝。pantulan 与 pembiasan 不造成这一现象。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 23,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "What causes the sky looks blue at noon?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-24",
+      "questionNo": 24,
+      "questionText": "Rajah 10 menunjukkan cahaya putih dipancarkan melalui turas warna sian dan turas warna magenta.\n\nApakah warna cahaya yang akan kelihatan pada skrin putih?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Biru",
+          "textEn": "Blue"
+        },
+        {
+          "label": "B",
+          "text": "Sian",
+          "textEn": "Cyan"
+        },
+        {
+          "label": "C",
+          "text": "Hijau",
+          "textEn": "Green"
+        },
+        {
+          "label": "D",
+          "text": "Magenta",
+          "textEn": "Magenta"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Turas sian menyerapkan hijau dan biru, turas magenta menyerapkan merah dan biru. Warna yang sama pada kedua-duanya ialah biru, jadi skrin kelihatan biru. Jawapan: A",
+      "explanations": {
+        "ms": "Turas sian menyerapkan hijau dan biru, turas magenta menyerapkan merah dan biru. Warna yang sama pada kedua-duanya ialah biru, jadi skrin kelihatan biru. Jawapan: A",
+        "en": "The cyan filter transmits green and blue, the magenta filter transmits red and blue. The colour common to both is blue, so the screen appears blue. Answer: A",
+        "zh": "sian（青）turas 透过绿与蓝，magenta（品红）turas 透过红与蓝。两个 turas 都透过的颜色只有 biru（蓝）：红色被青色滤光片吸收，绿光被品红滤光片吸收，所以白色屏幕上只剩蓝色。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 24,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 10 shows white light is emitted through a cyan filter and magenta filter.\n\nWhat is the colour of light appeared on the white screen?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-25",
+      "questionNo": 25,
+      "questionText": "Satu kumpulan pelajar merancang untuk membina helikopter mainan kawalan jauh.\n\nApakah bahan yang paling sesuai digunakan untuk membuat badan helikopter mainan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Besi",
+          "textEn": "Iron"
+        },
+        {
+          "label": "B",
+          "text": "Gangsa",
+          "textEn": "Bronze"
+        },
+        {
+          "label": "C",
+          "text": "Piuter",
+          "textEn": "Pewter"
+        },
+        {
+          "label": "D",
+          "text": "Duralumin",
+          "textEn": "Duralumin"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Duralumin ialah aloi aluminium yang ringan tetapi kuat, jadi sesuai untuk badan helikopter mainan. Besi berat, gangsa dan piuter pula lebih tumpat dan kurang sesuai. Jawapan: D",
+      "explanations": {
+        "ms": "Duralumin ialah aloi aluminium yang ringan tetapi kuat, jadi sesuai untuk badan helikopter mainan. Besi berat, gangsa dan piuter pula lebih tumpat dan kurang sesuai. Jawapan: D",
+        "en": "Duralumin is a light but strong aluminium alloy, so it suits the body of a toy helicopter. Iron is heavy and bronze and pewter are denser and less suitable. Answer: D",
+        "zh": "duralumin（硬铝）是轻而强的铝合金，适合做玩具直升机机身；besi 重，gangsa（青铜）与 piuter（白镴）密度更大、不合适。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 25,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "A group of students plans to build a remote-controlled toy helicopter.\n\nWhat is the most suitable substance to be used to make the body of the toy helicopter?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-26",
+      "questionNo": 26,
+      "questionText": "Apakah kesan pengendalian sisa radioaktif yang tidak sempurna?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mutasi",
+          "textEn": "Mutation"
+        },
+        {
+          "label": "B",
+          "text": "Hujan asid",
+          "textEn": "Acid rain"
+        },
+        {
+          "label": "C",
+          "text": "Pemanasan global",
+          "textEn": "Global warming"
+        },
+        {
+          "label": "D",
+          "text": "Penipisan ozon",
+          "textEn": "Ozone depletion"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sisa radioaktif memancarkan sinaran mengion yang boleh merosakkan DNA dan menyebabkan mutasi pada sel hidup. Hujan asid, pemanasan global dan penipisan ozon disebabkan bahan pencemar lain. Jawapan: A",
+      "explanations": {
+        "ms": "Sisa radioaktif memancarkan sinaran mengion yang boleh merosakkan DNA dan menyebabkan mutasi pada sel hidup. Hujan asid, pemanasan global dan penipisan ozon disebabkan bahan pencemar lain. Jawapan: A",
+        "en": "Radioactive waste emits ionising radiation that can damage DNA and cause mutation in living cells. Acid rain, global warming and ozone depletion are caused by other pollutants. Answer: A",
+        "zh": "sisa radioaktif（放射性废料）放出电离辐射，会损伤 DNA 并引起活细胞 mutasi（突变）。hujan asid、pemanasan global、penipisan ozon 由其他污染物造成。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 26,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "What is the effect of improper handling of radioactive waste?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-27",
+      "questionNo": 27,
+      "questionText": "Persamaan perkataan berikut menunjukkan satu tindak balas kimia:\n\nAmmonium hidroksida + Asid sulfurik → Q\n\nApakah Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammonia",
+          "textEn": "Ammonia"
+        },
+        {
+          "label": "B",
+          "text": "Ammonium sulfat",
+          "textEn": "Ammonium sulphate"
+        },
+        {
+          "label": "C",
+          "text": "Hidrogen sulfat",
+          "textEn": "Hydrogen sulphate"
+        },
+        {
+          "label": "D",
+          "text": "Sulfur dioksida",
+          "textEn": "Sulphur dioxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ammonium hidroksida bertindak balas dengan asid sulfurik dalam peneutralan dan menghasilkan ammonium sulfat serta air. Ammonia ialah bes lemah, bukan hasil tindak balas. Jawapan: B",
+      "explanations": {
+        "ms": "Ammonium hidroksida bertindak balas dengan asid sulfurik dalam peneutralan dan menghasilkan ammonium sulfat serta air. Ammonia ialah bes lemah, bukan hasil tindak balas. Jawapan: B",
+        "en": "Ammonium hydroxide reacts with sulphuric acid in neutralisation to give ammonium sulphate and water. Ammonia is the weak base, not the product. Answer: B",
+        "zh": "ammonium hidroksida（氢氧化铵）与 asid sulfurik 中和生成 ammonium sulfat（硫酸铵）与水。ammonia 是弱碱本身，不是产物。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 27,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The following word equation shows a chemical reaction:\n\nAmmonium hydroxide + Sulphuric acid → Q\n\nWhat is Q?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-28",
+      "questionNo": 28,
+      "questionText": "Rajah 11 menunjukkan satu kelas mikroorganisma. Bentuk yang ditunjukkan termasuk virus (bacteriophage).\n\nApakah ciri bagi mikroorganisma tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Multisel",
+          "textEn": "Multicellular"
+        },
+        {
+          "label": "B",
+          "text": "Boleh berespirasi",
+          "textEn": "Able to respire"
+        },
+        {
+          "label": "C",
+          "text": "Boleh melakukan fotosintesis",
+          "textEn": "Able to undergo photosynthesis"
+        },
+        {
+          "label": "D",
+          "text": "Membiak dalam sel hidup",
+          "textEn": "Reproduce in living cell"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Virus (bacteriophage) bukan sel, jadi ia hanya boleh membiak di dalam sel hidup hos. Bakteria berbentuk batang dan sfera boleh berespirasi sendiri, tetapi ciri yang dikongsi ketiga-tiganya dalam soalan ini ialah pembiakan dalam sel hidup. Jawapan: D",
+      "explanations": {
+        "ms": "Virus (bacteriophage) bukan sel, jadi ia hanya boleh membiak di dalam sel hidup hos. Bakteria berbentuk batang dan sfera boleh berespirasi sendiri, tetapi ciri yang dikongsi ketiga-tiganya dalam soalan ini ialah pembiakan dalam sel hidup. Jawapan: D",
+        "en": "A virus (bacteriophage) is not a cell, so it can only reproduce inside a living host cell. The rod-shaped and spherical bacteria respire on their own, but the characteristic that covers all three here is reproduction inside living cells. Answer: D",
+        "zh": "virus（bacteriophage，噬菌体）不是细胞，只能在活宿主细胞内增殖；杆菌与球菌可自行呼吸，但本题三者共有的特征是「在活细胞内增殖」。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 28,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 11 shows a class of microorganism. The shapes shown include a virus (bacteriophage).\n\nWhat is the characteristic of the microorganisms?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-30",
+      "questionNo": 30,
+      "questionText": "“Demam denggi telah tersebar dengan meluas di kawasan perumahan”\n— Pegawai kesihatan\n\nApakah yang perlu penduduk kampung lakukan untuk mengatasi masalah ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Membela ikan gapi dalam akuarium",
+          "textEn": "Rear guppy fish in aquarium"
+        },
+        {
+          "label": "B",
+          "text": "Memastikan tiada air bertakung sekeliling kawasan perumahan",
+          "textEn": "Ensure that no stagnant water around domestic area"
+        },
+        {
+          "label": "C",
+          "text": "Memasang perangkap nyamuk pada tingkap",
+          "textEn": "Install mosquito net to the window"
+        },
+        {
+          "label": "D",
+          "text": "Menyembur asap ke rumah mereka setiap minggu",
+          "textEn": "Fogging their house weekly"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aedes aegypti membiak dalam air bertakung, jadi langkah utama ialah memastikan tiada air bertakung di sekitar kawasan perumahan. Membela ikan gapi dalam akuarium, perangkap nyamuk dan asap mingguan tidak menghapuskan tempat pembiakan. Jawapan: B",
+      "explanations": {
+        "ms": "Aedes aegypti membiak dalam air bertakung, jadi langkah utama ialah memastikan tiada air bertakung di sekitar kawasan perumahan. Membela ikan gapi dalam akuarium, perangkap nyamuk dan asap mingguan tidak menghapuskan tempat pembiakan. Jawapan: B",
+        "en": "Aedes aegypti breeds in stagnant water, so the main step is to make sure no stagnant water remains around the residential area. Guppy fish in an aquarium, window traps and weekly fogging do not remove the breeding places. Answer: B",
+        "zh": "Aedes aegypti（埃及伊蚊）在积水中繁殖，关键措施是确保住宅区周围没有 air bertakung（积水）。水族箱养孔雀鱼、窗上捕蚊器、每周熏烟都不能消除繁殖地。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 30,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "“Dengue fever is widely spread in domestic area”\n— Health officer\n\nWhat should the villagers do to overcome this problem?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-31",
+      "questionNo": 31,
+      "questionText": "Daun suatu tumbuhan menjadi kuning. Ini dapat diatasi dengan menambah baja X.\n\nApakah fungsi baja X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mensintesis klorofil",
+          "textEn": "Synthesise chlorophyll"
+        },
+        {
+          "label": "B",
+          "text": "Menggalakkan pembahagian sel",
+          "textEn": "Promotes cell division"
+        },
+        {
+          "label": "C",
+          "text": "Memperkuatkan rintangan terhadap penyakit",
+          "textEn": "Strengthens resistance toward diseases"
+        },
+        {
+          "label": "D",
+          "text": "Membantu penguraian kanji",
+          "textEn": "Assists in the breakdown of starch"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Daun menguning kerana kekurangan nitrogen, unsur yang diperlukan untuk membentuk klorofil. Baja X membekalkan nitrogen supaya tumbuhan dapat mensintesis klorofil semula. Jawapan: A",
+      "explanations": {
+        "ms": "Daun menguning kerana kekurangan nitrogen, unsur yang diperlukan untuk membentuk klorofil. Baja X membekalkan nitrogen supaya tumbuhan dapat mensintesis klorofil semula. Jawapan: A",
+        "en": "Leaves turn yellow when nitrogen is lacking, the element needed to form chlorophyll. Fertilizer X supplies nitrogen so the plant can synthesise chlorophyll again. Answer: A",
+        "zh": "缺氮使叶片变黄，因为氮是合成 klorofil（叶绿素）所需元素，这属于 kekurangan nutrien 的症状。baja X 提供氮，让植物重新合成 klorofil，叶片恢复绿色。磷促根与开花，钾增强抗病。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 31,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The leaves of a plant become yellow. This can be overcome by adding fertilizer X.\n\nWhat is the function of the fertilizer X?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-33",
+      "questionNo": 33,
+      "questionText": "Rajah 13 menunjukkan satu rantai makanan di sawah padi: Padi → Belalang → Burung pipit → Burung helang.\n\nApakah yang akan berlaku kepada penghasilan padi dan populasi burung pipit jika belalang dihapuskan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penghasilan padi bertambah, populasi burung pipit bertambah",
+          "textEn": "Paddy yield increases, sparrow population increases"
+        },
+        {
+          "label": "B",
+          "text": "Penghasilan padi bertambah, populasi burung pipit berkurang",
+          "textEn": "Paddy yield increases, sparrow population decreases"
+        },
+        {
+          "label": "C",
+          "text": "Penghasilan padi berkurang, populasi burung pipit bertambah",
+          "textEn": "Paddy yield decreases, sparrow population increases"
+        },
+        {
+          "label": "D",
+          "text": "Penghasilan padi berkurang, populasi burung pipit berkurang",
+          "textEn": "Paddy yield decreases, sparrow population decreases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Belalang memakan padi, jadi apabila belalang dihapuskan padi tidak lagi dimakan dan penghasilan padi bertambah. Burung pipit kehilangan sumber makanan utamanya, maka populasinya berkurang. Jawapan: B",
+      "explanations": {
+        "ms": "Belalang memakan padi, jadi apabila belalang dihapuskan padi tidak lagi dimakan dan penghasilan padi bertambah. Burung pipit kehilangan sumber makanan utamanya, maka populasinya berkurang. Jawapan: B",
+        "en": "Grasshoppers eat paddy, so removing them means the paddy is no longer eaten and the yield increases. Sparrows lose their main food source, so their population decreases. Answer: B",
+        "zh": "belalang（蝗虫）吃稻，是 padi 的消费者，消灭后稻株不再被啃食，penghasilan padi 因而增加。burung pipit（麻雀）以蝗虫为主要食物，失去食源后其 populasi 下降，随后 helang 也会减少。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 33,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 13 shows a food chain in paddy field: Paddy → Grasshopper → Sparrow → Eagle.\n\nWhat will happen to the paddy yield and sparrow population if the grasshopper is eliminated?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-34",
+      "questionNo": 34,
+      "questionText": "Antara yang berikut, yang manakah penggunaan yang boleh menyebabkan pencemaran alam sekitar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tenaga solar",
+          "textEn": "Solar energy"
+        },
+        {
+          "label": "B",
+          "text": "Tanaman bergilir",
+          "textEn": "Crop rotation"
+        },
+        {
+          "label": "C",
+          "text": "Kawalan biologi",
+          "textEn": "Biological control"
+        },
+        {
+          "label": "D",
+          "text": "Baja kimia",
+          "textEn": "Chemical fertilizer"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Baja kimia yang berlebihan mengalir ke dalam air dan menyebabkan eutrofikasi serta pencemaran air. Tenaga solar, tanaman bergilir dan kawalan biologi pula mesra alam. Jawapan: D",
+      "explanations": {
+        "ms": "Baja kimia yang berlebihan mengalir ke dalam air dan menyebabkan eutrofikasi serta pencemaran air. Tenaga solar, tanaman bergilir dan kawalan biologi pula mesra alam. Jawapan: D",
+        "en": "Excess chemical fertilizer runs into water and causes eutrophication and water pollution. Solar energy, crop rotation and biological control are environmentally friendly. Answer: D",
+        "zh": "过量 baja kimia（化肥）随水流失，造成优养化与水污染；tenaga solar、tanaman bergilir、kawalan biologi 都较环保。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 34,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following usage can caused environmental pollution?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-35",
+      "questionNo": 35,
+      "questionText": "Jadual 2 menunjukkan bilangan kenderaan bermotor dan nilai pH bagi air hujan di suatu kawasan.\n\n1990 — 1500 kenderaan bermotor, purata nilai pH 6.9\n2000 — 5000 kenderaan bermotor, purata nilai pH 6.7\n2010 — 9500 kenderaan bermotor, purata nilai pH 6.5\n\nApakah yang akan berlaku pada tahun 2020?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bilangan kenderaan bermotor bertambah, purata nilai pH bagi air hujan bertambah",
+          "textEn": "The number of motor vehicles increases, average pH value of rain water increases"
+        },
+        {
+          "label": "B",
+          "text": "Bilangan kenderaan bermotor bertambah, purata nilai pH bagi air hujan berkurang",
+          "textEn": "The number of motor vehicles increases, average pH value of rain water decreases"
+        },
+        {
+          "label": "C",
+          "text": "Bilangan kenderaan bermotor berkurang, purata nilai pH bagi air hujan bertambah",
+          "textEn": "The number of motor vehicles decreases, average pH value of rain water increases"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan kenderaan bermotor berkurang, purata nilai pH bagi air hujan berkurang",
+          "textEn": "The number of motor vehicles decreases, average pH value of rain water decreases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bilangan kenderaan bermotor meningkat dari 1500 ke 9500 dan pH air hujan menurun dari 6.9 ke 6.5, iaitu semakin berasid. Trend ini berterusan pada tahun 2020: kenderaan bertambah dan pH berkurang. Jawapan: B",
+      "explanations": {
+        "ms": "Bilangan kenderaan bermotor meningkat dari 1500 ke 9500 dan pH air hujan menurun dari 6.9 ke 6.5, iaitu semakin berasid. Trend ini berterusan pada tahun 2020: kenderaan bertambah dan pH berkurang. Jawapan: B",
+        "en": "Motor vehicles rise from 1500 to 9500 while the pH of rain water falls from 6.9 to 6.5, that is it becomes more acidic. The trend continues in 2020: more vehicles and lower pH. Answer: B",
+        "zh": "车辆由 1500 增至 9500，雨水 pH 由 6.9 降至 6.5，酸性越来越强，说明 hujan asid 加剧。这一趋势延续到 2020 年：kenderaan bermotor 继续增加，pH 进一步下降。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 35,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Table 2 shows the number of motor vehicles and pH value of rain water in an area.\n\n1990 — 1500 motor vehicles, average pH value 6.9\n2000 — 5000 motor vehicles, average pH value 6.7\n2010 — 9500 motor vehicles, average pH value 6.5\n\nWhat will happen in the year 2020?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-36",
+      "questionNo": 36,
+      "questionText": "Seorang petani mendapati pengeluaran padinya berkurang manakala populasi tikus bertambah.\n\nApakah tindakan yang perlu diambil oleh petani bagi memastikan pengeluaran padinya tidak terjejas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tambahkan baja",
+          "textEn": "Add fertilizer"
+        },
+        {
+          "label": "B",
+          "text": "Pengairan yang baik",
+          "textEn": "Good irrigation"
+        },
+        {
+          "label": "C",
+          "text": "Menggalakkan pembiakan burung helang",
+          "textEn": "Promote reproduction of eagles"
+        },
+        {
+          "label": "D",
+          "text": "Penggunaan jentera moden",
+          "textEn": "Use modern machinery"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tikus ialah mangsa burung helang dalam rantai makanan sawah, jadi menggalakkan pembiakan burung helang mengawal populasi tikus secara semula jadi. Menambah baja atau jentera tidak mengurangkan tikus. Jawapan: C",
+      "explanations": {
+        "ms": "Tikus ialah mangsa burung helang dalam rantai makanan sawah, jadi menggalakkan pembiakan burung helang mengawal populasi tikus secara semula jadi. Menambah baja atau jentera tidak mengurangkan tikus. Jawapan: C",
+        "en": "Rats are prey of eagles in the paddy food chain, so encouraging eagles to breed controls the rat population naturally. Adding fertilizer or machinery does not reduce rats. Answer: C",
+        "zh": "在稻田食物链里 tikus（鼠）是 burung helang（鹰）的猎物，所以促进鹰繁殖能用天敌自然压低鼠量，保住 padi 收成。加肥、改善 pengairan 或用 jentera moden 都不能减少吃稻的鼠。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 36,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "A farmer found that the paddy production decreases while the rat population increases.\n\nWhat action should be taken by the farmer to ensure his paddy production is not affected?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-37",
+      "questionNo": 37,
+      "questionText": "Antara persamaan perkataan berikut, yang manakah menunjukkan proses penapaian?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glukosa + Yis → Karbon dioksida + Alkohol",
+          "textEn": "Glucose + Yeast → Carbon dioxide + Alcohol"
+        },
+        {
+          "label": "B",
+          "text": "Hidrogen peroksida + Cahaya → Air + Oksigen",
+          "textEn": "Hydrogen peroxide + Light → Water + Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Minyak kelapa sawit + Alkali (Panaskan) → Sabun + Gliserol",
+          "textEn": "Palm oil + Alkali (Heat) → Soap + Glycerol"
+        },
+        {
+          "label": "D",
+          "text": "Karbon dioksida + Air (Cahaya, Klorofil) → Oksigen + Glukosa",
+          "textEn": "Carbon dioxide + Water (Light, Chlorophyll) → Oxygen + Glucose"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Penapaian oleh yis menguraikan glukosa secara anaerobik kepada karbon dioksida dan alkohol. Persamaan lain ialah penguraian hidrogen peroksida, pembuatan sabun dan fotosintesis. Jawapan: A",
+      "explanations": {
+        "ms": "Penapaian oleh yis menguraikan glukosa secara anaerobik kepada karbon dioksida dan alkohol. Persamaan lain ialah penguraian hidrogen peroksida, pembuatan sabun dan fotosintesis. Jawapan: A",
+        "en": "Fermentation by yeast breaks glucose down anaerobically into carbon dioxide and alcohol. The other equations are hydrogen peroxide decomposition, soap making and photosynthesis. Answer: A",
+        "zh": "yis（酵母）的 penapaian（发酵）在无氧条件下把 glukosa 分解成 karbon dioksida 与 alkohol。其余三个分别是过氧化氢分解、制皂与光合作用。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 37,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following word equation shows a fermentation process?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-38",
+      "questionNo": 38,
+      "questionText": "Maklumat berikut menunjukkan satu daripada peringkat dalam pengekstrakan minyak kelapa sawit:\n\nTandan kelapa sawit distimkan\n\nApakah tujuan peringkat ini?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghilangkan warna",
+          "textEn": "Decolourise"
+        },
+        {
+          "label": "B",
+          "text": "Mengekstrak minyak kelapa sawit",
+          "textEn": "Extracts palm oil"
+        },
+        {
+          "label": "C",
+          "text": "Membunuh mikroorganisma",
+          "textEn": "Kills microorganism"
+        },
+        {
+          "label": "D",
+          "text": "Menyingkirkan bau",
+          "textEn": "Eliminates the odour"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tandan kelapa sawit distimkan untuk membunuh mikroorganisma dan menyahaktifkan enzim yang boleh merosakkan minyak sebelum minyak diekstrak. Warna dan bau bukan tujuan peringkat ini. Jawapan: C",
+      "explanations": {
+        "ms": "Tandan kelapa sawit distimkan untuk membunuh mikroorganisma dan menyahaktifkan enzim yang boleh merosakkan minyak sebelum minyak diekstrak. Warna dan bau bukan tujuan peringkat ini. Jawapan: C",
+        "en": "The palm oil bunches are steamed to kill microorganisms and deactivate enzymes that would damage the oil before extraction. Colour and odour are not the purpose of this stage. Answer: C",
+        "zh": "蒸煮 tandan kelapa sawit（油棕果串）是为了杀灭微生物并使会破坏油脂的酶失活，之后才榨油；去色与去味不是这一步的目的。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 38,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "The following information shows one stage in palm oil extraction:\n\nThe palm oil bunches are steamed\n\nWhat is the purpose of this stage?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-39",
+      "questionNo": 39,
+      "questionText": "Bahan yang manakah digunakan dalam pembuatan sabun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Alkohol",
+          "textEn": "Alcohol"
+        },
+        {
+          "label": "B",
+          "text": "Cuka",
+          "textEn": "Vinegar"
+        },
+        {
+          "label": "C",
+          "text": "Minyak kelapa sawit",
+          "textEn": "Palm oil"
+        },
+        {
+          "label": "D",
+          "text": "Asid organik",
+          "textEn": "Organic acid"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sabun dibuat melalui saponifikasi, iaitu minyak kelapa sawit bertindak balas dengan alkali menghasilkan sabun dan gliserol. Alkohol, cuka dan asid organik bukan bahan asas pembuatan sabun. Jawapan: C",
+      "explanations": {
+        "ms": "Sabun dibuat melalui saponifikasi, iaitu minyak kelapa sawit bertindak balas dengan alkali menghasilkan sabun dan gliserol. Alkohol, cuka dan asid organik bukan bahan asas pembuatan sabun. Jawapan: C",
+        "en": "Soap is made by saponification, in which palm oil reacts with alkali to give soap and glycerol. Alcohol, vinegar and organic acid are not the raw material of soap. Answer: C",
+        "zh": "制皂是 saponifikasi（皂化）：minyak kelapa sawit（棕榈油）与碱反应生成皂与 gliserol；alkohol、cuka、asid organik 都不是原料。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 39,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which substance is used in making soap?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-40",
+      "questionNo": 40,
+      "questionText": "Seorang lelaki memandu kereta dengan halaju 10 m s⁻¹ dan mengambil masa 10 saat untuk berhenti.\n\nPecutan = (Halaju akhir − Halaju awal) / Masa yang diambil\n\nBerapakah pecutannya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−100 m s⁻²",
+          "textEn": "−100 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "−20 m s⁻²",
+          "textEn": "−20 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "−10 m s⁻²",
+          "textEn": "−10 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "−1 m s⁻²",
+          "textEn": "−1 m s⁻²"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pecutan = perubahan halaju dibahagi masa = (0 - 10) / 10 = -1 m s^-2. Nilai negatif menunjukkan kereta memperlahankan gerakan sehingga berhenti. Jawapan: D",
+      "explanations": {
+        "ms": "Pecutan = perubahan halaju dibahagi masa = (0 - 10) / 10 = -1 m s^-2. Nilai negatif menunjukkan kereta memperlahankan gerakan sehingga berhenti. Jawapan: D",
+        "en": "Acceleration = change in velocity divided by time = (0 - 10) / 10 = -1 m s^-2. The negative value shows the car is slowing down until it stops. Answer: D",
+        "zh": "pecutan = 速度变化 ÷ 时间 = (0 − 10 m s⁻¹) ÷ 10 s = −1 m s⁻²。负值表示 kereta 在减速直至停止，大小 1 m s⁻²，不是 10、20 或 100。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 40,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "A man drives his car with a velocity 10 m s⁻¹ and takes 10 seconds to stop.\n\nAcceleration = (Final velocity − Initial velocity) / Time taken\n\nWhat is the acceleration?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-41",
+      "questionNo": 41,
+      "questionText": "Antara yang berikut, yang manakah meningkatkan inersia sesuatu objek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jisim bertambah",
+          "textEn": "Mass increase"
+        },
+        {
+          "label": "B",
+          "text": "Halaju bertambah",
+          "textEn": "Velocity increase"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan bertambah",
+          "textEn": "Pressure increase"
+        },
+        {
+          "label": "D",
+          "text": "Geseran bertambah",
+          "textEn": "Friction increase"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Inersia ialah kecenderungan objek mengekalkan keadaan geraknya dan hanya bergantung kepada jisim. Menambah jisim menambah inersia; halaju, tekanan dan geseran tidak mengubah inersia. Jawapan: A",
+      "explanations": {
+        "ms": "Inersia ialah kecenderungan objek mengekalkan keadaan geraknya dan hanya bergantung kepada jisim. Menambah jisim menambah inersia; halaju, tekanan dan geseran tidak mengubah inersia. Jawapan: A",
+        "en": "Inertia is an object's tendency to keep its state of motion and depends only on mass. Adding mass adds inertia; velocity, pressure and friction do not change inertia. Answer: A",
+        "zh": "inersia（惯性）是物体保持运动状态的性质，只取决于 jisim（质量）。增加质量即增加惯性；halaju、tekanan、geseran 都不改变惯性。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 41,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following increase an inertia of an object?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-42",
+      "questionNo": 42,
+      "questionText": "Empat bongkah dengan jisim berbeza berayun secara serentak dengan daya yang sama. Pemberat yang digunakan ialah 250 g, 500 g, 750 g dan 1000 g.\n\nAntara bongkah berikut, yang manakah akan berhenti berayun paling awal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pemberat 250 g",
+          "textEn": "Weight 250 g"
+        },
+        {
+          "label": "B",
+          "text": "Pemberat 500 g",
+          "textEn": "Weight 500 g"
+        },
+        {
+          "label": "C",
+          "text": "Pemberat 750 g",
+          "textEn": "Weight 750 g"
+        },
+        {
+          "label": "D",
+          "text": "Pemberat 1000 g",
+          "textEn": "Weight 1000 g"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Inersia bergantung kepada jisim, jadi bongkah paling ringan paling mudah berhenti berayun. Bongkah 250 g mempunyai inersia paling kecil dan berhenti paling awal. Jawapan: A",
+      "explanations": {
+        "ms": "Inersia bergantung kepada jisim, jadi bongkah paling ringan paling mudah berhenti berayun. Bongkah 250 g mempunyai inersia paling kecil dan berhenti paling awal. Jawapan: A",
+        "en": "Inertia depends on mass, so the lightest block stops swinging first. The 250 g block has the smallest inertia and stops earliest. Answer: A",
+        "zh": "inersia（惯性）取决于 jisim（质量），质量越小越容易被同样的力改变运动状态。250 g 的 bongkah 质量最小、惯性最小，所以在同样的摆动作用下最先停止，500 g、750 g、1000 g 依次更久。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 42,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Four blocks with different mass swing at the same time with the same force. The weights used are 250 g, 500 g, 750 g and 1000 g.\n\nWhich of the following block will stop swinging earliest?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-44",
+      "questionNo": 44,
+      "questionText": "Rajah 15 menunjukkan sebuah bongkah di atas sekeping kadbod dengan ukuran 1 cm, 2 cm dan 3 cm. Muka 1 cm × 2 cm bongkah itu menyentuh kadbod. Berat bongkah itu (daya) ialah 36 N.\n\nTekanan = Daya / Luas permukaan\n\nBerapakah tekanan yang dikenakan ke atas kadbod itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 N cm⁻²",
+          "textEn": "6 N cm⁻²"
+        },
+        {
+          "label": "B",
+          "text": "12 N cm⁻²",
+          "textEn": "12 N cm⁻²"
+        },
+        {
+          "label": "C",
+          "text": "18 N cm⁻²",
+          "textEn": "18 N cm⁻²"
+        },
+        {
+          "label": "D",
+          "text": "36 N cm⁻²",
+          "textEn": "36 N cm⁻²"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tekanan = daya / luas permukaan sentuhan = 36 N / (1 cm x 2 cm) = 36 / 2 = 18 N cm^-2. Menggunakan muka 1 cm x 2 cm memberi luas 2 cm^2, bukan 6 cm^2. Jawapan: C",
+      "explanations": {
+        "ms": "Tekanan = daya / luas permukaan sentuhan = 36 N / (1 cm x 2 cm) = 36 / 2 = 18 N cm^-2. Menggunakan muka 1 cm x 2 cm memberi luas 2 cm^2, bukan 6 cm^2. Jawapan: C",
+        "en": "Pressure = force / contact area = 36 N / (1 cm x 2 cm) = 36 / 2 = 18 N cm^-2. Using the 1 cm x 2 cm face gives an area of 2 cm^2, not 6 cm^2. Answer: C",
+        "zh": "tekanan = 力 ÷ 接触面积 = 36 N ÷ (1 cm × 2 cm) = 36 ÷ 2 = 18 N cm⁻²；接触面是 1 cm × 2 cm，面积 2 cm²，不是 6 cm²。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 44,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 15 shows a block on a piece of cardboard with measurements 1 cm, 2 cm and 3 cm. The 1 cm × 2 cm face of the block touches the cardboard. The weight of the block (force) is 36 N.\n\nPressure = Force / Surface area\n\nWhat is the pressure exerted on the cardboard?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-46",
+      "questionNo": 46,
+      "questionText": "Apakah ciri getah sintetik?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rapuh",
+          "textEn": "Brittle"
+        },
+        {
+          "label": "B",
+          "text": "Telap udara",
+          "textEn": "Air permeable"
+        },
+        {
+          "label": "C",
+          "text": "Mudah teroksida",
+          "textEn": "Easily oxidised"
+        },
+        {
+          "label": "D",
+          "text": "Ketahanan haba yang tinggi",
+          "textEn": "High heat resistance"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Getah sintetik tahan haba dan tahan haus lebih baik daripada getah asli, kerana rantai polimernya lebih stabil. Ia tidak rapuh, tidak telap udara dan tidak mudah teroksida. Jawapan: D",
+      "explanations": {
+        "ms": "Getah sintetik tahan haba dan tahan haus lebih baik daripada getah asli, kerana rantai polimernya lebih stabil. Ia tidak rapuh, tidak telap udara dan tidak mudah teroksida. Jawapan: D",
+        "en": "Synthetic rubber resists heat and wear better than natural rubber because its polymer chains are more stable. It is not brittle, not air-permeable and not easily oxidised. Answer: D",
+        "zh": "getah sintetik（合成橡胶）由石油化工单体聚合而成，聚合物链更稳定，耐热耐磨优于 getah asli（天然橡胶）。它不 rapuh（脆）、不透气（pembungkus 需透气才用天然胶），也不像天然胶含双键那样易氧化。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 46,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "What is the characteristic of synthetic rubber?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-47",
+      "questionNo": 47,
+      "questionText": "Antara yang berikut, yang manakah diperbuat daripada perspeks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Baju hujan",
+          "textEn": "Raincoat"
+        },
+        {
+          "label": "B",
+          "text": "Pemegang cerek",
+          "textEn": "Kettle handle"
+        },
+        {
+          "label": "C",
+          "text": "Pembungkus makanan",
+          "textEn": "Food wrapper"
+        },
+        {
+          "label": "D",
+          "text": "Tingkap kapal terbang",
+          "textEn": "Aeroplane window"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Perspeks ialah plastik lutsinar yang kuat dan ringan, jadi sesuai untuk tingkap kapal terbang. Baju hujan dan pembungkus makanan diperbuat daripada polietena, pemegang cerek daripada bakelit. Jawapan: D",
+      "explanations": {
+        "ms": "Perspeks ialah plastik lutsinar yang kuat dan ringan, jadi sesuai untuk tingkap kapal terbang. Baju hujan dan pembungkus makanan diperbuat daripada polietena, pemegang cerek daripada bakelit. Jawapan: D",
+        "en": "Perspex is a strong, light transparent plastic, so it suits aeroplane windows. Raincoats and food wrappers are made of polythene and kettle handles of bakelite. Answer: D",
+        "zh": "perspeks（有机玻璃）是坚固轻巧的透明塑料，适合做飞机窗；雨衣与食品包装用 polietena（聚乙烯），水壶把手用 bakelit（电木）。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 47,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Which of the following is made from perspex?"
+    },
+    {
+      "canonicalQuestionId": "spm-sains-k1-2015-48",
+      "questionNo": 48,
+      "questionText": "Rajah 16 menunjukkan satu simbol komponen elektronik dalam radio, iaitu dua garis selari yang sama panjang.\n\nApakah komponen itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Induktor",
+          "textEn": "Inductor"
+        },
+        {
+          "label": "B",
+          "text": "Transistor",
+          "textEn": "Transistor"
+        },
+        {
+          "label": "C",
+          "text": "Kapasitor",
+          "textEn": "Capacitor"
+        },
+        {
+          "label": "D",
+          "text": "Perintang",
+          "textEn": "Resistor"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dua garis selari sama panjang yang dipisahkan jurang ialah simbol kapasitor, komponen yang menyimpan cas elektrik. Induktor dilukis sebagai gegelung, perintang sebagai garis zigzag dan transistor mempunyai tiga terminal. Jawapan: C",
+      "explanations": {
+        "ms": "Dua garis selari sama panjang yang dipisahkan jurang ialah simbol kapasitor, komponen yang menyimpan cas elektrik. Induktor dilukis sebagai gegelung, perintang sebagai garis zigzag dan transistor mempunyai tiga terminal. Jawapan: C",
+        "en": "Two parallel lines of equal length separated by a gap is the symbol of a capacitor, a component that stores electric charge. An inductor is drawn as a coil, a resistor as a zigzag and a transistor has three terminals. Answer: C",
+        "zh": "两条等长平行线加一道间隙是 kapasitor（电容）的符号，用于储存电荷；induktor 画成线圈，perintang 画成锯齿线，transistor 有三个端子。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "sains",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Sains Kertas 1 (1511/1)",
+        "questionNo": 48,
+        "file": "SPM - SCIENCE 2015.pdf",
+        "fileEn": "SPM - SCIENCE 2015.pdf",
+        "pagesEn": "PDF pages 1-11 (Kertas 1), scanned page order shuffled"
+      },
+      "questionTextEn": "Diagram 16 shows a symbol of electronic component in a radio, that is two parallel lines of the same length.\n\nWhat is the component?"
+    }
+  ],
+  "packVersion": "2.75.0",
+  "stemLanguages": [
+    "ms",
+    "en"
+  ],
+  "answerBasis": "publisher_key",
+  "omittedFigureQuestions": [
+    29,
+    32,
+    43,
+    45,
+    49,
+    50
+  ],
+  "omittedNote": "Soalan yang pilihan jawapannya ialah gambar (graf, arah anak panah, label makanan, bentuk gelombang, kedudukan satelit, bahagian berlabel tumbuhan) digugurkan kerana pilihan itu tidak boleh dipaparkan sebagai teks. Questions whose answer options are drawings (graph, direction arrows, food labels, waveforms, satellite positions, labelled plant parts) are dropped because the options cannot be shown as text.",
+  "answerKeyNote": "Kunci jawapan diambil daripada jadual jawapan dalam kompilasi pihak ketiga, bukan skema rasmi Lembaga Peperiksaan. The answer key is taken from a third-party answer table, not the official Lembaga Peperiksaan marking scheme.",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  },
+  "answerKeySource": "SPM - SCIENCE (ANSWER) 2015-2019.pdf — jadual jawapan SPM 2015 (kompilasi pihak ketiga, bukan skema rasmi Lembaga Peperiksaan)"
+}

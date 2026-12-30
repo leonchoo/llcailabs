@@ -4,8 +4,128 @@
   "subjectCode": "kimia",
   "paperCode": "k1",
   "year": 2021,
-  "questionCount": 29,
+  "questionCount": 40,
   "questions": [
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan perwakilan piawai bagi atom Z.\n\nRajah 1: simbol Z, nombor 11 di bahagian atas, nombor 5 di bahagian bawah\n\nAntara yang berikut, rajah manakah yang menunjukkan struktur atom yang betul untuk atom itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nukleus berlabel Z, 5 elektron (2 elektron petala dalam, 3 elektron petala luar)",
+          "textEn": "Nucleus labelled Z, 5 electrons (2 electrons in the inner shell, 3 electrons in the outer shell)"
+        },
+        {
+          "label": "B",
+          "text": "Nukleus berlabel Z, 6 elektron (2 elektron petala dalam, 4 elektron petala luar)",
+          "textEn": "Nucleus labelled Z, 6 electrons (2 electrons in the inner shell, 4 electrons in the outer shell)"
+        },
+        {
+          "label": "C",
+          "text": "Nukleus berlabel 5p 6n, 5 elektron (2 elektron petala dalam, 3 elektron petala luar)",
+          "textEn": "Nucleus labelled 5p 6n, 5 electrons (2 electrons in the inner shell, 3 electrons in the outer shell)"
+        },
+        {
+          "label": "D",
+          "text": "Nukleus berlabel 5p 6n, 6 elektron (2 elektron petala dalam, 4 elektron petala luar)",
+          "textEn": "Nucleus labelled 5p 6n, 6 electrons (2 electrons in the inner shell, 4 electrons in the outer shell)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nombor di bahagian atas perwakilan piawai ialah nombor nukleon (11) dan nombor di bahagian bawah ialah nombor proton (5). Jadi atom Z mempunyai 5 proton, 6 neutron (11 - 5) dan 5 elektron. Susunan elektron ialah 2, 3. Hanya pilihan C menunjukkan nukleus berlabel 5p 6n dengan 5 elektron (2 di petala dalam, 3 di petala luar). Jawapan: C",
+      "explanations": {
+        "ms": "Nombor di bahagian atas perwakilan piawai ialah nombor nukleon (11) dan nombor di bahagian bawah ialah nombor proton (5). Jadi atom Z mempunyai 5 proton, 6 neutron (11 - 5) dan 5 elektron. Susunan elektron ialah 2, 3. Hanya pilihan C menunjukkan nukleus berlabel 5p 6n dengan 5 elektron (2 di petala dalam, 3 di petala luar). Jawapan: C",
+        "en": "In the standard representation the top number is the nucleon number (11) and the bottom number is the proton number (5). So atom Z has 5 protons, 6 neutrons (11 - 5) and 5 electrons, with the electron arrangement 2, 3. Only option C shows a nucleus labelled 5p 6n with 5 electrons (2 in the inner shell, 3 in the outer shell). Answer: C",
+        "zh": "标准表示法里上方数字是 nombor nukleon（核子数）11，下方数字是 nombor proton（质子数）5，所以 atom Z 有 5 个 proton、6 个 neutron（11−5）和 5 个 elektron，电子排布 2, 3。只有 C 项是核标 5p 6n、外围 5 个 elektron（内层 2、外层 3）。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 1,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 1 shows the standard representation of the atom Z.\n\nDiagram 1: symbol Z, number 11 at the top, number 5 at the bottom\n\nWhich of the following diagrams shows the correct atomic structure of the atom?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-02",
+      "questionNo": 2,
+      "questionText": "Antara yang berikut, model atom yang manakah dikemukakan oleh Rutherford?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sfera pepejal dengan elektron bertaburan di dalamnya, tiada nukleus",
+          "textEn": "A solid sphere with electrons scattered inside it, no nucleus"
+        },
+        {
+          "label": "B",
+          "text": "Sfera dengan elektron bertaburan dan satu proton di tengah sebagai nukleus",
+          "textEn": "A sphere with scattered electrons and one proton at the centre as the nucleus"
+        },
+        {
+          "label": "C",
+          "text": "Nukleus proton di tengah dengan elektron mengorbit dalam dua petala",
+          "textEn": "A proton nucleus at the centre with electrons orbiting in two shells"
+        },
+        {
+          "label": "D",
+          "text": "Nukleus proton dan neutron di tengah dengan elektron mengorbit dalam dua petala",
+          "textEn": "A nucleus of protons and neutrons at the centre with electrons orbiting in two shells"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Model atom Rutherford: atom mempunyai nukleus kecil yang bercas positif (proton) di tengah, dan elektron bertaburan di sekelilingnya dalam ruang kosong. Pilihan A ialah model Thomson (sfera pepejal, tiada nukleus), C dan D pula menunjukkan elektron dalam petala seperti model Bohr. Jawapan: B",
+      "explanations": {
+        "ms": "Model atom Rutherford: atom mempunyai nukleus kecil yang bercas positif (proton) di tengah, dan elektron bertaburan di sekelilingnya dalam ruang kosong. Pilihan A ialah model Thomson (sfera pepejal, tiada nukleus), C dan D pula menunjukkan elektron dalam petala seperti model Bohr. Jawapan: B",
+        "en": "The Rutherford atomic model has a small positively-charged nucleus (proton) at the centre and electrons scattered around it in mostly empty space. Option A is the Thomson model (solid sphere, no nucleus), while C and D show electrons in shells like the Bohr model. Answer: B",
+        "zh": "Rutherford 原子模型：中央有一个带正电的小 nukleus（proton），elektron 散布在周围近乎空白的空间里。A 是 Thomson 的枣糕模型（实心球、无核），C 与 D 是 elektron 分层排布的 Bohr 式模型。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 2,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Which of the following atomic models was presented by Rutherford?"
+    },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-03",
       "questionNo": 3,
@@ -427,6 +547,126 @@
       "questionTextEn": "Diagram 5 shows a conversation between two students.\n\nStudent 1: Magnesium oxide cannot conduct electricity in the solid state but can conduct electricity in the molten state.\n\nStudent 2: Magnesium conducts electricity in solid and molten states.\n\nWhich of the following explanations are correct?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2021-10",
+      "questionNo": 10,
+      "questionText": "Rajah 6 menunjukkan pembentukan sejenis ikatan.\n\nRajah 6: pasangan elektron bebas pada atom N menghala dengan anak panah kepada atom B; atom B terikat kepada tiga atom F (H3N: → B, F3B)\n\nAntara yang berikut, pernyataan manakah yang betul tentang ikatan itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pemindahan elektron antara atom logam dengan atom bukan logam",
+          "textEn": "Transfer of electrons between metal atoms and non-metal atoms"
+        },
+        {
+          "label": "B",
+          "text": "Perkongsian elektron antara atom-atom bukan logam yang berasal daripada satu atom sahaja",
+          "textEn": "Sharing of electrons between non-metal atoms that come from one atom only"
+        },
+        {
+          "label": "C",
+          "text": "Daya tarikan antara atom hidrogen yang terikat dengan satu atom yang lebih elektronegatif dalam molekul lain",
+          "textEn": "The forces of attraction between hydrogen atoms that have bonded with an atom of high electronegativity in another molecule"
+        },
+        {
+          "label": "D",
+          "text": "Daya elektrostatik antara lautan elektron dengan ion logam bercas positif",
+          "textEn": "The electrostatic forces between the sea of electrons and the positively-charged metal ions"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rajah 6 menunjukkan ikatan datif: pasangan elektron bebas daripada atom N dihadiahkan kepada atom B yang kekurangan elektron, lalu dikongsi bersama. Kedua-dua elektron dalam pasangan itu berasal daripada satu atom sahaja, iaitu N. Jawapan: B",
+      "explanations": {
+        "ms": "Rajah 6 menunjukkan ikatan datif: pasangan elektron bebas daripada atom N dihadiahkan kepada atom B yang kekurangan elektron, lalu dikongsi bersama. Kedua-dua elektron dalam pasangan itu berasal daripada satu atom sahaja, iaitu N. Jawapan: B",
+        "en": "Diagram 6 shows a dative bond: the lone pair of electrons on the N atom is donated to the electron-deficient B atom and then shared. Both electrons in that pair come from one atom only, the N atom. Answer: B",
+        "zh": "Rajah 6 展示的是 ikatan datif（配位键）：N 原子上的 pasangan elektron bebas（孤对电子）赠予缺电子的 B 原子后共用。这对 elektron 两个都来自同一个原子，即 N。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 10,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 6 shows the formation of a type of bond.\n\nDiagram 6: the lone pair of electrons on the N atom points with an arrow to the B atom; the B atom is bonded to three F atoms (H3N: -> B, F3B)\n\nWhich of the following statements is correct about the bond?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-11",
+      "questionNo": 11,
+      "questionText": "Rajah 7 menunjukkan pengionan bagi suatu bahan, dalam air.\n\nRajah 7: zarah bahan dalam air terdiri daripada atom N, atom H dan atom O; kebanyakan zarah masih sebagai molekul NH3, hanya sebilangan kecil menjadi ion NH4+ dan ion OH−\n\nAntara yang berikut, penyataan manakah yang betul tentang bahan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nilai pH kurang daripada 7",
+          "textEn": "pH value is less than 7"
+        },
+        {
+          "label": "B",
+          "text": "Pengionan lengkap dalam air",
+          "textEn": "Complete ionisation in water"
+        },
+        {
+          "label": "C",
+          "text": "Kepekatan ion hidroksida yang rendah",
+          "textEn": "Low concentration of hydroxide ions"
+        },
+        {
+          "label": "D",
+          "text": "Bilangan mol ion hidrogen yang tinggi",
+          "textEn": "High number of moles of hydrogen ions"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rajah 7 menunjukkan ammonia, NH3, mengion sebahagian sahaja dalam air: kebanyakan molekul masih utuh dan hanya sedikit ion NH4+ dan ion OH- terbentuk. Oleh itu kepekatan ion hidroksida rendah, bahan ini ialah alkali lemah dengan pH lebih besar daripada 7, bukan pengionan lengkap. Jawapan: C",
+      "explanations": {
+        "ms": "Rajah 7 menunjukkan ammonia, NH3, mengion sebahagian sahaja dalam air: kebanyakan molekul masih utuh dan hanya sedikit ion NH4+ dan ion OH- terbentuk. Oleh itu kepekatan ion hidroksida rendah, bahan ini ialah alkali lemah dengan pH lebih besar daripada 7, bukan pengionan lengkap. Jawapan: C",
+        "en": "Diagram 7 shows ammonia, NH3, ionising only partially in water: most molecules stay intact and only a few NH4+ ions and OH- ions form. The concentration of hydroxide ions is therefore low; the substance is a weak alkali with pH above 7 and does not ionise completely. Answer: C",
+        "zh": "Rajah 7 显示 ammonia（NH3）在水中只部分 mengion：大部分分子仍完整，只有少量 NH4+ 与 OH− 生成。所以 ion hidroksida 的 kepekatan 很低，它是弱碱，pH 大于 7，并非 pengionan lengkap。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 11,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 7 shows the ionisation of a substance, in water.\n\nDiagram 7: the particles in water are made up of N atoms, H atoms and O atoms; most particles are still NH3 molecules, only a small fraction become NH4+ ions and OH- ions\n\nWhich of the following statements is correct about the substance?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2021-12",
       "questionNo": 12,
       "questionText": "Rajah 8 menunjukkan pemerhatian bagi suatu eksperimen apabila bahan X ditambah ke dalam dua larutan.\n\nSet I: Bahan X + asid nitrik → larutan tidak berwarna\n\nSet II: Bahan X + larutan natrium hidroksida → Bahan X tidak larut, masih pepejal\n\nApakah bahan X?",
@@ -547,6 +787,126 @@
       "questionTextEn": "Diagram 9 shows an experiment to produce salt R.\n\nDiagram 9: Pb(NO3)2 solution + ZnSO4 solution → Salt R (precipitate)\n\nWhat salt solution can be used to replace Pb(NO3)2 solution to produce salt that has the same solubility as salt R?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2021-14",
+      "questionNo": 14,
+      "questionText": "Rajah 10 menunjukkan keadaan belon dalam set P dan set Q selepas beberapa minit tindak balas berlaku.\n\nRajah 10: dua kelalang kon, setiap satu 5 g pepejal kalsium karbonat + 50 cm3 asid nitrik 1.0 mol dm-3; set P (kiri) kalsium karbonat berbentuk kepingan lebih kasar dan belonnya lebih kecil; set Q (kanan) kalsium karbonat berbentuk serbuk halus dan belonnya lebih besar\n\nAntara yang berikut, pernyataan manakah yang menerangkan pemerhatian itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zarah bahan tindak balas dalam set P bergerak lebih cepat.",
+          "textEn": "Reacting particles in set P move faster."
+        },
+        {
+          "label": "B",
+          "text": "Lebih banyak zarah kalsium karbonat hadir dalam set Q.",
+          "textEn": "More particles of calcium carbonate are present in set Q."
+        },
+        {
+          "label": "C",
+          "text": "Jumlah luas permukaan kalsium karbonat dalam set Q adalah lebih besar.",
+          "textEn": "Total surface area of calcium carbonate in set Q is larger."
+        },
+        {
+          "label": "D",
+          "text": "Lebih banyak zarah bahan tindak balas mencapai tenaga pengaktifan yang rendah dalam set P.",
+          "textEn": "More reacting particles achieve low activation energy in set P."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kedua-dua set menggunakan 5 g kalsium karbonat dan 50 cm3 asid nitrik 1.0 mol dm-3 yang sama, jadi jumlah bahan tindak balas adalah sama. Perbezaannya ialah saiz zarah: set Q menggunakan serbuk halus, maka jumlah luas permukaan kalsium karbonat lebih besar. Lebih banyak zarah terdedah kepada asid, tindak balas berlaku lebih cepat dan belon mengembang lebih besar dalam masa yang sama. Jawapan: C",
+      "explanations": {
+        "ms": "Kedua-dua set menggunakan 5 g kalsium karbonat dan 50 cm3 asid nitrik 1.0 mol dm-3 yang sama, jadi jumlah bahan tindak balas adalah sama. Perbezaannya ialah saiz zarah: set Q menggunakan serbuk halus, maka jumlah luas permukaan kalsium karbonat lebih besar. Lebih banyak zarah terdedah kepada asid, tindak balas berlaku lebih cepat dan belon mengembang lebih besar dalam masa yang sama. Jawapan: C",
+        "en": "Both sets use the same 5 g of calcium carbonate and 50 cm3 of 1.0 mol dm-3 nitric acid, so the amount of reactant is identical. The difference is the particle size: set Q uses a fine powder, so the total surface area of calcium carbonate is larger. More particles are exposed to the acid, the reaction is faster and the balloon inflates more within the same time. Answer: C",
+        "zh": "两组都用同样的 5 g kalsium karbonat 和 50 cm³ 1.0 mol dm⁻³ asid nitrik，反应物总量相同，差别在 zarah 大小：Q 组用细 serbuk，所以 kalsium karbonat 的 jumlah luas permukaan（总表面积）更大，更多 zarah 接触酸，反应更快，同样时间内 belon 胀得更大。故选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 14,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 10 shows the conditions of balloons in set P and set Q a few minutes after a reaction occured.\n\nDiagram 10: two conical flasks, each with 5 g solid calcium carbonate + 50 cm3 of 1.0 mol dm-3 nitric acid; set P (left) has calcium carbonate in coarser pieces and a smaller balloon; set Q (right) has calcium carbonate as a fine powder and a bigger balloon\n\nWhich of the following statements explains the observation?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-15",
+      "questionNo": 15,
+      "questionText": "Rajah 11 menunjukkan dua graf yang diperoleh daripada tindak balas antara asid sulfurik dengan pita magnesium.\n\nRajah 11: paksi menegak M dan N, paksi mendatar masa (s); graf M menaik dengan masa dan kemudian mendatar, graf N menurun dengan masa\n\nApakah M dan N?",
+      "options": [
+        {
+          "label": "A",
+          "text": "M: Jisim pita magnesium | N: Kepekatan asid sulfurik",
+          "textEn": "M: Mass of magnesium ribbon | N: Concentration of sulphuric acid"
+        },
+        {
+          "label": "B",
+          "text": "M: Kepekatan asid sulfurik | N: Isi padu gas hidrogen",
+          "textEn": "M: Concentration of sulphuric acid | N: Volume of hydrogen gas"
+        },
+        {
+          "label": "C",
+          "text": "M: Kepekatan asid sulfurik | N: Jisim pita magnesium",
+          "textEn": "M: Concentration of sulphuric acid | N: Mass of magnesium ribbon"
+        },
+        {
+          "label": "D",
+          "text": "M: Isi padu gas hidrogen | N: Kepekatan asid sulfurik",
+          "textEn": "M: Volume of hydrogen gas | N: Concentration of sulphuric acid"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Semasa tindak balas, isi padu gas hidrogen yang terkumpul bertambah dengan masa dan akhirnya mendatar apabila pita magnesium habis bereaksi, jadi M ialah isi padu gas hidrogen. Kepekatan asid sulfurik pula berkurangan apabila asid digunakan, jadi N menurun dengan masa. Jawapan: D",
+      "explanations": {
+        "ms": "Semasa tindak balas, isi padu gas hidrogen yang terkumpul bertambah dengan masa dan akhirnya mendatar apabila pita magnesium habis bereaksi, jadi M ialah isi padu gas hidrogen. Kepekatan asid sulfurik pula berkurangan apabila asid digunakan, jadi N menurun dengan masa. Jawapan: D",
+        "en": "During the reaction the volume of hydrogen gas collected increases with time and finally levels off when the magnesium ribbon is fully reacted, so M is the volume of hydrogen gas. The concentration of sulphuric acid decreases as the acid is used up, so N falls with time. Answer: D",
+        "zh": "反应中收集到的 isi padu gas hidrogen 随时间增加，magnesium 完全反应后趋于平坦，所以 M 是 isi padu gas hidrogen；asid sulfurik 被消耗后 kepekatan 下降，所以 N 随时间下降。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 15,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 11 shows two graphs obtained from a reaction between sulphuric acid and magnesium ribbon.\n\nDiagram 11: vertical axes M and N, horizontal axis time (s); graph M rises with time and then becomes horizontal, graph N falls with time\n\nWhat are M and N?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2021-16",
       "questionNo": 16,
       "questionText": "Piuter ialah campuran antara R, kuprum dan antimoni.\n\nApakah R?",
@@ -605,6 +965,126 @@
         "pagesEn": "Kertas 1, pages 2-10"
       },
       "questionTextEn": "Pewter is a mixture of R, copper and antimony.\n\nWhat is R?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-17",
+      "questionNo": 17,
+      "questionText": "Rajah 12 menunjukkan diameter lekuk yang terhasil dalam eksperimen untuk mengkaji kekerasan bagi tiga bahan P, Q dan R.\n\nRajah 12: diameter lekuk bahan R paling lebar, diameter lekuk bahan P sederhana, diameter lekuk bahan Q paling sempit\n\nApakah P, Q dan R serta susunan kekerasan bahan dalam tertib menaik yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Keluli | Q: Kuprum | R: Loyang | Susunan: R, P, Q",
+          "textEn": "P: Steel | Q: Copper | R: Brass | Arrangement: R, P, Q"
+        },
+        {
+          "label": "B",
+          "text": "P: Loyang | Q: Keluli | R: Kuprum | Susunan: R, P, Q",
+          "textEn": "P: Brass | Q: Steel | R: Copper | Arrangement: R, P, Q"
+        },
+        {
+          "label": "C",
+          "text": "P: Keluli | Q: Loyang | R: Kuprum | Susunan: Q, P, R",
+          "textEn": "P: Steel | Q: Brass | R: Copper | Arrangement: Q, P, R"
+        },
+        {
+          "label": "D",
+          "text": "P: Loyang | Q: Kuprum | R: Keluli | Susunan: Q, P, R",
+          "textEn": "P: Brass | Q: Copper | R: Steel | Arrangement: Q, P, R"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Semakin keras bahan, semakin kecil diameter lekuk yang terhasil. Lekuk R paling lebar, jadi R paling lembut, iaitu kuprum; lekuk Q paling sempit, jadi Q paling keras, iaitu keluli; P ialah loyang di antaranya. Susunan kekerasan menaik ialah R, P, Q dengan P loyang, Q keluli dan R kuprum. Jawapan: B",
+      "explanations": {
+        "ms": "Semakin keras bahan, semakin kecil diameter lekuk yang terhasil. Lekuk R paling lebar, jadi R paling lembut, iaitu kuprum; lekuk Q paling sempit, jadi Q paling keras, iaitu keluli; P ialah loyang di antaranya. Susunan kekerasan menaik ialah R, P, Q dengan P loyang, Q keluli dan R kuprum. Jawapan: B",
+        "en": "The harder the substance, the smaller the diameter of the dent produced. Dent R is the widest, so R is the softest, which is copper; dent Q is the narrowest, so Q is the hardest, which is steel; P is brass in between. The ascending hardness order is R, P, Q with P brass, Q steel and R copper. Answer: B",
+        "zh": "bahan 越硬，压出的 lekuk 直径越小。R 的 lekuk 最宽，所以 R 最软，是 kuprum；Q 的 lekuk 最窄，所以 Q 最硬，是 keluli；P 是居中的 loyang。kekerasan 递增顺序为 R, P, Q，即 P=loyang、Q=keluli、R=kuprum。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 17,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 12 shows the diameters of the dents which are produced in an experiment to investigate the hardness of three different substances P, Q and R.\n\nDiagram 12: the dent of substance R has the widest diameter, the dent of substance P is medium, the dent of substance Q has the narrowest diameter\n\nWhat are P, Q, and R the correct arrangement of hardness of the substances in ascending order?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-18",
+      "questionNo": 18,
+      "questionText": "Rajah 13 menunjukkan suatu sel kimia.\n\nRajah 13: dua elektrod logam X dan Y tercelup dalam elektrolit; elektrod X ialah terminal negatif (di kiri), elektrod Y ialah terminal positif (di kanan); voltmeter V disambungkan di atas\n\nAntara yang berikut, proses manakah yang betul berlaku di X dan Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Kehilangan oksigen | Y: Menerima oksigen",
+          "textEn": "X: Loss of oxygen | Y: Gain of oxygen"
+        },
+        {
+          "label": "B",
+          "text": "X: Pertambahan nombor pengoksidaan | Y: Pengurangan nombor pengoksidaan",
+          "textEn": "X: Increase in oxidation number | Y: Decrease in oxidation number"
+        },
+        {
+          "label": "C",
+          "text": "X: Menerima elektron | Y: Kehilangan elektron",
+          "textEn": "X: Gain of electrons | Y: Loss of electrons"
+        },
+        {
+          "label": "D",
+          "text": "X: Menerima hidrogen | Y: Kehilangan hidrogen",
+          "textEn": "X: Gain of hydrogen | Y: Loss of hydrogen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam sel kimia, elektrod X ialah terminal negatif (anod) dan elektrod Y ialah terminal positif (katod). Di anod X, atom logam melepaskan elektron dan mengalami pengoksidaan, jadi nombor pengoksidaannya bertambah. Di katod Y, ion logam menerima elektron dan mengalami penurunan, jadi nombor pengoksidaannya berkurang. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam sel kimia, elektrod X ialah terminal negatif (anod) dan elektrod Y ialah terminal positif (katod). Di anod X, atom logam melepaskan elektron dan mengalami pengoksidaan, jadi nombor pengoksidaannya bertambah. Di katod Y, ion logam menerima elektron dan mengalami penurunan, jadi nombor pengoksidaannya berkurang. Jawapan: B",
+        "en": "In a chemical cell electrode X is the negative terminal (anode) and electrode Y is the positive terminal (cathode). At the anode X the metal atoms lose electrons and are oxidised, so their oxidation number increases. At the cathode Y the metal ions gain electrons and are reduced, so their oxidation number decreases. Answer: B",
+        "zh": "化学电池中 elektrod X 是负极（anod），elektrod Y 是正极（katod）。在 X 处金属原子失去 elektron 被 pengoksidaan，nombor pengoksidaan 升高；在 Y 处金属离子得到 elektron 被 penurunan，nombor pengoksidaan 降低。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 18,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 13 shows a chemical cell.\n\nDiagram 13: two metal electrodes X and Y dipped in an electrolyte; electrode X is the negative terminal (on the left), electrode Y is the positive terminal (on the right); a voltmeter V is connected above\n\nWhich of the following is the correct process that occurs at X and Y?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-19",
@@ -965,6 +1445,66 @@
         "pagesEn": "Kertas 1, pages 2-10"
       },
       "questionTextEn": "The following molecular formula represents a carbon compound formed from the reaction between compounds X and Y.\n\nC2H5COOC3H7\n\nWhat are compounds X and Y?"
+    },
+    {
+      "canonicalQuestionId": "spm-kimia-k1-2021-25",
+      "questionNo": 25,
+      "questionText": "Persamaan berikut mewakili tindak balas penguraian bagi kalsium karbonat, CaCO3.\n\nCaCO3 → CaO + CO2\n\nHaba yang diserap apabila 1 mol CaCO3 terurai ialah 540 kJmol–1.\n\nGambar rajah aras tenaga yang manakah betul bagi tindak balas itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CaCO3 di aras tenaga rendah, CaO + CO2 di aras tenaga tinggi, anak panah menaik, ΔH = -540 kJmol-1",
+          "textEn": "CaCO3 at the lower energy level, CaO + CO2 at the higher energy level, arrow pointing up, dH = -540 kJmol-1"
+        },
+        {
+          "label": "B",
+          "text": "CaCO3 di aras tenaga rendah, CaO + CO2 di aras tenaga tinggi, anak panah menaik, ΔH = +540 kJmol-1",
+          "textEn": "CaCO3 at the lower energy level, CaO + CO2 at the higher energy level, arrow pointing up, dH = +540 kJmol-1"
+        },
+        {
+          "label": "C",
+          "text": "CaCO3 di aras tenaga tinggi, CaO + CO2 di aras tenaga rendah, anak panah menurun, ΔH = -540 kJmol-1",
+          "textEn": "CaCO3 at the higher energy level, CaO + CO2 at the lower energy level, arrow pointing down, dH = -540 kJmol-1"
+        },
+        {
+          "label": "D",
+          "text": "CaCO3 di aras tenaga tinggi, CaO + CO2 di aras tenaga rendah, anak panah menurun, ΔH = +540 kJmol-1",
+          "textEn": "CaCO3 at the higher energy level, CaO + CO2 at the lower energy level, arrow pointing down, dH = +540 kJmol-1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Penguraian CaCO3 menyerap haba sebanyak 540 kJ mol-1, jadi tindak balas ini endotermik dan ΔH adalah positif, iaitu +540 kJmol-1. Dalam gambar rajah aras tenaga, hasil tindak balas CaO + CO2 berada pada aras tenaga yang lebih tinggi daripada CaCO3 dan anak panah menaik. Hanya pilihan B memenuhi ketiga-tiga ciri ini. Jawapan: B",
+      "explanations": {
+        "ms": "Penguraian CaCO3 menyerap haba sebanyak 540 kJ mol-1, jadi tindak balas ini endotermik dan ΔH adalah positif, iaitu +540 kJmol-1. Dalam gambar rajah aras tenaga, hasil tindak balas CaO + CO2 berada pada aras tenaga yang lebih tinggi daripada CaCO3 dan anak panah menaik. Hanya pilihan B memenuhi ketiga-tiga ciri ini. Jawapan: B",
+        "en": "The decomposition of CaCO3 absorbs 540 kJ mol-1 of heat, so the reaction is endothermic and dH is positive, +540 kJmol-1. In an energy level diagram the products CaO + CO2 must sit at a higher energy level than CaCO3 with an upward arrow. Only option B has all three features. Answer: B",
+        "zh": "CaCO3 的 penguraian 吸收 540 kJ mol⁻¹ 的热，属 endotermik，ΔH 为正即 +540 kJmol⁻¹；能阶图上 hasil tindak balas CaO + CO2 的 aras tenaga 高于 CaCO3，anak panah 向上。只有 B 项同时满足这三点。故选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 25,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "The following equation represents the decomposition reaction of calcium carbonate, CaCO3.\n\nCaCO3 -> CaO + CO2\n\nHeat absorbed when 1 mol of CaCO3 decomposed is 540 kJmol-1.\n\nWhich energy level diagram is correct for the reaction?"
     },
     {
       "canonicalQuestionId": "spm-kimia-k1-2021-26",
@@ -1387,6 +1927,66 @@
       "questionTextEn": "Diagram 17 shows a conversation between two students.\n\nStudent 1: I want to add 50 cm3 of distilled water into the volumetric flask\n\nStudent 2: This volumetric flask contains 200 cm3 of 0.5 mol dm-3 hydrochloric acid\n\nWhat is the final pH value?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2021-33",
+      "questionNo": 33,
+      "questionText": "Rajah 18 menunjukkan suatu graf bagi tindak balas antara zink dan larutan kuprum (II) sulfat.\n\nRajah 18: paksi menegak jisim zink (g), paksi mendatar masa (s); lengkung bermula pada (0 s, 5.0 g) dan turun kepada (50 s, 1.5 g), kemudian mendatar sehingga 60 s\n\nApakah kadar tindak balas purata?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.025 g s-1",
+          "textEn": "0.025 g s-1"
+        },
+        {
+          "label": "B",
+          "text": "0.030 g s-1",
+          "textEn": "0.030 g s-1"
+        },
+        {
+          "label": "C",
+          "text": "0.058 g s-1",
+          "textEn": "0.058 g s-1"
+        },
+        {
+          "label": "D",
+          "text": "0.070 g s-1",
+          "textEn": "0.070 g s-1"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kadar tindak balas purata = perubahan jisim zink / masa yang diambil. Jisim zink turun daripada 5.0 g kepada 1.5 g dalam 50 s, jadi (5.0 - 1.5) / 50 = 3.5 / 50 = 0.070 g s-1. Jawapan: D",
+      "explanations": {
+        "ms": "Kadar tindak balas purata = perubahan jisim zink / masa yang diambil. Jisim zink turun daripada 5.0 g kepada 1.5 g dalam 50 s, jadi (5.0 - 1.5) / 50 = 3.5 / 50 = 0.070 g s-1. Jawapan: D",
+        "en": "Average rate of reaction = change in mass of zinc / time taken. The mass of zinc falls from 5.0 g to 1.5 g in 50 s, so (5.0 - 1.5) / 50 = 3.5 / 50 = 0.070 g s-1. Answer: D",
+        "zh": "平均反应速率 = jisim zink 的变化 ÷ 所用 masa。zink 质量在 50 s 内由 5.0 g 降到 1.5 g，所以 (5.0 − 1.5) ÷ 50 = 3.5 ÷ 50 = 0.070 g s⁻¹。故选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 33,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 18 shows a graph for the reaction between zinc and copper (II) sulphate solution.\n\nDiagram 18: vertical axis mass of zinc (g), horizontal axis time (s); the curve starts at (0 s, 5.0 g) and falls to (50 s, 1.5 g), then stays horizontal until 60 s\n\nWhat is the average rate of reaction?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2021-34",
       "questionNo": 34,
       "questionText": "Rajah 19 menunjukkan tangki elektrolisis yang digunakan untuk mengestrak aluminium daripada bijihnya, aluminium oksida.\n\nRajah 19: elektrod Karbon | 1 tan (1000 kg) aluminium oksida | Leburan aluminium\n\nPersamaan berikut mewakili tindak balas dalam tangki tersebut.\n\n2Al2O3 → 4Al + 3O2\n\n[Jisim atom relatif: O = 16, Al = 27]\n\nApakah jisim aluminium yang diekstrak?",
@@ -1687,6 +2287,66 @@
       "questionTextEn": "The following equation represents the decomposition reaction of zinc nitrate.\n\n2 Zn(NO3)2 → 2 ZnO + 4 NO2 + O2\n\n[Relative formula mass: Zn(NO3)2 = 189 g mol-1 ; Molar volume of gas at STP = 22.4 dm3mol-1]\n\nWhat is the maximum volume of nitrogen dioxide gas released at standard temperature and pressure (STP) when 18.9 g of zinc nitrate was heated?"
     },
     {
+      "canonicalQuestionId": "spm-kimia-k1-2021-39",
+      "questionNo": 39,
+      "questionText": "Rajah 20 menunjukkan suatu gambar rajah aras tenaga yang diperolehi daripada dua set eksperimen.\n\nRajah 20: Zn + 2HCl → ZnCl2 + H2; aras bahan tindak balas lebih tinggi daripada aras hasil tindak balas (tindak balas membebaskan haba); puncak tenaga pengaktifan set I (garis penuh) lebih tinggi daripada puncak set II (garis putus-putus)\n\nAntara yang berikut, pernyataan manakah yang betul tentang Set I dan Set II?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Set I: Tindak balas membebaskan haba tanpa kehadiran mangkin | Set II: Tindak balas membebaskan haba dengan kehadiran mangkin",
+          "textEn": "Set I: The reaction releases heat without the presence of catalyst | Set II: The reaction releases heat with the presence of catalyst"
+        },
+        {
+          "label": "B",
+          "text": "Set I: Tindak balas membebaskan haba dengan kehadiran mangkin | Set II: Tindak balas membebaskan haba tanpa kehadiran mangkin",
+          "textEn": "Set I: The reaction releases heat with the presence of catalyst | Set II: The reaction releases heat without the presence of catalyst"
+        },
+        {
+          "label": "C",
+          "text": "Set I: Tindak balas menyerap haba dengan kehadiran mangkin | Set II: Tindak balas menyerap haba tanpa kehadiran mangkin",
+          "textEn": "Set I: The reaction absorbs heat with the presence of catalyst | Set II: The reaction absorbs heat without the presence of catalyst"
+        },
+        {
+          "label": "D",
+          "text": "Set I: Tindak balas menyerap haba tanpa kehadiran mangkin | Set II: Tindak balas menyerap haba dengan kehadiran mangkin",
+          "textEn": "Set I: The reaction absorbs heat without the presence of catalyst | Set II: The reaction absorbs heat with the presence of catalyst"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Aras bahan tindak balas lebih tinggi daripada aras hasil tindak balas, maka kedua-dua set membebaskan haba (tindak balas eksotermik). Puncak tenaga pengaktifan set I lebih tinggi, iaitu tanpa kehadiran mangkin; puncak set II lebih rendah kerana mangkin menurunkan tenaga pengaktifan. Jadi set I membebaskan haba tanpa mangkin dan set II membebaskan haba dengan mangkin. Jawapan: A",
+      "explanations": {
+        "ms": "Aras bahan tindak balas lebih tinggi daripada aras hasil tindak balas, maka kedua-dua set membebaskan haba (tindak balas eksotermik). Puncak tenaga pengaktifan set I lebih tinggi, iaitu tanpa kehadiran mangkin; puncak set II lebih rendah kerana mangkin menurunkan tenaga pengaktifan. Jadi set I membebaskan haba tanpa mangkin dan set II membebaskan haba dengan mangkin. Jawapan: A",
+        "en": "The energy level of the reactants is higher than that of the products, so both sets release heat (exothermic reactions). The activation energy peak of set I is higher, meaning no catalyst is present; the peak of set II is lower because a catalyst lowers the activation energy. So set I releases heat without a catalyst and set II releases heat with a catalyst. Answer: A",
+        "zh": "bahan tindak balas 的 aras tenaga 高于 hasil tindak balas，所以两组都 membebaskan haba（放热）。Set I 的 puncak tenaga pengaktifan 较高，即无 mangkin；Set II 的 puncak 较低，因为 mangkin 降低了 tenaga pengaktifan。所以 Set I 无催化剂放热、Set II 有催化剂放热。故选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "kimia",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Kimia Kertas 1 (4541/1)",
+        "questionNo": 39,
+        "file": "01_KSsSPM_KIMIA2021.pdf",
+        "fileEn": "01_KSsSPM_KIMIA2021.pdf",
+        "pagesEn": "Kertas 1, pages 2-10"
+      },
+      "questionTextEn": "Diagram 20 shows energy profile diagram that obtained from two sets of experiment.\n\nDiagram 20: Zn + 2HCl -> ZnCl2 + H2; the energy level of the reactants is higher than the energy level of the products (the reaction releases heat); the activation energy peak of set I (solid line) is higher than the peak of set II (dashed line)\n\nWhich of the following statements are correct about Set I and Set II?"
+    },
+    {
       "canonicalQuestionId": "spm-kimia-k1-2021-40",
       "questionNo": 40,
       "questionText": "Rajah 21 menunjukkan proses bagi mengesahkan kehadiran kation dalam larutan garam R.\n\nRajah 21:\n\n• Garam R + sedikit larutan natrium hidroksida → mendakan putih terbentuk; + larutan natrium hidroksida berlebihan → mendakan putih larut\n\n• Garam R + sedikit larutan ammonia → mendakan putih terbentuk; + larutan ammonia berlebihan → mendakan putih tidak larut\n\nAntara yang berikut, kation manakah yang hadir dalam larutan garam R?",
@@ -1747,26 +2407,14 @@
       "questionTextEn": "Diagram 21 shows a process to confirm the presence of the cation in salt solution R.\n\nDiagram 21:\n\n• Salt R + a little of sodium hydroxide solution → white precipitate is formed; + excess sodium hydroxide solution → white precipitate is dissolved\n\n• Salt R + a little of ammonia solution → white precipitate is formed; + excess ammonia solution → white precipitate is not dissolved\n\nWhich of the following cations is present in salt solution R?"
     }
   ],
-  "packVersion": "2.55.0",
+  "packVersion": "2.75.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    1,
-    2,
-    10,
-    11,
-    14,
-    15,
-    17,
-    18,
-    25,
-    33,
-    39
-  ],
-  "omittedNote": "Q1 (four unlabelled atomic-structure pictures), Q2 (four Rutherford model pictures), Q10 Rajah 6 (needs the dative-bond arrow direction), Q11 Rajah 7 (needs the NH3/NH4+ particle species in water), Q14 Rajah 10 (needs the solid size in the balloon sets), Q15 Rajah 11 (needs the shape of graphs M and N), Q17 Rajah 12 (needs the dent diameters), Q18 Rajah 13 (needs the cell polarity), Q25 (four energy-level diagrams as the options), Q33 Rajah 18 (needs the curve reading: (5.0 g, 0 s) to (1.5 g, 50 s)), Q39 Rajah 20 (needs which activation-energy peak is higher).",
+  "omittedFigureQuestions": [],
+  "omittedNote": "No item omitted: all 40 printed items are kept. The 11 figure-only items (Q1, Q2, Q10, Q11, Q14, Q15, Q17, Q18, Q25, Q33, Q39) had their printed figure flattened into words — every feature that carried the discriminating information (electron count and nucleus label, model type, dative-bond arrow, ionised species, particle size of the carbonate, graph shape / curve points, dent diameter order, cell polarity, energy-level heights and ΔH sign, activation-energy peak height) is written out in the stem or in the options, so each item stays answerable from text.",
   "answerKeyNote": "publisher_key printed D (Etana); its own ulasan describes Etena (option C) and ethane cannot decolourise acidified KMnO4 — C used",
   "explanations": {
     "languages": [

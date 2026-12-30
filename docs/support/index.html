@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Support — LLC AI LABS</title>
   <meta name="description" content="Where to get help with an LLC AI LABS app, game or extension, and where to find the privacy policy for each product.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0f1720">
   <link rel="canonical" href="https://llcailabs.com/support/">
   <meta property="og:site_name" content="LLC AI LABS">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Support — LLC AI LABS">
   <meta property="og:description" content="Where to get help with an LLC AI LABS app, game or extension, and where to find the privacy policy for each product.">
   <meta property="og:type" content="website">
@@ -21,14 +23,17 @@
   <meta name="twitter:description" content="Where to get help with an LLC AI LABS app, game or extension, and where to find the privacy policy for each product.">
   <meta name="twitter:image" content="https://llcailabs.com/assets/og/default.png">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/products/age-calculator/icon-512.png">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
   <link rel="stylesheet" href="/assets/styles.css">
-  <!-- Google tag (gtag.js) — GA4 G-TGVF5SEVYD -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TGVF5SEVYD"></script>
+  <!-- Google tag (gtag.js) — GA4 G-GH058JQHYZ -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GH058JQHYZ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-TGVF5SEVYD');
+    gtag('config', 'G-GH058JQHYZ');
   </script>
 </head>
 <body>
@@ -71,6 +76,7 @@
           <li><strong><a href="/apps/uconverter/">uConverter</a></strong><span><a href="/uconverter/privacy-policy.html">Privacy policy</a></span></li>
           <li><strong><a href="/apps/snapledger/">SnapLedger</a></strong><span><a href="/SnapLedger/privacy-policy.html">Privacy policy</a> &middot; <a href="/SnapLedger/delete-data.html">Data deletion</a></span></li>
           <li><strong><a href="/apps/mpos/">mPOS — Mobile Point of Sale</a></strong><span><a href="/mpos/privacy-policy.html">Privacy policy</a></span></li>
+          <li><strong><a href="/apps/kuizku/">KuizKu</a></strong><span><a href="/kuizku/privacy-policy.html">Privacy policy</a> &middot; <a href="/data-deletion/">Data deletion</a></span></li>
           <li><strong><a href="/games/sudoku/">Sudoku - Classic Puzzle</a></strong><span><a href="/sudoku/privacy-policy.html">Privacy policy</a></span></li>
           <li><strong><a href="/games/block-puzzle/">Block Puzzle</a></strong><span><a href="/BlockPuzzle/privacy-policy.html">Privacy policy</a></span></li>
           <li><strong><a href="/games/number-merge/">Number Merge</a></strong><span><a href="/numbermerge/privacy-policy.html">Privacy policy</a></span></li>
@@ -131,6 +137,32 @@
       <span>Apps and games are distributed via Google Play.</span>
     </div>
     <script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+    <script>
+  (function () {
+    function track(name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      var href = a.href, text = (a.textContent || '').trim().slice(0, 90);
+      if (href.indexOf('play.google.com') > -1) {
+        track('store_click', { store: 'google_play', product: (a.dataset && a.dataset.product) || '', package_id: (a.dataset && a.dataset.package) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('chromewebstore.google.com') > -1) {
+        track('store_click', { store: 'chrome_web_store', product: (a.dataset && a.dataset.product) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('mailto:') === 0) {
+        track('contact_click', { link_url: href });
+      } else if (/^https?:/.test(href) && href.indexOf(location.hostname) === -1) {
+        track('outbound_click', { link_text: text, link_url: href });
+      }
+    }, true);
+    document.addEventListener('toggle', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'DETAILS' && t.open) {
+        var s = t.querySelector('summary');
+        track('faq_open', { question: s ? (s.textContent || '').trim().slice(0, 120) : '' });
+      }
+    }, true);
+  })();
+    </script>
   </footer>
 </body>
 </html>

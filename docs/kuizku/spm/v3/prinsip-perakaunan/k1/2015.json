@@ -1,0 +1,2139 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "llcai_kuizku_spm",
+  "subjectCode": "prinsip-perakaunan",
+  "paperCode": "k1",
+  "year": 2015,
+  "questionCount": 40,
+  "questions": [
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-01",
+      "questionNo": 1,
+      "questionText": "Encik Zain seorang peniaga, telah merekodkan ambilan barang niaga yang telah digunakan oleh keluarganya sebagai ambilan.\n\nApakah prinsip perakaunan yang telah diamalkan oleh Encik Zain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketekalan"
+        },
+        {
+          "label": "B",
+          "text": "Kos sejarah"
+        },
+        {
+          "label": "C",
+          "text": "Entiti berasingan"
+        },
+        {
+          "label": "D",
+          "text": "Usaha berterusan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Barang niaga yang diambil oleh keluarga pemilik untuk kegunaan sendiri tetap direkod sebagai Ambilan dalam buku perniagaan. Ini menunjukkan pemilik dan perniagaan dianggap dua pihak berasingan, iaitu andaian Entiti Berasingan. Jawapan: C.",
+      "explanations": {
+        "ms": "Barang niaga yang diambil oleh keluarga pemilik untuk kegunaan sendiri tetap direkod sebagai Ambilan dalam buku perniagaan. Ini menunjukkan pemilik dan perniagaan dianggap dua pihak berasingan, iaitu andaian Entiti Berasingan. Jawapan: C.",
+        "en": "Goods taken by the owner's family for their own use are still recorded as Ambilan in the business books. This treats the owner and the business as two separate parties, which is the Entiti Berasingan assumption. Answer: C.",
+        "zh": "业主家人取走商品自用，账上仍记作 Ambilan（业主提取），说明业主与企业在账上被视为两个独立个体，这就是 Entiti Berasingan（独立实体）假设。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 1,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-02",
+      "questionNo": 2,
+      "questionText": "Maklumat berikut berkaitan dengan urus niaga yang berlaku di kedai Kemudi Timur Elektronik Sdn. Bhd.\n\nPengurus Perniagaan telah mengambil dan memasang dua unit alat pendingin hawa yang berkos RM1 100 seunit di pejabat kedai.\n\nApakah dokumen yang digunakan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Resit"
+        },
+        {
+          "label": "B",
+          "text": "Invois"
+        },
+        {
+          "label": "C",
+          "text": "Memo"
+        },
+        {
+          "label": "D",
+          "text": "Nota Debit"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Alat pendingin hawa yang diambil daripada stok niaga dan dipasang di pejabat kedai ialah urus niaga dalaman perniagaan, bukan jualan kepada pihak luar. Urus niaga dalaman seperti ini direkod dengan dokumen Memo yang dibuat oleh pihak pentadbiran sendiri. Jawapan: C.",
+      "explanations": {
+        "ms": "Alat pendingin hawa yang diambil daripada stok niaga dan dipasang di pejabat kedai ialah urus niaga dalaman perniagaan, bukan jualan kepada pihak luar. Urus niaga dalaman seperti ini direkod dengan dokumen Memo yang dibuat oleh pihak pentadbiran sendiri. Jawapan: C.",
+        "en": "Air-conditioners taken out of trading stock and installed in the shop office are an internal business transaction, not a sale to an outside party. Such internal transactions are recorded using a Memo raised by the administration itself. Answer: C.",
+        "zh": "把商品库存里的冷气机拿去装在店办公室，属于企业内部事务，不是卖给外部客户，所以用公司内部自制的 Memo（备忘单）入账，不用 Resit 或 Invois。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 2,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-03",
+      "questionNo": 3,
+      "questionText": "Apakah item yang akan menambahkan kos belian?\n\nI  Pulangan belian\nII  Angkutan masuk\nIII  Diskaun diterima\nIV  Insurans atas belian",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Angkutan masuk dan insurans atas belian ialah belanja yang perlu ditambah kepada kos belian kerana kedua-duanya diperlukan untuk membawa barang niaga masuk ke gudang. Pulangan belian dan diskaun diterima pula mengurangkan kos belian. Jawapan: C.",
+      "explanations": {
+        "ms": "Angkutan masuk dan insurans atas belian ialah belanja yang perlu ditambah kepada kos belian kerana kedua-duanya diperlukan untuk membawa barang niaga masuk ke gudang. Pulangan belian dan diskaun diterima pula mengurangkan kos belian. Jawapan: C.",
+        "en": "Angkutan masuk and insurans atas belian are added to the cost of purchases because both are needed to bring the goods into the warehouse. Pulangan belian and diskaun diterima, on the other hand, reduce the cost of purchases. Answer: C.",
+        "zh": "Angkutan masuk（进货运费）和 Insurans atas belian（购货保险）是把货送到仓库必须花的钱，要加进 kos belian；Pulangan belian（购货退回）和 Diskaun diterima（进货折扣）则从 kos belian 里扣。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 3,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-04",
+      "questionNo": 4,
+      "questionText": "Maklumat apakah yang dicatat di lajur butir dalam Jurnal Belian?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nama pemilik"
+        },
+        {
+          "label": "B",
+          "text": "Nama pemiutang"
+        },
+        {
+          "label": "C",
+          "text": "Nama penghutang"
+        },
+        {
+          "label": "D",
+          "text": "Nama barang niaga"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Jurnal Belian merekod belian kredit barang niaga, jadi lajur butir diisi dengan nama pemiutang iaitu pembekal yang barangnya dibeli secara kredit. Nama penghutang dicatat dalam Jurnal Jualan, bukan Jurnal Belian. Jawapan: B.",
+      "explanations": {
+        "ms": "Jurnal Belian merekod belian kredit barang niaga, jadi lajur butir diisi dengan nama pemiutang iaitu pembekal yang barangnya dibeli secara kredit. Nama penghutang dicatat dalam Jurnal Jualan, bukan Jurnal Belian. Jawapan: B.",
+        "en": "Jurnal Belian records credit purchases of goods, so the butir column carries the name of the pemiutang, that is the supplier who sold the goods on credit. Names of penghutang go into Jurnal Jualan instead. Answer: B.",
+        "zh": "Jurnal Belian 记的是赊购买货，所以 butir 栏写 Pemiutang（供应商）的名字；Penghutang（客户）的名字写在 Jurnal Jualan 里。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 4,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-05",
+      "questionNo": 5,
+      "questionText": "Dokumen 1 berkaitan dengan urus niaga tunai yang berlaku antara Rajan Store dengan pelanggan.\n\nRESIT RASMI (No. RS 0143) — Rajan Store, 16 Jalan Sudirman, 28400 Temerloh\nTarikh: 15 Jun 2015\nDiterima daripada: Kedai Ani\nRinggit Malaysia: Seribu enam ratus lima puluh sahaja. (Diskaun RM50)\nUntuk bayaran: Bayaran sebahagian invois no. 02755\nRM1 650 — Tunai / Cek: 1800123 — Rajan, Pengurus\n\nCatatan manakah yang betul dalam Jurnal Penerimaan Tunai?\n\nJurnal Penerimaan Tunai (lajur: Tarikh | Akaun / Perkara | Fol. | No. Resit | Diskaun Diberi | Tunai | Bank | Jualan | Penghutang)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jun 15 | Kedai Ani | 0143 | Diskaun Diberi: — | Tunai: 1 650 | Bank: — | Jualan: — | Penghutang: 1 700"
+        },
+        {
+          "label": "B",
+          "text": "Jun 15 | Kedai Ani | 0143 | Diskaun Diberi: 50 | Tunai: — | Bank: 1 650 | Jualan: 1 700 | Penghutang: —"
+        },
+        {
+          "label": "C",
+          "text": "Jun 15 | Kedai Ani | 0143 | Diskaun Diberi: 50 | Tunai: — | Bank: 1 650 | Jualan: — | Penghutang: 1 700"
+        },
+        {
+          "label": "D",
+          "text": "Jun 15 | Kedai Ani | 0143 | Diskaun Diberi: 50 | Tunai: 1 650 | Bank: — | Jualan: 1 700 | Penghutang: —"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Resit rasmi menunjukkan bayaran sebahagian invois RM1 700 dengan cek RM1 650 dan diskaun diberi RM50. Maka lajur Diskaun Diberi di debit RM50, lajur Bank di debit RM1 650, dan lajur Penghutang di kredit RM1 700. Lajur Jualan dan Tunai tidak terlibat kerana ini bukan jualan baharu. Jawapan: C.",
+      "explanations": {
+        "ms": "Resit rasmi menunjukkan bayaran sebahagian invois RM1 700 dengan cek RM1 650 dan diskaun diberi RM50. Maka lajur Diskaun Diberi di debit RM50, lajur Bank di debit RM1 650, dan lajur Penghutang di kredit RM1 700. Lajur Jualan dan Tunai tidak terlibat kerana ini bukan jualan baharu. Jawapan: C.",
+        "en": "The official receipt shows a part payment of an RM1 700 invoice by cheque of RM1 650 plus a discount given of RM50. So Diskaun Diberi is debited RM50, Bank is debited RM1 650, and Penghutang is credited RM1 700. Jualan and Tunai are not involved because this is not a new sale. Answer: C.",
+        "zh": "收据显示这张 RM1 700 的 invois 只付了一部分：支票 RM1 650，另给 RM50 折扣。所以 Diskaun Diberi 借 RM50、Bank 借 RM1 650、Penghutang 贷 RM1 700；这不是新销售，Jualan 和 Tunai 两栏都不填。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 5,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-06",
+      "questionNo": 6,
+      "questionText": "Maklumat berikut diperoleh daripada buku perniagaan Indah Permai Enterprise bagi tahun berakhir 31 Mac 2014.\n\nStok 1 April 2013: RM3 500 | Stok 31 Mac 2014: RM2 140 | Belian: RM11 800 | Pulangan belian: RM420 | Angkutan masuk: RM680\n\nBerapakah kos jualan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM12 060"
+        },
+        {
+          "label": "B",
+          "text": "RM13 420"
+        },
+        {
+          "label": "C",
+          "text": "RM13 580"
+        },
+        {
+          "label": "D",
+          "text": "RM13 840"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kos jualan = Stok awal + Belian − Pulangan belian + Angkutan masuk − Stok akhir, iaitu RM3 500 + RM11 800 − RM420 + RM680 − RM2 140 = RM13 420. Jawapan: B.",
+      "explanations": {
+        "ms": "Kos jualan = Stok awal + Belian − Pulangan belian + Angkutan masuk − Stok akhir, iaitu RM3 500 + RM11 800 − RM420 + RM680 − RM2 140 = RM13 420. Jawapan: B.",
+        "en": "Kos jualan = Stok awal + Belian − Pulangan belian + Angkutan masuk − Stok akhir, that is RM3 500 + RM11 800 − RM420 + RM680 − RM2 140 = RM13 420. Answer: B.",
+        "zh": "Kos jualan（销货成本）= 期初存货 + 进货 − 进货退回 + 进货运费 − 期末存货，即 3 500 + 11 800 − 420 + 680 − 2 140 = RM13 420。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 6,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-07",
+      "questionNo": 7,
+      "questionText": "Jurnal Pulangan Jualan berikut diambil daripada buku perniagaan seorang peniaga.\n\nTarikh | Butir | Jumlah\n2015 Julai 10 | Perniagaan Amir | RM100\n2015 Julai 20 | Perniagaan Udin | RM150\n2015 Julai 31 | Z | RM250\n\nApakah butir Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Akaun Jualan"
+        },
+        {
+          "label": "B",
+          "text": "Pelbagai Penghutang"
+        },
+        {
+          "label": "C",
+          "text": "Akaun Pulangan Jualan"
+        },
+        {
+          "label": "D",
+          "text": "Jumlah Jurnal Pulangan Jualan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jurnal Pulangan Jualan merekod barang yang dipulangkan oleh penghutang. Lajur butir membawa nama penghutang, manakala baris jumlah dipindahkan ke Akaun Pulangan Jualan di sebelah debit. Jadi butir Z ialah Akaun Pulangan Jualan. Jawapan: C.",
+      "explanations": {
+        "ms": "Jurnal Pulangan Jualan merekod barang yang dipulangkan oleh penghutang. Lajur butir membawa nama penghutang, manakala baris jumlah dipindahkan ke Akaun Pulangan Jualan di sebelah debit. Jadi butir Z ialah Akaun Pulangan Jualan. Jawapan: C.",
+        "en": "Jurnal Pulangan Jualan records goods returned by customers. The butir column carries the customers' names, while the total line is posted to Akaun Pulangan Jualan on the debit side. Hence butir Z is Akaun Pulangan Jualan. Answer: C.",
+        "zh": "Jurnal Pulangan Jualan 记客户退回的货：butir 栏写客户名字，最后一行合计过账到Akaun Pulangan Jualan 的借方。所以 Z 写的是 Akaun Pulangan Jualan。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 7,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-08",
+      "questionNo": 8,
+      "questionText": "Maklumat berikut diperoleh daripada buku perakaunan Kedai Perabot Muhibbah.\n\nAkaun Sewa\nDebit: 2015 Mei 31 Bank RM540\nKredit: 2015 Mei 31 Untung Rugi RM340 | Mei 31 Baki h/b RM200\n\nPernyataan manakah yang menerangkan catatan di atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sewa telah dibayar adalah RM340"
+        },
+        {
+          "label": "B",
+          "text": "Sewa yang akan dibayar adalah RM540"
+        },
+        {
+          "label": "C",
+          "text": "Sewa yang terlebih bayar adalah RM200"
+        },
+        {
+          "label": "D",
+          "text": "Sewa yang sepatutnya dibayar adalah RM200"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Akaun Sewa di atas menunjukkan Bank RM540 di debit dan Untung Rugi RM340 di kredit, manakala baki RM200 dibawa ke bawah sebagai Baki h/b di sebelah kredit. Baki kredit ini bermakna sewa telah terlebih bayar sebanyak RM200, iaitu sewa terdahulu yang menjadi aset semasa. Jawapan: C.",
+      "explanations": {
+        "ms": "Akaun Sewa di atas menunjukkan Bank RM540 di debit dan Untung Rugi RM340 di kredit, manakala baki RM200 dibawa ke bawah sebagai Baki h/b di sebelah kredit. Baki kredit ini bermakna sewa telah terlebih bayar sebanyak RM200, iaitu sewa terdahulu yang menjadi aset semasa. Jawapan: C.",
+        "en": "The Akaun Sewa shows Bank RM540 on the debit side and Untung Rugi RM340 on the credit side, with the remaining RM200 carried down as Baki h/b on the credit side. That credit balance means rent was overpaid by RM200, which is a prepaid expense and a current asset. Answer: C.",
+        "zh": "这个 Akaun Sewa 借方是 Bank RM540，贷方是 Untung Rugi RM340，剩下的 RM200 以 Baki h/b 留在贷方。贷方余额就是租金多付了 RM200，属于 Sewa terdahulu（预付租金），是流动资产。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 8,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-09",
+      "questionNo": 9,
+      "questionText": "Dokumen 2 diambil daripada Kedai Bunga Ria.\n\nMEMO — Kedai Bunga Ria, No. 52 Jalan 723, 09600 Lunas Kedah\nTarikh: 21 Julai 2015\nPeringatan: Pemilik mengeluarkan 30 kuntum bunga bernilai RM50 untuk didermakan kepada SK Lunas. — Pengurus, Liya\n\nCatatan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Akaun Ambilan (Debit) Belian 50 | Akaun Belian (Kredit) Ambilan 50"
+        },
+        {
+          "label": "B",
+          "text": "Akaun Derma (Debit) Belian 50 | Akaun Belian (Kredit) Derma 50"
+        },
+        {
+          "label": "C",
+          "text": "Akaun Ambilan (Kredit) Belian 50 | Akaun Belian (Debit) Ambilan 50"
+        },
+        {
+          "label": "D",
+          "text": "Akaun Derma (Kredit) Belian 50 | Akaun Belian (Debit) Derma 50"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bunga yang dikeluarkan oleh pemilik untuk didermakan bukan Ambilan kerana barang itu tidak diambil untuk kegunaan sendiri, sebaliknya diberi sebagai derma. Maka Akaun Derma didebitkan dan Akaun Belian dikreditkan dengan kos barang RM50. Jawapan: B.",
+      "explanations": {
+        "ms": "Bunga yang dikeluarkan oleh pemilik untuk didermakan bukan Ambilan kerana barang itu tidak diambil untuk kegunaan sendiri, sebaliknya diberi sebagai derma. Maka Akaun Derma didebitkan dan Akaun Belian dikreditkan dengan kos barang RM50. Jawapan: B.",
+        "en": "Flowers taken out for donation are not Ambilan because they are not used by the owner personally; they are given away as a donation. So Akaun Derma is debited and Akaun Belian is credited with the cost of RM50. Answer: B.",
+        "zh": "业主拿花去捐出去，不是自己用，所以不算 Ambilan，而是 Derma（捐赠）。因此 Akaun Derma 借 RM50、Akaun Belian 贷 RM50（以成本出货）。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 9,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-10",
+      "questionNo": 10,
+      "questionText": "Catatan penutupan Akaun Belian manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Akaun Belian — Debit: Stok awal 5 000 | Pelbagai pemiutang 10 000 | jumlah 15 000, Baki b/b di bawah 5 000. Kredit: Ambilan 10 000 | Baki h/b 5 000 | jumlah 15 000"
+        },
+        {
+          "label": "B",
+          "text": "Akaun Belian — Debit: Bank 5 000 | Pelbagai pemiutang 10 000 | jumlah 15 000. Kredit: Ambilan 10 000 | Ak. Untung Rugi 5 000 | jumlah 15 000"
+        },
+        {
+          "label": "C",
+          "text": "Akaun Belian — Debit: Bank 5 000 | Pelbagai pemiutang 10 000 | jumlah 15 000. Kredit: Ambilan 10 000 | Ak. Perdagangan 5 000 | jumlah 15 000"
+        },
+        {
+          "label": "D",
+          "text": "Akaun Belian — Debit: Stok awal 5 000 | Pelbagai pemiutang 10 000 | jumlah 15 000. Kredit: Ambilan 10 000 | Ak. Penamat 5 000 | jumlah 15 000"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Apabila Akaun Belian ditutup, baki bersihnya dipindahkan ke Akaun Perdagangan kerana belian ialah akaun hasil. Barang niaga yang diambil oleh pemilik dikreditkan semula ke Akaun Belian supaya belian yang tinggal hanya belian untuk jualan. Jawapan: C.",
+      "explanations": {
+        "ms": "Apabila Akaun Belian ditutup, baki bersihnya dipindahkan ke Akaun Perdagangan kerana belian ialah akaun hasil. Barang niaga yang diambil oleh pemilik dikreditkan semula ke Akaun Belian supaya belian yang tinggal hanya belian untuk jualan. Jawapan: C.",
+        "en": "When Akaun Belian is closed, its net balance is transferred to Akaun Perdagangan because purchases is a revenue account. Goods taken by the owner are credited back to Akaun Belian so that only purchases meant for sale remain. Answer: C.",
+        "zh": "结账时 Akaun Belian 的净余额要转到 Akaun Perdagangan（因为进货属收入类账户）；业主取走的货再从贷方转回 Akaun Belian，剩下的才是真正用来卖的进货。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 10,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-11",
+      "questionNo": 11,
+      "questionText": "Pernyataan manakah yang menerangkan maksud Imbangan Duga?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Akaun yang disediakan untuk mencari baki akhir pada satu tarikh tertentu"
+        },
+        {
+          "label": "B",
+          "text": "Akaun yang disediakan untuk mengetahui untung atau rugi perniagaan"
+        },
+        {
+          "label": "C",
+          "text": "Penyata yang menunjukkan kedudukan kewangan perniagaan"
+        },
+        {
+          "label": "D",
+          "text": "Senarai baki debit dan kredit yang diambil daripada lejar"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Imbangan Duga ialah senarai semua baki debit dan baki kredit yang diambil daripada lejar pada satu tarikh tertentu, digunakan untuk menguji kesamaan debit dan kredit sebelum penyata kewangan disediakan. Jawapan: D.",
+      "explanations": {
+        "ms": "Imbangan Duga ialah senarai semua baki debit dan baki kredit yang diambil daripada lejar pada satu tarikh tertentu, digunakan untuk menguji kesamaan debit dan kredit sebelum penyata kewangan disediakan. Jawapan: D.",
+        "en": "Imbangan Duga is a list of all debit and credit balances taken from the ledger on a particular date. It is used to test whether total debits equal total credits before the financial statements are prepared. Answer: D.",
+        "zh": "Imbangan Duga（试算表）就是把分类账里所有账户的借方余额和贷方余额一行行列出来，用来检查借方总额和贷方总额是否相等，确认过账没出错，之后才拿来编制财务报表。它本身不是资产负债表，也不直接算出盈亏。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 11,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-12",
+      "questionNo": 12,
+      "questionText": "Petikan Imbangan Duga berikut diperoleh daripada buku seorang peniaga.\n\nImbangan Duga pada 30 Jun 2014 (Butir | Debit | Kredit)\nPenghutang | 2 850 | —\nJualan | — | 3 800\nY | 150 | —\nPemiutang | — | 3 160\n\nApakah Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pulangan belian"
+        },
+        {
+          "label": "B",
+          "text": "Overdraf bank"
+        },
+        {
+          "label": "C",
+          "text": "Sewa diterima"
+        },
+        {
+          "label": "D",
+          "text": "Ambilan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Y menunjukkan baki debit RM150. Antara pilihan yang diberi, hanya Ambilan yang mempunyai baki debit, kerana Ambilan mengurangkan ekuiti pemilik. Pulangan belian, overdraf bank dan sewa diterima kesemuanya berbaki kredit. Jawapan: D.",
+      "explanations": {
+        "ms": "Y menunjukkan baki debit RM150. Antara pilihan yang diberi, hanya Ambilan yang mempunyai baki debit, kerana Ambilan mengurangkan ekuiti pemilik. Pulangan belian, overdraf bank dan sewa diterima kesemuanya berbaki kredit. Jawapan: D.",
+        "en": "Y carries a debit balance of RM150. Of the options given, only Ambilan has a debit balance because drawings reduce owner's equity. Pulangan belian, overdraf bank and sewa diterima all carry credit balances. Answer: D.",
+        "zh": "Y 的余额在借方 RM150。四个选项里只有 Ambilan（业主提取）是借方余额，因为它减少业主权益；Pulangan belian、Overdraf bank、Sewa diterima 都是贷方余额。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 12,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-13",
+      "questionNo": 13,
+      "questionText": "Maklumat berikut dipetik daripada buku perniagaan Malik Auto yang menjalankan perniagaan membaiki kereta.\n\nAlatan kecil: 1 Januari 2014 RM350 | 31 Disember 2014 RM210\nMaklumat tambahan: Alatan kecil berjumlah RM430 telah dibeli sepanjang tahun 2014.\n\nBerapakah susut nilai alatan kecil yang dicatat pada akaun untung rugi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM130"
+        },
+        {
+          "label": "B",
+          "text": "RM140"
+        },
+        {
+          "label": "C",
+          "text": "RM230"
+        },
+        {
+          "label": "D",
+          "text": "RM570"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Susut nilai alatan kecil = nilai awal + belian sepanjang tahun − nilai akhir, iaitu RM350 + RM430 − RM210 = RM570. Amaun ini dicatat sebagai belanja susut nilai dalam Akaun Untung Rugi. Jawapan: D.",
+      "explanations": {
+        "ms": "Susut nilai alatan kecil = nilai awal + belian sepanjang tahun − nilai akhir, iaitu RM350 + RM430 − RM210 = RM570. Amaun ini dicatat sebagai belanja susut nilai dalam Akaun Untung Rugi. Jawapan: D.",
+        "en": "Depreciation of small tools = opening value + purchases during the year − closing value, that is RM350 + RM430 − RM210 = RM570. This amount is charged as depreciation expense in Akaun Untung Rugi. Answer: D.",
+        "zh": "Alatan kecil 的折旧 = 期初值 + 当年购入 − 期末值 = 350 + 430 − 210 = RM570，这笔作为折旧费用记入 Akaun Untung Rugi。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 13,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-14",
+      "questionNo": 14,
+      "questionText": "Maklumat berikut berkaitan dengan penghutang Encik Johari, pemilik Mega Enterprise bagi tahun 30 Jun 2014.\n\nPenghutang | Tarikh Jualan | Jumlah Jualan\nTan | 1 Januari 2014 | RM850\nSarah | 1 Mei 2014 | RM700\nVello | 15 Jun 2014 | RM470\n\nDasar perniagaan menetapkan tempoh kredit sebulan. Sehingga tarikh penutupan akaun, Encik Johari gagal menghubungi Tan, manakala Sarah telah berjanji akan menjelaskan hutangnya pada bulan Julai 2014.\n\nBerapakah hutang lapuk yang direkodkan dalam Akaun Untung Rugi bagi tahun berakhir 30 Jun 2014?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM700"
+        },
+        {
+          "label": "B",
+          "text": "RM850"
+        },
+        {
+          "label": "C",
+          "text": "RM1 550"
+        },
+        {
+          "label": "D",
+          "text": "RM2 020"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Tempoh kredit sebulan bermakna hutang Tan sejak 1 Januari 2014 sudah jauh melepasi tempoh dan beliau tidak dapat dihubungi, jadi RM850 dihapuskan sebagai hutang lapuk. Hutang Sarah RM700 belum lapuk kerana beliau berjanji menjelaskannya pada Julai 2014. Jawapan: B.",
+      "explanations": {
+        "ms": "Tempoh kredit sebulan bermakna hutang Tan sejak 1 Januari 2014 sudah jauh melepasi tempoh dan beliau tidak dapat dihubungi, jadi RM850 dihapuskan sebagai hutang lapuk. Hutang Sarah RM700 belum lapuk kerana beliau berjanji menjelaskannya pada Julai 2014. Jawapan: B.",
+        "en": "A one-month credit term means Tan's debt from 1 January 2014 is long overdue and he cannot be contacted, so RM850 is written off as hutang lapuk. Sarah's RM700 is not yet bad because she promised to settle it in July 2014. Answer: B.",
+        "zh": "信用期只有一个月，Tan 从 2014 年 1 月 1 日欠的账早就逾期、又联络不上，所以 RM850 列为Hutang lapuk（坏账）冲销；Sarah 答应 2014 年 7 月还，RM700 还不算坏账。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 14,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-15",
+      "questionNo": 15,
+      "questionText": "Maklumat berikut diperoleh daripada Perniagaan Merah Jambu.\n\nPenghutang: RM5 000 | Pemiutang: RM3 200 | Insurans terdahulu: RM1 250 | Sewa diterima terakru: RM800 | Gaji terakru: RM900\n\nBerapakah jumlah modal kerja?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM1 350"
+        },
+        {
+          "label": "B",
+          "text": "RM2 250"
+        },
+        {
+          "label": "C",
+          "text": "RM2 950"
+        },
+        {
+          "label": "D",
+          "text": "RM3 150"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Modal kerja = Aset semasa − Liabiliti semasa. Aset semasa ialah Penghutang RM5 000, Insurans terdahulu RM1 250 dan Sewa diterima terakru RM800, manakala liabiliti semasa ialah Pemiutang RM3 200 dan Gaji terakru RM900. Jadi RM7 050 − RM4 100 = RM2 950. Jawapan: C.",
+      "explanations": {
+        "ms": "Modal kerja = Aset semasa − Liabiliti semasa. Aset semasa ialah Penghutang RM5 000, Insurans terdahulu RM1 250 dan Sewa diterima terakru RM800, manakala liabiliti semasa ialah Pemiutang RM3 200 dan Gaji terakru RM900. Jadi RM7 050 − RM4 100 = RM2 950. Jawapan: C.",
+        "en": "Modal kerja = Aset semasa − Liabiliti semasa. Current assets are Penghutang RM5 000, Insurans terdahulu RM1 250 and Sewa diterima terakru RM800; current liabilities are Pemiutang RM3 200 and Gaji terakru RM900. Hence RM7 050 − RM4 100 = RM2 950. Answer: C.",
+        "zh": "Modal kerja = 流动资产 − 流动负债。流动资产是 Penghutang RM5 000 + Insurans terdahulu RM1 250 + Sewa diterima terakru RM800 = RM7 050；流动负债是 Pemiutang RM3 200 + Gaji terakru RM900 = RM4 100，所以 RM2 950。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 15,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-16",
+      "questionNo": 16,
+      "questionText": "Catatan manakah yang betul untuk merekod insurans terdahulu sebanyak RM280 dalam Kunci Kira-kira?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kunci Kira-kira — Aset Semasa: Insurans terdahulu RM280 (lajur RM)"
+        },
+        {
+          "label": "B",
+          "text": "Kunci Kira-kira — Aset Bukan Semasa: Insurans terdahulu RM280 (lajur RM)"
+        },
+        {
+          "label": "C",
+          "text": "Kunci Kira-kira — Liabiliti Semasa: Insurans terdahulu RM280 (lajur RM)"
+        },
+        {
+          "label": "D",
+          "text": "Kunci Kira-kira — Liabiliti Bukan Semasa: Insurans terdahulu RM280 (lajur RM)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Insurans terdahulu ialah insurans yang telah dibayar tetapi perkhidmatannya belum digunakan, jadi ia manfaat yang masih dimiliki perniagaan. Oleh itu ia direkod di bawah Aset Semasa dalam Kunci Kira-kira. Jawapan: A.",
+      "explanations": {
+        "ms": "Insurans terdahulu ialah insurans yang telah dibayar tetapi perkhidmatannya belum digunakan, jadi ia manfaat yang masih dimiliki perniagaan. Oleh itu ia direkod di bawah Aset Semasa dalam Kunci Kira-kira. Jawapan: A.",
+        "en": "Insurans terdahulu is insurance already paid but not yet used up, so the benefit still belongs to the business. It is therefore recorded under Aset Semasa in the Kunci Kira-kira. Answer: A.",
+        "zh": "Insurans terdahulu（预付保险）是钱已付、保障还没用完的部分，利益仍属企业，因此在 Kunci Kira-kira 里归入 Aset Semasa（流动资产）。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 16,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-17",
+      "questionNo": 17,
+      "questionText": "Apakah butir yang direkodkan dalam buku tunai yang dikemaskini?\n\nI  Deposit yang belum dikreditkan\nII  Cek yang belum dikemukakan\nIII  Pindahan kredit\nIV  Caj bank",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pindahan kredit dan caj bank hanya diketahui setelah penyata bank diterima, jadi kedua-duanya direkod dalam buku tunai yang dikemaskini. Deposit belum dikreditkan dan cek belum dikemukakan pula hanya dilaraskan dalam penyata penyesuaian bank. Jawapan: D.",
+      "explanations": {
+        "ms": "Pindahan kredit dan caj bank hanya diketahui setelah penyata bank diterima, jadi kedua-duanya direkod dalam buku tunai yang dikemaskini. Deposit belum dikreditkan dan cek belum dikemukakan pula hanya dilaraskan dalam penyata penyesuaian bank. Jawapan: D.",
+        "en": "Pindahan kredit and caj bank are known only after the bank statement arrives, so both are recorded in the updated cash book. Deposits not yet credited and unpresented cheques are merely adjusted in the bank reconciliation statement. Answer: D.",
+        "zh": "Pindahan kredit（银行转入）和 Caj bank（银行收费）要等收到银行对账单才知道，所以要补记进更新后的 Buku Tunai；Deposit belum dikreditkan 与 Cek belum dikemukakan 只在银行调节表里调整。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 17,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-18",
+      "questionNo": 18,
+      "questionText": "Maklumat berikut diambil daripada buku perakaunan Perniagaan Arif pada 31 Januari 2015.\n\nUntung kasar: RM3 575 | Faedah atas pinjaman: RM1 100 | Sewa diterima: RM800 | Kadar bayaran: RM720\nMaklumat tambahan: Kadar bayaran terdahulu RM180\n\nBerapakah untung bersih Perniagaan Arif?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM2 555"
+        },
+        {
+          "label": "B",
+          "text": "RM2 735"
+        },
+        {
+          "label": "C",
+          "text": "RM3 155"
+        },
+        {
+          "label": "D",
+          "text": "RM3 335"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Untung bersih = Untung kasar + Sewa diterima − Faedah atas pinjaman − Kadar bayaran yang telah digunakan. Kadar bayaran ialah RM720 − RM180 terdahulu = RM540, maka RM3 575 + RM800 − RM1 100 − RM540 = RM2 735. Jawapan: B.",
+      "explanations": {
+        "ms": "Untung bersih = Untung kasar + Sewa diterima − Faedah atas pinjaman − Kadar bayaran yang telah digunakan. Kadar bayaran ialah RM720 − RM180 terdahulu = RM540, maka RM3 575 + RM800 − RM1 100 − RM540 = RM2 735. Jawapan: B.",
+        "en": "Untung bersih = Untung kasar + Sewa diterima − Faedah atas pinjaman − Kadar bayaran actually incurred. Kadar bayaran is RM720 − RM180 prepaid = RM540, so RM3 575 + RM800 − RM1 100 − RM540 = RM2 735. Answer: B.",
+        "zh": "Untung bersih = 毛利 + 租金收入 − 贷款利息 − 当年实际发生的 Kadar bayaran。Kadar bayaran 是 720 − 180（预付）= 540，所以 3 575 + 800 − 1 100 − 540 = RM2 735。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 18,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-19",
+      "questionNo": 19,
+      "questionText": "Terdapat kesilapan yang telah direkodkan dalam Akaun Pelupusan Mesin.\n\nAkaun Pelupusan Mesin\nDebit: 2014 Dis. 31 Mesin RM10 000\nKredit: 2014 Dis. 31 Susut nilai terkumpul RM400 | Untung atas pelupusan mesin RM3 580 | Bank RM6 020 — jumlah RM10 000\n\nApakah kesilapan tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bank"
+        },
+        {
+          "label": "B",
+          "text": "Mesin"
+        },
+        {
+          "label": "C",
+          "text": "Susut nilai terkumpul"
+        },
+        {
+          "label": "D",
+          "text": "Untung atas pelupusan mesin"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Mesin berharga RM10 000 dengan susut nilai terkumpul RM400 mempunyai nilai buku RM9 600, tetapi hanya dijual pada RM6 020, jadi sebenarnya rugi RM3 580. Akaun Pelupusan Mesin merekodkan amaun itu sebagai Untung atas pelupusan mesin di sebelah kredit, dan di situlah kesilapannya. Jawapan: D.",
+      "explanations": {
+        "ms": "Mesin berharga RM10 000 dengan susut nilai terkumpul RM400 mempunyai nilai buku RM9 600, tetapi hanya dijual pada RM6 020, jadi sebenarnya rugi RM3 580. Akaun Pelupusan Mesin merekodkan amaun itu sebagai Untung atas pelupusan mesin di sebelah kredit, dan di situlah kesilapannya. Jawapan: D.",
+        "en": "A machine costing RM10 000 with accumulated depreciation of RM400 has a book value of RM9 600, but it was sold for only RM6 020, so the real result is a loss of RM3 580. The Akaun Pelupusan Mesin records that amount as Untung atas pelupusan mesin on the credit side, and that is the error. Answer: D.",
+        "zh": "机器原价 RM10 000、累计折旧 RM400，账面值 RM9 600，却只卖 RM6 020，实际是亏 RM3 580。Akaun Pelupusan Mesin 却把这笔记成贷方的 Untung atas pelupusan mesin（处置收益），错误就在这里。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 19,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-20",
+      "questionNo": 20,
+      "questionText": "Mengapakah tugas pengendalian tunai diasingkan daripada tugas merekod urus niaga tunai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Memastikan perniagaan mendapat keuntungan maksimum"
+        },
+        {
+          "label": "B",
+          "text": "Menjimatkan masa merekod ke dalam buku-buku perakaunan"
+        },
+        {
+          "label": "C",
+          "text": "Memudahkan kerja merekod ke dalam buku-buku perakaunan"
+        },
+        {
+          "label": "D",
+          "text": "Mengelakkan daripada berlakunya penyalahgunaan wang tunai"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pengendalian tunai dan merekod urus niaga tunai diasingkan supaya orang yang memegang wang tidak sekali gus merekodkan penerimaan wang itu. Pemisahan tugas ini menjadikan penyelewengan lebih sukar dan mudah dikesan melalui rekod. Jawapan: D.",
+      "explanations": {
+        "ms": "Pengendalian tunai dan merekod urus niaga tunai diasingkan supaya orang yang memegang wang tidak sekali gus merekodkan penerimaan wang itu. Pemisahan tugas ini menjadikan penyelewengan lebih sukar dan mudah dikesan melalui rekod. Jawapan: D.",
+        "en": "Handling cash and recording cash transactions are separated so that the person holding the money does not also record its receipt. This segregation of duties makes misuse harder and easier to detect from the records. Answer: D.",
+        "zh": "管钱的人和记账的人要分开：收钱、保管现金的人不能同时负责记账，否则他可以自己改账把挪用的钱藏起来。分工之后，任何一笔现金进出都有第三方的记录对照，既能预防舞弊，也更容易在查账时发现问题。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 20,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-21",
+      "questionNo": 21,
+      "questionText": "Maklumat berikut diperoleh daripada buku Perniagaan Runcit Tina pada akhir bulan Januari 2015.\n\nBuku Tunai (Ruangan bank) — Tarikh | Butir | Jumlah || Tarikh | Butir | No. Cek | Jumlah\n2015 Jan. 1 Baki b/b 10 500 || 2015 Jan. 3 Luqman & Co. 04104 1 800\n2015 Jan. 18 Stor Halim 670 || 2015 Jan. 30 Sewa 04105 1 200\n\nPenyata Bank — Tarikh | Butir | Wang Keluar (Dr.) | Wang Masuk (Kr.) | Baki\n2015 Jan. 1 Baki b/b — | — | 13 200\nJan. 15 Cek 04100 2 700 | — | 10 500\nJan. 20 Faedah — | 240 | 10 740\nJan. 31 Cek 04105 1 200 | — | 9 540\n\nButiran manakah yang merupakan cek belum dikemukakan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sewa"
+        },
+        {
+          "label": "B",
+          "text": "Faedah"
+        },
+        {
+          "label": "C",
+          "text": "Stor Halim"
+        },
+        {
+          "label": "D",
+          "text": "Luqman & Co."
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cek 04104 kepada Luqman & Co. bernilai RM1 800 telah direkod dalam buku tunai tetapi belum muncul dalam Penyata Bank, jadi ia cek belum dikemukakan. Cek 04105 kepada Sewa dan cek 04100 telah pun dicaj oleh bank, manakala Faedah ialah urus niaga masuk bank. Jawapan: D.",
+      "explanations": {
+        "ms": "Cek 04104 kepada Luqman & Co. bernilai RM1 800 telah direkod dalam buku tunai tetapi belum muncul dalam Penyata Bank, jadi ia cek belum dikemukakan. Cek 04105 kepada Sewa dan cek 04100 telah pun dicaj oleh bank, manakala Faedah ialah urus niaga masuk bank. Jawapan: D.",
+        "en": "Cheque 04104 to Luqman & Co. for RM1 800 is already in the cash book but has not yet appeared in the Bank Statement, so it is an unpresented cheque. Cheque 04105 to Sewa and cheque 04100 have already been charged by the bank, while Faedah is a bank credit. Answer: D.",
+        "zh": "给 Luqman & Co. 的 04104 号支票 RM1 800 已记在 Buku Tunai，但银行对账单里还没出现，这就是 Cek belum dikemukakan（未兑现支票）；04105（Sewa）和 04100 银行都已扣款，Faedah 则是银行入账。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 21,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-22",
+      "questionNo": 22,
+      "questionText": "Maklumat berikut diperoleh daripada Perkongsian Cerdik.\n\nAkaun Semasa Muaz\nDebit: P RMxx | Baki h/b RMxx\nKredit: Baki b/b RMxx | Q RMxx\n\nApakah P dan Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Faedah atas ambilan | Q: Ambilan"
+        },
+        {
+          "label": "B",
+          "text": "P: Kongsi untung | Q: Faedah atas ambilan"
+        },
+        {
+          "label": "C",
+          "text": "P: Ambilan | Q: Gaji"
+        },
+        {
+          "label": "D",
+          "text": "P: Gaji | Q: Kongsi untung"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Dalam Akaun Semasa pekongsi, Ambilan didebitkan kerana ia mengurangkan bahagian modal pekongsi, manakala Gaji pekongsi dikreditkan kerana ia menambah bahagian modal. Faedah atas ambilan dan kongsi untung kedua-duanya dikreditkan. Jawapan: C.",
+      "explanations": {
+        "ms": "Dalam Akaun Semasa pekongsi, Ambilan didebitkan kerana ia mengurangkan bahagian modal pekongsi, manakala Gaji pekongsi dikreditkan kerana ia menambah bahagian modal. Faedah atas ambilan dan kongsi untung kedua-duanya dikreditkan. Jawapan: C.",
+        "en": "In a partner's Akaun Semasa, Ambilan is debited because it reduces the partner's share of capital, while a partner's Gaji is credited because it increases that share. Faedah atas ambilan and kongsi untung are both credited. Answer: C.",
+        "zh": "在合伙人的 Akaun Semasa 里，Ambilan（提取）减少合伙人资本，记借方；Gaji（合伙人薪金）增加资本，记贷方。Faedah atas ambilan 和 Kongsi untung 都是贷方。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 22,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-23",
+      "questionNo": 23,
+      "questionText": "Maklumat berikut diperoleh daripada perkongsian Kumari dan Samsuru pada 31 Disember 2014 yang berkongsi untung dan rugi sama rata.\n\nUntung bersih: RM8 500 | Faedah atas ambilan: RM80 | Gaji Samsuru: RM2 400\nMaklumat tambahan: Gaji yang telah dibayar kepada Samsuru sebanyak RM700.\n\nBerapakah kongsi untung setiap pekongsi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM1 540"
+        },
+        {
+          "label": "B",
+          "text": "RM2 260"
+        },
+        {
+          "label": "C",
+          "text": "RM2 740"
+        },
+        {
+          "label": "D",
+          "text": "RM3 090"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Jumlah untung yang dikongsi = Untung bersih + Faedah atas ambilan − Gaji Samsuru, iaitu RM8 500 + RM80 − RM2 400 = RM6 180. Oleh sebab untung dan rugi dikongsi sama rata, setiap pekongsi mendapat RM6 180 ÷ 2 = RM3 090. Jawapan: D.",
+      "explanations": {
+        "ms": "Jumlah untung yang dikongsi = Untung bersih + Faedah atas ambilan − Gaji Samsuru, iaitu RM8 500 + RM80 − RM2 400 = RM6 180. Oleh sebab untung dan rugi dikongsi sama rata, setiap pekongsi mendapat RM6 180 ÷ 2 = RM3 090. Jawapan: D.",
+        "en": "Profit available for sharing = Untung bersih + Faedah atas ambilan − Samsuru's Gaji, that is RM8 500 + RM80 − RM2 400 = RM6 180. Since profits and losses are shared equally, each partner receives RM6 180 ÷ 2 = RM3 090. Answer: D.",
+        "zh": "可分配的利润 = 净利 + 提取利息 − Samsuru 薪金 = 8 500 + 80 − 2 400 = RM6 180；盈亏平分，每人 RM6 180 ÷ 2 = RM3 090。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 23,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-24",
+      "questionNo": 24,
+      "questionText": "Petikan Kunci Kira-kira berikut diambil daripada Perkongsian ZURI sewaktu pembubaran perniagaan.\n\nKunci Kira-kira pada 31 Disember 2014\nLiabiliti Semasa — Pemiutang: RM6 400\nMaklumat tambahan: Perkongsian ZURI telah menerima diskaun sebanyak RM400 setelah membuat pembayaran penuh kepada pemiutang.\n\nApakah catatan yang betul dalam Akaun Realisasi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Akaun Realisasi — Kredit: Pemiutang RM6 800"
+        },
+        {
+          "label": "B",
+          "text": "Akaun Realisasi — Kredit: Pemiutang RM6 400"
+        },
+        {
+          "label": "C",
+          "text": "Akaun Realisasi — Kredit: Pemiutang RM6 000"
+        },
+        {
+          "label": "D",
+          "text": "Akaun Realisasi — Kredit: Pemiutang RM400"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pemiutang RM6 400 telah dibayar penuh, tetapi perkongsian hanya membayar RM6 000 kerana menerima diskaun RM400. Diskaun yang diterima itu ialah keuntungan realisasi, jadi ia dikreditkan dalam Akaun Realisasi sebanyak RM400. Jawapan: D.",
+      "explanations": {
+        "ms": "Pemiutang RM6 400 telah dibayar penuh, tetapi perkongsian hanya membayar RM6 000 kerana menerima diskaun RM400. Diskaun yang diterima itu ialah keuntungan realisasi, jadi ia dikreditkan dalam Akaun Realisasi sebanyak RM400. Jawapan: D.",
+        "en": "The RM6 400 owing to pemiutang was settled in full, but the partnership paid only RM6 000 because it received a discount of RM400. That discount is a gain on realisation, so it is credited in Akaun Realisasi at RM400. Answer: D.",
+        "zh": "欠 Pemiutang 的 RM6 400 已全部结清，但实际只付 RM6 000，因为拿到 RM400 折扣。这 RM400 是变现收益，要记在 Akaun Realisasi 的贷方。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 24,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-25",
+      "questionNo": 25,
+      "questionText": "Tempoh perakaunan Perkongsian Kamal dan Karim berakhir pada 30 Jun setiap tahun. Maklumat berikut menunjukkan ambilan yang dibuat oleh Kamal.\n\nTarikh | Jumlah\n1 Oktober 2014 | RM2 000\n1 April 2015 | RM4 000\n\nBerapakah faedah atas ambilan bagi Kamal apabila kadar faedah atas ambilan ialah 5% setahun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM100"
+        },
+        {
+          "label": "B",
+          "text": "RM125"
+        },
+        {
+          "label": "C",
+          "text": "RM175"
+        },
+        {
+          "label": "D",
+          "text": "RM300"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Faedah atas ambilan dikira dari tarikh ambilan hingga akhir tempoh perakaunan 30 Jun 2015. Ambilan RM2 000 pada 1 Oktober 2014 dikenakan faedah 9 bulan = RM75, dan ambilan RM4 000 pada 1 April 2015 dikenakan faedah 3 bulan = RM50, menjadikan jumlah RM125. Jawapan: B.",
+      "explanations": {
+        "ms": "Faedah atas ambilan dikira dari tarikh ambilan hingga akhir tempoh perakaunan 30 Jun 2015. Ambilan RM2 000 pada 1 Oktober 2014 dikenakan faedah 9 bulan = RM75, dan ambilan RM4 000 pada 1 April 2015 dikenakan faedah 3 bulan = RM50, menjadikan jumlah RM125. Jawapan: B.",
+        "en": "Interest on drawings runs from the date of the drawing to the end of the accounting period on 30 June 2015. The RM2 000 drawn on 1 October 2014 earns 9 months of interest = RM75, and the RM4 000 drawn on 1 April 2015 earns 3 months = RM50, giving RM125. Answer: B.",
+        "zh": "提取利息从提取日算到会计期末 2015 年 6 月 30 日：2014 年 10 月 1 日提取的 RM2 000 计 9 个月 = RM75，2015 年 4 月 1 日提取的 RM4 000 计 3 个月 = RM50，合计 RM125。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 25,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-26",
+      "questionNo": 26,
+      "questionText": "Maklumat berikut diperoleh daripada buku perniagaan sebuah perkongsian.\n\nJumlah aset: RM45 000 | Jumlah liabiliti: RM8 400\n\nSemasa pembubaran, semua aset dijual pada harga RM42 000. Belanja realisasi RM850 dan liabiliti dijelaskan sepenuhnya.\n\nBerapakah rugi realisasi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM2 150"
+        },
+        {
+          "label": "B",
+          "text": "RM3 850"
+        },
+        {
+          "label": "C",
+          "text": "RM4 550"
+        },
+        {
+          "label": "D",
+          "text": "RM5 400"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aset bernilai RM45 000 hanya dijual RM42 000, jadi rugi RM3 000, ditambah belanja realisasi RM850, menjadikan rugi realisasi RM3 850. Liabiliti RM8 400 dijelaskan sepenuhnya dan tidak menambah rugi realisasi. Jawapan: B.",
+      "explanations": {
+        "ms": "Aset bernilai RM45 000 hanya dijual RM42 000, jadi rugi RM3 000, ditambah belanja realisasi RM850, menjadikan rugi realisasi RM3 850. Liabiliti RM8 400 dijelaskan sepenuhnya dan tidak menambah rugi realisasi. Jawapan: B.",
+        "en": "Assets worth RM45 000 were sold for only RM42 000, a loss of RM3 000, plus realisation expenses of RM850, giving a loss on realisation of RM3 850. The RM8 400 liabilities were settled in full and add nothing to that loss. Answer: B.",
+        "zh": "账面 RM45 000 的资产只卖得 RM42 000，亏 RM3 000，加上变现费用 RM850，变现损失共 RM3 850；负债 RM8 400 全额还清，不影响这项损失。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 26,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-27",
+      "questionNo": 27,
+      "questionText": "Jumlah modal maksimum yang boleh diterbitkan oleh sebuah syarikat berhad dikenali sebagai",
+      "options": [
+        {
+          "label": "A",
+          "text": "modal berbayar"
+        },
+        {
+          "label": "B",
+          "text": "modal diterbitkan"
+        },
+        {
+          "label": "C",
+          "text": "modal dibenarkan"
+        },
+        {
+          "label": "D",
+          "text": "modal belum diterbitkan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Modal dibenarkan ialah jumlah modal saham maksimum yang boleh diterbitkan oleh sesebuah syarikat berhad menurut memorandum persatuannya. Modal berbayar dan modal diterbitkan pula merujuk kepada saham yang benar-benar telah dikeluarkan. Jawapan: C.",
+      "explanations": {
+        "ms": "Modal dibenarkan ialah jumlah modal saham maksimum yang boleh diterbitkan oleh sesebuah syarikat berhad menurut memorandum persatuannya. Modal berbayar dan modal diterbitkan pula merujuk kepada saham yang benar-benar telah dikeluarkan. Jawapan: C.",
+        "en": "Modal dibenarkan is the maximum amount of share capital a company may issue under its memorandum of association. Modal berbayar and modal diterbitkan refer instead to shares that have actually been issued. Answer: C.",
+        "zh": "Modal dibenarkan（核准资本）是公司依公司章程最多可以发行的股本总额；Modal berbayar 和 Modal diterbitkan 指的是实际已经发行的股份。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 27,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-28",
+      "questionNo": 28,
+      "questionText": "Maklumat berikut menunjukkan perbezaan antara saham biasa dengan saham keutamaan.\n\nCiri | Saham Biasa | Saham Keutamaan\nI  Kadar dividen tetap | Kadar dividen tidak tetap\nII  Menerima dividen terkemudian | Menerima dividen terlebih dahulu\nIII  Tidak boleh mengawal syarikat | Boleh mengawal syarikat\nIV  Pemegang saham berhak mengundi | Pemegang saham tidak berhak mengundi\n\nPerbezaan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan III"
+        },
+        {
+          "label": "C",
+          "text": "II dan IV"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ciri II dan IV betul: saham keutamaan menerima dividen terlebih dahulu dan pemegangnya tidak berhak mengundi, manakala saham biasa menerima dividen terkemudian tetapi berhak mengundi. Ciri I dan III salah kerana kadar dividen tetap dan kuasa mengawal syarikat sebenarnya milik saham keutamaan. Jawapan: C.",
+      "explanations": {
+        "ms": "Ciri II dan IV betul: saham keutamaan menerima dividen terlebih dahulu dan pemegangnya tidak berhak mengundi, manakala saham biasa menerima dividen terkemudian tetapi berhak mengundi. Ciri I dan III salah kerana kadar dividen tetap dan kuasa mengawal syarikat sebenarnya milik saham keutamaan. Jawapan: C.",
+        "en": "Rows II and IV are correct: saham keutamaan receives dividends first and its holders cannot vote, while saham biasa receives dividends later but may vote. Rows I and III are wrong because a fixed dividend rate and control of the company actually belong to saham keutamaan. Answer: C.",
+        "zh": "第 II 和 IV 行正确：Saham keutamaan 优先领股息、没有投票权；Saham biasa 后领股息但有投票权。第 I 和 III 行错，因为固定股息率和控制公司其实属 Saham keutamaan。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 28,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-29",
+      "questionNo": 29,
+      "questionText": "Maklumat berikut adalah perbezaan ciri antara Syarikat Sendirian Berhad dengan Syarikat Awam Berhad.\n\nCiri | Syarikat Sendirian Berhad | Syarikat Awam Berhad\nI  Bilangan ahli | 2 – tiada had | 2 – 50 orang\nII  Pindah milik saham | Tidak perlu persetujuan pemegang saham yang lain | Perlu persetujuan pemegang saham yang lain\nIII  Terbitan saham | Terhad kepada individu tertentu | Terbuka kepada orang ramai\nIV  Status saham | Tidak disenaraikan di Bursa Malaysia | Disenaraikan di Bursa Malaysia\n\nPerbezaan ciri manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I dan II"
+        },
+        {
+          "label": "B",
+          "text": "I dan IV"
+        },
+        {
+          "label": "C",
+          "text": "II dan III"
+        },
+        {
+          "label": "D",
+          "text": "III dan IV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ciri III dan IV betul: Syarikat Sendirian Berhad hanya boleh menerbitkan saham kepada individu tertentu dan tidak disenaraikan di Bursa Malaysia, manakala Syarikat Awam Berhad terbuka kepada orang ramai dan disenaraikan. Ciri I dan II salah kerana bilangan ahli dan syarat pindah milik saham kedua-duanya terbalik. Jawapan: D.",
+      "explanations": {
+        "ms": "Ciri III dan IV betul: Syarikat Sendirian Berhad hanya boleh menerbitkan saham kepada individu tertentu dan tidak disenaraikan di Bursa Malaysia, manakala Syarikat Awam Berhad terbuka kepada orang ramai dan disenaraikan. Ciri I dan II salah kerana bilangan ahli dan syarat pindah milik saham kedua-duanya terbalik. Jawapan: D.",
+        "en": "Rows III and IV are correct: Syarikat Sendirian Berhad may issue shares only to specified individuals and is not listed on Bursa Malaysia, whereas Syarikat Awam Berhad is open to the public and listed. Rows I and II are wrong because the number of members and the share transfer condition are both reversed. Answer: D.",
+        "zh": "第 III 和 IV 行正确：Syarikat Sendirian Berhad 只能发给特定人士、不在 Bursa Malaysia 上市；Syarikat Awam Berhad 对公众开放并上市。第 I 和 II 行把成员人数和股份转让条件两边写反了。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 29,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-30",
+      "questionNo": 30,
+      "questionText": "Maklumat berikut diperoleh daripada Kelab Badminton Suria pada 1 Januari 2015.\n\nAlatan sukan: RM1 650 | Tunai: RM250 | Yuran terdahulu: RM60 | Stok bulu tangkis: RM36\n\nBerapakah dana terkumpul pada tarikh tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM1 804"
+        },
+        {
+          "label": "B",
+          "text": "RM1 876"
+        },
+        {
+          "label": "C",
+          "text": "RM1 924"
+        },
+        {
+          "label": "D",
+          "text": "RM1 996"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dana terkumpul = jumlah aset kelab − liabiliti. Aset ialah alatan sukan RM1 650, tunai RM250 dan stok bulu tangkis RM36, manakala yuran terdahulu RM60 ialah liabiliti. Jadi RM1 936 − RM60 = RM1 876. Jawapan: B.",
+      "explanations": {
+        "ms": "Dana terkumpul = jumlah aset kelab − liabiliti. Aset ialah alatan sukan RM1 650, tunai RM250 dan stok bulu tangkis RM36, manakala yuran terdahulu RM60 ialah liabiliti. Jadi RM1 936 − RM60 = RM1 876. Jawapan: B.",
+        "en": "Dana terkumpul = total club assets − liabilities. Assets are sports equipment RM1 650, cash RM250 and shuttlecocks stock RM36, while the RM60 yuran terdahulu is a liability. Hence RM1 936 − RM60 = RM1 876. Answer: B.",
+        "zh": "Dana terkumpul = 俱乐部资产总额 − 负债。资产是 Alatan sukan RM1 650 + 现金 RM250 + 羽毛球存货 RM36 = RM1 936，Yuran terdahulu RM60 是负债，所以 1 936 − 60 = RM1 876。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 30,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-31",
+      "questionNo": 31,
+      "questionText": "Maklumat berikut menunjukkan penerimaan dan pembayaran Kelab Penduduk Taman Pangkalan Jaya sepanjang bulan Januari 2015.\n\nBaki 1 Januari 2015: RM200\nPenerimaan — Yuran: RM200 | Derma: RM120 | Yuran masuk: RM150\nPembayaran — Alat tulis: RM40 | Belanja am: RM20 | Perabot baharu: RM250\n\nBerapakah baki Akaun Penerimaan dan Pembayaran pada 31 Januari 2015?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM160"
+        },
+        {
+          "label": "B",
+          "text": "RM360"
+        },
+        {
+          "label": "C",
+          "text": "RM410"
+        },
+        {
+          "label": "D",
+          "text": "RM470"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Baki akhir = Baki awal + jumlah penerimaan − jumlah pembayaran. Penerimaan ialah RM200 + RM120 + RM150 = RM470, manakala pembayaran ialah RM40 + RM20 + RM250 = RM310. Jadi RM200 + RM470 − RM310 = RM360. Jawapan: B.",
+      "explanations": {
+        "ms": "Baki akhir = Baki awal + jumlah penerimaan − jumlah pembayaran. Penerimaan ialah RM200 + RM120 + RM150 = RM470, manakala pembayaran ialah RM40 + RM20 + RM250 = RM310. Jadi RM200 + RM470 − RM310 = RM360. Jawapan: B.",
+        "en": "Closing balance = opening balance + total receipts − total payments. Receipts are RM200 + RM120 + RM150 = RM470, while payments are RM40 + RM20 + RM250 = RM310. Hence RM200 + RM470 − RM310 = RM360. Answer: B.",
+        "zh": "期末结余 = 期初结余 + 收入总额 − 支出总额。收入 200 + 120 + 150 = RM470；支出 40 + 20 + 250 = RM310，所以 200 + 470 − 310 = RM360。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 31,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-32",
+      "questionNo": 32,
+      "questionText": "Maklumat berikut diperoleh daripada Kelab Belia Taman Permai.\n\nKunci Kira-kira pada 31 Disember 2014 (petikan)\nDana terkumpul awal: RM20 514\nM: RM2 109\nDana terkumpul akhir: RM18 405\n\nApakah M?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lebihan"
+        },
+        {
+          "label": "B",
+          "text": "Kurangan"
+        },
+        {
+          "label": "C",
+          "text": "Rugi bersih"
+        },
+        {
+          "label": "D",
+          "text": "Untung bersih"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dana terkumpul akhir kurang daripada dana terkumpul awal, iaitu RM20 514 turun kepada RM18 405, jadi kelab mengalami kurangan RM2 109. Kurangan ini ditolak dalam penyata dana terkumpul, bukan lebihan. Jawapan: B.",
+      "explanations": {
+        "ms": "Dana terkumpul akhir kurang daripada dana terkumpul awal, iaitu RM20 514 turun kepada RM18 405, jadi kelab mengalami kurangan RM2 109. Kurangan ini ditolak dalam penyata dana terkumpul, bukan lebihan. Jawapan: B.",
+        "en": "Closing accumulated fund is lower than the opening fund, falling from RM20 514 to RM18 405, so the club recorded a shortfall of RM2 109. That shortfall is deducted in the accumulated fund statement; it is not a surplus. Answer: B.",
+        "zh": "期末 Dana terkumpul 比期初少：由 RM20 514 降到 RM18 405，属于 Kurangan（不敷）RM2 109，在基金表里是减项，不是 Lebihan（盈余）。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 32,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-33",
+      "questionNo": 33,
+      "questionText": "Situasi manakah yang menunjukkan peniaga mempunyai rekod tak lengkap dalam perniagaan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peniaga A merekod ambilan tunai di Akaun Ambilan sahaja"
+        },
+        {
+          "label": "B",
+          "text": "Peniaga B merekod bayaran gaji di Akaun Gaji dan Akaun Bank"
+        },
+        {
+          "label": "C",
+          "text": "Peniaga C merekod jualan kredit di Jurnal Jualan dan membuat pemindahan ke lejar"
+        },
+        {
+          "label": "D",
+          "text": "Peniaga D merekod belian perabot dengan cek ke Akaun Perabot dan Akaun Bank"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rekod tak lengkap bermaksud peniaga hanya merekod sebahagian urus niaga. Peniaga A hanya mencatat ambilan tunai di Akaun Ambilan tanpa merekod aliran tunai keluar dalam buku tunai, jadi rekodnya tidak lengkap. Peniaga B, C dan D merekod kedua-dua belah urus niaga dengan lengkap. Jawapan: A.",
+      "explanations": {
+        "ms": "Rekod tak lengkap bermaksud peniaga hanya merekod sebahagian urus niaga. Peniaga A hanya mencatat ambilan tunai di Akaun Ambilan tanpa merekod aliran tunai keluar dalam buku tunai, jadi rekodnya tidak lengkap. Peniaga B, C dan D merekod kedua-dua belah urus niaga dengan lengkap. Jawapan: A.",
+        "en": "Incomplete records mean the trader records only part of the transactions. Peniaga A records cash drawings only in Akaun Ambilan without recording the cash outflow in the cash book, so the records are incomplete. Peniaga B, C and D record both sides of each transaction. Answer: A.",
+        "zh": "Rekod tak lengkap 就是只记了一部分交易。Peniaga A 只在 Akaun Ambilan 记提取现金，没在 Buku Tunai 记现金流出，记录不完整；B、C、D 都把交易两边都记齐了。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 33,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-34",
+      "questionNo": 34,
+      "questionText": "Penyata Untung Rugi berikut digunakan bagi membantu peniaga yang menyimpan rekod perniagaan secara tidak sistematik.\n\nPenyata Untung Rugi bagi tahun berakhir ... (petikan)\nModal Akhir: xx\n(P) Ambilan: xx — jumlah xx\n(Q) Modal Awal: xx — jumlah xx\n(R) Modal Tambahan: xx\nUntung Bersih: xx\n\nOperasi manakah yang diwakili oleh P, Q dan R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Tambah | Q: Tolak | R: Tolak"
+        },
+        {
+          "label": "B",
+          "text": "P: Tolak | Q: Tambah | R: Tambah"
+        },
+        {
+          "label": "C",
+          "text": "P: Tambah | Q: Tolak | R: Tambah"
+        },
+        {
+          "label": "D",
+          "text": "P: Tolak | Q: Tambah | R: Tolak"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Untung bersih = Modal akhir + Ambilan − Modal awal − Modal tambahan. Oleh itu Ambilan (P) ditambah kembali, Modal awal (Q) ditolak, dan Modal tambahan (R) juga ditolak daripada modal akhir bagi mencari untung. Jawapan: A.",
+      "explanations": {
+        "ms": "Untung bersih = Modal akhir + Ambilan − Modal awal − Modal tambahan. Oleh itu Ambilan (P) ditambah kembali, Modal awal (Q) ditolak, dan Modal tambahan (R) juga ditolak daripada modal akhir bagi mencari untung. Jawapan: A.",
+        "en": "Untung bersih = Modal akhir + Ambilan − Modal awal − Modal tambahan. So Ambilan (P) is added back, Modal awal (Q) is deducted, and Modal tambahan (R) is also deducted from the closing capital to derive the profit. Answer: A.",
+        "zh": "Untung bersih = 期末资本 + Ambilan − 期初资本 − 追加资本，所以 Ambilan（P）加回、Modal awal（Q）减、Modal tambahan（R）也减。选 A。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 34,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-35",
+      "questionNo": 35,
+      "questionText": "Maklumat berikut diperoleh daripada buku Perniagaan Kembar.\n\nKos bahan langsung: RM18 700 | Kos buruh langsung: RM48 100 | Kos overhed: RM51 200 | Kerja dalam proses awal: RM5 010 | Kerja dalam proses akhir: RM6 250\n\nBerapakah kos pengeluaran?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RM106 740"
+        },
+        {
+          "label": "B",
+          "text": "RM116 760"
+        },
+        {
+          "label": "C",
+          "text": "RM119 240"
+        },
+        {
+          "label": "D",
+          "text": "RM129 260"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kos pengeluaran = Kos bahan langsung + Kos buruh langsung + Kos overhed + Kerja dalam proses awal − Kerja dalam proses akhir, iaitu RM18 700 + RM48 100 + RM51 200 + RM5 010 − RM6 250 = RM116 760. Jawapan: B.",
+      "explanations": {
+        "ms": "Kos pengeluaran = Kos bahan langsung + Kos buruh langsung + Kos overhed + Kerja dalam proses awal − Kerja dalam proses akhir, iaitu RM18 700 + RM48 100 + RM51 200 + RM5 010 − RM6 250 = RM116 760. Jawapan: B.",
+        "en": "Kos pengeluaran = direct material + direct labour + overhead + opening work in progress − closing work in progress, that is RM18 700 + RM48 100 + RM51 200 + RM5 010 − RM6 250 = RM116 760. Answer: B.",
+        "zh": "Kos pengeluaran（生产成本）= 直接材料 + 直接人工 + 制造费用 + 期初在制品 − 期末在制品，即 18 700 + 48 100 + 51 200 + 5 010 − 6 250 = RM116 760。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 35,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-36",
+      "questionNo": 36,
+      "questionText": "Kos overhed sebuah kilang ialah gaji",
+      "options": [
+        {
+          "label": "A",
+          "text": "penyelia pejabat"
+        },
+        {
+          "label": "B",
+          "text": "pengurus kilang"
+        },
+        {
+          "label": "C",
+          "text": "operator pengeluaran"
+        },
+        {
+          "label": "D",
+          "text": "pengawal keselamatan"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kos overhed kilang ialah kos tak langsung pengeluaran, contohnya gaji pengurus kilang yang menyelia keseluruhan kilang. Gaji operator pengeluaran ialah buruh langsung, manakala gaji penyelia pejabat dan pengawal keselamatan bukan kos kilang. Jawapan: B.",
+      "explanations": {
+        "ms": "Kos overhed kilang ialah kos tak langsung pengeluaran, contohnya gaji pengurus kilang yang menyelia keseluruhan kilang. Gaji operator pengeluaran ialah buruh langsung, manakala gaji penyelia pejabat dan pengawal keselamatan bukan kos kilang. Jawapan: B.",
+        "en": "Factory overheads are indirect production costs, for example the salary of the factory manager who supervises the whole plant. Production operators' wages are direct labour, while office supervisors' and security guards' salaries are not factory costs. Answer: B.",
+        "zh": "工厂 Kos overhed 是间接生产成本，例如管整间厂的 Pengurus kilang 薪金；Operator pengeluaran 属直接人工，Penyelia pejabat 和 Pengawal keselamatan 都不算工厂成本。选 B。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 36,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-37",
+      "questionNo": 37,
+      "questionText": "Maklumat berikut merujuk kepada pengeluaran batik sutera oleh Perusahaan Aini Batik.\n\nHarga jualan seunit: RM200 | Kos berubah seunit: RM120 | Margin caruman seunit: RM80 | Kos tetap: RM12 000\n\nBerapakah jumlah batik sutera yang perlu dikeluarkan untuk mendapat keuntungan sasaran sebanyak RM12 000?",
+      "options": [
+        {
+          "label": "A",
+          "text": "120 unit"
+        },
+        {
+          "label": "B",
+          "text": "150 unit"
+        },
+        {
+          "label": "C",
+          "text": "200 unit"
+        },
+        {
+          "label": "D",
+          "text": "300 unit"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Unit yang diperlukan = (Kos tetap + Untung sasaran) ÷ Margin caruman seunit, iaitu (RM12 000 + RM12 000) ÷ RM80 = 300 unit. Pada 300 unit, jumlah caruman RM24 000 menampung kos tetap dan menghasilkan untung sasaran. Jawapan: D.",
+      "explanations": {
+        "ms": "Unit yang diperlukan = (Kos tetap + Untung sasaran) ÷ Margin caruman seunit, iaitu (RM12 000 + RM12 000) ÷ RM80 = 300 unit. Pada 300 unit, jumlah caruman RM24 000 menampung kos tetap dan menghasilkan untung sasaran. Jawapan: D.",
+        "en": "Units required = (fixed costs + target profit) ÷ contribution margin per unit, that is (RM12 000 + RM12 000) ÷ RM80 = 300 units. At 300 units the total contribution of RM24 000 covers fixed costs and delivers the target profit. Answer: D.",
+        "zh": "所需产量 =（固定成本 + 目标利润）÷ 单位边际贡献 =（12 000 + 12 000）÷ 80 = 300 件；300 件的边际贡献共 RM24 000，刚好盖住固定成本并赚到目标利润。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 37,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-38",
+      "questionNo": 38,
+      "questionText": "Maklumat berikut diambil daripada buku perniagaan Syarikat Berkat.\n\nKos jualan: RM53 603 | Stok 1 Ogos 2014: RM11 260 | Stok 31 Julai 2015: RM12 610\n\nBerapakah kadar pusing ganti stok?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.25 kali"
+        },
+        {
+          "label": "B",
+          "text": "4.25 kali"
+        },
+        {
+          "label": "C",
+          "text": "4.49 kali"
+        },
+        {
+          "label": "D",
+          "text": "4.76 kali"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kadar pusing ganti stok = Kos jualan ÷ Stok purata. Stok purata ialah (RM11 260 + RM12 610) ÷ 2 = RM11 935, maka RM53 603 ÷ RM11 935 = 4.49 kali. Jawapan: C.",
+      "explanations": {
+        "ms": "Kadar pusing ganti stok = Kos jualan ÷ Stok purata. Stok purata ialah (RM11 260 + RM12 610) ÷ 2 = RM11 935, maka RM53 603 ÷ RM11 935 = 4.49 kali. Jawapan: C.",
+        "en": "Stock turnover = Kos jualan ÷ average stock. Average stock is (RM11 260 + RM12 610) ÷ 2 = RM11 935, so RM53 603 ÷ RM11 935 = 4.49 times. Answer: C.",
+        "zh": "存货周转率 = Kos jualan ÷ 平均存货。平均存货 =（11 260 + 12 610）÷ 2 = RM11 935，53 603 ÷ 11 935 = 4.49 次。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 38,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-39",
+      "questionNo": 39,
+      "questionText": "Firma Ayu Sarah mempunyai nisbah semasa 2 : 1.\n\nApakah tafsiran yang betul mengenai maklumat di atas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Firma mempunyai nisbah kecairan yang rendah"
+        },
+        {
+          "label": "B",
+          "text": "Firma tidak berkemampuan menjelaskan hutang jangka pendek"
+        },
+        {
+          "label": "C",
+          "text": "Setiap RM2 liabiliti semasa, firma mempunyai RM1 aset semasa"
+        },
+        {
+          "label": "D",
+          "text": "Setiap RM2 aset semasa, firma dapat membiayai RM1 liabiliti semasa"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Nisbah semasa 2 : 1 bermakna setiap RM2 aset semasa tersedia untuk membiayai RM1 liabiliti semasa. Nisbah ini menunjukkan kedudukan kecairan yang baik dan firma berkemampuan menjelaskan hutang jangka pendek. Jawapan: D.",
+      "explanations": {
+        "ms": "Nisbah semasa 2 : 1 bermakna setiap RM2 aset semasa tersedia untuk membiayai RM1 liabiliti semasa. Nisbah ini menunjukkan kedudukan kecairan yang baik dan firma berkemampuan menjelaskan hutang jangka pendek. Jawapan: D.",
+        "en": "A current ratio of 2 : 1 means every RM2 of current assets is available to cover RM1 of current liabilities. This indicates a healthy liquidity position and the ability to pay short-term debts. Answer: D.",
+        "zh": "流动比率 2 : 1 表示每 RM1 的流动负债，企业手上有 RM2 的流动资产可以应付，通常说明变现能力不错、短期债务还得起；如果比率低于 1，才表示流动资产不够还短期债。所以这个 2 : 1 是良好的流动性讯号。选 D。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 39,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-prinsip-perakaunan-k1-2015-40",
+      "questionNo": 40,
+      "questionText": "Maklumat berikut diperolehi daripada buku perniagaan pelbagai firma bagi tahun berakhir 31 Disember 2014.\n\nButir | Firma Aman | Firma Bakti | Firma Ceria | Firma Damai\nUntung kasar: RM200 000 | RM170 000 | RM130 000 | RM100 000\nUntung bersih: RM90 000 | RM80 000 | RM95 000 | RM50 000\nModal awal: RM400 000 | RM500 000 | RM400 000 | RM300 000\n\nBerdasarkan analisis nisbah pulangan atas modal, firma terbaik untuk membuat pelaburan ialah",
+      "options": [
+        {
+          "label": "A",
+          "text": "Firma Aman"
+        },
+        {
+          "label": "B",
+          "text": "Firma Bakti"
+        },
+        {
+          "label": "C",
+          "text": "Firma Ceria"
+        },
+        {
+          "label": "D",
+          "text": "Firma Damai"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Nisbah pulangan atas modal = Untung bersih ÷ Modal awal. Firma Aman 22.5%, Firma Bakti 16%, Firma Ceria 23.75% dan Firma Damai 16.7%, jadi Firma Ceria memberikan pulangan paling tinggi dan paling sesuai untuk pelaburan. Jawapan: C.",
+      "explanations": {
+        "ms": "Nisbah pulangan atas modal = Untung bersih ÷ Modal awal. Firma Aman 22.5%, Firma Bakti 16%, Firma Ceria 23.75% dan Firma Damai 16.7%, jadi Firma Ceria memberikan pulangan paling tinggi dan paling sesuai untuk pelaburan. Jawapan: C.",
+        "en": "Return on capital = Untung bersih ÷ Modal awal. Firma Aman gives 22.5%, Firma Bakti 16%, Firma Ceria 23.75% and Firma Damai 16.7%, so Firma Ceria offers the highest return and is the best for investment. Answer: C.",
+        "zh": "资本回报率 = 净利 ÷ 期初资本：Aman 22.5%、Bakti 16%、Ceria 23.75%、Damai 16.7%，Ceria 最高，最适合投资。选 C。"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "official_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "prinsip-perakaunan",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Prinsip Perakaunan Kertas 1",
+        "questionNo": 40,
+        "file": "2015 SPM Prinsip Perakaunan K1.pdf"
+      }
+    }
+  ],
+  "packVersion": "2.75.0",
+  "explanations": {
+    "languages": [
+      "ms",
+      "en",
+      "zh"
+    ],
+    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+  }
+}
