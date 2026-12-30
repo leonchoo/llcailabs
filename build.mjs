@@ -53,19 +53,35 @@ function out(relPath, content) {
   written.push({ path: relPath, bytes: buf.length, sha256: crypto.createHash('sha256').update(buf).digest('hex') });
 }
 
+/* WebP derivatives are produced by scripts/optimize-images.mjs. Every <img>
+   prefers them; originals stay on disk as the fallback and are still used for
+   og:image, which some platforms do not accept as WebP. */
+function webpOf(url) {
+  if (!url) return url;
+  const m = /\.(jpe?g|png)$/i.exec(url);
+  if (!m) return url;
+  const cand = `${url.slice(0, m.index)}.webp`;
+  const abs = path.join(DOCS, cand.replace(/^\//, ''));
+  return fs.existsSync(abs) ? cand : url;
+}
+
 const assetsCache = new Map();
 function productAssets(slug) {
   if (assetsCache.has(slug)) return assetsCache.get(slug);
   const dir = path.join(DOCS, 'assets', 'products', slug);
-  const res = { icon: null, shots: [] };
+  const res = { icon: null, iconCard: null, iconHero: null, shots: [] };
   if (fs.existsSync(dir)) {
     const files = fs.readdirSync(dir).sort();
     for (const f of files) {
       const url = `/assets/products/${slug}/${f}`;
-      if (f.startsWith('icon-512')) { if (!res.icon) res.icon = url; }
-      else if (f.startsWith('shot-')) res.shots.push(url);
+      if (f === 'icon-96.webp') res.iconCard = url;
+      else if (f === 'icon-264.webp') res.iconHero = url;
+      else if (f.startsWith('icon-512')) { if (!res.icon) res.icon = url; }
+      else if (/^shot-\d+\.(jpe?g|png)$/i.test(f)) res.shots.push(url);
     }
   }
+  res.iconCard = res.iconCard || res.icon;
+  res.iconHero = res.iconHero || res.icon;
   assetsCache.set(slug, res);
   return res;
 }
@@ -120,19 +136,28 @@ const ICON = {
   puzzle: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3.5a1.8 1.8 0 013.6 0V5h2.2A1.8 1.8 0 0114 6.8h1.3a1.8 1.8 0 010 3.6H14v2.4a1.8 1.8 0 01-1.8 1.8H10v1.3a1.8 1.8 0 01-3.6 0V14H4.8A1.8 1.8 0 013 12.2V9.8h1.3a1.8 1.8 0 000-3.6H3V4.8A1.8 1.8 0 014.8 3H7v.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
 };
 
-function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt, ogImageWidth = 1200, ogImageHeight = 630 }) {
+function head({ title, description, canonicalPath, ogTitle, ogType = 'website', jsonld, noindex, ogImage, ogImageAlt, ogImageWidth = 1200, ogImageHeight = 630, lang = 'en', alternates }) {
   const canonical = `${DOMAIN}${canonicalPath}`;
   const ogImg = ogImage ? `${DOMAIN}${ogImage}` : OG_IMAGE;
+  const locale = lang === 'ms' ? 'ms_MY' : 'en_US';
+  const altLocale = lang === 'ms' ? 'en_US' : 'ms_MY';
+  const altLinks = (alternates || []).map(a =>
+    `  <link rel="alternate" hreflang="${a.lang}" href="${DOMAIN}${a.path}">`).join('\n');
+  const robots = noindex
+    ? 'noindex, follow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}">
-  <link rel="canonical" href="${canonical}">
+  <meta name="robots" content="${robots}">
+  <meta name="theme-color" content="#0f1720">
+  <link rel="canonical" href="${canonical}">${altLinks ? `\n${altLinks}` : ''}
   <meta property="og:site_name" content="${BRAND}">
+  <meta property="og:locale" content="${locale}">${(alternates || []).length ? `\n  <meta property="og:locale:alternate" content="${altLocale}">` : ''}
   <meta property="og:title" content="${esc(ogTitle || title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:type" content="${ogType}">
@@ -146,6 +171,9 @@ function head({ title, description, canonicalPath, ogTitle, ogType = 'website', 
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${ogImg}">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/products/age-calculator/icon-512.png">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
   <link rel="stylesheet" href="/assets/styles.css">${jsonld ? `\n  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
   <!-- Google tag (gtag.js) — GA4 ${GA_ID} -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
@@ -218,14 +246,48 @@ function footer() {
       <span>Apps and games are distributed via Google Play.</span>
     </div>
     <script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+    <script>
+  (function () {
+    function track(name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      var href = a.href, text = (a.textContent || '').trim().slice(0, 90);
+      if (href.indexOf('play.google.com') > -1) {
+        track('store_click', { store: 'google_play', product: (a.dataset && a.dataset.product) || '', package_id: (a.dataset && a.dataset.package) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('chromewebstore.google.com') > -1) {
+        track('store_click', { store: 'chrome_web_store', product: (a.dataset && a.dataset.product) || '', link_text: text, link_url: href });
+      } else if (href.indexOf('mailto:') === 0) {
+        track('contact_click', { link_url: href });
+      } else if (/^https?:/.test(href) && href.indexOf(location.hostname) === -1) {
+        track('outbound_click', { link_text: text, link_url: href });
+      }
+    }, true);
+    document.addEventListener('toggle', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'DETAILS' && t.open) {
+        var s = t.querySelector('summary');
+        track('faq_open', { question: s ? (s.textContent || '').trim().slice(0, 120) : '' });
+      }
+    }, true);
+  })();
+    </script>
   </footer>
 </body>
 </html>`;
 }
 
+/* Play links carry an Install Referrer value so a click can be attributed to
+   the page that produced it; store_click in GA4 measures the click itself. */
+function playHref(p) {
+  const ref = `utm_source=llcailabs.com&utm_medium=web&utm_campaign=${p.slug}`;
+  const sep = p.playUrl.includes('?') ? '&' : '?';
+  return `${p.playUrl}${sep}referrer=${encodeURIComponent(ref)}`;
+}
+
 function storeButton(p, size = '') {
   const cls = `btn btn--store${size ? ' ' + size : ''}`;
-  return `<a class="${cls}" href="${esc(p.playUrl)}" rel="noopener">${ICON.play} Google Play</a>`;
+  return `<a class="${cls}" href="${esc(playHref(p))}" rel="noopener" data-product="${esc(p.slug)}" data-package="${esc(p.packageId)}">${ICON.play} Google Play</a>`;
 }
 
 function card(p, { withShot = false } = {}) {
@@ -233,9 +295,9 @@ function card(p, { withShot = false } = {}) {
   const cover = productScreens(p, a)[0];
   const href = `/${p.section}/${p.slug}/`;
   return `        <article class="card${withShot && cover ? ' card--media' : ''}">
-${withShot && cover ? `          <img class="card__shot" src="${cover.url}" alt="${esc(cover.alt)}"${cover.w ? ` width="${cover.w}" height="${cover.h}"` : ''} loading="lazy" decoding="async">` : ''}
+${withShot && cover ? `          <img class="card__shot" src="${webpOf(cover.url)}" alt="${esc(cover.alt)}"${cover.w ? ` width="${cover.w}" height="${cover.h}"` : ''} loading="lazy" decoding="async">` : ''}
           <div class="card__head">
-            <img class="card__icon" src="${a.icon}" alt="${esc(p.name)} app icon" width="54" height="54" loading="lazy" decoding="async">
+            <img class="card__icon" src="${a.iconCard}" alt="${esc(p.name)} app icon" width="54" height="54" loading="lazy" decoding="async">
             <div>
               <h3 class="card__title"><a href="${href}">${esc(p.name)}</a></h3>
               <span class="card__category">${esc(p.type)} &middot; ${esc(p.category)}</span>
@@ -266,7 +328,7 @@ const featured = ['age-calculator', 'scan2drive', 'number-merge']
 
 const heroShots = ['age-calculator', 'scan2drive', 'number-merge']
   .map(slug => productAssets(slug).shots[0]).filter(Boolean)
-  .map((src, i) => `          <img class="hero__shot" src="${src}" alt="Screenshot from a ${BRAND} app" ${i === 1 ? '' : 'loading="lazy" '}decoding="async">`).join('\n');
+  .map((src, i) => `          <img class="hero__shot" src="${webpOf(src)}" alt="Screenshot from a ${BRAND} app" ${i === 1 ? '' : 'loading="lazy" '}decoding="async">`).join('\n');
 
 const homeLd = {
   '@context': 'https://schema.org',
@@ -412,7 +474,7 @@ ${data.extensions.map(e => `          <article class="card">
             </div>
             <p class="card__desc">${e.slug === 'quickshot' ? 'Screenshot and annotate in the browser, without leaving the page.' : 'Switch your browser user agent when you need to test or preview a site.'}</p>
             <div class="card__actions">
-${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
+${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener" data-product="${esc(e.slug)}">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
               <a class="btn btn--ghost" href="${e.pageUrl}">Details ${ICON.arrow}</a>
             </div>
           </article>`).join('\n')}
@@ -423,10 +485,30 @@ ${footer()}`);
 
 /* ------------------------------------------------------------------- apps */
 function collectionPage({ section, title, lead, items, current, intro }) {
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${title} — ${BRAND}`,
+    url: `${DOMAIN}/${section}/`,
+    description: lead,
+    inLanguage: 'en',
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: items.length,
+      itemListElement: items.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: p.name,
+        url: `${DOMAIN}/${p.section}/${p.slug}/`,
+      })),
+    },
+  };
   return `${head({
     title: `${title} — ${BRAND}`,
     description: lead,
     canonicalPath: `/${section}/`,
+    ogTitle: `${title} — ${BRAND}`,
+    jsonld: ld,
   })}
 ${header(current)}
     <section class="page-header">
@@ -447,14 +529,30 @@ ${items.map(p => card(p, { withShot: true })).join('\n')}
 ${footer()}`;
 }
 
+const appsIntro = `        <p class="section__lead">Each app does one job on the phone, without an account and without a server of ours. If you already know what you need, start from the task:</p>
+        <ul class="features" style="margin-bottom:32px;">
+${[
+  ['/apps/scan2drive/', 'Scan a document', 'camera scan, crop, enhance, sign, OCR and PDF export in Scan Tools'],
+  ['/apps/mpos/', 'Sell from a stall or shop', 'offline point of sale with cart, payment method, receipts and a daily report in mPOS'],
+  ['/apps/snapledger/', 'Record a receipt', 'photograph a receipt and let on-device OCR fill in merchant, date and total in SnapLedger'],
+  ['/apps/age-calculator/', 'Work out an age or countdown', 'exact age in years, months and days, next birthday and family ages in My Days'],
+  ['/apps/uconverter/', 'Convert a unit or check BMI', 'length, weight, temperature, area, speed and BMI in uConverter'],
+  ['/apps/quick-qr-scanner/', 'Scan a QR code or barcode', 'camera or gallery scan with history kept on the device in Quick QR Scanner'],
+].map(([href, title, desc]) => `          <li>${ICON.check}<span><a href="${href}">${title}</a> — ${desc}.</span></li>`).join('\n')}
+        </ul>
+        <h2 class="section__title" style="font-size:1.125rem;">All apps</h2>`;
+
 out('apps/index.html', collectionPage({
   section: 'apps',
   title: 'Apps',
   lead: `Nine Android releases, ${liveApps.length} of them everyday tools. Every app runs its core features on your device and links to its own privacy policy.`,
   items: liveApps,
   current: '/apps/',
-  intro: '',
+  intro: appsIntro,
 }));
+
+const gamesIntro = `        <p class="section__lead">Three puzzle games for short breaks — a two-minute round or a twenty-minute one, whichever you have. No timer pressure, no sign-in, no accounts.</p>
+        <h2 class="section__title" style="font-size:1.125rem;">All games</h2>`;
 
 out('games/index.html', collectionPage({
   section: 'games',
@@ -462,7 +560,7 @@ out('games/index.html', collectionPage({
   lead: `Three calm puzzle games — Sudoku, Block Puzzle and Number Merge. Short sessions, no pressure, no sign-in.`,
   items: liveGames,
   current: '/games/',
-  intro: '',
+  intro: gamesIntro,
 }));
 
 /* -------------------------------------------------------------- extensions */
@@ -491,7 +589,7 @@ ${data.extensions.map(e => `          <article class="card">
             </div>
             <p class="card__desc">${e.slug === 'quickshot' ? 'Capture a region of the page and annotate it before saving or sharing.' : 'Change the user agent your browser sends, for previewing or testing sites.'}</p>
             <div class="card__actions">
-${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
+${e.storeUrl ? `              <a class="btn btn--store" href="${e.storeUrl}" rel="noopener" data-product="${esc(e.slug)}">${ICON.play} Chrome Web Store</a>` : '              <span class="badge">Store link pending</span>'}
               <a class="btn btn--secondary" href="${e.pageUrl}">Product page ${ICON.arrow}</a>
               <a class="btn btn--ghost" href="${e.privacyUrl}">Privacy</a>
             </div>
@@ -702,7 +800,7 @@ ${header(`/${p.section}/`)}
       <div class="container">
 ${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Apps' : 'Games', href: `/${p.section}/` }, { label: p.name }])}
         <div class="product-hero__inner">
-          <img class="product-hero__icon" src="${a.icon}" alt="${esc(p.name)} app icon" width="132" height="132">
+          <img class="product-hero__icon" src="${a.iconHero}" alt="${esc(p.name)} app icon" width="132" height="132">
           <div class="product-hero__body">
             <h1>${esc(p.name)}</h1>
             <p class="product-hero__tagline">${esc(p.tagline)}</p>
@@ -722,7 +820,7 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: p.section === 'apps' ? 'Ap
 ${p.banner ? `
     <section class="section section--tight product-banner-wrap">
       <div class="container">
-        <img class="product-banner" src="${p.banner}" alt="${esc(p.name)} — ${esc(p.tagline)}" width="${p.bannerWidth || 1600}" height="${p.bannerHeight || 900}" fetchpriority="high" decoding="async">
+        <img class="product-banner" src="${webpOf(p.banner)}" alt="${esc(p.name)} — ${esc(p.tagline)}" width="${p.bannerWidth || 1600}" height="${p.bannerHeight || 900}" fetchpriority="high" decoding="async">
       </div>
     </section>
 ` : ''}${screens.length ? `
@@ -730,7 +828,7 @@ ${p.banner ? `
       <div class="container">
         <h2 class="section__title" style="font-size:1.125rem;">Screenshots</h2>
         <div class="shots">
-${screens.map((s, i) => `          <img src="${s.url}" alt="${esc(s.alt)}"${s.w ? ` width="${s.w}" height="${s.h}"` : ''} loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
+${screens.map((s, i) => `          <img src="${webpOf(s.url)}" alt="${esc(s.alt)}"${s.w ? ` width="${s.w}" height="${s.h}"` : ''} loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
         </div>
       </div>
     </section>
@@ -976,6 +1074,125 @@ ${body}
 `;
 }
 out('sitemap.xml', sitemap());
+
+/* ------------------------------------------- robots.txt, llms.txt (GEO) */
+/* Search crawlers and AI answer engines are both welcome: the whole site is
+   public product documentation and is safe to index, quote and cite. */
+out('robots.txt', `User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: ${DOMAIN}/sitemap.xml
+`);
+
+const storeLine = p => `- [${p.name}](${DOMAIN}/${p.section}/${p.slug}/) — ${p.type}, ${p.category}. ${p.tagline} Google Play: ${p.playUrl}`;
+
+out('llms.txt', `# ${BRAND}
+
+> ${data.brand.positioning}. ${data.brand.tagline} Android apps, games and Chrome extensions whose core features run on the device, with no account required. Nine Android releases on Google Play: ${liveApps.length} everyday tools and ${liveGames.length} puzzle games, plus ${data.extensions.length} Chrome extensions.
+
+## Key facts
+
+- Studio: ${BRAND} (${data.brand.positioning}), contact ${CONTACT.supportEmail}
+- ${liveApps.length} Android apps: ${liveApps.map(p => p.name).join(', ')}
+- ${liveGames.length} Android games: ${liveGames.map(p => p.name).join(', ')}
+- ${data.extensions.length} Chrome extensions: ${data.extensions.map(e => e.name).join(', ')}
+- None of the apps require registration or sign-in for their main features
+- Core features work on-device; each product page links to its own privacy policy
+- Monetisation: advertising (AdMob). There are no subscriptions on the published products
+- Google Play developer page: ${data.brand.playDeveloperUrl}
+
+## Apps
+
+${liveApps.map(storeLine).join('\n')}
+
+## Games
+
+${liveGames.map(storeLine).join('\n')}
+
+## Chrome extensions
+
+${data.extensions.map(e => `- [${e.name}](${DOMAIN}${e.pageUrl}) — ${e.storeUrl ? `Chrome Web Store: ${e.storeUrl}` : 'Chrome Web Store listing pending'}`).join('\n')}
+
+## Pages
+
+- [Home](${DOMAIN}/)
+- [Apps](${DOMAIN}/apps/)
+- [Games](${DOMAIN}/games/)
+- [Extensions](${DOMAIN}/extensions/)
+- [Support](${DOMAIN}/support/)
+- [Privacy](${DOMAIN}/privacy/)
+- [Terms](${DOMAIN}/terms/)
+- [Full product detail for retrieval](${DOMAIN}/llms-full.txt)
+- [Sitemap](${DOMAIN}/sitemap.xml)
+`);
+
+out('llms-full.txt', `# ${BRAND} — full product reference
+
+${data.brand.positioning}. ${data.brand.tagline}
+Contact: ${CONTACT.supportEmail}
+Google Play developer page: ${data.brand.playDeveloperUrl}
+This file is generated from products.json and mirrors the public product pages at ${DOMAIN}.
+
+${data.products.map(p => `## ${p.name}
+
+- Type: ${p.type} (${p.category})
+- Page: ${DOMAIN}/${p.section}/${p.slug}/
+- Google Play: ${p.playUrl}
+- Package: ${p.packageId}
+- Price: free, ad-supported
+- Privacy policy: ${DOMAIN}${p.privacyUrl}
+- Summary: ${p.tagline}
+- Details: ${p.intro}
+- Features:
+${p.features.map(f => `  - ${f}`).join('\n')}
+- Questions:
+${p.faq.map(f => `  - Q: ${f.q}\n    A: ${f.a}`).join('\n')}
+`).join('\n')}
+
+## Chrome extensions
+
+${data.extensions.map(e => `### ${e.name}
+
+- Page: ${DOMAIN}${e.pageUrl}
+- Chrome Web Store: ${e.storeUrl || 'pending'}
+- Privacy: ${DOMAIN}${e.privacyUrl}
+`).join('\n')}`);
 
 /* ------------------------------------------------------------------ run */
 const touched = CHECK ? 0 : legacyHeadFix();
