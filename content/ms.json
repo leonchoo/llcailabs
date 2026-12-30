@@ -1,0 +1,75 @@
+{
+  "$comment": "Malay (Bahasa Melayu) copy for product pages. Keyed by the product slug in products.json. Only fields that differ from English are listed here: type, category, tagline, intro, metaDescription, features, faq. Product names, package ids and store links are never translated. To publish a /ms/ page for another product, add its slug here and rebuild.",
+  "products": {
+    "mpos": {
+      "type": "Aplikasi",
+      "category": "Perniagaan",
+      "tagline": "POS luar talian untuk kedai kecil, gerai dan penjual mudah alih.",
+      "intro": "Urus produk, stok, pembayaran, resit dan laporan jualan harian terus dari telefon atau tablet Android. Pada kali pertama dibuka, anda pilih katalog demo — minuman, makanan ringan, buah, sayur atau makanan masak — atau mula dengan kedai kosong, jadi anda boleh buat satu jualan penuh dalam masa kurang seminit. Operasi POS harian berjalan tanpa akaun dan tanpa sambungan internet.",
+      "metaDescription": "POS luar talian untuk kedai kecil, gerai dan penjual mudah alih. Urus produk, stok, bayaran, resit dan laporan jualan harian dari telefon atau tablet Android.",
+      "features": [
+        "Katalog demo pada pembukaan pertama: minuman, makanan ringan, buah, sayur atau makanan masak — atau mula dengan kedai kosong",
+        "Produk dengan nama, harga, kategori, SKU, kuantiti stok dan had stok rendah",
+        "Pembayaran pantas: tekan produk masuk ke troli, ubah kuantiti dan selesaikan jualan",
+        "Tunai, e-dompet, kad, pindahan bank atau bayaran lain direkod pada setiap pesanan",
+        "Pilihan pembundaran tunai 5 sen untuk harga Malaysia",
+        "Ubah harga sementara semasa pembayaran tanpa menukar harga produk yang disimpan",
+        "Sejarah jualan mengikut tarikh, dengan butiran item dan resit setiap pesanan",
+        "Papan pemuka laporan harian: jualan, bilangan pesanan, item terjual, untung dan produk teratas",
+        "Cetak resit ke pencetak terma Bluetooth ESC/POS yang serasi (58 mm dan 80 mm), termasuk cetak semula"
+      ],
+      "faq": [
+        {
+          "q": "Adakah mPOS perlukan akaun?",
+          "a": "Tidak. Operasi POS harian berjalan tanpa akaun."
+        },
+        {
+          "q": "Apakah katalog demo itu?",
+          "a": "Pada pembukaan pertama anda boleh muat katalog demo siap — minuman, makanan ringan, buah, sayur atau makanan masak — untuk mencuba aplikasi dari awal hingga akhir. Anda juga boleh mula dengan kedai kosong dan tambah produk sendiri."
+        },
+        {
+          "q": "Adakah ia perlukan internet?",
+          "a": "Ia dibina luar talian dahulu — produk, pembayaran dan resit berfungsi tanpa sambungan."
+        },
+        {
+          "q": "Pencetak mana yang disokong?",
+          "a": "Pencetak terma Bluetooth ESC/POS yang serasi dengan kertas 58 mm atau 80 mm."
+        }
+      ]
+    },
+    "snapledger": {
+      "type": "Aplikasi",
+      "category": "Kewangan",
+      "tagline": "Imbas resit dan jejak perbelanjaan — pada peranti anda.",
+      "intro": "Ambil gambar resit, biar SnapLedger kenal pasti butiran penting, semak semula, kemudian simpan perbelanjaan itu. Penjejakan teras berfungsi luar talian dan tidak perlukan akaun.",
+      "metaDescription": "Imbas resit dan jejak perbelanjaan pada peranti anda. SnapLedger membaca butiran resit, menyimpan gambar secara setempat dan berfungsi luar talian.",
+      "features": [
+        "Pengecaman teks pada peranti mengambil nama kedai, tarikh, jumlah, kategori dan kaedah bayaran daripada resit",
+        "Anda semak dan ubah ruang yang diekstrak sebelum apa-apa disimpan",
+        "Gambar resit disimpan secara setempat pada peranti anda",
+        "Ringkasan perbelanjaan mengikut jumlah, perbelanjaan terkini, kategori, kedai dan bulan",
+        "Penjejakan perbelanjaan teras berfungsi luar talian",
+        "Tidak perlukan akaun",
+        "Sandaran Google Drive pilihan: sandar atas permintaan atau ikut jadual mingguan ke Drive anda sendiri, dan pulihkan dengan gabungan yang melangkau pertindihan. Tutup secara lalai"
+      ],
+      "faq": [
+        {
+          "q": "Adakah SnapLedger perlukan sambungan internet?",
+          "a": "Penjejakan perbelanjaan teras direka untuk berfungsi luar talian. Gambar resit kekal pada peranti anda."
+        },
+        {
+          "q": "Bolehkah saya sandarkan buku akaun saya ke awan?",
+          "a": "Boleh, jika anda mahu. Log masuk dengan akaun Google anda dan aplikasi boleh menyimpan arkib sandaran ke folder “SnapLedger” dalam Google Drive anda sendiri — sama ada secara manual atau mengikut jadual mingguan. Ia tutup secara lalai dan anda boleh matikannya atau log keluar bila-bila masa. Aplikasi hanya meminta kebenaran drive.file, yang mengehadkannya kepada fail yang ia cipta sendiri."
+        },
+        {
+          "q": "Boleh saya betulkan resit yang dibaca salah?",
+          "a": "Boleh. Ruang yang diekstrak dipaparkan untuk semakan dan boleh diubah sebelum anda menyimpan perbelanjaan itu."
+        },
+        {
+          "q": "Bagaimana saya memadamkan data saya?",
+          "a": "Gunakan halaman pemadaman yang dipautkan di bawah, atau pilihan dalam aplikasi yang diterangkan dalam dasar privasi."
+        }
+      ]
+    }
+  }
+}

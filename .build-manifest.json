@@ -2,102 +2,112 @@
   {
     "path": "index.html",
     "bytes": 20937,
-    "sha256": "63605cc4b2d04e07b84b85cfd9eb812440527a8a005fe0b09b3a995e71047e3e"
+    "sha256": "ccdc768833d4fd0cf01cd5c2f03a41e750436b15ecceaac27d1d5aaceae1f2aa"
   },
   {
     "path": "apps/index.html",
     "bytes": 20329,
-    "sha256": "8dddb8daffa17162c05117016120db343684cbaa660b97e3c9616faacfc6fe92"
+    "sha256": "14de1e204ea56ca238eb2987a4f8177a8479989c9e3f8da4b51f7a2f22a070f5"
   },
   {
     "path": "games/index.html",
     "bytes": 12546,
-    "sha256": "00ed42b766a50cefc6ed401f10215445571e22cc4fd23d3530fbd97935a84237"
+    "sha256": "96b2a9f241839afdd7343d6f0c543692709e525f0f42a25d6a0bf37490acfc6e"
   },
   {
     "path": "extensions/index.html",
     "bytes": 9046,
-    "sha256": "bbe946bf934b3a5c4dbc401c10abdb44c1f0c9bb21ffee3951c2ec5a2f53c902"
+    "sha256": "be66bea76e26d5a3916513d4aa8de78342b937b6ee692b93c56f940d61469da6"
   },
   {
     "path": "support/index.html",
     "bytes": 9877,
-    "sha256": "473be50940a90f77cf457c567910a543fee2724a1902bdb2bcf896bbba41aba7"
+    "sha256": "b69419dafe6f5e7c842850825bdb3855f91be198ea2b008bab1970f2bfd97c9c"
   },
   {
     "path": "data-deletion/index.html",
     "bytes": 8761,
-    "sha256": "dcebcc5d67c3775dfdc86727d5c9ca7f11823e2668fcc447d1583e3611fd6406"
+    "sha256": "a51b86d98b8d93da72559e50cca6bec1aa33ed3cf1d9727de0b9fe853e0b3d40"
   },
   {
     "path": "contact/index.html",
     "bytes": 11316,
-    "sha256": "f0745a2867de00542f3ebd3355d839fec7a2f9484117e7bc87df188aed9d36af"
+    "sha256": "6599711b278664506e3091c936896eba40a8f4699c0e7b4d7556466510095bf3"
   },
   {
     "path": "apps/quick-qr-scanner/index.html",
-    "bytes": 19969,
-    "sha256": "97f561404aa0d47ae53270a6f2e842a3f58330cc15c0e061f4e029ec69139163"
+    "bytes": 19987,
+    "sha256": "180b2756c38fd2f2bf24ec1cbdf5e6ac030afa30394a4101b9a54c95a776b2af"
   },
   {
     "path": "apps/scan2drive/index.html",
-    "bytes": 20489,
-    "sha256": "fa955649b12bb6227e934faa6719a01b6bb42fb703632dcab472bb82f380b912"
+    "bytes": 20507,
+    "sha256": "f0bcd6cfd69de64eb5e4142d359c7b0d10f49749242168b8849d11ab016e75a3"
   },
   {
     "path": "apps/age-calculator/index.html",
-    "bytes": 23821,
-    "sha256": "126722efde4a66b69014ffa2082e443979d3477f7120fb25c84a28b7ae27aaec"
+    "bytes": 23839,
+    "sha256": "4135f2716a72f967b74a7396b060ceed3bc58bfbb23578e859e2e38986cf6fd3"
   },
   {
     "path": "apps/uconverter/index.html",
-    "bytes": 20367,
-    "sha256": "42be01f58533d92ce2b8c0ffce8733f768f930dcd51b6935e6283f4446681636"
+    "bytes": 20385,
+    "sha256": "8d57bcc5c47b916cb8ae1fa6b5d010b6879f844cab87e90a01c7839bfad5e6c9"
   },
   {
     "path": "apps/snapledger/index.html",
-    "bytes": 22264,
-    "sha256": "bc1ff4392b68fc2a1b7567bc055000a70e1a49b787344d52141e90f2063ab087"
+    "bytes": 22727,
+    "sha256": "e0a89bcfd9b7ced9870426ce9c6fb48890b3ea6ab7f7ca083b5643df038174db"
+  },
+  {
+    "path": "ms/apps/snapledger/index.html",
+    "bytes": 23236,
+    "sha256": "34a093f09238b53add1b11cd14169169fd1ceb69a00be42170cb767d58fb004e"
   },
   {
     "path": "apps/mpos/index.html",
-    "bytes": 23556,
-    "sha256": "733ff1ed178f073b666cb56df323d6c0030138052c497ec00805b88c2359f968"
+    "bytes": 23995,
+    "sha256": "6ee2fc627505e8ad34bdd72ff453a14c8f81f9166386c8cb703c1c2bd4110ea9"
+  },
+  {
+    "path": "ms/apps/mpos/index.html",
+    "bytes": 24263,
+    "sha256": "d202a1a2bf49940880e888a0550b8472e3270b96f3a7caeed8deeaa23f814f27"
   },
   {
     "path": "games/sudoku/index.html",
-    "bytes": 18336,
-    "sha256": "dcae4b9dae6a9bcf012eade5d076cefc79f547203f356a573aa2e7aea4b97118"
+    "bytes": 18354,
+    "sha256": "9ee8072c86ab2c049aa861f0f41da3a0923b521e585116eedd8da5080fc6b034"
   },
   {
     "path": "games/block-puzzle/index.html",
-    "bytes": 17972,
-    "sha256": "c1ad5cfe6965bf07c537da9cbcff81ae085bba4b0cfabc358f2296b694601223"
+    "bytes": 17990,
+    "sha256": "a3fadc58ce8ee7ad07eae89638a06a6a3018750062d308ef5143f3bd78fc03ed"
   },
   {
     "path": "games/number-merge/index.html",
-    "bytes": 17958,
-    "sha256": "1ea4773e4dd019574c37926389be77bc3c420174f504513fea914ae9a943fb2f"
+    "bytes": 17976,
+    "sha256": "8668bdd3bba3252cc48624cad9774dee1b6e11ea14f1fc2391b3c177bc8e89d3"
   },
   {
     "path": "apps/water-sort/index.html",
     "bytes": 8177,
-    "sha256": "f47d45759ec9a1434e855bfe9db2f877c548214ea117ca79beff9b2b74a14d0b"
+    "sha256": "dd2f5fc5e18bbb2320cc403b93ceebfe89de2146329cd97c605fbd55a64c968f"
   },
   {
     "path": "404.html",
     "bytes": 11102,
-    "sha256": "4ecf3cc5f2134064c3ec0750b48f55ebd69e5ee0b310e6945616faec834e1f50"
+    "sha256": "439200239bad2a84a5a3ca6ffd4bbd79b068ceb08e2910d4618c2d7f705eebd6"
   },
   {
     "path": "assets/styles.css",
-    "bytes": 25708,
-    "sha256": "011ce51bb86d05f2120b960753c605600c376120be6861ab0b1bfab26de32e36"
+    "bytes": 26327,
+    "sha256": "6ccee5608b4bb76e14a56c2ec900f22787f0be6505ccde3583d8f8ea01e3ec45"
   },
   {
     "path": "sitemap.xml",
-    "bytes": 2938,
-    "sha256": "f85a147d4fbbdda4e81458fd9302c583d8dfab3e97b3ab897d934cc7a9e7d55f"
+    "bytes": 3064,
+    "sha256": "38f0d30ba3a1a8ef6125eda6dc7b9a5f94159a7a7ea0af2e1fa67b92c7326d45"
   },
   {
     "path": "robots.txt",
