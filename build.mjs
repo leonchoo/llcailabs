@@ -473,7 +473,7 @@ const homeLd = {
 
 out('index.html', `${head({
   title: `${BRAND} — Build. Create. Simplify.`,
-  description: 'Independent Android app and game studio. Nine apps and games on Google Play, plus Chrome extensions — small tools that keep your data on your device.',
+  description: `Independent Android app and game studio. ${liveApps.length + liveGames.length} apps and games on Google Play, plus Chrome extensions — small tools that keep your data on your device.`,
   canonicalPath: '/',
   ogTitle: `${BRAND} — Independent App & Game Studio`,
   jsonld: homeLd,
@@ -663,7 +663,7 @@ ${[
 out('apps/index.html', collectionPage({
   section: 'apps',
   title: 'Apps',
-  lead: `Nine Android releases, ${liveApps.length} of them everyday tools. Every app runs its core features on your device and links to its own privacy policy.`,
+  lead: `${liveApps.length + liveGames.length} Android releases, ${liveApps.length} of them everyday tools. Every app runs its core features on your device and links to its own privacy policy.`,
   items: liveApps,
   current: '/apps/',
   intro: appsIntro,
@@ -1266,7 +1266,7 @@ const storeLine = p => `- [${p.name}](${DOMAIN}/${p.section}/${p.slug}/) — ${p
 
 out('llms.txt', `# ${BRAND}
 
-> ${data.brand.positioning}. ${data.brand.tagline} Android apps, games and Chrome extensions whose core features run on the device, with no account required. Nine Android releases on Google Play: ${liveApps.length} everyday tools and ${liveGames.length} puzzle games, plus ${data.extensions.length} Chrome extensions.
+> ${data.brand.positioning}. ${data.brand.tagline} Android apps, games and Chrome extensions whose core features run on the device, with no account required. ${liveApps.length + liveGames.length} Android releases on Google Play: ${liveApps.length} everyday tools and ${liveGames.length} puzzle games, plus ${data.extensions.length} Chrome extensions.
 
 ## Key facts
 

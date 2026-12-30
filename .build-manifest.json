@@ -1,13 +1,13 @@
 [
   {
     "path": "index.html",
-    "bytes": 20937,
-    "sha256": "ccdc768833d4fd0cf01cd5c2f03a41e750436b15ecceaac27d1d5aaceae1f2aa"
+    "bytes": 20931,
+    "sha256": "c6716ed3dc35b2e8cf62f6d4ca6bd5791bd7f0b658c71eb1647abe34f5671cda"
   },
   {
     "path": "apps/index.html",
-    "bytes": 20329,
-    "sha256": "14de1e204ea56ca238eb2987a4f8177a8479989c9e3f8da4b51f7a2f22a070f5"
+    "bytes": 22117,
+    "sha256": "126aa8482bc0fc2b1a54ee8e5d6dd3778321b92358c24e9a0cc0d38baec3ff67"
   },
   {
     "path": "games/index.html",
@@ -21,13 +21,13 @@
   },
   {
     "path": "support/index.html",
-    "bytes": 9877,
-    "sha256": "b69419dafe6f5e7c842850825bdb3855f91be198ea2b008bab1970f2bfd97c9c"
+    "bytes": 10070,
+    "sha256": "f5e64d4c6c275a0ded8d3c4895373138b6a1375f33acdd198b80902a1e6c1eba"
   },
   {
     "path": "data-deletion/index.html",
-    "bytes": 8761,
-    "sha256": "a51b86d98b8d93da72559e50cca6bec1aa33ed3cf1d9727de0b9fe853e0b3d40"
+    "bytes": 8977,
+    "sha256": "0b9ccf4a9cf963a280aaaeb72dc4daf5b7488100a25aec99a5107b1fe3a645af"
   },
   {
     "path": "contact/index.html",
@@ -75,6 +75,11 @@
     "sha256": "d202a1a2bf49940880e888a0550b8472e3270b96f3a7caeed8deeaa23f814f27"
   },
   {
+    "path": "apps/kuizku/index.html",
+    "bytes": 23925,
+    "sha256": "e962dd8f8b155e7686717eff8a7e9d58caf52fcc957e579ec21cdce29e8ac181"
+  },
+  {
     "path": "games/sudoku/index.html",
     "bytes": 18354,
     "sha256": "9ee8072c86ab2c049aa861f0f41da3a0923b521e585116eedd8da5080fc6b034"
@@ -106,8 +111,8 @@
   },
   {
     "path": "sitemap.xml",
-    "bytes": 3064,
-    "sha256": "38f0d30ba3a1a8ef6125eda6dc7b9a5f94159a7a7ea0af2e1fa67b92c7326d45"
+    "bytes": 3123,
+    "sha256": "fea7500e034f8629bc7e1b5e56f649d29aa221b4f403b341cb3c6ce0b06f3b39"
   },
   {
     "path": "robots.txt",
@@ -116,12 +121,12 @@
   },
   {
     "path": "llms.txt",
-    "bytes": 3748,
-    "sha256": "7edef9d6b433de62752b8b718312668c20216ffb23e15abfe04ecee25a8630ac"
+    "bytes": 3980,
+    "sha256": "e270eda1d3188cde829952ee4e0579a616f464fc263b094e1eb1e19ea7618f7c"
   },
   {
     "path": "llms-full.txt",
-    "bytes": 14700,
-    "sha256": "269d15e7aa4a0fa308aeeab48af28b5cfa96912f2b8551d35eee24925ceec98a"
+    "bytes": 17217,
+    "sha256": "d8a5b5c5e72f63cafe2c7c7bc8deb092db4812e5349ae3e0aaa199144c10145b"
   }
 ]
