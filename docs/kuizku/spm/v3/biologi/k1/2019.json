@@ -4,8 +4,136 @@
   "subjectCode": "biologi",
   "paperCode": "k1",
   "year": 2019,
-  "questionCount": 35,
+  "questionCount": 50,
   "questions": [
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-01",
+      "questionNo": 1,
+      "questionText": "Rajah 1 menunjukkan suatu struktur dalam satu daripada sistem dalam badan manusia.\n\nApakah sistem itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pencernaan"
+        },
+        {
+          "label": "B",
+          "text": "Limfa"
+        },
+        {
+          "label": "C",
+          "text": "Peredaran darah"
+        },
+        {
+          "label": "D",
+          "text": "Respirasi"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rajah menunjukkan vili pada dinding usus kecil, iaitu unjuran berbentuk jari yang melapisi permukaan dalam usus. Vili tergolong dalam sistem pencernaan dan tugasnya menambah luas permukaan untuk menyerap hasil pencernaan. Laktal di dalamnya hanya mengangkut lemak ke sistem limfa, tetapi organ itu sendiri ialah bahagian saluran pencernaan. Jawapan: A",
+      "explanations": {
+        "ms": "Rajah menunjukkan vili pada dinding usus kecil, iaitu unjuran berbentuk jari yang melapisi permukaan dalam usus. Vili tergolong dalam sistem pencernaan dan tugasnya menambah luas permukaan untuk menyerap hasil pencernaan. Laktal di dalamnya hanya mengangkut lemak ke sistem limfa, tetapi organ itu sendiri ialah bahagian saluran pencernaan. Jawapan: A",
+        "en": "The diagram shows a villus from the wall of the small intestine — a finger-like projection lining the inner surface of the gut. Villi belong to the digestive system and increase the surface area for absorbing the products of digestion. The lacteal inside only carries fat into the lymphatic system, but the organ itself is part of the digestive tract. Answer: A",
+        "zh": "图中是位于小肠壁的绒毛：一层像手指一样伸出的结构，覆盖着肠道内壁。绒毛属于消化系统，作用是扩大表面积来吸收已消化的养分。里面的乳糜管只负责把脂肪送进淋巴系统，但这个器官本身仍是消化道的一部分。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 1,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q01_f.webp",
+        "w": 254,
+        "h": 673,
+        "sha256": "d67517bf23d6aef99e62c3fb42c9d8e2a243829b76eff29a559a78ece82071b3",
+        "alt": {
+          "ms": "Rajah 1 — struktur sistem dalam badan manusia",
+          "en": "Figure 1 — a structure in a human body system"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-02",
+      "questionNo": 2,
+      "questionText": "Rajah 2 menunjukkan Paramecium sp. yang hidup di air tawar.\n\nApakah yang akan berlaku kepada Paramecium sp. itu jika struktur Y tidak berfungsi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meletus"
+        },
+        {
+          "label": "B",
+          "text": "Mengembang"
+        },
+        {
+          "label": "C",
+          "text": "Mengecut"
+        },
+        {
+          "label": "D",
+          "text": "Mengekalkan bentuknya"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Struktur Y ialah vakuol berdenyut. Ia mengepam keluar air yang masuk secara osmosis supaya kandungan air dalam sel kekal seimbang. Jika ia tidak berfungsi, air terus masuk ke dalam sel, sel mengembang sehingga membran plasmanya tidak dapat menahan lagi dan akhirnya meletus. Jawapan: A",
+      "explanations": {
+        "ms": "Struktur Y ialah vakuol berdenyut. Ia mengepam keluar air yang masuk secara osmosis supaya kandungan air dalam sel kekal seimbang. Jika ia tidak berfungsi, air terus masuk ke dalam sel, sel mengembang sehingga membran plasmanya tidak dapat menahan lagi dan akhirnya meletus. Jawapan: A",
+        "en": "Structure Y is the contractile vacuole. It pumps out the water that enters by osmosis so that the cell's water content stays balanced. If it stops working, water keeps entering, the cell swells until its plasma membrane can no longer hold it and it finally bursts. Answer: A",
+        "zh": "结构 Y 是伸缩泡，负责把渗透进来的水不断泵出，让细胞内的水分保持平衡。一旦它失效，水会继续进入细胞，细胞不断膨胀，直到细胞膜撑不住就爆裂。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 2,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q02_f.webp",
+        "w": 836,
+        "h": 471,
+        "sha256": "664f1cd540ad9fb7b2d78aac6c7020e3ea407b2d18527864aa546bc230540921",
+        "alt": {
+          "ms": "Rajah 2 — Paramecium sp. dengan struktur Y",
+          "en": "Figure 2 — Paramecium sp. with structure Y"
+        }
+      }
+    },
     {
       "canonicalQuestionId": "spm-biologi-k1-2019-03",
       "questionNo": 3,
@@ -166,6 +294,80 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2019-06",
+      "questionNo": 6,
+      "questionText": "Rajah 6 menunjukkan sejenis sel darah manusia.\n\nAntara struktur protein berikut, yang manakah boleh dijumpai dalam sel darah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sel yang dilukis ialah eritrosit. Hemoglobin di dalamnya terdiri daripada empat rantai polipeptida yang bergabung, iaitu struktur kuaterner — aras tertinggi struktur protein. Pilihan A ialah struktur primer, B struktur sekunder dan C struktur tertier kerana masing-masing hanya melibatkan satu rantai polipeptida. Jawapan: D",
+      "explanations": {
+        "ms": "Sel yang dilukis ialah eritrosit. Hemoglobin di dalamnya terdiri daripada empat rantai polipeptida yang bergabung, iaitu struktur kuaterner — aras tertinggi struktur protein. Pilihan A ialah struktur primer, B struktur sekunder dan C struktur tertier kerana masing-masing hanya melibatkan satu rantai polipeptida. Jawapan: D",
+        "en": "The cell drawn is an erythrocyte. Its haemoglobin is made of four polypeptide chains joined together, which is the quaternary structure — the highest level of protein structure. Option A is the primary structure, B the secondary structure and C the tertiary structure, because each of them involves only a single polypeptide chain. Answer: D",
+        "zh": "图中画的是红细胞。它里面的血红蛋白由四条多肽链组合而成，属于四级结构，也就是蛋白质结构里最高的一层。选项 A 是一级结构、B 是二级结构、C 是三级结构，它们都只涉及单独一条多肽链。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 6,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q06_f.webp",
+        "w": 659,
+        "h": 492,
+        "sha256": "e97fd6be85670a698ec6ba3d2766277342c9a4937b7adf8fe72d5be9182dd2e7",
+        "alt": {
+          "ms": "Rajah 6 — sejenis sel darah manusia",
+          "en": "Figure 6 — a type of human blood cell"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/biologi/k1/2019/q06_o.webp",
+        "w": 583,
+        "h": 1037,
+        "sha256": "472ee5e31c01ae7a44b5e652e78a143ed5a48cd4be8e7ab81555f887f2b292a7",
+        "alt": {
+          "ms": "Pilihan A hingga D — struktur protein",
+          "en": "Options A to D — protein structures"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2019-07",
       "questionNo": 7,
       "questionText": "Rajah 7 menunjukkan satu eksperimen untuk mengkaji tindak balas enzim pada suhu 37°C: larutan lipase ditambah ke dalam susu penuh krim di dalam tabung uji.\n\nApakah keputusan selepas 15 minit?",
@@ -269,6 +471,134 @@
         "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
         "questionNo": 8,
         "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-09",
+      "questionNo": 9,
+      "questionText": "Rajah 9 menunjukkan fasa R dalam pembahagian sel.\n\nApakah fasa seterusnya selepas fasa R?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anafasa I"
+        },
+        {
+          "label": "B",
+          "text": "Telofasa I"
+        },
+        {
+          "label": "C",
+          "text": "Profasa II"
+        },
+        {
+          "label": "D",
+          "text": "Telofasa II"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Fasa R menunjukkan dua sel anak yang sudah terbentuk, masing-masing dengan kromosom haploid di kutubnya — itulah telofasa I. Selepas telofasa I, meiosis menyambung dengan profasa II, iaitu fasa pertama bagi meiosis II, sebelum kromosom bergerak ke satah khatulistiwa. Jawapan: C",
+      "explanations": {
+        "ms": "Fasa R menunjukkan dua sel anak yang sudah terbentuk, masing-masing dengan kromosom haploid di kutubnya — itulah telofasa I. Selepas telofasa I, meiosis menyambung dengan profasa II, iaitu fasa pertama bagi meiosis II, sebelum kromosom bergerak ke satah khatulistiwa. Jawapan: C",
+        "en": "Phase R shows two daughter cells already formed, each holding haploid chromosomes at its pole — that is telophase I. After telophase I, meiosis continues with prophase II, the first phase of meiosis II, before the chromosomes line up on the equator. Answer: C",
+        "zh": "图中 R 阶段已经形成两个子细胞，各带单倍数的染色体聚在两端，这就是第一次减数分裂末期。进入这个末期之后，减数分裂会接着走第二次分裂的前期，染色体才重新排到赤道面。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 9,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q09_f.webp",
+        "w": 613,
+        "h": 616,
+        "sha256": "83b4b527b04b82050a272d289b44229f970eed7d059d02e51e5646003b7ed313",
+        "alt": {
+          "ms": "Rajah 9 — fasa R dalam pembahagian sel",
+          "en": "Figure 9 — R phase in cell division"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-10",
+      "questionNo": 10,
+      "questionText": "Antara rajah pembahagian sel berikut, yang manakah padanan betul dengan fasanya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Telofasa I berakhir dengan dua sel anak haploid, setiap satu mengandungi kromosom yang masih berdua kromatid — itulah keadaan yang dilukis pada D. A menunjukkan kromosom tunggal yang tidak sepadan dengan profasa II, B tidak memaparkan pasangan homolog untuk profasa I, dan C tidak menunjukkan kromosom berpasangan di satah khatulistiwa seperti yang sepatutnya pada metafasa I. Jawapan: D",
+      "explanations": {
+        "ms": "Telofasa I berakhir dengan dua sel anak haploid, setiap satu mengandungi kromosom yang masih berdua kromatid — itulah keadaan yang dilukis pada D. A menunjukkan kromosom tunggal yang tidak sepadan dengan profasa II, B tidak memaparkan pasangan homolog untuk profasa I, dan C tidak menunjukkan kromosom berpasangan di satah khatulistiwa seperti yang sepatutnya pada metafasa I. Jawapan: D",
+        "en": "Telophase I ends with two haploid daughter cells, each still holding chromosomes made of two chromatids — exactly what D draws. A shows single chromosomes that do not fit prophase II, B shows no homologous pairs for prophase I, and C does not put paired chromosomes on the equator as metaphase I requires. Answer: D",
+        "zh": "第一次减数分裂末期结束时，会形成两个单倍数的子细胞，每个细胞里的染色体仍由两条姐妹染色单体组成，D 画的就是这个状态。A 里的染色体形态不符合第二次分裂前期，B 没有同源染色体配对、不可能是第一次分裂前期，C 的染色体也没排在赤道面上，不像第一次分裂中期。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 10,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/biologi/k1/2019/q10_o.webp",
+        "w": 814,
+        "h": 1703,
+        "sha256": "430c871fcf144e74884952c798be1055947eab6c094ba5c0e58328d59d65c36c",
+        "alt": {
+          "ms": "Pilihan A hingga D — padanan rajah pembahagian sel dengan fasanya",
+          "en": "Options A to D — cell division diagrams matched with their phases"
+        }
       }
     },
     {
@@ -431,6 +761,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2019-14",
+      "questionNo": 14,
+      "questionText": "Rajah 10 menunjukkan organisma P, Q dan R.\n\nKelaskan organisma tersebut mengikut jenis nutrisi.",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Kemoautotrof | Q: Saprofitisme | R: Parasitisme"
+        },
+        {
+          "label": "B",
+          "text": "P: Kemoautotrof | Q: Holozoik | R: Parasitisme"
+        },
+        {
+          "label": "C",
+          "text": "P: Fotoautotrof | Q: Parasitisme | R: Saprofitisme"
+        },
+        {
+          "label": "D",
+          "text": "P: Fotoautotrof | Q: Saprofitisme | R: Holozoik"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "P ialah paku pakis epifit yang berfotosintesis, jadi fotoautotrof. Q ialah cendawan yang menyerap nutrient daripada bahan organik mati, jadi saprofitisme. R ialah periuk kera yang menangkap dan mencerna serangga, jadi nutrisinya holozoik. Jawapan: D",
+      "explanations": {
+        "ms": "P ialah paku pakis epifit yang berfotosintesis, jadi fotoautotrof. Q ialah cendawan yang menyerap nutrient daripada bahan organik mati, jadi saprofitisme. R ialah periuk kera yang menangkap dan mencerna serangga, jadi nutrisinya holozoik. Jawapan: D",
+        "en": "P is an epiphytic fern that photosynthesises, so it is a photoautotroph. Q is a mushroom that absorbs nutrients from dead organic matter, so it is saprophytic. R is a pitcher plant that traps and digests insects, so its nutrition is holozoic. Answer: D",
+        "zh": "P 是附生在树干上的蕨类，会进行光合作用，所以是光能自养。Q 是菇类，靠吸收已死有机物的养分，属于腐生。R 是猪笼草，会捕抓并消化昆虫，营养方式为全动物式。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 14,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q14_f.webp",
+        "w": 1026,
+        "h": 884,
+        "sha256": "1bab5dcf18042dbef7cc2e014c09bd1d88c98c6fbf4a8705f1e143db2d8afd6b",
+        "alt": {
+          "ms": "Rajah 10 — organisma P, Q dan R",
+          "en": "Figure 10 — organisms P, Q and R"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2019-15",
       "questionNo": 15,
       "questionText": "Jadual 1 menunjukkan keputusan yang diperoleh dalam eksperimen untuk menentukan nilai tenaga dalam kacang tanah.\n\nJadual 1 — Jisim kacang tanah (g): 0.7 | Isi padu air yang dipanaskan (ml): 15 | Peningkatan suhu air (°C): 55\n\n[Muatan haba tentu air = 4.2 J g⁻¹ °C⁻¹]\n\nHitungkan nilai tenaga dalam kacang tanah tersebut.",
@@ -587,6 +981,134 @@
         "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
         "questionNo": 17,
         "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-18",
+      "questionNo": 18,
+      "questionText": "Rajah 12 menunjukkan satu organel dalam sel tumbuhan.\n\nApakah kesan kerosakan struktur Q terhadap fungsi organel tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kepekatan gas karbon dioksida meningkat"
+        },
+        {
+          "label": "B",
+          "text": "Lebih banyak ion hidrogen dihasilkan"
+        },
+        {
+          "label": "C",
+          "text": "Lebih banyak molekul air dihasilkan"
+        },
+        {
+          "label": "D",
+          "text": "Tiada perubahan berlaku pada produk akhir"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Struktur Q ialah granum, tempat berlakunya tindak balas yang bergantung kepada cahaya. Jika granum rosak, ATP dan NADPH tidak dihasilkan, maka kitaran Calvin terhenti dan karbon dioksida tidak lagi ditukar kepada glukosa. Akibatnya kepekatan karbon dioksida dalam sel meningkat. Jawapan: A",
+      "explanations": {
+        "ms": "Struktur Q ialah granum, tempat berlakunya tindak balas yang bergantung kepada cahaya. Jika granum rosak, ATP dan NADPH tidak dihasilkan, maka kitaran Calvin terhenti dan karbon dioksida tidak lagi ditukar kepada glukosa. Akibatnya kepekatan karbon dioksida dalam sel meningkat. Jawapan: A",
+        "en": "Structure Q is the granum, where the light-dependent reaction happens. If the granum is damaged, ATP and NADPH are not produced, so the Calvin cycle stops and carbon dioxide is no longer converted into glucose. The carbon dioxide concentration inside the cell therefore increases. Answer: A",
+        "zh": "结构 Q 是基粒，光合作用的光反应就在这里进行。基粒受损后，ATP 和 NADPH 都产生不了，卡尔文循环随之停摆，二氧化碳无法再被转成葡萄糖，细胞内的二氧化碳浓度因此上升。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 18,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q18_f.webp",
+        "w": 725,
+        "h": 514,
+        "sha256": "324cb86b4d3a2bef1f98d6903a6cd035db5b81e03973748e274856272945c5bd",
+        "alt": {
+          "ms": "Rajah 12 — organel dalam sel tumbuhan dengan struktur Q",
+          "en": "Figure 12 — an organelle in a plant cell with structure Q"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-19",
+      "questionNo": 19,
+      "questionText": "Rajah 13 menunjukkan sejenis organisma.\n\nBagaimanakah organisma tersebut menerima bekalan oksigen yang mencukupi walaupun tidak mempunyai sistem respirasi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempunyai nisbah jumlah luas permukaan per isi padu yang kecil"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai nisbah jumlah luas permukaan per isi padu yang besar"
+        },
+        {
+          "label": "C",
+          "text": "Air tawar mengandungi kepekatan oksigen terlarut yang tinggi"
+        },
+        {
+          "label": "D",
+          "text": "Mempunyai membran plasma yang bersilia yang meningkatkan saiz organisma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Paramecium ialah organisma unisel yang kecil, jadi luas permukaan badannya besar berbanding isi padunya. Nisbah luas permukaan per isi padu yang besar membolehkan oksigen meresap masuk dengan cukup ke seluruh sitoplasma melalui membran plasma sahaja, tanpa perlu sistem respirasi. Jawapan: B",
+      "explanations": {
+        "ms": "Paramecium ialah organisma unisel yang kecil, jadi luas permukaan badannya besar berbanding isi padunya. Nisbah luas permukaan per isi padu yang besar membolehkan oksigen meresap masuk dengan cukup ke seluruh sitoplasma melalui membran plasma sahaja, tanpa perlu sistem respirasi. Jawapan: B",
+        "en": "Paramecium is a tiny single-celled organism, so its body surface area is large compared with its volume. A large surface-area-to-volume ratio lets oxygen diffuse in fast enough through the plasma membrane alone to supply the whole cytoplasm, without any respiratory system. Answer: B",
+        "zh": "草履虫是很小的单细胞生物，体表面积相对于体积来说很大。表面积与体积的比值大，氧气就能靠细胞膜扩散进整个细胞质，浓度足够供应，所以不需要呼吸系统。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 19,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q19_f.webp",
+        "w": 736,
+        "h": 526,
+        "sha256": "b790c77341c6a4bc39f195fe8e9e33ebc0d0a9dd3642ba789b4d2986d41e21bf",
+        "alt": {
+          "ms": "Rajah 13 — sejenis organisma dengan anak panah oksigen",
+          "en": "Figure 13 — a type of organism with oxygen arrows"
+        }
       }
     },
     {
@@ -855,6 +1377,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2019-25",
+      "questionNo": 25,
+      "questionText": "Rajah 17 menunjukkan suatu interaksi antara dua organisma.\n\nApakah jenis interaksi itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mutualisme"
+        },
+        {
+          "label": "B",
+          "text": "Parasitisme"
+        },
+        {
+          "label": "C",
+          "text": "Saprofitisme"
+        },
+        {
+          "label": "D",
+          "text": "Komensalisme"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Paku pakis yang tumbuh pada dahan pokok hanya mendapat tempat tinggal dan cahaya, tanpa menyerap nutrient daripada pokok perumah. Pokok perumah pula tidak mendapat apa-apa faedah dan tidak mengalami kerugian. Interaksi satu pihak untung dan satu pihak neutral ini dipanggil komensalisme. Jawapan: D",
+      "explanations": {
+        "ms": "Paku pakis yang tumbuh pada dahan pokok hanya mendapat tempat tinggal dan cahaya, tanpa menyerap nutrient daripada pokok perumah. Pokok perumah pula tidak mendapat apa-apa faedah dan tidak mengalami kerugian. Interaksi satu pihak untung dan satu pihak neutral ini dipanggil komensalisme. Jawapan: D",
+        "en": "The fern growing on the tree branch only gains a place to live and light; it takes no nutrient from the host tree. The host tree gains nothing and loses nothing either. An interaction where one side benefits and the other stays neutral is called commensalism. Answer: D",
+        "zh": "长在树枝上的蕨类只得到落脚的地方和阳光，并没有从宿主树吸取养分。宿主树既没有好处也没有损失。一方得利、另一方不受影响的这种关系就叫偏利共生。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 25,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q25_f.webp",
+        "w": 700,
+        "h": 765,
+        "sha256": "d240c96eb7bf13d1b7fb8a6b187c0f00155114f7b01767f1c0d458c4078c94eb",
+        "alt": {
+          "ms": "Rajah 17 — interaksi antara dua organisma",
+          "en": "Figure 17 — an interaction between two organisms"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2019-26",
       "questionNo": 26,
       "questionText": "Sekumpulan penyelidik telah menjalankan satu kajian untuk menganggar saiz populasi penyu belimbing yang mendatari Pantai Rantau Abang, Terengganu.\n\nData di bawah merupakan dapatan kajian ini.\n\nJadual — Tahun: 1985 | 2015. Bilangan penyu yang ditanda dalam tangkapan pertama: 15 | 5. Bilangan penyu dalam tangkapan kedua: 10 | 3. Bilangan penyu yang bertanda dalam tangkapan kedua: 3 | 1.\n\nApakah kesimpulan yang boleh dibuat daripada data yang ditunjukkan?",
@@ -905,6 +1491,80 @@
         "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
         "questionNo": 26,
         "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-27",
+      "questionNo": 27,
+      "questionText": "Rajah 18 menunjukkan graf kesan pencemaran sisa kumbahan di sepanjang sebatang sungai.\n\nAntara graf berikut, yang manakah menunjukkan aras keperluan oksigen biokimia (BOD) yang sepadan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "BOD mengukur oksigen yang digunakan oleh bakteria untuk menguraikan bahan organik dalam air. Kuantiti bakteria paling tinggi berhampiran titik pelepasan sisa kumbahan dan menurun ke hilir, jadi graf BOD mesti mengikut bentuk yang sama, iaitu tinggi dahulu kemudian menurun. Jawapan: A",
+      "explanations": {
+        "ms": "BOD mengukur oksigen yang digunakan oleh bakteria untuk menguraikan bahan organik dalam air. Kuantiti bakteria paling tinggi berhampiran titik pelepasan sisa kumbahan dan menurun ke hilir, jadi graf BOD mesti mengikut bentuk yang sama, iaitu tinggi dahulu kemudian menurun. Jawapan: A",
+        "en": "BOD measures the oxygen that bacteria use while breaking down organic matter in the water. The number of bacteria peaks near the sewage release point and falls downstream, so the BOD graph must follow the same shape: high at first, then dropping. Answer: A",
+        "zh": "BOD 量的是细菌分解水中有机物时消耗的氧气。细菌数量在污水排放点附近最高，往下游逐渐减少，所以 BOD 曲线必须跟着同样的走势：先高后低。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 27,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q27_f.webp",
+        "w": 1080,
+        "h": 806,
+        "sha256": "44901136b55643d60225d993d07c947d868cc7b0eb83ff47c9c28669a4f3e05b",
+        "alt": {
+          "ms": "Rajah 18 — graf kesan pencemaran sisa kumbahan di sepanjang sungai",
+          "en": "Figure 18 — graph of the effect of sewage pollution along a river"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/biologi/k1/2019/q27_o.webp",
+        "w": 1080,
+        "h": 2073,
+        "sha256": "e9bbe22d91779d6e660029d95111e653c7344f58bd3b31293a1d0ad729823201",
+        "alt": {
+          "ms": "Pilihan A hingga D — graf aras keperluan oksigen biokimia (BOD)",
+          "en": "Options A to D — graphs of the biochemical oxygen demand (BOD) level"
+        }
       }
     },
     {
@@ -1011,6 +1671,70 @@
         "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
         "questionNo": 29,
         "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-30",
+      "questionNo": 30,
+      "questionText": "Rajah 19 menunjukkan dua jenis sel darah.\n\nApakah sel P dan sel Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Limfosit | Q: Eritrosit"
+        },
+        {
+          "label": "B",
+          "text": "P: Eosinofil | Q: Eritrosit"
+        },
+        {
+          "label": "C",
+          "text": "P: Basofil | Q: Neutrofil"
+        },
+        {
+          "label": "D",
+          "text": "P: Neutrofil | Q: Limfosit"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sel P mempunyai nukleus berbilang lobus yang bercabang, ciri neutrofil. Sel Q mempunyai nukleus bulat besar yang memenuhi hampir seluruh sel, ciri limfosit. Eritrosit tidak bernukleus dan eosinofil mempunyai dua lobus dengan butiran, jadi pilihan lain tidak sepadan. Jawapan: D",
+      "explanations": {
+        "ms": "Sel P mempunyai nukleus berbilang lobus yang bercabang, ciri neutrofil. Sel Q mempunyai nukleus bulat besar yang memenuhi hampir seluruh sel, ciri limfosit. Eritrosit tidak bernukleus dan eosinofil mempunyai dua lobus dengan butiran, jadi pilihan lain tidak sepadan. Jawapan: D",
+        "en": "Cell P has a branched, many-lobed nucleus, which is the neutrophil. Cell Q has one large round nucleus filling almost the whole cell, which is the lymphocyte. Erythrocytes have no nucleus and eosinophils have two lobes with granules, so the other rows do not match. Answer: D",
+        "zh": "细胞 P 的细胞核分成多叶、形状分枝，是中性粒细胞的典型特征。细胞 Q 有一个又大又圆的细胞核，几乎占满整个细胞，是淋巴细胞。红细胞没有细胞核，嗜酸性粒细胞是双叶核并带颗粒，其余选项都不对。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 30,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q30_f.webp",
+        "w": 936,
+        "h": 582,
+        "sha256": "cb4826bb03ec9878d9e7d254d7d9ccd6d4f2c956322e3b7a7fcf8ccaeb5042ef",
+        "alt": {
+          "ms": "Rajah 19 — dua jenis sel darah P dan Q",
+          "en": "Figure 19 — two types of blood cells P and Q"
+        }
       }
     },
     {
@@ -1332,6 +2056,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2019-37",
+      "questionNo": 37,
+      "questionText": "Rajah 24 menunjukkan tisu epitelium yang terdapat pada tunas rasa lidah manusia.\n\nApakah peranan S?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengesan rangsangan luar"
+        },
+        {
+          "label": "B",
+          "text": "Menghantar impuls ke otak"
+        },
+        {
+          "label": "C",
+          "text": "Menghasilkan gerak balas"
+        },
+        {
+          "label": "D",
+          "text": "Menentukan rasa"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "S ialah tunas rasa, iaitu reseptor pada lidah. Reseptor bertugas mengesan rangsangan luar seperti bahan kimia dalam makanan lalu menukarkannya kepada impuls saraf. Impuls itu dihantar oleh neuron aferen ke otak, dan otak yang mentafsir serta menentukan rasa. Jawapan: A",
+      "explanations": {
+        "ms": "S ialah tunas rasa, iaitu reseptor pada lidah. Reseptor bertugas mengesan rangsangan luar seperti bahan kimia dalam makanan lalu menukarkannya kepada impuls saraf. Impuls itu dihantar oleh neuron aferen ke otak, dan otak yang mentafsir serta menentukan rasa. Jawapan: A",
+        "en": "S is a taste bud, a receptor on the tongue. A receptor detects an external stimulus such as the chemicals in food and converts it into a nerve impulse. The afferent neurone then carries that impulse to the brain, and the brain interprets it and decides the taste. Answer: A",
+        "zh": "S 是味蕾，也就是舌头上的感受器。感受器负责侦测外界的刺激，例如食物里的化学物质，再把它转成神经冲动。冲动由传入神经元送到大脑，由大脑解读并判断出味道。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 37,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q37_f.webp",
+        "w": 998,
+        "h": 905,
+        "sha256": "b04eb518f6ee502f1d76f20616ba0c89db3f4fb29d86b0bece5e6e850f2396fc",
+        "alt": {
+          "ms": "Rajah 24 — tisu epitelium pada tunas rasa lidah dengan struktur S",
+          "en": "Figure 24 — epithelial tissue at the human taste buds with structure S"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2019-38",
       "questionNo": 38,
       "questionText": "Rajah 25 menunjukkan penghantaran impuls saraf merentasi sinaps. Bahan Z meresap merentasi sinaps dan meneruskan impuls ke neuron postsinaptik.\n\nApakah bahan Z?",
@@ -1488,6 +2276,134 @@
         "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
         "questionNo": 40,
         "file": "2019 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-41",
+      "questionNo": 41,
+      "questionText": "Rajah 27 menunjukkan satu keratan rentas batang monokotiledon.\n\nAntara bahagian A, B, C dan D, yang manakah ialah berkas vaskular?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahagian A"
+        },
+        {
+          "label": "B",
+          "text": "Bahagian B"
+        },
+        {
+          "label": "C",
+          "text": "Bahagian C"
+        },
+        {
+          "label": "D",
+          "text": "Bahagian D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Berkas vaskular ialah satu unit yang mengandungi xilem dan floem bersama, dan itulah yang ditandakan oleh kurungan B pada berkas di tengah. A menunjuk kepada seludang sklerenkima di keliling berkas, C kepada tisu asas parenkima dan D kepada epidermis batang. Jawapan: B",
+      "explanations": {
+        "ms": "Berkas vaskular ialah satu unit yang mengandungi xilem dan floem bersama, dan itulah yang ditandakan oleh kurungan B pada berkas di tengah. A menunjuk kepada seludang sklerenkima di keliling berkas, C kepada tisu asas parenkima dan D kepada epidermis batang. Jawapan: B",
+        "en": "A vascular bundle is one unit holding xylem and phloem together, and that is what the bracket B marks on the bundle in the middle. A points to the sclerenchyma sheath around a bundle, C to the parenchyma ground tissue and D to the epidermis of the stem. Answer: B",
+        "zh": "维管束是木质部和韧皮部合在一起的单位，图中 B 的括号正好括住中间那一束。A 指着包在束外围的厚壁组织鞘，C 指向基本组织的薄壁细胞，D 指向茎的表皮。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 41,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q41_f.webp",
+        "w": 1005,
+        "h": 809,
+        "sha256": "4579dc62837d991e062bddb7ec3787cb8f4aed42d12764ce0e364c3af1b3f2fc",
+        "alt": {
+          "ms": "Rajah 27 — keratan rentas batang monokotiledon dengan bahagian A, B, C dan D",
+          "en": "Figure 27 — cross-section of a monocotyledon stem with parts A, B, C and D"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2019-42",
+      "questionNo": 42,
+      "questionText": "Rajah 28 menunjukkan satu aplikasi yang dikenali sebagai Pengesan Tempoh Haid di dalam telefon pintar seorang wanita pada bulan Januari 2017.\n\nAntara pernyataan berikut, yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Persenyawaan mungkin berlaku jika sperma terdapat dalam tiub Fallopio pada 30 Januari"
+        },
+        {
+          "label": "B",
+          "text": "Aras progesteron berkurang dari 21 hingga 24 Januari"
+        },
+        {
+          "label": "C",
+          "text": "Pengovulan seterusnya berlaku sekitar 14 Februari"
+        },
+        {
+          "label": "D",
+          "text": "Aras estrogen meningkat dari 12 hingga 16 Januari"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kalendar menandakan haid pada 25 hingga 29 Januari, jadi hari-hari sebelum itu ialah penghujung fasa luteal. Korpus luteum mula merosot, maka aras progesteron memang menurun dari 21 hingga 24 Januari. Persenyawaan pada 30 Januari tidak mungkin kerana masih haid, dan pengovulan seterusnya dijangka sekitar 7 Februari, bukan 14 Februari. Jawapan: B",
+      "explanations": {
+        "ms": "Kalendar menandakan haid pada 25 hingga 29 Januari, jadi hari-hari sebelum itu ialah penghujung fasa luteal. Korpus luteum mula merosot, maka aras progesteron memang menurun dari 21 hingga 24 Januari. Persenyawaan pada 30 Januari tidak mungkin kerana masih haid, dan pengovulan seterusnya dijangka sekitar 7 Februari, bukan 14 Februari. Jawapan: B",
+        "en": "The calendar marks menstruation on 25 to 29 January, so the days just before that are the end of the luteal phase. The corpus luteum degenerates, so progesterone really does fall from 21 to 24 January. Fertilisation on 30 January is impossible because the woman is still menstruating, and the next ovulation is expected around 7 February, not 14 February. Answer: B",
+        "zh": "日历标出的经期是 1 月 25 到 29 日，所以之前那几天正是黄体期末尾。黄体开始退化，孕酮从 1 月 21 日到 24 日确实在下降。1 月 30 日还在经期，不可能受精；下一次排卵大约在 2 月 7 日，而不是 14 日。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 42,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q42_f.webp",
+        "w": 913,
+        "h": 812,
+        "sha256": "417072e628189243f2e84d25cf1061aa699142553de1b8767926f7e48ae8ef40",
+        "alt": {
+          "ms": "Rajah 28 — kalendar aplikasi tempoh haid Januari 2017",
+          "en": "Figure 28 — menstrual period tracker calendar, January 2017"
+        }
       }
     },
     {
@@ -1703,6 +2619,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2019-47",
+      "questionNo": 47,
+      "questionText": "Rajah 30 menunjukkan satu peringkat dalam proses meiosis.\n\nAntara penyakit berikut, yang manakah boleh dikaitkan dengan keadaan yang berlaku semasa peringkat itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Albinisme"
+        },
+        {
+          "label": "B",
+          "text": "Talasemia"
+        },
+        {
+          "label": "C",
+          "text": "Sindrom Turner"
+        },
+        {
+          "label": "D",
+          "text": "Hemofilia"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rajah menunjukkan anafasa I, iaitu peringkat kromosom homolog berpisah ke kutub berlawanan. Jika pasangan homolog gagal berpisah, gamet akan menerima bilangan kromosom yang salah. Keadaan itu mengubah bilangan kromosom seks seperti pada sindrom Turner (45, XO), manakala albinisme, talasemia dan hemofilia berpunca daripada mutasi gen. Jawapan: C",
+      "explanations": {
+        "ms": "Rajah menunjukkan anafasa I, iaitu peringkat kromosom homolog berpisah ke kutub berlawanan. Jika pasangan homolog gagal berpisah, gamet akan menerima bilangan kromosom yang salah. Keadaan itu mengubah bilangan kromosom seks seperti pada sindrom Turner (45, XO), manakala albinisme, talasemia dan hemofilia berpunca daripada mutasi gen. Jawapan: C",
+        "en": "The diagram shows anaphase I, the stage where homologous chromosomes separate towards opposite poles. If a homologous pair fails to separate, the gamete receives the wrong number of chromosomes. That changes the number of sex chromosomes, as in Turner syndrome (45, XO), whereas albinism, thalassaemia and haemophilia come from gene mutations. Answer: C",
+        "zh": "图中是同源染色体分别移向两极的第一次分裂后期。如果同源染色体没有分开，配子就会拿到错误数量的染色体。染色体数目出错会造成性染色体异常，例如特纳综合征（45, XO）；白化病、地中海贫血和血友病则是基因突变造成的。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Biologi Kertas 1 (4551/1)",
+        "questionNo": 47,
+        "file": "2019 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2019/q47_f.webp",
+        "w": 755,
+        "h": 592,
+        "sha256": "6ed326df7ddb9b6fc2eb044b1401948435a59696990f7bf38411a6e3cc2568b5",
+        "alt": {
+          "ms": "Rajah 30 — satu peringkat dalam proses meiosis",
+          "en": "Figure 30 — a stage in the process of meiosis"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2019-48",
       "questionNo": 48,
       "questionText": "Penyakit pewarisan boleh diwarisi sama ada disebabkan oleh gen terangkai seks atau gen yang cacat.\n\nAntara contoh berikut, yang manakah betul bagi penyakit pewarisan yang disebabkan oleh gen yang cacat?\n\nI  Sindrom Down\nII  Sindrom Turner\nIII  Talasemia\nIV  Albinisme",
@@ -1862,31 +2842,15 @@
       }
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.76.0",
   "stemLanguages": [
     "ms"
   ],
   "answerBasis": "self_determined",
-  "omittedFigureQuestions": [
-    1,
-    2,
-    6,
-    9,
-    10,
-    14,
-    18,
-    19,
-    25,
-    27,
-    30,
-    37,
-    41,
-    42,
-    47
-  ],
-  "omittedNote": "Q1 (Rajah 1, vili usus kecil hanya lukisan tanpa label, sistem perlu dicam), Q2 (Rajah 2, Y ialah vakuol mengecut Paramecium sp. yang hanya ditunjuk anak panah), Q6 (semua empat pilihan jawapan ialah lukisan struktur protein), Q9 (Rajah 9, fasa pembahagian sel perlu dicam daripada susunan kromosom), Q10 (semua pilihan jawapan ialah lukisan pembahagian sel), Q14 (pilihan A-D tiada satu pun memadankan kombinasi nutrisi yang betul bagi P, Q dan R), Q18 (Rajah 12, struktur Q pada kloroplas hanya anak panah), Q19 (Rajah 13, organisma unisel perlu dicam daripada lukisan sebelum nisbah luas permukaan kepada isi padu boleh dinilai), Q25 (Rajah 17, paku pakis pada dahan pokok perlu dicam daripada lukisan), Q27 (semua pilihan jawapan ialah graf), Q30 (Rajah 19, dua jenis sel darah perlu dicam daripada lukisan), Q37 (Rajah 24, S ialah sel penerima tunas rasa; pilihan A dan D sama-sama boleh dipertahankan), Q41 (Rajah 27, berkas vaskular perlu dicam daripada keratan rentas batang), Q42 (Rajah 28 kalendar haid; pilihan B dan D sama-sama benar secara fisiologi), Q47 (Rajah 30, peringkat meiosis perlu dicam daripada lukisan dan tiada pilihan yang sepadan dengan penyakit yang dimaksudkan). For every one of these the answer depends on identifying or locating an unlabelled structure, organism or picture, the options are drawings themselves, or the printed options leave more than one defensible choice, so no faithful text form exists.",
-  "answerKeyNote": "Kunci jawapan bagi 2019 ditentukan sendiri daripada data tercetak kertas ini (answerBasis = self_determined), bukan skema rasmi Lembaga Peperiksaan. 35 soalan dalam pek ini semuanya disemak dua kali terhadap stem dan pilihan jawapan yang dicetak. The 2019 answers are self-determined from the printed data of the paper, not the official Lembaga Peperiksaan marking scheme.",
-  "verbatimSource": "2019 SPM Biologi Kertas 1 (4551/1), 48 halaman imbasan tanpa lapisan teks (dwibahasa; bahasa Inggeris di atas, baris Melayu condong di bawah — hanya baris Melayu diambil sebagai stem). 50 soalan bercetak, 35 soalan diambil. Stem Melayu ditranskrip secara manual daripada imej halaman 170 dpi. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 170 dpi page images.",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada. Kesemua 15 soalan yang dahulunya ditolak kerana bergantung pada rajah bercetak kini disertakan. / None. All 15 items previously dropped for depending on a printed diagram are now included. / 无。原先因依赖印刷图被剔除的 15 题现已全部收录。",
+  "answerKeyNote": "Kunci jawapan bagi 2019 ditentukan sendiri daripada data tercetak kertas ini (answerBasis = self_determined), bukan skema rasmi Lembaga Peperiksaan. Kesemua 50 soalan disemak dua kali terhadap stem, rajah dan pilihan jawapan yang dicetak. / The 2019 answers are self-determined from the printed data of the paper, not the official Lembaga Peperiksaan marking scheme; all 50 questions were checked twice against their printed stem, diagram and options. / 2019 答案依据卷面自行判定，非考试局官方评分方案；50 题均对照题干、图与选项复核两遍。",
+  "verbatimSource": "2019 SPM Biologi Kertas 1 (4551/1), 48 halaman imbasan tanpa lapisan teks (dwibahasa; bahasa Inggeris di atas, baris Melayu condong di bawah — hanya baris Melayu diambil sebagai stem). 50 soalan bercetak, 35 soalan diambil. Stem Melayu ditranskrip secara manual daripada imej halaman 170 dpi. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 170 dpi page images. 15 soalan bergambar ditranskrip daripada imbasan yang sama dan setiap stem disemak semula terhadap imej halaman sebelum diterima. / The 15 figure items were transcribed from the same page scans and each stem was re-checked against the page image. / 15 道图题转录自同一批整页扫描，每题题干都对照页面图复核后才收进。",
   "explanations": {
     "languages": [
       "ms",
@@ -1895,5 +2859,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Tiada kunci jawapan penerbit bagi 2019. Kesemua 35 jawapan ditentukan sendiri daripada data tercetak pada kertas ini (answerBasis = self_determined). No publisher answer key exists for 2019; every answer was determined from the printed data of this paper."
+  "answerKeySource": "Tiada kunci jawapan penerbit bagi 2019. Kesemua 50 jawapan ditentukan sendiri daripada data tercetak pada kertas ini (answerBasis = self_determined); 15 daripada soalan itu bergantung pada rajah dan jawapannya ditentukan daripada rajah asal yang disertakan. / No publisher answer key exists for 2019; all 50 answers were determined from the printed data of this paper (answerBasis = self_determined), and for the 15 diagram items the answer was worked out from the original printed diagram now shipped as the `figure` asset. / 2019 无出版方答案键，本卷 50 题全部依据卷面数据自行判定；其中 15 道图题的答案取自随卷附上的原图。",
+  "figureCount": 14,
+  "figureAssetCount": 17,
+  "figureNote": "14 soalan dalam pek ini membawa `figure` (potongan rajah asal, webp) dan 3 daripadanya juga membawa `optionsStrip` kerana keempat-empat pilihannya ialah lukisan bercetak. Pilihan jawapan kekal sebagai teks; teks stem kekal sebagai sandaran jika imej tidak dapat dimuat turun. / 14 items carry a `figure` crop and 3 of them also carry an `optionsStrip` because all four options are printed drawings; options stay textual and the stem text stays as the fallback. / 本卷 14 题带 `figure` 裁图，其中 3 题另带 `optionsStrip`（四个选项本身是印刷图）；选项仍为文字，题干文字作为取不到图时的兜底。"
 }

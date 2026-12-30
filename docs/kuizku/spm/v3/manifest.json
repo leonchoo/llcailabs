@@ -167,9 +167,9 @@
     },
     {
       "path": "biologi/k1/2019.json",
-      "bytes": 103795,
-      "sha256": "96f616b8e2a47a40dcfb2be7a89a12da4d888d6b70349b7bff0fbb3df0693019",
-      "questionCount": 35
+      "bytes": 148827,
+      "sha256": "538a5229b3e12938d9a2ada659fa7db83ed5a7ea7cea2cf48175d98bc545d647",
+      "questionCount": 50
     },
     {
       "path": "biologi/k1/2023.json",
@@ -185,9 +185,9 @@
     },
     {
       "path": "biologi/k1/2024.json",
-      "bytes": 73790,
-      "sha256": "66e07c00b776b8ee66502bce0f55e3f35df9722511560b67132d2e6fff937d33",
-      "questionCount": 28
+      "bytes": 109973,
+      "sha256": "ea3844f592b3e13e0a3f3ee810efd92cf217721541083df94ac78ab9876d906e",
+      "questionCount": 40
     },
     {
       "path": "biologi/k1/2016.json",
@@ -402,7 +402,7 @@
   ],
   "index": {
     "path": "index.json",
-    "bytes": 33732,
-    "sha256": "4effa272402a4f8778650ab58ea7f8d796888dca9fb91eb72b5b028834329f79"
+    "bytes": 33799,
+    "sha256": "8aadbbd42c17cfbd2a57693f5035b66ccce5bcb756f7b23a8af47cabb80eb1b4"
   }
 }

@@ -4,7 +4,7 @@
   "subjectCode": "biologi",
   "paperCode": "k1",
   "year": 2024,
-  "questionCount": 28,
+  "questionCount": 40,
   "questions": [
     {
       "canonicalQuestionId": "spm-biologi-k1-2024-01",
@@ -60,6 +60,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2024-02",
+      "questionNo": 2,
+      "questionText": "Rajah 1 menunjukkan satu komponen sel.\n\nApakah fungsi utama komponen tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mensintesis protein"
+        },
+        {
+          "label": "B",
+          "text": "Tapak pengoksidaan piruvat"
+        },
+        {
+          "label": "C",
+          "text": "Tapak berlakunya fotosintesis"
+        },
+        {
+          "label": "D",
+          "text": "Menghidrolisis molekul kompleks"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rajah menunjukkan mitokondrion, organel bujur yang mengandungi krista di bahagian dalamnya. Mitokondrion ialah tapak pengoksidaan piruvat dalam respirasi aerob, dan di sinilah sebahagian besar ATP dibebaskan. Sintesis protein berlaku di ribosom, fotosintesis di kloroplas dan hidrolisis molekul kompleks di lisosom. Jawapan: B",
+      "explanations": {
+        "ms": "Rajah menunjukkan mitokondrion, organel bujur yang mengandungi krista di bahagian dalamnya. Mitokondrion ialah tapak pengoksidaan piruvat dalam respirasi aerob, dan di sinilah sebahagian besar ATP dibebaskan. Sintesis protein berlaku di ribosom, fotosintesis di kloroplas dan hidrolisis molekul kompleks di lisosom. Jawapan: B",
+        "en": "The diagram shows a mitochondrion, an oval organelle with cristae inside. The mitochondrion is the site of pyruvate oxidation in aerobic respiration, and most of the ATP is released there. Protein synthesis happens on ribosomes, photosynthesis in chloroplasts and the hydrolysis of complex molecules in lysosomes. Answer: B",
+        "zh": "图中是粒线体，一个椭圆形、内部有嵴的胞器。有氧呼吸里丙酮酸的氧化就在粒线体进行，大部分 ATP 也在这里释放。蛋白质合成在核糖体、光合作用在叶绿体、复杂分子水解在溶酶体。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 2,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q02_f.webp",
+        "w": 220,
+        "h": 303,
+        "sha256": "5a041c7ff5e2b9bf90ed09f5fc288568f8b3e6595139bd527ecb7f97637babc6",
+        "alt": {
+          "ms": "Rajah 1 — satu komponen sel",
+          "en": "Figure 1 — a cell component"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2024-03",
       "questionNo": 3,
       "questionText": "Rajah 2 menunjukkan satu carta bar bagi satu eksperimen yang dilukis oleh seorang murid.\n\nRajah 2: carta bar — tajuk: “Jenis aktiviti fizikal melawan kadar denyutan nadi”; paksi menegak: Kadar denyutan nadi (bilangan nadi per minit), skala 0-200; paksi mendatar: Jenis aktiviti fizikal (Berjalan, Berlari, Berehat).\n\nAntara yang berikut, aspek manakah yang merupakan satu kesilapan pada carta bar tersebut?",
@@ -110,6 +174,70 @@
         "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
         "questionNo": 3,
         "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-04",
+      "questionNo": 4,
+      "questionText": "Rajah 3 menunjukkan satu sel tumbuhan.\n\nAntara yang berikut, yang manakah merupakan penyesuaian pada komponen terhadap fungsi sel itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mempunyai banyak ribosom"
+        },
+        {
+          "label": "B",
+          "text": "Mempunyai banyak kloroplas"
+        },
+        {
+          "label": "C",
+          "text": "Mempunyai banyak mitokondria"
+        },
+        {
+          "label": "D",
+          "text": "Mempunyai banyak jasad Golgi"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sel yang dilukis ialah sel rerambut akar, iaitu sel tumbuhan yang berunjur panjang untuk menyerap air dan ion mineral dari tanah. Ion mineral diserap secara pengangkutan aktif, jadi sel ini memerlukan banyak mitokondria untuk membebaskan tenaga bagi proses tersebut. Jawapan: C",
+      "explanations": {
+        "ms": "Sel yang dilukis ialah sel rerambut akar, iaitu sel tumbuhan yang berunjur panjang untuk menyerap air dan ion mineral dari tanah. Ion mineral diserap secara pengangkutan aktif, jadi sel ini memerlukan banyak mitokondria untuk membebaskan tenaga bagi proses tersebut. Jawapan: C",
+        "en": "The cell drawn is a root hair cell: a plant cell with a long projection that absorbs water and mineral ions from the soil. Mineral ions are taken up by active transport, so this cell needs many mitochondria to release the energy that process requires. Answer: C",
+        "zh": "图中画的是根毛细胞，一种伸出长条突起、专门从土壤吸收水和矿物离子的植物细胞。矿物离子靠主动运输吸收，需要消耗能量，所以这种细胞里粒线体特别多。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 4,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q04_f.webp",
+        "w": 374,
+        "h": 394,
+        "sha256": "bf82b64a9679bb1f6429b37c4e1a460fa1e85fb3d6a5be4b1e4604b9c307c7fe",
+        "alt": {
+          "ms": "Rajah 3 — satu sel tumbuhan",
+          "en": "Figure 3 — a plant cell"
+        }
       }
     },
     {
@@ -537,6 +665,80 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2024-13",
+      "questionNo": 13,
+      "questionText": "Rajah 8 menunjukkan Pinggan Sihat Malaysia.\n\nAntara yang berikut, sampel makanan manakah yang mewakili P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pinggan Sihat Malaysia membahagikan pinggan kepada separuh untuk buah-buahan dan sayur-sayuran, suku untuk karbohidrat dan suku untuk protein. Bahagian P terletak dalam bahagian separuh pinggan, jadi sampel yang mewakilinya ialah sayur dan buah, iaitu lobak merah dan tembikai. Roti dengan telur serta nasi dengan ayam mewakili gabungan karbohidrat dan protein. Jawapan: D",
+      "explanations": {
+        "ms": "Pinggan Sihat Malaysia membahagikan pinggan kepada separuh untuk buah-buahan dan sayur-sayuran, suku untuk karbohidrat dan suku untuk protein. Bahagian P terletak dalam bahagian separuh pinggan, jadi sampel yang mewakilinya ialah sayur dan buah, iaitu lobak merah dan tembikai. Roti dengan telur serta nasi dengan ayam mewakili gabungan karbohidrat dan protein. Jawapan: D",
+        "en": "Pinggan Sihat Malaysia splits the plate into half for fruits and vegetables, a quarter for carbohydrate and a quarter for protein. Section P sits in the half-plate part, so the sample that represents it is a vegetable plus a fruit, which is the carrot and the watermelon. Bread with egg and rice with chicken represent carbohydrate plus protein instead. Answer: D",
+        "zh": "马来西亚健康餐盘把盘子分成两半：一半是水果和蔬菜，四分之一是碳水化合物，四分之一是蛋白质。P 落在那一半的区域，所以代表的样本应该是蔬菜加水果，也就是红萝卜和西瓜。面包配蛋、白饭配鸡肉则属于碳水加蛋白质的组合。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 13,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q13_f.webp",
+        "w": 526,
+        "h": 616,
+        "sha256": "d95a7a239a955cea59fa96e6923c7c83419c9c3dd0dbdc69b19af466f181ee13",
+        "alt": {
+          "ms": "Rajah 8 — Pinggan Sihat Malaysia",
+          "en": "Figure 8 — Pinggan Sihat Malaysia (healthy plate)"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/biologi/k1/2024/q13_o.webp",
+        "w": 549,
+        "h": 746,
+        "sha256": "c6b47fcc9074d8c501ad26991035f37960d1a5cf7025a39c2d3f356e1daebd53",
+        "alt": {
+          "ms": "Pilihan A hingga D — sampel makanan",
+          "en": "Options A to D — food samples"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2024-14",
       "questionNo": 14,
       "questionText": "Seorang remaja perempuan mula menunjukkan sikap taksub untuk mengawal berat badan. Walaupun begitu, dia masih mengambil makanan dengan banyak dan memuntahkan makanan yang dimakan itu.\n\nApakah masalah kesihatan yang dialami oleh remaja tersebut dan rawatan awal yang terbaik untuk menanganinya?",
@@ -587,6 +789,70 @@
         "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
         "questionNo": 14,
         "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-15",
+      "questionNo": 15,
+      "questionText": "Rajah 9 menunjukkan suatu sistem bagi manusia.\n\nAntara yang berikut, yang manakah menyebabkan pembengkakan pada X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sel fagosit berkumpul di kawasan jangkitan"
+        },
+        {
+          "label": "B",
+          "text": "Kapilari darah mengembang untuk aliran darah yang lebih banyak"
+        },
+        {
+          "label": "C",
+          "text": "Sel limfosit berkumpul untuk memusnahkan antigen dan bendasing"
+        },
+        {
+          "label": "D",
+          "text": "Mikroorganisma dan toksin berkumpul yang menyebabkan jangkitan"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "X ialah nodus limfa dalam sistem limfa. Apabila jangkitan berlaku, limfosit berkumpul di nodus itu untuk memusnahkan antigen dan bendasing yang dibawa oleh limfa. Pengumpulan sel-sel ini yang menyebabkan nodus limfa membengkak dan terasa sakit. Jawapan: C",
+      "explanations": {
+        "ms": "X ialah nodus limfa dalam sistem limfa. Apabila jangkitan berlaku, limfosit berkumpul di nodus itu untuk memusnahkan antigen dan bendasing yang dibawa oleh limfa. Pengumpulan sel-sel ini yang menyebabkan nodus limfa membengkak dan terasa sakit. Jawapan: C",
+        "en": "X is a lymph node in the lymphatic system. When an infection occurs, lymphocytes gather in that node to destroy the antigens and foreign particles carried by the lymph. It is this build-up of cells that makes the lymph node swell and feel tender. Answer: C",
+        "zh": "X 是淋巴系统里的淋巴结。身体出现感染时，淋巴细胞会聚集到这个淋巴结里，消灭淋巴带来的抗原和外来物质。正是这些细胞的累积让淋巴结肿大、按下去会痛。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 15,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q15_f.webp",
+        "w": 535,
+        "h": 634,
+        "sha256": "8ed4976384163ae0ea70685d4df02a793548c20eae7ba2f5f0e3164f4aff96a4",
+        "alt": {
+          "ms": "Rajah 9 — satu sistem badan manusia dengan X",
+          "en": "Figure 9 — a system of the human body with X"
+        }
       }
     },
     {
@@ -802,6 +1068,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2024-20",
+      "questionNo": 20,
+      "questionText": "Rajah 11 menunjukkan keadaan tulang yang tidak normal akibat sejenis penyakit.\n\nApakah penyakit tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rikets"
+        },
+        {
+          "label": "B",
+          "text": "Artritis"
+        },
+        {
+          "label": "C",
+          "text": "Skoliosis"
+        },
+        {
+          "label": "D",
+          "text": "Osteoporosis"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tulang kaki yang melengkung keluar seperti busur pada kanak-kanak ialah tanda rikets. Rikets berlaku apabila vitamin D atau kalsium kurang, jadi tulang menjadi lembut dan melengkung semasa menanggung berat badan. Osteoporosis menipiskan tulang orang tua, artritis menjejaskan sendi dan skoliosis melengkungkan tulang belakang. Jawapan: A",
+      "explanations": {
+        "ms": "Tulang kaki yang melengkung keluar seperti busur pada kanak-kanak ialah tanda rikets. Rikets berlaku apabila vitamin D atau kalsium kurang, jadi tulang menjadi lembut dan melengkung semasa menanggung berat badan. Osteoporosis menipiskan tulang orang tua, artritis menjejaskan sendi dan skoliosis melengkungkan tulang belakang. Jawapan: A",
+        "en": "Leg bones that bow outwards in a child are the sign of rickets. Rickets happens when vitamin D or calcium is lacking, so the bones stay soft and bend under body weight. Osteoporosis thins the bones of older people, arthritis affects the joints and scoliosis curves the spine. Answer: A",
+        "zh": "小孩的腿骨向外弯成弓形，就是佝偻病的典型表现。佝偻病是因为缺乏维生素 D 或钙，骨头太软，承受体重时就被压弯。骨质疏松是老年人骨密度变薄，关节炎影响关节，脊柱侧弯则是脊椎弯曲。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 20,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q20_f.webp",
+        "w": 225,
+        "h": 623,
+        "sha256": "5696e2262a283d828314352d4824a852239c72e4d3ee4b7b203a477e9726d9f3",
+        "alt": {
+          "ms": "Rajah 11 — keadaan tulang yang tidak normal",
+          "en": "Figure 11 — abnormal condition of bones"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2024-21",
       "questionNo": 21,
       "questionText": "Sendi X membenarkan pergerakan berbentuk putaran dalam semua arah.\n\nApakah contoh bagi sendi X?",
@@ -908,6 +1238,272 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-biologi-k1-2024-23",
+      "questionNo": 23,
+      "questionText": "Rajah 12 menunjukkan lengkung pertumbuhan dalam manusia.\n\nAntara A, B, C dan D, fasa manakah berlakunya proses pembahagian sel dan pemanjangan sel yang paling aktif?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fasa A"
+        },
+        {
+          "label": "B",
+          "text": "Fasa B"
+        },
+        {
+          "label": "C",
+          "text": "Fasa C"
+        },
+        {
+          "label": "D",
+          "text": "Fasa D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Fasa A ialah bahagian awal lengkung pertumbuhan, iaitu peringkat bayi dan kanak-kanak. Pada peringkat ini kadar pertumbuhan paling tinggi kerana pembahagian sel dan pemanjangan sel berjalan paling aktif. Fasa B, C dan D menunjukkan kadar pertumbuhan yang makin perlahan atau mendatar apabila manusia menghampiri usia dewasa. Jawapan: A",
+      "explanations": {
+        "ms": "Fasa A ialah bahagian awal lengkung pertumbuhan, iaitu peringkat bayi dan kanak-kanak. Pada peringkat ini kadar pertumbuhan paling tinggi kerana pembahagian sel dan pemanjangan sel berjalan paling aktif. Fasa B, C dan D menunjukkan kadar pertumbuhan yang makin perlahan atau mendatar apabila manusia menghampiri usia dewasa. Jawapan: A",
+        "en": "Phase A is the early part of the growth curve, the infant and childhood stage. Growth is fastest here because cell division and cell elongation are most active. Phases B, C and D show the growth rate slowing down or levelling off as the person approaches adulthood. Answer: A",
+        "zh": "A 段是生长曲线的前段，也就是婴儿和儿童时期。这个阶段长得最快，因为细胞分裂和细胞伸长最活跃。B、C、D 段则显示生长速度逐渐放缓甚至趋于平缓，人接近成年。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 23,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q23_f.webp",
+        "w": 614,
+        "h": 506,
+        "sha256": "758afff898c70fb4f353d84fa0024b2b297ee19684c063d5889efa61d1ce152b",
+        "alt": {
+          "ms": "Rajah 12 — lengkung pertumbuhan manusia dengan fasa A, B, C dan D",
+          "en": "Figure 12 — human growth curve with phases A, B, C and D"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-24",
+      "questionNo": 24,
+      "questionText": "Rajah 13(a) dan Rajah 13(b) menunjukkan pertumbuhan dua struktur akar.\n\nAntara yang berikut, kekurangan struktur dan kesan manakah yang betul menjelaskan keadaan di Rajah 13(b)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kekurangan struktur: Vakuol | Kesan: Pemanjangan akar tidak berlaku"
+        },
+        {
+          "label": "B",
+          "text": "Kekurangan struktur: Lignin | Kesan: Kehilangan air yang banyak"
+        },
+        {
+          "label": "C",
+          "text": "Kekurangan struktur: Tuber | Kesan: Kekurangan simpanan makanan"
+        },
+        {
+          "label": "D",
+          "text": "Kekurangan struktur: Jidal akar | Kesan: Kerosakan akar pokok"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rajah 13(b) menunjukkan hujung akar yang tidak lagi mempunyai jidal akar, iaitu penutup yang melindungi meristem apeks semasa akar menembusi tanah. Tanpa jidal akar, sel meristem di hujung terdedah kepada kerosakan dan pertumbuhan akar terganggu, maka rerambut akar tidak terbentuk dengan normal. Jawapan: D",
+      "explanations": {
+        "ms": "Rajah 13(b) menunjukkan hujung akar yang tidak lagi mempunyai jidal akar, iaitu penutup yang melindungi meristem apeks semasa akar menembusi tanah. Tanpa jidal akar, sel meristem di hujung terdedah kepada kerosakan dan pertumbuhan akar terganggu, maka rerambut akar tidak terbentuk dengan normal. Jawapan: D",
+        "en": "Diagram 13(b) shows a root tip that no longer has a root cap, the cover that protects the apical meristem as the root pushes through the soil. Without the root cap the meristem at the tip is exposed to damage and root growth is disturbed, so the root hairs do not form normally. Answer: D",
+        "zh": "图 13(b) 的根尖少了根冠——根冠本来是根往土里钻时保护分生区的罩子。少了根冠，根尖分生细胞容易被磨损，根的伸长受到干扰，根毛也就长不正常。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 24,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q24_f.webp",
+        "w": 666,
+        "h": 372,
+        "sha256": "df48ffeb1945590c77132dc518f6458e7010e89ba509a890a59578bfa2859b88",
+        "alt": {
+          "ms": "Rajah 13 (a) dan 13 (b) — pertumbuhan dua struktur akar",
+          "en": "Figure 13 (a) and 13 (b) — growth of two root structures"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-25",
+      "questionNo": 25,
+      "questionText": "Rajah 14 menunjukkan pemerhatian bagi suatu eksperimen dengan menggunakan kromatografi kertas.\n\nAntara A, B, C dan D, struktur manakah yang mengandungi pigmen W?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pigmen W ialah klorofil yang terpisah dalam kromatografi kertas. Di dalam kloroplas, klorofil terletak pada membran tilakoid yang bertindan membentuk granum, iaitu struktur B. A ialah stroma, C ialah DNA kloroplas dan D ialah membran luar kloroplas. Jawapan: B",
+      "explanations": {
+        "ms": "Pigmen W ialah klorofil yang terpisah dalam kromatografi kertas. Di dalam kloroplas, klorofil terletak pada membran tilakoid yang bertindan membentuk granum, iaitu struktur B. A ialah stroma, C ialah DNA kloroplas dan D ialah membran luar kloroplas. Jawapan: B",
+        "en": "Pigment W is chlorophyll, separated out by paper chromatography. Inside a chloroplast chlorophyll sits on the stacked thylakoid membranes that make up the granum, which is structure B. A is the stroma, C is chloroplast DNA and D is the outer membrane. Answer: B",
+        "zh": "色素 W 是叶绿素，靠纸层析把它分出来。叶绿素在叶绿体里位于一层层叠起来的类囊体膜上，也就是基粒，图中标作 B。A 是基质，C 是叶绿体 DNA，D 是外层膜。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 25,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q25_f.webp",
+        "w": 660,
+        "h": 419,
+        "sha256": "0cd6897ab6241e2f27dd8eefc9ccada4a89477655c84e13a5accb98d738e2f82",
+        "alt": {
+          "ms": "Rajah 14 — pemerhatian kromatografi kertas",
+          "en": "Figure 14 — an observation using paper chromatography"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/biologi/k1/2024/q25_o.webp",
+        "w": 660,
+        "h": 286,
+        "sha256": "8240d43529e5645e1fddf799daf6caee11d93ef385eca17d77834431f20fa155",
+        "alt": {
+          "ms": "Pilihan A hingga D — struktur yang mungkin mengandungi pigmen W",
+          "en": "Options A to D — structures that may contain pigment W"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-26",
+      "questionNo": 26,
+      "questionText": "Rajah 15 menunjukkan suatu proses yang berlaku pada daun pada waktu awal pagi.\n\nApakah kesan sekiranya proses tersebut tidak berlaku?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suhu optimum tumbuhan tidak dapat dikekalkan"
+        },
+        {
+          "label": "B",
+          "text": "Penyingkiran garam mineral secara berlebihan"
+        },
+        {
+          "label": "C",
+          "text": "Tekanan akar pada tumbuhan terjejas"
+        },
+        {
+          "label": "D",
+          "text": "Tekanan segah tumbuhan menurun"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rajah menunjukkan gutasi, iaitu titisan air di tepi daun pada awal pagi ketika udara lembap dan transpirasi rendah. Air ditolak keluar oleh tekanan akar melalui stoma. Jika gutasi tidak berlaku, bermakna tekanan akar tidak dapat menolak air ke atas, jadi tekanan akar pada tumbuhan terjejas. Jawapan: C",
+      "explanations": {
+        "ms": "Rajah menunjukkan gutasi, iaitu titisan air di tepi daun pada awal pagi ketika udara lembap dan transpirasi rendah. Air ditolak keluar oleh tekanan akar melalui stoma. Jika gutasi tidak berlaku, bermakna tekanan akar tidak dapat menolak air ke atas, jadi tekanan akar pada tumbuhan terjejas. Jawapan: C",
+        "en": "The diagram shows guttation: water droplets at the leaf edge early in the morning, when the air is humid and transpiration is low. Root pressure pushes the water out through the stomata. If guttation does not happen, root pressure is not pushing water up properly, so root pressure in the plant is affected. Answer: C",
+        "zh": "图里的是吐水现象：清晨空气潮湿、蒸腾弱的时候，叶缘会挂出水珠。这是根压把水从气孔推出来的结果。如果不再吐水，说明根压推不动水往上走，根压出了问题。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 26,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q26_f.webp",
+        "w": 647,
+        "h": 436,
+        "sha256": "9e4a6662bec887e90a559487bf36dc7bec13ce779d1990b7736b92b8c14a05eb",
+        "alt": {
+          "ms": "Rajah 15 — satu proses pada daun awal pagi",
+          "en": "Figure 15 — a process on a leaf early in the morning"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-biologi-k1-2024-27",
       "questionNo": 27,
       "questionText": "Seorang petani ingin meracuni rumpai di kebun buah-buahannya.\n\nAntara yang berikut, hormon manakah yang boleh digunakan oleh petani tersebut?",
@@ -1011,6 +1607,134 @@
         "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
         "questionNo": 28,
         "file": "2024 SPM Biologi K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-29",
+      "questionNo": 29,
+      "questionText": "Rajah 16 menunjukkan suatu pundi embrio.\n\nAntara A, B, C dan D, yang manakah menunjukkan sel sinergid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Struktur A"
+        },
+        {
+          "label": "B",
+          "text": "Struktur B"
+        },
+        {
+          "label": "C",
+          "text": "Struktur C"
+        },
+        {
+          "label": "D",
+          "text": "Struktur D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam pundi embrio, sel sinergid ialah dua sel yang mengapit sel telur di hujung mikropil. Pada rajah, D menunjuk kepada pasangan sel tersebut. A ialah sel antipodal di hujung kalaza, B ialah dua nukleus polar di tengah dan C ialah sel telur. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam pundi embrio, sel sinergid ialah dua sel yang mengapit sel telur di hujung mikropil. Pada rajah, D menunjuk kepada pasangan sel tersebut. A ialah sel antipodal di hujung kalaza, B ialah dua nukleus polar di tengah dan C ialah sel telur. Jawapan: D",
+        "en": "In an embryo sac the synergids are the two cells flanking the egg cell at the micropylar end. In this diagram D points to that pair of cells. A marks the antipodal cells at the chalazal end, B the two polar nuclei in the centre and C the egg cell. Answer: D",
+        "zh": "胚囊里的助细胞是紧挨着卵细胞、在珠孔端的两枚细胞。图中 D 指的就是这一对。A 是合点端的反足细胞，B 是中央的两个极核，C 是卵细胞。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 29,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q29_f.webp",
+        "w": 435,
+        "h": 525,
+        "sha256": "6f79774058fbcc1aa7df29e900d7ecd225360fd837b9518e02c918cd22fa85d2",
+        "alt": {
+          "ms": "Rajah 16 — satu pundi embrio dengan A, B, C dan D",
+          "en": "Figure 16 — an embryo sac with A, B, C and D"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-30",
+      "questionNo": 30,
+      "questionText": "Rajah 17 menunjukkan keratan rentas bunga.\n\nApakah hasil perubahan bagi X, Y dan Z selepas persenyawaan ganda dua?",
+      "options": [
+        {
+          "label": "A",
+          "text": "X: Parut | Y: Biji benih | Z: Buah"
+        },
+        {
+          "label": "B",
+          "text": "X: Parut | Y: Buah | Z: Biji benih"
+        },
+        {
+          "label": "C",
+          "text": "X: Biji benih | Y: Parut | Z: Buah"
+        },
+        {
+          "label": "D",
+          "text": "X: Buah | Y: Parut | Z: Biji benih"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Selepas persenyawaan ganda dua, stigma dan stilus (X) kering lalu gugur dan meninggalkan parut pada bunga. Ovari (Y) membesar dan berkembang menjadi buah, manakala ovul (Z) di dalamnya berkembang menjadi biji benih. Jawapan: B",
+      "explanations": {
+        "ms": "Selepas persenyawaan ganda dua, stigma dan stilus (X) kering lalu gugur dan meninggalkan parut pada bunga. Ovari (Y) membesar dan berkembang menjadi buah, manakala ovul (Z) di dalamnya berkembang menjadi biji benih. Jawapan: B",
+        "en": "After double fertilisation the stigma and style (X) dry up and drop off, leaving a scar on the flower. The ovary (Y) enlarges and develops into the fruit, while the ovules inside it (Z) develop into seeds. Answer: B",
+        "zh": "双受精之后，柱头和花柱（X）会干枯、掉落，在花朵上留下一个疤痕。子房（Y）会膨大并发育成果实，子房里原本的胚珠（Z）则发育成种子。所以 X 是疤、Y 是果实、Z 是种子。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 30,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q30_f.webp",
+        "w": 659,
+        "h": 509,
+        "sha256": "a7055ec588c10a1f85097d8707b3706dd3dd03e60bfda6c4fddcb6952c967e96",
+        "alt": {
+          "ms": "Rajah 17 — keratan rentas bunga dengan X, Y dan Z",
+          "en": "Figure 17 — cross-section of a flower with X, Y and Z"
+        }
       }
     },
     {
@@ -1489,27 +2213,78 @@
         "questionNo": 39,
         "file": "2024 SPM Biologi K1.pdf"
       }
+    },
+    {
+      "canonicalQuestionId": "spm-biologi-k1-2024-40",
+      "questionNo": 40,
+      "questionText": "Rajah 22 menunjukkan satu aplikasi bioteknologi.\n\nApakah isu kesihatan yang dapat dirawat dengan menggunakan aplikasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Skoliosis"
+        },
+        {
+          "label": "B",
+          "text": "Bronkitis kronik"
+        },
+        {
+          "label": "C",
+          "text": "Dismorfia otot"
+        },
+        {
+          "label": "D",
+          "text": "Sistik fibrosis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rajah menunjukkan terapi gen: satu vektor membawa gen normal masuk ke dalam sel pesakit supaya protein yang rosak dapat dihasilkan semula. Antara pilihan yang diberi, sistik fibrosis ialah penyakit genetik yang dirawat dengan cara ini. Skoliosis dan bronkitis kronik bukan penyakit genetik, manakala dismorfia otot ialah masalah imej badan. Jawapan: D",
+      "explanations": {
+        "ms": "Rajah menunjukkan terapi gen: satu vektor membawa gen normal masuk ke dalam sel pesakit supaya protein yang rosak dapat dihasilkan semula. Antara pilihan yang diberi, sistik fibrosis ialah penyakit genetik yang dirawat dengan cara ini. Skoliosis dan bronkitis kronik bukan penyakit genetik, manakala dismorfia otot ialah masalah imej badan. Jawapan: D",
+        "en": "The diagram shows gene therapy: a vector carries a normal gene into the patient's cell so that the faulty protein can be produced again. Among the options, cystic fibrosis is the genetic disease treated this way. Scoliosis and chronic bronchitis are not genetic diseases, and muscle dysmorphia is a body-image problem. Answer: D",
+        "zh": "图中是基因治疗：由一个载体把正常基因带进病人的细胞，让身体能重新制造原本有缺陷的蛋白质。选项当中，囊性纤维化正是用这种方法治疗的遗传病。脊柱侧弯和慢性支气管炎不是遗传病，肌肉焦虑症则是身体形象问题。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "self_determined",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "biologi",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Biologi Kertas 1 (4551/1)",
+        "questionNo": 40,
+        "file": "2024 SPM Biologi K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/biologi/k1/2024/q40_f.webp",
+        "w": 602,
+        "h": 204,
+        "sha256": "1eaca5a3f080cb6c1c04ae55ddecd30e250502b62b44d97858daa163114937f9",
+        "alt": {
+          "ms": "Rajah 22 — satu aplikasi bioteknologi",
+          "en": "Figure 22 — an application of biotechnology"
+        }
+      }
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.76.0",
   "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    2,
-    4,
-    13,
-    15,
-    20,
-    23,
-    24,
-    25,
-    26,
-    29,
-    30,
-    40
-  ],
-  "omittedNote": "Q2 (Rajah 1, unlabelled organelle drawing), Q4 (Rajah 3, unlabelled plant-cell drawing), Q13 (Rajah 8, only quadrant P is labelled on the Pinggan Sihat Malaysia circle), Q15 (Rajah 9, the swelling X has to be located on the unlabelled lymphatic diagram), Q20 (Rajah 11, the disease has to be recognised from an unlabelled bone drawing), Q23 (Rajah 12, the four growth phases A-D have no printed values and the answer depends on reading the curve gradient), Q24 (Rajah 13(a)/(b), the difference between the two root drawings is unlabelled), Q25 (Rajah 14, chloroplast structures A-D are unlabelled arrows), Q26 (Rajah 15, the leaf drawing carries no label naming the process), Q29 (Rajah 16, synergid cells have to be identified among unlabelled A-D arrows), Q30 (Rajah 17, X, Y and Z are unlabelled pointers inside the flower section), Q40 (Rajah 22, the biotechnology application is shown only as drawings). For every one of these the answer depends on identifying or locating an unlabelled structure, organism or picture, so no faithful text form exists.",
-  "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. Kesemua 28 soalan yang dimasukkan dipadankan dengan kunci itu (28/28). The answer key and reference explanations come from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 28 retained questions were matched against it (28/28).",
-  "verbatimSource": "2024 SPM Biologi Kertas 1 (4551/1), 12 halaman imbasan tanpa lapisan teks (dwibahasa; hanya baris Melayu diambil sebagai stem). Stem Melayu ditranskrip secara manual daripada imej halaman 200-300 dpi; lajur kanan halaman 116 (Q23) diuji semula pada 300 dpi sebelum ditolak. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 200-300 dpi page images.",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada. Kesemua 12 soalan yang dahulunya ditolak kerana bergantung pada rajah bercetak kini disertakan. / None. All 12 items previously dropped for depending on a printed diagram are now included. / 无。原先因依赖印刷图被剔除的 12 题现已全部收录。",
+  "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. Daripada 40 soalan, 39 dipadankan dengan kunci itu; Q40 tiada dalam kunci (OCR berhenti pada Q39) dan ditandakan answerBasis = self_determined. / The key comes from a third-party answer book, not the official marking scheme; 39 of the 40 questions match it, while Q40 is absent from the key and is flagged as self-determined. / 答案键取自第三方答案书，非官方评分方案；40 题中 39 题与该键一致，Q40 在该键中缺失，标注为自行判定。",
+  "verbatimSource": "2024 SPM Biologi Kertas 1 (4551/1), 12 halaman imbasan tanpa lapisan teks (dwibahasa; hanya baris Melayu diambil sebagai stem). Stem Melayu ditranskrip secara manual daripada imej halaman 200-300 dpi; lajur kanan halaman 116 (Q23) diuji semula pada 300 dpi sebelum ditolak. The paper is a pure scan with no text layer; the Malay stems were transcribed manually from 200-300 dpi page images. 12 soalan bergambar ditranskrip daripada imbasan yang sama dan setiap stem disemak semula terhadap imej halaman sebelum diterima. / The 12 figure items were transcribed from the same page scans and each stem was re-checked against the page image. / 12 道图题转录自同一批整页扫描，每题题干都对照页面图复核后才收进。",
   "explanations": {
     "languages": [
       "ms",
@@ -1518,5 +2293,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p056-p060 (blok Kertas 1 2024) — jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan."
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p056-p060 (blok Kertas 1 2024) — jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan. Kunci itu berhenti pada Q39, jadi Q40 ditentukan sendiri. / Pustaka Yakin Pelajar answer book, pages p056-p060, a publisher reference key rather than the official marking scheme; the key stops at Q39, so Q40 is self-determined. / 出版方参考键（p056–p060），非官方评分方案；该键止于 Q39，故 Q40 为自行判定。",
+  "figureCount": 12,
+  "figureAssetCount": 14,
+  "figureNote": "12 soalan dalam pek ini membawa `figure` (potongan rajah asal, webp) dan 2 daripadanya juga membawa `optionsStrip` kerana keempat-empat pilihannya ialah lukisan bercetak. Pilihan jawapan kekal sebagai teks; teks stem kekal sebagai sandaran jika imej tidak dapat dimuat turun. / 12 items carry a `figure` crop and 2 of them also carry an `optionsStrip` because all four options are printed drawings; options stay textual and the stem text stays as the fallback. / 本卷 12 题带 `figure` 裁图，其中 2 题另带 `optionsStrip`（四个选项本身是印刷图）；选项仍为文字，题干文字作为取不到图时的兜底。"
 }
