@@ -20,7 +20,7 @@ const SRC = path.join(ROOT, 'src');
 const DOMAIN = 'https://llcailabs.com';
 const OG_IMAGE = `${DOMAIN}/assets/og/default.png`;
 const BRAND = 'LLC AI LABS';
-const GA_ID = 'G-TGVF5SEVYD'; // Google Analytics 4 — llcailabs.com (property 568191545)
+const GA_ID = 'G-GH058JQHYZ'; // Google Analytics 4 — llcailabs.com web stream (GA account 176159886 / property 568171559)
 const CHECK = process.argv.includes('--check');
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'products.json'), 'utf8'));
