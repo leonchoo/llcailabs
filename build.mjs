@@ -86,6 +86,13 @@ function productAssets(slug) {
   return res;
 }
 
+/* FAQ answers may carry <em> emphasis. Encode everything, then restore only the
+   one whitelisted pair, so authored copy can stay readable without opening an
+   escaping hole. Structured data gets the tag-free text. */
+const richText = (s = '') => esc(s)
+  .replace(/&lt;em&gt;/g, '<em>').replace(/&lt;\/em&gt;/g, '</em>');
+const plainText = (s = '') => String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+
 /* Word-safe truncation for meta descriptions: never cut mid-word. */
 function clampText(s, max) {
   const t = String(s).replace(/\s+/g, ' ').trim();
@@ -756,6 +763,7 @@ function productPage(p) {
         name: p.name,
         applicationCategory: p.applicationCategory || (p.type === 'Game' ? 'GameApplication' : 'UtilitiesApplication'),
         operatingSystem: 'Android',
+        softwareVersion: p.version || undefined,
         url: `${DOMAIN}${path_}`,
         image: `${DOMAIN}${a.icon}`,
         description: p.tagline,
@@ -776,7 +784,7 @@ function productPage(p) {
         mainEntity: p.faq.map(f => ({
           '@type': 'Question',
           name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
+          acceptedAnswer: { '@type': 'Answer', text: plainText(f.a) },
         })),
       },
     ],
@@ -785,7 +793,7 @@ function productPage(p) {
 
   return `${head({
     title: `${p.name} — ${p.type} for Android · ${BRAND}`,
-    description: clampText(`${p.tagline} ${p.intro}`, 158),
+    description: p.metaDescription || clampText(`${p.tagline} ${p.intro}`, 158),
     canonicalPath: path_,
     ogTitle: p.name,
     ogType: 'product',
@@ -847,7 +855,7 @@ ${p.features.map(f => `              <li>${ICON.check}<span>${esc(f)}</span></li
             <div class="faq">
 ${p.faq.map(f => `              <details>
                 <summary>${esc(f.q)}</summary>
-                <p>${esc(f.a)}</p>
+                <p>${richText(f.a)}</p>
               </details>`).join('\n')}
             </div>
           </div>
@@ -858,7 +866,7 @@ ${p.faq.map(f => `              <details>
                 <li><strong>Name on Google Play</strong><span>${esc(p.name)}</span></li>
 ${p.formerName ? `                <li><strong>Previously listed as</strong><span>${esc(p.formerName)}</span></li>\n` : ''}                <li><strong>Package</strong><span><code>${esc(p.packageId)}</code></span></li>
                 <li><strong>Platform</strong><span>Android</span></li>
-                <li><strong>Category</strong><span>${esc(p.category)}</span></li>
+${p.version ? `                <li><strong>Version</strong><span>${esc(p.version)}</span></li>\n` : ''}${p.minAndroid ? `                <li><strong>Requires</strong><span>${esc(p.minAndroid)}</span></li>\n` : ''}                <li><strong>Category</strong><span>${esc(p.category)}</span></li>
                 <li><strong>Privacy policy</strong><span><a href="${p.privacyUrl}">Read it</a></span></li>
 ${p.dataDeletionUrl ? `                <li><strong>Data deletion</strong><span><a href="${p.dataDeletionUrl}">Request deletion</a></span></li>\n` : ''}              </ul>
               <div style="margin-top:16px;">${storeButton(p)}</div>

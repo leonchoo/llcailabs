@@ -67,18 +67,25 @@ This file is generated from products.json and mirrors the public product pages a
 - Details: My Days keeps track of the dates that matter: your age and next birthday, the days you are counting down to, family birthdays, holiday calendars and date differences.
 - Features:
   - Exact age from your date of birth, in years and days
-  - Next-birthday countdown and a saved birthday for quick access
-  - Important days — birthdays, anniversaries, trips, exams, holidays and custom events — with countdowns
+  - Next-birthday countdown, with a birthday card on the home screen that shows the avatar and the days left
+  - My Days — birthdays, anniversaries, trips, exams, holidays and custom events, each with a countdown
+  - Repeat every year, so yearly dates roll forward on their own instead of being re-entered
+  - Photos or emoji for My Days entries, important days and family members — from your gallery or straight from your keyboard
+  - Make the Important Days card your own: background, text colour and text outline
   - Family list with birthdays, ages, countdowns and notes
-  - Calendar view with ICS calendar URL import and public holiday calendars
+  - Calendar with day, week, month and agenda views, ICS calendar URL import and public holiday calendars
   - Date calculator for the difference between two dates
 - Questions:
   - Q: Is this the app formerly called Age Calculator?
     A: Yes. It is listed on Google Play as My Days; the package name is unchanged (com.llcailabs.agecalculator), so existing installs update normally.
   - Q: Does My Days show advertising?
-    A: The app's own privacy policy documents its advertising behaviour. Advertising is off by default and can be enabled in Settings; see the privacy policy for the current details.
+    A: Out of the box the app shows one small promo card of its own, labelled <em>Ad</em>, and does not contact Google's ad network. If you turn on <em>Settings → Privacy consent</em>, Google AdMob may serve third-party ads in that slot instead. You can switch it back off at any time; the privacy policy has the details.
   - Q: Where are the dates I enter stored?
     A: On your device. See the privacy policy for what is stored and how to remove it.
+  - Q: Can I add a photo or an emoji to a birthday or an important day?
+    A: Yes. Family members, My Days entries and important days each take a photo from your gallery or an emoji you type. A photo takes priority when both are set.
+  - Q: Do yearly dates roll over on their own?
+    A: Yes. Turn on <em>Repeat every year</em> and the entry moves to its next date once the current one passes, which suits birthdays, anniversaries and festivals.
 
 ## uConverter
 
