@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.76.0",
+  "packVersion": "2.77.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "subjects": [
     {
       "subjectCode": "sejarah",
@@ -513,9 +513,9 @@
             {
               "year": 2023,
               "file": "biologi/k1/2023.json",
-              "questionCount": 22,
-              "bytes": 59459,
-              "sha256": "03f3a23b96ebc9e83617a231ed2a5682407094c368c4172273f986c0478e076c",
+              "questionCount": 36,
+              "bytes": 96486,
+              "sha256": "e60fad0047fc952c1c8c8483ce7491590d04dda4976b30703535769a7e944980",
               "languages": [
                 "ms",
                 "en",
@@ -523,14 +523,15 @@
               ],
               "stemLanguages": [
                 "ms"
-              ]
+              ],
+              "figureCount": 27
             },
             {
               "year": 2022,
               "file": "biologi/k1/2022.json",
-              "questionCount": 23,
-              "bytes": 73886,
-              "sha256": "2452a9d8434ce159b6b8009edbff83336a02ac1e5dee1414990b3abb2de09356",
+              "questionCount": 38,
+              "bytes": 118694,
+              "sha256": "342a9b77b390c09c4318e940afee0a92b6a5b0a75bdfdda5a7fe7e52c22c2b57",
               "languages": [
                 "ms",
                 "en",
@@ -539,7 +540,8 @@
               "stemLanguages": [
                 "ms",
                 "en"
-              ]
+              ],
+              "figureCount": 25
             },
             {
               "year": 2024,
@@ -560,9 +562,9 @@
             {
               "year": 2016,
               "file": "biologi/k1/2016.json",
-              "questionCount": 38,
-              "bytes": 109927,
-              "sha256": "68982b005b9e3d85641f26203d0cb6b2f565c0a044986c0802f17aa4e74b2638",
+              "questionCount": 50,
+              "bytes": 136078,
+              "sha256": "e18c28cf40d0df96390029cab98cc7365b6f5c9b19272939c64b171d3970ca0c",
               "languages": [
                 "ms",
                 "en",
@@ -570,14 +572,15 @@
               ],
               "stemLanguages": [
                 "ms"
-              ]
+              ],
+              "figureCount": 15
             },
             {
               "year": 2017,
               "file": "biologi/k1/2017.json",
-              "questionCount": 27,
-              "bytes": 82641,
-              "sha256": "e987c32ad2af1fd5a9964cb2bdcecb0a71721ecd5dd47cca8a6d6a5c3facb9fc",
+              "questionCount": 50,
+              "bytes": 148394,
+              "sha256": "7ca1d5b270a81f79cba59207b7a406feabcc4c23913b6de8a87d39df92a646cb",
               "languages": [
                 "ms",
                 "en",
@@ -585,14 +588,15 @@
               ],
               "stemLanguages": [
                 "ms"
-              ]
+              ],
+              "figureCount": 33
             },
             {
               "year": 2021,
               "file": "biologi/k1/2021.json",
-              "questionCount": 20,
-              "bytes": 72755,
-              "sha256": "1d4ad0e601945831d9429c4820e1a82c2f98cd62328f65208b1843a758c1106f",
+              "questionCount": 36,
+              "bytes": 118211,
+              "sha256": "7249176899e75c02056c7f67f76c90cb6015a9b25c92b956cafa899e64268c4d",
               "languages": [
                 "ms",
                 "en",
@@ -601,7 +605,8 @@
               "stemLanguages": [
                 "ms",
                 "en"
-              ]
+              ],
+              "figureCount": 21
             }
           ]
         }

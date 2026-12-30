@@ -1,1210 +1,2248 @@
 {
-  "schemaVersion": "1.0",
-  "bankId": "llcai_kuizku_spm",
-  "subjectCode": "biologi",
-  "paperCode": "k1",
-  "year": 2023,
-  "questionCount": 22,
-  "questions": [
+ "schemaVersion": "1.0",
+ "bankId": "llcai_kuizku_spm",
+ "subjectCode": "biologi",
+ "paperCode": "k1",
+ "year": 2023,
+ "questionCount": 36,
+ "questions": [
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-01",
+   "questionNo": 1,
+   "questionText": "Rajah 1 menunjukkan proses pergerakan molekul Y merentasi membran plasma.\n\nApakah proses itu?",
+   "options": [
     {
-      "canonicalQuestionId": "spm-biologi-k1-2023-02",
-      "questionNo": 2,
-      "questionText": "Maklumat berikut adalah ciri-ciri bagi satu komponen sel.\n\nRajah 2: komponen sel berbentuk struktur silinder kecil yang wujud secara berpasangan dan terdiri daripada susunan mikrotubul kompleks.\n\nApakah fungsi komponen sel tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Mengelakkan kedudukan kromosom semasa pembahagian sel"
-        },
-        {
-          "label": "B",
-          "text": "Membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan"
-        },
-        {
-          "label": "C",
-          "text": "Mengawal pergerakan vesikel dalam sitoplasma"
-        },
-        {
-          "label": "D",
-          "text": "Membolehkan RNA bergerak dalam sitoplasma"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Komponen berbentuk silinder kecil yang wujud berpasangan itu ialah sentriol. Fungsi sentriol ialah membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan. Jawapan: B",
-      "explanations": {
-        "ms": "Komponen berbentuk silinder kecil yang wujud berpasangan itu ialah sentriol. Fungsi sentriol ialah membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan. Jawapan: B",
-        "en": "The small paired cylindrical structure is a centriole. Centrioles form the spindle fibres during cell division in animal cells, while the other options describe other structures or other roles. Answer: B",
-        "zh": "题干描述的关键特征是成对的小圆柱状结构、由复杂的微管排列组成，这是 sentriol（中心粒）。中心粒的功能是在动物细胞分裂时形成纺锤丝（gentian gelendong），其他选项分别对应固定染色体位置、控制胞内囊泡移动与让 RNA 通过，都不属于中心粒。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 2,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
+     "label": "A",
+     "text": "Osmosis"
     },
     {
-      "canonicalQuestionId": "spm-biologi-k1-2023-03",
-      "questionNo": 3,
-      "questionText": "Rajah 2 menunjukkan graf kepadatan komponen sel dalam satu sel tumbuhan.\n\nRajah 2: paksi menegak ialah kepadatan, paksi mendatar ialah komponen sel. Bar nukleus rendah, bar vakuol paling tinggi, bar kloroplas sangat rendah dan bar mitokondrion sederhana tinggi (kedua tertinggi selepas vakuol).\n\nAntara yang berikut, di bahagian tumbuhan yang manakah sel tersebut boleh dijumpai?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Daun"
-        },
-        {
-          "label": "B",
-          "text": "Akar"
-        },
-        {
-          "label": "C",
-          "text": "Batang"
-        },
-        {
-          "label": "D",
-          "text": "Pedunkel"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Sel akar mempunyai vakuol yang besar untuk menyimpan air dan banyak mitokondrion untuk menjana tenaga bagi pengangkutan aktif ion mineral. Kloroplas yang sangat rendah menunjukkan sel itu bukan sel daun yang menjalankan fotosintesis. Jawapan: B",
-      "explanations": {
-        "ms": "Sel akar mempunyai vakuol yang besar untuk menyimpan air dan banyak mitokondrion untuk menjana tenaga bagi pengangkutan aktif ion mineral. Kloroplas yang sangat rendah menunjukkan sel itu bukan sel daun yang menjalankan fotosintesis. Jawapan: B",
-        "en": "Root cells have a large vacuole to store water and many mitochondria to generate energy for the active transport of mineral ions, while chloroplasts are very scarce because root cells do not photosynthesise. Answer: B",
-        "zh": "图中 vakuol 的条最高、mitokondrion 较高、kloroplas 极低。根部细胞需要大液泡储水，也需要大量线粒体为矿物离子的主动运输供能，而且根不见光、叶绿体很少；叶片细胞则应有大量叶绿体。因此这种细胞出现在 akar（根）。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 3,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
+     "label": "B",
+     "text": "Resapan ringkas"
     },
     {
-      "canonicalQuestionId": "spm-biologi-k1-2023-04",
-      "questionNo": 4,
-      "questionText": "Rajah 3 menunjukkan suatu eksperimen untuk mengkaji pergerakan molekul merentasi tiub Visking.\n\nRajah 3: tiub Visking yang berisi larutan Q direndam di dalam bikar yang berisi larutan P.\n\nSelepas lima jam, saiz tiub Visking didapati bertambah.\n\nAntara yang berikut, yang manakah berkemungkinan merupakan larutan P dan larutan Q pada awal eksperimen?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Larutan P: Hipotonik | Larutan Q: Hipertonik"
-        },
-        {
-          "label": "B",
-          "text": "Larutan P: Isotonik | Larutan Q: Hipotonik"
-        },
-        {
-          "label": "C",
-          "text": "Larutan P: Hipertonik | Larutan Q: Hipotonik"
-        },
-        {
-          "label": "D",
-          "text": "Larutan P: Hipertonik | Larutan Q: Isotonik"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "Air meresap dari larutan P ke larutan Q secara osmosis kerana P hipotonik berbanding Q yang hipertonik, jadi tiub Visking bertambah saiz selepas lima jam. Jawapan: A",
-      "explanations": {
-        "ms": "Air meresap dari larutan P ke larutan Q secara osmosis kerana P hipotonik berbanding Q yang hipertonik, jadi tiub Visking bertambah saiz selepas lima jam. Jawapan: A",
-        "en": "Water diffuses from solution P into solution Q by osmosis because P is hypotonic compared with the hypertonic Q, so the Visking tubing swells after five hours. Answer: A",
-        "zh": "Visking 管浸在烧杯液体 P 中、管内是溶液 Q；五小时后管体积变大，说明水由管外进入管内，也就是 P 的浓度低于 Q：P 为低渗（hipotonik）、Q 为高渗（hipertonik）。其余选项把两者的渗透性质说反。选 A"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 4,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
+     "label": "C",
+     "text": "Resapan berbantu"
     },
     {
-      "canonicalQuestionId": "spm-biologi-k1-2023-05",
-      "questionNo": 5,
-      "questionText": "Rajah 4 menunjukkan formula molekul bagi dua jenis asid lemak.\n\nRajah 4: Lemak X ialah rantai karbon yang semua ikatan antara atom karbonnya ialah ikatan tunggal (setiap atom karbon mengikat dua atom hidrogen); Lemak Y pula mempunyai satu ikatan ganda dua C=C di bahagian tengah rantai karbonnya.\n\nAntara yang berikut, yang manakah betul bagi X dan Y?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Lemak X: Lemak tak tepu | Lemak Y: Lemak tepu"
-        },
-        {
-          "label": "B",
-          "text": "Lemak X: Bentuk cecair pada suhu bilik | Lemak Y: Bentuk pepejal pada suhu bilik"
-        },
-        {
-          "label": "C",
-          "text": "Lemak X: Tidak boleh menerima atom hidrogen tambahan | Lemak Y: Boleh menerima satu atau lebih atom hidrogen tambahan"
-        },
-        {
-          "label": "D",
-          "text": "Lemak X: Sumber daripada minyak kelapa sawit | Lemak Y: Sumber daripada lemak haiwan"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Lemak X mempunyai semua ikatan tunggal antara atom karbon, jadi ia lemak tepu dan tidak boleh menerima atom hidrogen tambahan. Lemak Y mempunyai satu ikatan ganda dua C=C, jadi ia lemak tak tepu dan boleh menerima atom hidrogen tambahan. Jawapan: C",
-      "explanations": {
-        "ms": "Lemak X mempunyai semua ikatan tunggal antara atom karbon, jadi ia lemak tepu dan tidak boleh menerima atom hidrogen tambahan. Lemak Y mempunyai satu ikatan ganda dua C=C, jadi ia lemak tak tepu dan boleh menerima atom hidrogen tambahan. Jawapan: C",
-        "en": "Fat X has only single bonds between carbon atoms, so it is saturated and cannot accept additional hydrogen atoms. Fat Y has one C=C double bond, so it is unsaturated and can accept one or more additional hydrogen atoms. Answer: C",
-        "zh": "Lemak X 的碳链全是单键，属饱和脂肪（lemak tepu），不能再接受额外氢原子；Lemak Y 链上有一个 C=C 双键，属不饱和脂肪（lemak tak tepu），可以再加氢。A、B、D 都把两者的性质或来源说反。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 5,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-07",
-      "questionNo": 7,
-      "questionText": "Rajah 6 menunjukkan satu graf tindak balas enzim.\n\nRajah 6: paksi mendatar ialah suhu dengan tanda 10, 20, 30, 40 dan 50 °C; kadar tindak balas meningkat dari 0 °C, mencapai nilai maksimum pada X (antara 30 °C dan 40 °C), kemudian menurun dengan mendadak dan hampir sifar pada 50 °C.\n\nAntara pernyataan berikut, yang manakah menerangkan X?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Tapak aktif enzim berubah"
-        },
-        {
-          "label": "B",
-          "text": "Ikatan kimia dalam molekul enzim terputus"
-        },
-        {
-          "label": "C",
-          "text": "Ikatan kimia dalam molekul substrat terputus"
-        },
-        {
-          "label": "D",
-          "text": "Substrat tidak dapat saling berpelengkap dengan tapak aktif enzim"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "X ialah suhu optimum, iaitu titik kadar tindak balas enzim paling maksimum. Tenaga pengaktifan diperlukan untuk memecahkan ikatan dalam molekul substrat sebelum tindak balas boleh berlaku. Jawapan: C",
-      "explanations": {
-        "ms": "X ialah suhu optimum, iaitu titik kadar tindak balas enzim paling maksimum. Tenaga pengaktifan diperlukan untuk memecahkan ikatan dalam molekul substrat sebelum tindak balas boleh berlaku. Jawapan: C",
-        "en": "X is the optimum temperature where the enzyme reaction rate peaks. Activation energy is needed to break the bonds inside substrate molecules before the reaction can proceed, so breaking of substrate bonds explains X. Answer: C",
-        "zh": "曲线在 X 处达到最高点，X 就是最适温度（suhu optimum），此时酶促反应速率最大。反应要发生，必须先由活化能打断底物分子内部的化学键，所以 X 对应的是底物键被断开；酶变性发生在高温段，不是峰值处。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 7,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-09",
-      "questionNo": 9,
-      "questionText": "Rajah 8 menunjukkan graf pengambilan oksigen dalam sel otot manusia semasa respirasi sel.\n\nRajah 8: paksi mendatar ialah masa (minit) dengan tanda 2, 10 dan 20; fasa 'Latihan' dari minit 2 hingga minit 10 dan fasa 'Pemulihan' dari minit 10 hingga minit 20. Pengambilan oksigen meningkat dari minit 2 sampai ke puncak pada minit 10, kemudian menurun semula. X ialah bahagian graf yang menaik ketika latihan.\n\nAntara yang berikut, persamaan perkataan manakah yang mewakili X?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Glukosa + Oksigen → Karbon dioksida + air + tenaga"
-        },
-        {
-          "label": "B",
-          "text": "Glukosa → Etanol + karbon dioksida + tenaga"
-        },
-        {
-          "label": "C",
-          "text": "Glukosa → Asid laktik + tenaga"
-        },
-        {
-          "label": "D",
-          "text": "Glukosa → Piruvat"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Pada X, otot berada dalam keadaan kekurangan oksigen dan mengalami hutang oksigen, jadi glukosa tidak diuraikan sepenuhnya. Setiap molekul glukosa menghasilkan asid laktik dan dua molekul ATP (lebih kurang 150 kJ tenaga). Jawapan: C",
-      "explanations": {
-        "ms": "Pada X, otot berada dalam keadaan kekurangan oksigen dan mengalami hutang oksigen, jadi glukosa tidak diuraikan sepenuhnya. Setiap molekul glukosa menghasilkan asid laktik dan dua molekul ATP (lebih kurang 150 kJ tenaga). Jawapan: C",
-        "en": "At X the muscles are short of oxygen and run an oxygen debt, so glucose is not completely broken down: each glucose molecule yields lactic acid and two ATP molecules (about 150 kJ of energy). Answer: C",
-        "zh": "X 位于运动刚开始的阶段，此时氧摄取量低于肌肉的需求，肌肉处于缺氧并产生氧债，葡萄糖分解不完全，只能进行无氧呼吸生成乳酸（asid laktik）并释放少量能量。A 是有氧呼吸，B 是酵母的酒精发酵，D 只写到丙酮酸。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 9,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-10",
-      "questionNo": 10,
-      "questionText": "Rajah 9 menunjukkan proses pertukaran gas yang berlaku dalam alveolus.\n\nRajah 9: alveolus dengan label O2 dan CO2 pada proses pertukaran gas antara alveolus dan kapilari darah.\n\nAntara yang berikut, pernyataan manakah yang betul tentang proses tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Oksigen meresap dari kapilari darah ke alveolus secara resapan ringkas"
-        },
-        {
-          "label": "B",
-          "text": "Karbon dioksida meresap dari kapilari darah ke alveolus secara resapan ringkas"
-        },
-        {
-          "label": "C",
-          "text": "Oksigen meresap dari alveolus ke kapilari darah secara resapan berbantu"
-        },
-        {
-          "label": "D",
-          "text": "Karbon dioksida meresap dari alveolus ke kapilari darah secara resapan berbantu"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Darah yang memasuki kapilari peparu mempunyai tekanan separa karbon dioksida yang lebih tinggi daripada udara dalam alveolus, jadi karbon dioksida meresap keluar dari kapilari ke alveolus secara resapan ringkas. Jawapan: B",
-      "explanations": {
-        "ms": "Darah yang memasuki kapilari peparu mempunyai tekanan separa karbon dioksida yang lebih tinggi daripada udara dalam alveolus, jadi karbon dioksida meresap keluar dari kapilari ke alveolus secara resapan ringkas. Jawapan: B",
-        "en": "Blood entering the pulmonary capillaries has a higher partial pressure of carbon dioxide than the air in the alveoli, so carbon dioxide diffuses out of the capillaries into the alveoli by simple diffusion. Answer: B",
-        "zh": "进入肺毛细血管的血液中二氧化碳分压高于肺泡内的空气，所以 CO2 由毛细血管扩散进肺泡，属简单扩散（resapan ringkas），不需要载体蛋白，也不是协助扩散；氧气方向正好相反。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 10,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-11",
-      "questionNo": 11,
-      "questionText": "Rajah 10 menunjukkan proses penyerapan bahan yang berlaku dalam ileum seorang individu.\n\nRajah 10: dinding ileum dengan vili; asid amino diserap masuk melalui sel X, iaitu kapilari darah di dalam vili.\n\nIndividu itu terambil racun perencat respirasi yang memberi kesan ke atas proses tersebut.\n\nApakah kesannya?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Fungsi komponen dalam sel X: Tenaga tidak dihasilkan untuk pengangkutan aktif | Kuantiti asid amino dalam kapilari darah: Banyak"
-        },
-        {
-          "label": "B",
-          "text": "Fungsi komponen dalam sel X: Hidrolisis asid amino tidak berlaku | Kuantiti asid amino dalam kapilari darah: Banyak"
-        },
-        {
-          "label": "C",
-          "text": "Fungsi komponen dalam sel X: Tenaga tidak dihasilkan untuk pengangkutan aktif | Kuantiti asid amino dalam kapilari darah: Sedikit"
-        },
-        {
-          "label": "D",
-          "text": "Fungsi komponen dalam sel X: Hidrolisis asid amino tidak berlaku | Kuantiti asid amino dalam kapilari darah: Sedikit"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Di ileum, asid amino diserap masuk ke dalam kapilari darah secara pengangkutan aktif yang memerlukan ATP. Racun perencat respirasi menghalang penghasilan ATP, jadi tiada tenaga untuk pengangkutan aktif dan kuantiti asid amino dalam kapilari darah menjadi sedikit. Jawapan: C",
-      "explanations": {
-        "ms": "Di ileum, asid amino diserap masuk ke dalam kapilari darah secara pengangkutan aktif yang memerlukan ATP. Racun perencat respirasi menghalang penghasilan ATP, jadi tiada tenaga untuk pengangkutan aktif dan kuantiti asid amino dalam kapilari darah menjadi sedikit. Jawapan: C",
-        "en": "In the ileum amino acids enter the blood capillaries by active transport, which needs ATP. A respiratory inhibitor stops ATP production, so no energy is left for active transport and only a little amino acid reaches the blood capillary. Answer: C",
-        "zh": "回肠（ileum）中氨基酸靠主动运输（pengangkutan aktif）进入毛细血管，需要 ATP 供能。呼吸抑制剂让线粒体不能产生 ATP，主动运输无法进行，进入毛细血管的氨基酸自然很少；蛋白质水解在肠腔由酶完成，与呼吸抑制剂无关。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 3,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 11,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-14",
-      "questionNo": 14,
-      "questionText": "Rajah 12 menunjukkan sistem peredaran darah bagi satu organisma.\n\nRajah 12: jantung yang terdiri daripada dua atrium (Atrium kanan dan Atrium kiri) dan satu ventrikel (Ventrikel).\n\nApakah organisma tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Penyu"
-        },
-        {
-          "label": "B",
-          "text": "Ikan"
-        },
-        {
-          "label": "C",
-          "text": "Ular"
-        },
-        {
-          "label": "D",
-          "text": "Katak"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Jantung dalam rajah mempunyai dua atrium dan satu ventrikel, iaitu jantung tiga ruang. Amfibia seperti katak mempunyai jantung tiga ruang, manakala ikan mempunyai dua ruang. Jawapan: D",
-      "explanations": {
-        "ms": "Jantung dalam rajah mempunyai dua atrium dan satu ventrikel, iaitu jantung tiga ruang. Amfibia seperti katak mempunyai jantung tiga ruang, manakala ikan mempunyai dua ruang. Jawapan: D",
-        "en": "The heart shown has two atria and one ventricle, a three-chambered heart. Amphibians such as frogs have three chambers, whereas fish have two. Answer: D",
-        "zh": "图中只有一个心室、两个心房，属于三腔心。两栖类（amfibia）如蛙（katak）正是三腔心；鱼是两腔心，龟与蛇的心室已有部分分隔，不是简单的三腔结构。所以这种生物是蛙。选 D"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 14,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-16",
-      "questionNo": 16,
-      "questionText": "Sejenis bakteria berjaya memasuki badan manusia dan menyebabkan penghasilan antibodi dalam sistem keimunannya.\n\nApakah istilah yang boleh dikaitkan dengan bakteria itu?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Toksin"
-        },
-        {
-          "label": "B",
-          "text": "Fagosit"
-        },
-        {
-          "label": "C",
-          "text": "Antigen"
-        },
-        {
-          "label": "D",
-          "text": "Patogen"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Sistem pertahanan badan mengenali bakteria sebagai bendasing yang disebut antigen. Antigen merangsang sel limfosit menghasilkan antibodi ke dalam aliran darah untuk memusnahkannya. Jawapan: C",
-      "explanations": {
-        "ms": "Sistem pertahanan badan mengenali bakteria sebagai bendasing yang disebut antigen. Antigen merangsang sel limfosit menghasilkan antibodi ke dalam aliran darah untuk memusnahkannya. Jawapan: C",
-        "en": "The immune system recognises the bacteria as a foreign body called an antigen. The antigen stimulates lymphocytes to produce antibodies into the bloodstream to destroy it. Answer: C",
-        "zh": "细菌进入人体后，免疫系统把它视为外来物，这类能诱发抗体产生的物质称为抗原（antigen）。抗原刺激淋巴细胞把抗体释放到血液中以消灭它；毒素是细菌产物，吞噬细胞是免疫细胞，病原体泛指致病微生物。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 16,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-19",
-      "questionNo": 19,
-      "questionText": "Rajah 16 menunjukkan mekanisme pengawalaturan tekanan separa karbon dioksida dalam darah seorang individu.\n\nRajah 16: kemoreseptor mengesan perubahan darah dan menghantar isyarat ke pusat kawalan (otak); pusat kawalan menghantar isyarat ke Organ P (jantung) dan Organ Q (peparu).\n\nAntara yang berikut, tindakan manakah yang dilakukan oleh organ P dan organ Q apabila kemoreseptor mengesan penurunan pH darah?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Organ P: Kadar pengecutan otot P meningkat | Organ Q: Kadar ventilasi meningkat"
-        },
-        {
-          "label": "B",
-          "text": "Organ P: Kadar pengecutan otot P menurun | Organ Q: Kadar ventilasi menurun"
-        },
-        {
-          "label": "C",
-          "text": "Organ P: Kadar denyutan jantung menurun | Organ Q: Kadar pernafasan meningkat"
-        },
-        {
-          "label": "D",
-          "text": "Organ P: Kadar denyutan jantung meningkat | Organ Q: Kadar pernafasan menurun"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "Apabila pH darah menurun, kemoreseptor menghantar isyarat ke pusat kawalan yang merangsang organ P iaitu jantung dan organ Q iaitu peparu. Kadar pengecutan otot jantung meningkat dan kadar ventilasi peparu juga meningkat supaya lebih banyak karbon dioksida dikeluarkan. Jawapan: A",
-      "explanations": {
-        "ms": "Apabila pH darah menurun, kemoreseptor menghantar isyarat ke pusat kawalan yang merangsang organ P iaitu jantung dan organ Q iaitu peparu. Kadar pengecutan otot jantung meningkat dan kadar ventilasi peparu juga meningkat supaya lebih banyak karbon dioksida dikeluarkan. Jawapan: A",
-        "en": "When blood pH falls the chemoreceptor signals the control centre, which stimulates organ P (heart) and organ Q (lungs). The rate of heart muscle contraction rises and the ventilation rate also rises so that more carbon dioxide is expelled. Answer: A",
-        "zh": "血液 pH 下降时，kemoreseptor 把信号送到控制中枢（脑），中枢再刺激 P（心脏）与 Q（肺）。两者的反应都是加快：心肌收缩频率提高、肺通气率（ventilasi）提高，以便排出更多 CO2。C、D 说一项加快一项变慢，与生理反应相反。选 A"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 19,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-27",
-      "questionNo": 27,
-      "questionText": "Rajah 24 menunjukkan dua jenis gerak balas dalam tumbuhan.\n\nRajah 24: P - sulur pokok yang bersentuhan dengan batang kayu terus membelit batang itu; Q - daun menguncup selepas disentuh.\n\nAntara yang berikut, ciri manakah yang betul bagi gerak balas P dan gerak balas Q?",
-      "options": [
-        {
-          "label": "A",
-          "text": "P: Rangsangan cahaya | Q: Rangsangan sentuhan"
-        },
-        {
-          "label": "B",
-          "text": "P: Gerak balas pantas | Q: Gerak balas perlahan"
-        },
-        {
-          "label": "C",
-          "text": "P: Dipengaruhi oleh hormon | Q: Tidak dipengaruhi oleh hormon"
-        },
-        {
-          "label": "D",
-          "text": "P: Gerak balas menyelamatkan diri | Q: Gerak balas pertumbuhan"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "P ialah tigmotropisme, iaitu gerak balas pertumbuhan sulur yang membelit batang kayu selepas bersentuhan, dan ia dipengaruhi hormon seperti auksin dan etilena. Q ialah tigmonasti, iaitu daun menguncup selepas disentuh, dan ia tidak dipengaruhi hormon tumbuhan. Jawapan: C",
-      "explanations": {
-        "ms": "P ialah tigmotropisme, iaitu gerak balas pertumbuhan sulur yang membelit batang kayu selepas bersentuhan, dan ia dipengaruhi hormon seperti auksin dan etilena. Q ialah tigmonasti, iaitu daun menguncup selepas disentuh, dan ia tidak dipengaruhi hormon tumbuhan. Jawapan: C",
-        "en": "P is thigmotropism: a tendril grows around the stick it touches, and it is influenced by hormones such as auxin and ethylene. Q is thigmonasty: a leaf folds after being touched, and it is not influenced by plant hormones. Answer: C",
-        "zh": "P 是接触性向性（tigmotropisme）：卷须碰到木棒后继续缠绕生长，属于生长反应，受生长素、乙烯等激素影响。Q 是接触性感性（tigmonasti）：叶片一被触碰就闭合，属快速膨压反应，不受植物激素影响。所以 P 受激素影响、Q 不受。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 27,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-28",
-      "questionNo": 28,
-      "questionText": "Rajah 25 menunjukkan satu teknik pengkulturan tisu.\n\nRajah 25: eksplan → kalus → anak pokok, dengan medium yang mengandungi fitohormon.\n\nApakah fitohormon yang terlibat?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Auksin dan giberelin"
-        },
-        {
-          "label": "B",
-          "text": "Asid absisik dan etilena"
-        },
-        {
-          "label": "C",
-          "text": "Etilena dan sitokinin"
-        },
-        {
-          "label": "D",
-          "text": "Sitokinin dan auksin"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Dalam teknik pengkulturan tisu, sitokinin digunakan bersama auksin untuk merangsang pembentukan organ tumbuhan seperti akar dan batang daripada kalus. Jawapan: D",
-      "explanations": {
-        "ms": "Dalam teknik pengkulturan tisu, sitokinin digunakan bersama auksin untuk merangsang pembentukan organ tumbuhan seperti akar dan batang daripada kalus. Jawapan: D",
-        "en": "In tissue culture cytokinin is used together with auxin to stimulate the formation of plant organs such as roots and shoots from the callus. Answer: D",
-        "zh": "组织培养（pengkulturan tisu）要让 callus 长出根与茎等器官，需要 auksin 与 sitokinin 配合：生长素促进生根、细胞分裂素促进长芽，两者比例决定器官分化方向。其他激素组合不承担这一功能。选 D"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 28,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-29",
-      "questionNo": 29,
-      "questionText": "Apakah bahan yang sesuai menggantikan nektar pada stigma bagi merangsang pembentukan tiub debunga?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Larutan auksin"
-        },
-        {
-          "label": "B",
-          "text": "Larutan sukrosa"
-        },
-        {
-          "label": "C",
-          "text": "Vaselin"
-        },
-        {
-          "label": "D",
-          "text": "Etanol"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Nektar pada stigma boleh digantikan dengan larutan sukrosa kerana larutan itu membekalkan tekanan osmotik dan tenaga yang diperlukan semasa pertumbuhan tiub debunga secara in vitro. Jawapan: B",
-      "explanations": {
-        "ms": "Nektar pada stigma boleh digantikan dengan larutan sukrosa kerana larutan itu membekalkan tekanan osmotik dan tenaga yang diperlukan semasa pertumbuhan tiub debunga secara in vitro. Jawapan: B",
-        "en": "The nectar on the stigma can be replaced by sucrose solution, which provides the osmotic pressure and the energy needed for pollen tube growth in vitro. Answer: B",
-        "zh": "柱头上的花蜜（nektar）主要给花粉管提供糖分，因此体外诱导花粉管生长可用蔗糖溶液（larutan sukrosa）替代：它同时提供渗透压与萌发所需的能量。生长素、凡士林、乙醇都不提供糖分与合适的渗透条件。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 29,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-32",
-      "questionNo": 32,
-      "questionText": "Maklumat berikut adalah mengenai sejenis mikroorganisma.\n\nCiri-ciri: organisma eukariot; tergolong dalam alam Protista; hidup dalam vektor.\n\nApakah peranan mikroorganisma tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Pengurai"
-        },
-        {
-          "label": "B",
-          "text": "Pengeluar"
-        },
-        {
-          "label": "C",
-          "text": "Parasit"
-        },
-        {
-          "label": "D",
-          "text": "Simbion"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Mikroorganisma eukariot dalam alam Protista yang hidup dalam vektor ialah protozoa parasit, contohnya Plasmodium sp. yang hidup dalam perut nyamuk Anopheles betina dan menyebabkan malaria. Jawapan: C",
-      "explanations": {
-        "ms": "Mikroorganisma eukariot dalam alam Protista yang hidup dalam vektor ialah protozoa parasit, contohnya Plasmodium sp. yang hidup dalam perut nyamuk Anopheles betina dan menyebabkan malaria. Jawapan: C",
-        "en": "The eukaryotic organism of the kingdom Protista that lives inside a vector is a parasitic protozoan, for example Plasmodium sp., which lives in the gut of the female Anopheles mosquito and causes malaria. Answer: C",
-        "zh": "题干的三条特征指向原生动物：真核生物、属 Protista、生活在媒介昆虫体内。典型例子是 Plasmodium sp.，寄生在雌性按蚊消化道内并借它传播疟疾，所以它的角色是寄生（parasit），不是分解者、生产者或共生者。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 32,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-33",
-      "questionNo": 33,
-      "questionText": "Jadual 2 menunjukkan hierarki taksonomi bagi satu organisma.\n\nJadual 2: Alam = Animalia; Filum = Chordata; Kelas = Mammalia; Order = Proboscidea; Famili = Elephantidae; Genus = Elephas; Spesies = Maximus.\n\nApakah nama saintifik bagi organisma tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Animalia elephantidae"
-        },
-        {
-          "label": "B",
-          "text": "Mammalia elephas"
-        },
-        {
-          "label": "C",
-          "text": "Proboscidea elephantidae"
-        },
-        {
-          "label": "D",
-          "text": "Elephas maximus"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Nama saintifik terdiri daripada dua perkataan: perkataan pertama ialah nama genus (Elephas) dan perkataan kedua ialah nama spesies (maximus), jadi nama saintifiknya Elephas maximus. Jawapan: D",
-      "explanations": {
-        "ms": "Nama saintifik terdiri daripada dua perkataan: perkataan pertama ialah nama genus (Elephas) dan perkataan kedua ialah nama spesies (maximus), jadi nama saintifiknya Elephas maximus. Jawapan: D",
-        "en": "A scientific name has two words: the first is the genus name (Elephas) and the second the species name (maximus), so the answer is Elephas maximus. Answer: D",
-        "zh": "双名法的学名由属名加种名组成：表中 Genus 为 Elephas、Spesies 为 Maximus，因此学名是 Elephas maximus，书写时属名首字母大写、种名小写。A、B、C 把不同阶元的名称拼在一起，都不符合双名法。选 D"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 33,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-34",
-      "questionNo": 34,
-      "questionText": "Sekumpulan murid menjalankan kajian lapangan untuk mengkaji peratus liputan Mimosa pudica di padang sekolah. Jadual 3 menunjukkan keputusan yang diperoleh.\n\nJadual 3 (setiap kuadrat bersaiz 1 m × 1 m): kuadrat 1 = 0.65 m², kuadrat 2 = 0.43 m², kuadrat 3 = 0.00 m², kuadrat 4 = 0.32 m², kuadrat 5 = 0.25 m² kawasan yang diliputi oleh Mimosa pudica.\n\nApakah peratus liputan bagi Mimosa pudica?",
-      "options": [
-        {
-          "label": "A",
-          "text": "33.00%"
-        },
-        {
-          "label": "B",
-          "text": "80.00%"
-        },
-        {
-          "label": "C",
-          "text": "41.25%"
-        },
-        {
-          "label": "D",
-          "text": "125.00%"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "Jumlah kawasan yang diliputi = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Jumlah luas lima kuadrat = 5 × (1 m × 1 m) = 5 m². Peratus liputan = 1.65/5 × 100% = 33.00%. Jawapan: A",
-      "explanations": {
-        "ms": "Jumlah kawasan yang diliputi = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Jumlah luas lima kuadrat = 5 × (1 m × 1 m) = 5 m². Peratus liputan = 1.65/5 × 100% = 33.00%. Jawapan: A",
-        "en": "Total covered area = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Total area of the five quadrats = 5 × (1 m × 1 m) = 5 m². Coverage = 1.65/5 × 100% = 33.00%. Answer: A",
-        "zh": "先把各样方被覆盖的面积相加：0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m²；五块样方的总面积 = 5 × (1 m × 1 m) = 5 m²；覆盖率 = 1.65 ÷ 5 × 100% = 33.00%。80%、41.25%、125% 都是分子或分母取错的结果。选 A"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 34,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-35",
-      "questionNo": 35,
-      "questionText": "Rajah 28 menunjukkan graf keluasan hutan dan bilangan populasi harimau bagi suatu tempoh masa tertentu.\n\nRajah 28: paksi kiri ialah keluasan hutan dalam hektar (50 000 hingga 550 000); paksi kanan ialah bilangan harimau (100 hingga 500); paksi mendatar ialah tahun 2012, 2014, 2016 dan 2018. Keluasan hutan mengikut bar: 2012 lebih kurang 500 000 ha, 2014 lebih kurang 470 000 ha, 2016 lebih kurang 570 000 ha (tertinggi) dan 2018 lebih kurang 450 000 ha. Bilangan harimau mengikut garisan: 2012 = 500, 2014 lebih kurang 375, 2016 lebih kurang 260 dan 2018 lebih kurang 200 (terendah).\n\nAntara yang berikut, pernyataan manakah yang betul?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Penanaman semula hutan dan pemuliharaan in situ dari tahun 2012 hingga 2014"
-        },
-        {
-          "label": "B",
-          "text": "Permintaan produk berasaskan kayu menurun dan imigrasi harimau berlaku dari tahun 2014 hingga 2016"
-        },
-        {
-          "label": "C",
-          "text": "Penanaman semula hutan dan permintaan kulit harimau secara besar-besaran pada tahun 2016"
-        },
-        {
-          "label": "D",
-          "text": "Permintaan produk berasaskan kayu menurun dan kadar kelahiran harimau menurun pada tahun 2018"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Pada tahun 2016 keluasan hutan meningkat kepada nilai tertinggi kerana penanaman semula hutan, manakala bilangan harimau terus menurun kerana permintaan kulit harimau secara besar-besaran masih berlaku. Jawapan: C",
-      "explanations": {
-        "ms": "Pada tahun 2016 keluasan hutan meningkat kepada nilai tertinggi kerana penanaman semula hutan, manakala bilangan harimau terus menurun kerana permintaan kulit harimau secara besar-besaran masih berlaku. Jawapan: C",
-        "en": "In 2016 the forest area rose to its highest value because of reforestation, while tiger numbers kept falling because large-scale demand for tiger skins continued. Answer: C",
-        "zh": "图上 2016 年森林面积升到最高（约 57 万公顷），说明当年有重新造林；同一年虎的数量仍继续下降（约 260 只），原因是虎皮仍被大量需求。A 把 2012–2014 说成造林，实际那段面积在下降；B、D 的归因与曲线走向也不符。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 3,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 35,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-36",
-      "questionNo": 36,
-      "questionText": "Antara yang berikut, yang manakah adalah sumber bagi tenaga yang boleh diperbaharui?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Gas asli"
-        },
-        {
-          "label": "B",
-          "text": "Biojisim"
-        },
-        {
-          "label": "C",
-          "text": "Petroleum"
-        },
-        {
-          "label": "D",
-          "text": "Unsur nuklear"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Biojisim ialah tenaga yang dijana daripada gas hasil pereputan bahan hidup dan ia boleh diperbaharui. Gas asli, petroleum dan unsur nuklear ialah sumber tenaga tidak boleh diperbaharui yang akan habis. Jawapan: B",
-      "explanations": {
-        "ms": "Biojisim ialah tenaga yang dijana daripada gas hasil pereputan bahan hidup dan ia boleh diperbaharui. Gas asli, petroleum dan unsur nuklear ialah sumber tenaga tidak boleh diperbaharui yang akan habis. Jawapan: B",
-        "en": "Biomass is energy generated from gas produced by the decomposition of living material and it is renewable, whereas natural gas, petroleum and nuclear elements are non-renewable and will run out. Answer: B",
-        "zh": "生物质能（biojisim）来自有机物分解产生的气体，可以持续再生，属可再生能源。天然气、石油、核燃料都会用尽且短期内无法再生，属不可再生能源。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 1,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 36,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-37",
-      "questionNo": 37,
-      "questionText": "Dalam pewarisan bagi warna bulu arnab, B mewakili alel dominan bagi bulu hitam manakala b mewakili alel resesif bagi bulu putih. Kacukan antara dua ekor arnab menghasilkan nisbah genotip F₁, 1Bb : 1bb.\n\nApakah fenotip dan genotip induk?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Hitam (BB) dan putih (bb)"
-        },
-        {
-          "label": "B",
-          "text": "Hitam (BB) dan hitam (Bb)"
-        },
-        {
-          "label": "C",
-          "text": "Putih (bb) dan hitam (Bb)"
-        },
-        {
-          "label": "D",
-          "text": "Putih (bb) dan putih (bb)"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "Nisbah genotip F1 1Bb : 1bb bermakna satu induk membawa alel b sahaja (putih, bb) dan satu lagi membawa alel B dan b (hitam, Bb). Kacukan bb × Bb menghasilkan 1Bb : 1bb. Jawapan: C",
-      "explanations": {
-        "ms": "Nisbah genotip F1 1Bb : 1bb bermakna satu induk membawa alel b sahaja (putih, bb) dan satu lagi membawa alel B dan b (hitam, Bb). Kacukan bb × Bb menghasilkan 1Bb : 1bb. Jawapan: C",
-        "en": "A 1Bb : 1bb genotypic ratio in F1 means one parent contributes only allele b (white, bb) and the other contributes B and b (black, Bb); the cross bb × Bb gives 1Bb : 1bb. Answer: C",
-        "zh": "F1 基因型比为 1Bb : 1bb，说明一个亲本只提供 b（即白色 bb），另一个同时提供 B 与 b（即黑色 Bb）。若双亲都是 BB 或都是 bb，子代只会出现单一基因型。所以亲本是白色bb 与黑色 Bb。选 C"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 37,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-39",
-      "questionNo": 39,
-      "questionText": "Pernyataan berikut merupakan ciri-ciri bagi individu yang mengalami keabnormalan dalam kromosom seks.\n\nCiri-ciri: mengalami masalah jerawat yang serius; mengalami hipotonia; menghadapi kesukaran bertutur.\n\nAntara yang berikut, sel sperma manakah yang menghasilkan anak dengan ciri-ciri tersebut?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Sperma yang membawa kromosom X"
-        },
-        {
-          "label": "B",
-          "text": "Sperma yang membawa kromosom Y"
-        },
-        {
-          "label": "C",
-          "text": "Sperma yang membawa kromosom XX"
-        },
-        {
-          "label": "D",
-          "text": "Sperma yang membawa kromosom YY"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Ciri-ciri itu ialah sindrom Jacob iaitu individu XYY. Sperma yang membawa kromosom YY disenyawakan dengan ovum normal X menghasilkan individu XYY, jadi jawapannya ialah sperma YY. Jawapan: D",
-      "explanations": {
-        "ms": "Ciri-ciri itu ialah sindrom Jacob iaitu individu XYY. Sperma yang membawa kromosom YY disenyawakan dengan ovum normal X menghasilkan individu XYY, jadi jawapannya ialah sperma YY. Jawapan: D",
-        "en": "The features describe Jacob's syndrome, an XYY individual. A sperm carrying YY fertilising a normal X ovum produces an XYY child, so the answer is the YY sperm. Answer: D",
-        "zh": "严重痤疮、肌张力低（hipotonia）与说话困难是 XYY（Jacob 综合征）的典型表现，比正常男性多一条 Y 染色体。正常卵子只带 X，所以必须由带 YY 的精子受精才会形成 XYY。选 D"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 2,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 39,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
-    },
-    {
-      "canonicalQuestionId": "spm-biologi-k1-2023-40",
-      "questionNo": 40,
-      "questionText": "Rajah 30 menunjukkan graf perbandingan hasil tanaman antara dua jenis jagung.\n\nRajah 30: paksi menegak ialah hasil tanaman (%) tanpa nilai berangka; paksi mendatar ialah tahun 2019, 2020, 2021 dan 2022. Pada setiap tahun, bar jagung Bt lebih tinggi daripada bar jagung normal, kedua-dua bar meningkat dari tahun ke tahun, dan jurang antara kedua-duanya semakin melebar pada tahun 2022.\n\nApakah kesimpulan yang boleh dibuat berdasarkan graf?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Kerintangan jagung Bt terhadap serangga perosak berkurang"
-        },
-        {
-          "label": "B",
-          "text": "Kerintangan jagung Bt terhadap serangga perosak bertambah"
-        },
-        {
-          "label": "C",
-          "text": "Kerintangan serangga perosak terhadap toksin jagung Bt bertambah"
-        },
-        {
-          "label": "D",
-          "text": "Kerintangan serangga perosak terhadap toksin jagung Bt berkurang"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Hasil tanaman jagung Bt meningkat setiap tahun dan sentiasa lebih tinggi daripada jagung normal, dengan jurang yang melebar pada tahun 2022. Ini menunjukkan kerintangan jagung Bt terhadap serangga perosak bertambah, jadi penggunaan racun perosak berkurang dan pengeluaran meningkat. Jawapan: B",
-      "explanations": {
-        "ms": "Hasil tanaman jagung Bt meningkat setiap tahun dan sentiasa lebih tinggi daripada jagung normal, dengan jurang yang melebar pada tahun 2022. Ini menunjukkan kerintangan jagung Bt terhadap serangga perosak bertambah, jadi penggunaan racun perosak berkurang dan pengeluaran meningkat. Jawapan: B",
-        "en": "Bt corn yield rises every year and stays above normal corn, with the gap widening by 2022, showing that the resistance of Bt corn to insect pests increased, so less pesticide was needed and output rose. Answer: B",
-        "zh": "图中 2019 到 2022 年 Bt 玉米产量逐年升高，且每年都高于普通玉米，2022 年差距最大。这说明 Bt 品种对害虫的抗性在增强，因而减少农药使用、提高产量；A、C、D 的结论都与产量上升的趋势相反。选 B"
-      },
-      "explanationLanguages": [
-        "ms",
-        "en",
-        "zh"
-      ],
-      "difficulty": 3,
-      "language": "ms",
-      "contentOrigin": "SPM_PAST_PAPER",
-      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
-      "answerBasis": "publisher_key",
-      "bankKey": {
-        "stage": "spm",
-        "level": 0,
-        "subjectCode": "biologi",
-        "paper": "k1",
-        "year": 2023
-      },
-      "contentYear": 2023,
-      "sourceRef": {
-        "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
-        "questionNo": 40,
-        "file": "2023 SPM Biologi K1.pdf"
-      }
+     "label": "D",
+     "text": "Pengangkutan aktif"
     }
-  ],
-  "packVersion": "2.75.0",
-  "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    1,
-    6,
-    8,
-    12,
-    13,
-    15,
-    17,
-    18,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    30,
-    31,
-    38
-  ],
-  "omittedNote": "Q1 (Rajah 1, molekul Y merentasi membran melalui struktur yang tidak berlabel - proses mesti dikenal pasti daripada bentuk saluran pembawa pada membran), Q6 (Rajah 5, heliks ganda DNA hanya melabel beberapa bes T dan A; jujukan Q yang perlu dipadankan tidak berlabel, jadi jujukan P tidak boleh dibaca daripada rajah), Q8 (Rajah 7, tiga bingkai bentuk substrat, enzim dan hasil tanpa sebarang label; K mesti dikenal pasti daripada bentuk sahaja), Q12 (Rajah 11, hubungan anak panah - P digunakan untuk sintesis antibodi dan Q masuk mitokondrion - ialah satu-satunya asas jawapan; menyalinnya menjadi teks akan mendedahkan jawapan), Q13 (soalan ini dicetak dengan tiga pilihan sahaja, A, B dan C - nota rasmi pada kertas asal; tiada pilihan D dan tidak boleh dicipta), Q15 (kunci penerbit memilih keimunan pasif buatan iaitu A, tetapi graf antibodi menunjukkan puncak kedua lebih tinggi daripada puncak pertama, yang lebih sepadan dengan tindak balas sekunder keimunan aktif; pilihan A, C dan D semuanya boleh dipertahankan daripada graf), Q17 (Rajah 14, A, B, C dan D ialah kedudukan pada neuron yang tidak dinamakan; salut mielin mesti dikenal pasti daripada kedudukan), Q18 (Rajah 15, gambar leher dengan label 'Pembesaran kelenjar X' tetapi kelenjar tidak dinamakan; kelenjar tiroid mesti dikenal pasti daripada gambar), Q20 (Rajah 17, penunjuk 'Bahan X' menunjuk kepada mendakan dalam ginjal tanpa nama (batu karang), dan pilihan jawapan ialah carta pai yang memerlukan perbandingan saiz sektor), Q21 (Rajah 18, kalendar haid 2017; jawapan bergantung pada membaca tarikh haid, tarikh pemeriksaan sinar X dan tarikh pengesahan kehamilan daripada kalendar), Q22 (Rajah 19, X menunjuk kepada satu gelang dalam keratan rentas batang tanpa nama; gelang tahunan mesti dikenal pasti daripada gambar), Q23 (kertas asal tidak mencetak sebarang pilihan jawapan bagi soalan ini - selepas soalan terus kepada nota 'Soalan 24 mempunyai tiga pilihan jawapan sahaja'), Q24 (soalan ini dicetak dengan tiga pilihan sahaja, A, B dan C), Q25 (Rajah 22, gambar tumbuhan pada waktu malam tanpa sebarang label; proses gutasi mesti dikenal pasti daripada gambar), Q26 (Rajah 23, X menunjuk kepada titik sentuhan antara dua molekul air dalam salur xilem; jenis daya mesti dikenal pasti daripada kedudukan), Q30 (Rajah 26, 'Struktur Q' ialah liang pada permukaan tumbuhan halofit yang tidak dinamakan; lentisel mesti dikenal pasti daripada gambar), Q31 (Rajah 27, empat gambar anggota hadapan haiwan tanpa label; kesimpulan homologi mesti dibuat daripada bentuk gambar), Q38 (Rajah 29, corak gen P, Q dan R hanya dibezakan daripada jalur gelap dan cerah pada kromosom dalam gambar).",
-  "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar), bukan skema rasmi Lembaga Peperiksaan. Kesemua 22 soalan yang dimasukkan dipadankan dengan kunci itu (22/22). The answer key and reference explanations come from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 22 retained questions were matched against it (22/22).",
-  "verbatimSource": "2023 SPM Biologi Kertas 1 (4551/1), 12 halaman (543x841). PDF ini tidak mempunyai lapisan teks langsung (0 aksara), jadi stem dan pilihan Melayu ditranskrip sepenuhnya daripada imej halaman 200-300 dpi; tiada lapisan OCR yang digunakan. The PDF has no text layer at all, so stems/options were transcribed entirely from 200-300 dpi page renders.",
-  "explanations": {
-    "languages": [
-      "ms",
-      "en",
-      "zh"
-    ],
-    "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+   ],
+   "correctAnswer": "C",
+   "explanation": "Molekul Y bergerak merentasi membran plasma dengan bantuan struktur pembawa dan menuruni kecerunan kepekatan. Proses sebegini ialah resapan berbantu, bukan resapan ringkas (yang tidak melibatkan protein pembawa) dan bukan pengangkutan aktif (yang bergerak melawan kecerunan kepekatan serta memerlukan ATP). Jawapan: C",
+   "explanations": {
+    "ms": "Molekul Y bergerak merentasi membran plasma dengan bantuan struktur pembawa dan menuruni kecerunan kepekatan. Proses sebegini ialah resapan berbantu, bukan resapan ringkas (yang tidak melibatkan protein pembawa) dan bukan pengangkutan aktif (yang bergerak melawan kecerunan kepekatan serta memerlukan ATP). Jawapan: C",
+    "en": "Molecule Y crosses the plasma membrane with the help of a carrier structure and moves down its concentration gradient. This is facilitated diffusion; simple diffusion needs no carrier protein, while active transport moves substances against the concentration gradient and requires ATP. Answer: C",
+    "zh": "分子 Y 是顺着浓度梯度、借助膜上的载体结构穿过质膜，这正是“协助扩散”（resapan berbantu）。简单扩散不需要载体蛋白；主动运输则是逆浓度梯度、要消耗 ATP。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 1,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q01_f.webp",
+    "w": 550,
+    "h": 385,
+    "sha256": "335140f6e84036071b55445909647f0ae781ede9dbe5e358dfa13e94674cac67",
+    "alt": {
+     "ms": "Molekul Y merentasi membran plasma melalui struktur pembawa",
+     "en": "Molecule Y crossing the plasma membrane through a carrier structure"
+    }
+   }
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p038-p042 (blok Kertas 1 2023; Kertas 2 bermula p043) - jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan."
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-02",
+   "questionNo": 2,
+   "questionText": "Maklumat berikut adalah ciri-ciri bagi satu komponen sel.\n\nRajah 2: komponen sel berbentuk struktur silinder kecil yang wujud secara berpasangan dan terdiri daripada susunan mikrotubul kompleks.\n\nApakah fungsi komponen sel tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mengelakkan kedudukan kromosom semasa pembahagian sel"
+    },
+    {
+     "label": "B",
+     "text": "Membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan"
+    },
+    {
+     "label": "C",
+     "text": "Mengawal pergerakan vesikel dalam sitoplasma"
+    },
+    {
+     "label": "D",
+     "text": "Membolehkan RNA bergerak dalam sitoplasma"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Komponen berbentuk silinder kecil yang wujud berpasangan itu ialah sentriol. Fungsi sentriol ialah membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan. Jawapan: B",
+   "explanations": {
+    "ms": "Komponen berbentuk silinder kecil yang wujud berpasangan itu ialah sentriol. Fungsi sentriol ialah membentuk gentian gelendong semasa pembahagian sel dalam sel haiwan. Jawapan: B",
+    "en": "The small paired cylindrical structure is a centriole. Centrioles form the spindle fibres during cell division in animal cells, while the other options describe other structures or other roles. Answer: B",
+    "zh": "题干描述的关键特征是成对的小圆柱状结构、由复杂的微管排列组成，这是 sentriol（中心粒）。中心粒的功能是在动物细胞分裂时形成纺锤丝（gentian gelendong），其他选项分别对应固定染色体位置、控制胞内囊泡移动与让 RNA 通过，都不属于中心粒。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 2,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-03",
+   "questionNo": 3,
+   "questionText": "Rajah 2 menunjukkan graf kepadatan komponen sel dalam satu sel tumbuhan.\n\nRajah 2: paksi menegak ialah kepadatan, paksi mendatar ialah komponen sel. Bar nukleus rendah, bar vakuol paling tinggi, bar kloroplas sangat rendah dan bar mitokondrion sederhana tinggi (kedua tertinggi selepas vakuol).\n\nAntara yang berikut, di bahagian tumbuhan yang manakah sel tersebut boleh dijumpai?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Daun"
+    },
+    {
+     "label": "B",
+     "text": "Akar"
+    },
+    {
+     "label": "C",
+     "text": "Batang"
+    },
+    {
+     "label": "D",
+     "text": "Pedunkel"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Sel akar mempunyai vakuol yang besar untuk menyimpan air dan banyak mitokondrion untuk menjana tenaga bagi pengangkutan aktif ion mineral. Kloroplas yang sangat rendah menunjukkan sel itu bukan sel daun yang menjalankan fotosintesis. Jawapan: B",
+   "explanations": {
+    "ms": "Sel akar mempunyai vakuol yang besar untuk menyimpan air dan banyak mitokondrion untuk menjana tenaga bagi pengangkutan aktif ion mineral. Kloroplas yang sangat rendah menunjukkan sel itu bukan sel daun yang menjalankan fotosintesis. Jawapan: B",
+    "en": "Root cells have a large vacuole to store water and many mitochondria to generate energy for the active transport of mineral ions, while chloroplasts are very scarce because root cells do not photosynthesise. Answer: B",
+    "zh": "图中 vakuol 的条最高、mitokondrion 较高、kloroplas 极低。根部细胞需要大液泡储水，也需要大量线粒体为矿物离子的主动运输供能，而且根不见光、叶绿体很少；叶片细胞则应有大量叶绿体。因此这种细胞出现在 akar（根）。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 3,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q03_f.webp",
+    "w": 589,
+    "h": 398,
+    "sha256": "d2d6f03393873234a0a796d9d8d4122445555689db3b275aebe7a1b676165894",
+    "alt": {
+     "ms": "Graf kepadatan empat komponen sel dalam sel tumbuhan",
+     "en": "Graph of the density of four cell components in a plant cell"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-04",
+   "questionNo": 4,
+   "questionText": "Rajah 3 menunjukkan suatu eksperimen untuk mengkaji pergerakan molekul merentasi tiub Visking.\n\nRajah 3: tiub Visking yang berisi larutan Q direndam di dalam bikar yang berisi larutan P.\n\nSelepas lima jam, saiz tiub Visking didapati bertambah.\n\nAntara yang berikut, yang manakah berkemungkinan merupakan larutan P dan larutan Q pada awal eksperimen?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Larutan P: Hipotonik | Larutan Q: Hipertonik"
+    },
+    {
+     "label": "B",
+     "text": "Larutan P: Isotonik | Larutan Q: Hipotonik"
+    },
+    {
+     "label": "C",
+     "text": "Larutan P: Hipertonik | Larutan Q: Hipotonik"
+    },
+    {
+     "label": "D",
+     "text": "Larutan P: Hipertonik | Larutan Q: Isotonik"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Air meresap dari larutan P ke larutan Q secara osmosis kerana P hipotonik berbanding Q yang hipertonik, jadi tiub Visking bertambah saiz selepas lima jam. Jawapan: A",
+   "explanations": {
+    "ms": "Air meresap dari larutan P ke larutan Q secara osmosis kerana P hipotonik berbanding Q yang hipertonik, jadi tiub Visking bertambah saiz selepas lima jam. Jawapan: A",
+    "en": "Water diffuses from solution P into solution Q by osmosis because P is hypotonic compared with the hypertonic Q, so the Visking tubing swells after five hours. Answer: A",
+    "zh": "Visking 管浸在烧杯液体 P 中、管内是溶液 Q；五小时后管体积变大，说明水由管外进入管内，也就是 P 的浓度低于 Q：P 为低渗（hipotonik）、Q 为高渗（hipertonik）。其余选项把两者的渗透性质说反。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 4,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q04_f.webp",
+    "w": 557,
+    "h": 276,
+    "sha256": "f9c5570f2a46398b3d3ae11420362563ddafa38e3a203e151a02fb0f26dad77d",
+    "alt": {
+     "ms": "Eksperimen tiub Visking: tiub berisi larutan P direndam dalam larutan Q",
+     "en": "Visking tubing experiment: tubing containing solution P immersed in solution Q"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-05",
+   "questionNo": 5,
+   "questionText": "Rajah 4 menunjukkan formula molekul bagi dua jenis asid lemak.\n\nRajah 4: Lemak X ialah rantai karbon yang semua ikatan antara atom karbonnya ialah ikatan tunggal (setiap atom karbon mengikat dua atom hidrogen); Lemak Y pula mempunyai satu ikatan ganda dua C=C di bahagian tengah rantai karbonnya.\n\nAntara yang berikut, yang manakah betul bagi X dan Y?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lemak X: Lemak tak tepu | Lemak Y: Lemak tepu"
+    },
+    {
+     "label": "B",
+     "text": "Lemak X: Bentuk cecair pada suhu bilik | Lemak Y: Bentuk pepejal pada suhu bilik"
+    },
+    {
+     "label": "C",
+     "text": "Lemak X: Tidak boleh menerima atom hidrogen tambahan | Lemak Y: Boleh menerima satu atau lebih atom hidrogen tambahan"
+    },
+    {
+     "label": "D",
+     "text": "Lemak X: Sumber daripada minyak kelapa sawit | Lemak Y: Sumber daripada lemak haiwan"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Lemak X mempunyai semua ikatan tunggal antara atom karbon, jadi ia lemak tepu dan tidak boleh menerima atom hidrogen tambahan. Lemak Y mempunyai satu ikatan ganda dua C=C, jadi ia lemak tak tepu dan boleh menerima atom hidrogen tambahan. Jawapan: C",
+   "explanations": {
+    "ms": "Lemak X mempunyai semua ikatan tunggal antara atom karbon, jadi ia lemak tepu dan tidak boleh menerima atom hidrogen tambahan. Lemak Y mempunyai satu ikatan ganda dua C=C, jadi ia lemak tak tepu dan boleh menerima atom hidrogen tambahan. Jawapan: C",
+    "en": "Fat X has only single bonds between carbon atoms, so it is saturated and cannot accept additional hydrogen atoms. Fat Y has one C=C double bond, so it is unsaturated and can accept one or more additional hydrogen atoms. Answer: C",
+    "zh": "Lemak X 的碳链全是单键，属饱和脂肪（lemak tepu），不能再接受额外氢原子；Lemak Y 链上有一个 C=C 双键，属不饱和脂肪（lemak tak tepu），可以再加氢。A、B、D 都把两者的性质或来源说反。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 5,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q05_f.webp",
+    "w": 568,
+    "h": 397,
+    "sha256": "0ab76a2a43458093939e5b4ff102d1b2cedefe5cf4b8436daa40411abaf5b97e",
+    "alt": {
+     "ms": "Formula molekul lemak X dan lemak Y",
+     "en": "Molecular formula of fat X and fat Y"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-06",
+   "questionNo": 6,
+   "questionText": "Rajah 5 menunjukkan sebahagian struktur heliks ganda dua DNA. P ialah jujukan bes bernitrogen yang sepadan dengan Q.\n\nApakah P?",
+   "options": [
+    {
+     "label": "A",
+     "text": "UGUAG"
+    },
+    {
+     "label": "B",
+     "text": "AGTAG"
+    },
+    {
+     "label": "C",
+     "text": "GAUGU"
+    },
+    {
+     "label": "D",
+     "text": "GATGA"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Dalam DNA, adenina (A) berpasangan dengan timina (T) dan guanina (G) berpasangan dengan sitosina (C). Jujukan Q yang ditunjukkan pada rajah dibaca bertentangan arah, jadi jujukan P mesti pelengkap kepada Q: T dengan A, A dengan T, G dengan C. Jawapan: B",
+   "explanations": {
+    "ms": "Dalam DNA, adenina (A) berpasangan dengan timina (T) dan guanina (G) berpasangan dengan sitosina (C). Jujukan Q yang ditunjukkan pada rajah dibaca bertentangan arah, jadi jujukan P mesti pelengkap kepada Q: T dengan A, A dengan T, G dengan C. Jawapan: B",
+    "en": "In DNA, adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). Sequence Q is read in the opposite direction, so P must be the complementary base sequence of Q: T with A, A with T, G with C. Answer: B",
+    "zh": "DNA 里 A 配 T、G 配 C。图中 Q 的碱基序列要反向对读，因此 P 必须是 Q 的互补序列：T 对 A、A 对 T、G 对 C，得到 AGTAG。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 6,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q06_f.webp",
+    "w": 453,
+    "h": 336,
+    "sha256": "54709288f70bc430b6562bfd09e1b7b1acedf3e690149e4daa010e20b1f77eb8",
+    "alt": {
+     "ms": "Sebahagian heliks ganda dua DNA dengan bes T, A serta jujukan P dan Q",
+     "en": "Part of a DNA double helix with bases T, A and sequences P and Q"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-07",
+   "questionNo": 7,
+   "questionText": "Rajah 6 menunjukkan satu graf tindak balas enzim.\n\nRajah 6: paksi mendatar ialah suhu dengan tanda 10, 20, 30, 40 dan 50 °C; kadar tindak balas meningkat dari 0 °C, mencapai nilai maksimum pada X (antara 30 °C dan 40 °C), kemudian menurun dengan mendadak dan hampir sifar pada 50 °C.\n\nAntara pernyataan berikut, yang manakah menerangkan X?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tapak aktif enzim berubah"
+    },
+    {
+     "label": "B",
+     "text": "Ikatan kimia dalam molekul enzim terputus"
+    },
+    {
+     "label": "C",
+     "text": "Ikatan kimia dalam molekul substrat terputus"
+    },
+    {
+     "label": "D",
+     "text": "Substrat tidak dapat saling berpelengkap dengan tapak aktif enzim"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "X ialah suhu optimum, iaitu titik kadar tindak balas enzim paling maksimum. Tenaga pengaktifan diperlukan untuk memecahkan ikatan dalam molekul substrat sebelum tindak balas boleh berlaku. Jawapan: C",
+   "explanations": {
+    "ms": "X ialah suhu optimum, iaitu titik kadar tindak balas enzim paling maksimum. Tenaga pengaktifan diperlukan untuk memecahkan ikatan dalam molekul substrat sebelum tindak balas boleh berlaku. Jawapan: C",
+    "en": "X is the optimum temperature where the enzyme reaction rate peaks. Activation energy is needed to break the bonds inside substrate molecules before the reaction can proceed, so breaking of substrate bonds explains X. Answer: C",
+    "zh": "曲线在 X 处达到最高点，X 就是最适温度（suhu optimum），此时酶促反应速率最大。反应要发生，必须先由活化能打断底物分子内部的化学键，所以 X 对应的是底物键被断开；酶变性发生在高温段，不是峰值处。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 7,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q07_f.webp",
+    "w": 593,
+    "h": 508,
+    "sha256": "e2a72820f0ada74c38c402c645e61f7255b7e50c17014a9dff4ec70acd94ffc9",
+    "alt": {
+     "ms": "Graf kadar tindak balas enzim melawan suhu dengan titik X",
+     "en": "Graph of enzyme reaction rate against temperature with point X"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-08",
+   "questionNo": 8,
+   "questionText": "Rajah 7 menunjukkan tindak balas enzim ke atas suatu substrat.\n\nApakah yang diwakili oleh K?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Substrat"
+    },
+    {
+     "label": "B",
+     "text": "Hasil"
+    },
+    {
+     "label": "C",
+     "text": "Enzim"
+    },
+    {
+     "label": "D",
+     "text": "Kompleks enzim-substrat"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "K ialah bentuk bersengkang yang mempunyai tapak aktif dan tetap sama sebelum dan selepas tindak balas. Enzim mempunyai tapak aktif yang konfigurasinya spesifik dan berpelengkap dengan substrat tertentu. Selepas hasil terbentuk, enzim dibebaskan tanpa berubah. Jawapan: C",
+   "explanations": {
+    "ms": "K ialah bentuk bersengkang yang mempunyai tapak aktif dan tetap sama sebelum dan selepas tindak balas. Enzim mempunyai tapak aktif yang konfigurasinya spesifik dan berpelengkap dengan substrat tertentu. Selepas hasil terbentuk, enzim dibebaskan tanpa berubah. Jawapan: C",
+    "en": "K is the notched shape that carries the active site and stays unchanged before and after the reaction. An enzyme has an active site with a specific configuration complementary to its substrate, and it is released unchanged once the product forms. Answer: C",
+    "zh": "K 是带凹槽、拥有活性位点的结构，反应前后保持不变——这是酶（enzim）。酶的活性位点构型专一、与特定底物互补，产物形成后酶原样释放。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 8,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q08_f.webp",
+    "w": 583,
+    "h": 242,
+    "sha256": "5002da94e9c3b7da1c2d092d185872fdc574725d151fc5f905d4ad585cddf456",
+    "alt": {
+     "ms": "Tiga peringkat tindak balas enzim: substrat, enzim K dan hasil",
+     "en": "Three stages of an enzyme reaction: substrate, enzyme K and product"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-09",
+   "questionNo": 9,
+   "questionText": "Rajah 8 menunjukkan graf pengambilan oksigen dalam sel otot manusia semasa respirasi sel.\n\nRajah 8: paksi mendatar ialah masa (minit) dengan tanda 2, 10 dan 20; fasa 'Latihan' dari minit 2 hingga minit 10 dan fasa 'Pemulihan' dari minit 10 hingga minit 20. Pengambilan oksigen meningkat dari minit 2 sampai ke puncak pada minit 10, kemudian menurun semula. X ialah bahagian graf yang menaik ketika latihan.\n\nAntara yang berikut, persamaan perkataan manakah yang mewakili X?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Glukosa + Oksigen → Karbon dioksida + air + tenaga"
+    },
+    {
+     "label": "B",
+     "text": "Glukosa → Etanol + karbon dioksida + tenaga"
+    },
+    {
+     "label": "C",
+     "text": "Glukosa → Asid laktik + tenaga"
+    },
+    {
+     "label": "D",
+     "text": "Glukosa → Piruvat"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Pada X, otot berada dalam keadaan kekurangan oksigen dan mengalami hutang oksigen, jadi glukosa tidak diuraikan sepenuhnya. Setiap molekul glukosa menghasilkan asid laktik dan dua molekul ATP (lebih kurang 150 kJ tenaga). Jawapan: C",
+   "explanations": {
+    "ms": "Pada X, otot berada dalam keadaan kekurangan oksigen dan mengalami hutang oksigen, jadi glukosa tidak diuraikan sepenuhnya. Setiap molekul glukosa menghasilkan asid laktik dan dua molekul ATP (lebih kurang 150 kJ tenaga). Jawapan: C",
+    "en": "At X the muscles are short of oxygen and run an oxygen debt, so glucose is not completely broken down: each glucose molecule yields lactic acid and two ATP molecules (about 150 kJ of energy). Answer: C",
+    "zh": "X 位于运动刚开始的阶段，此时氧摄取量低于肌肉的需求，肌肉处于缺氧并产生氧债，葡萄糖分解不完全，只能进行无氧呼吸生成乳酸（asid laktik）并释放少量能量。A 是有氧呼吸，B 是酵母的酒精发酵，D 只写到丙酮酸。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 9,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q09_f.webp",
+    "w": 616,
+    "h": 401,
+    "sha256": "41be8105e4f723d045e5029bab94a189bd0676d83b35b3af5b852f78b6bcafb2",
+    "alt": {
+     "ms": "Graf kadar pengambilan oksigen sebelum, semasa dan selepas senaman",
+     "en": "Graph of oxygen uptake before, during and after exercise"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-10",
+   "questionNo": 10,
+   "questionText": "Rajah 9 menunjukkan proses pertukaran gas yang berlaku dalam alveolus.\n\nRajah 9: alveolus dengan label O2 dan CO2 pada proses pertukaran gas antara alveolus dan kapilari darah.\n\nAntara yang berikut, pernyataan manakah yang betul tentang proses tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Oksigen meresap dari kapilari darah ke alveolus secara resapan ringkas"
+    },
+    {
+     "label": "B",
+     "text": "Karbon dioksida meresap dari kapilari darah ke alveolus secara resapan ringkas"
+    },
+    {
+     "label": "C",
+     "text": "Oksigen meresap dari alveolus ke kapilari darah secara resapan berbantu"
+    },
+    {
+     "label": "D",
+     "text": "Karbon dioksida meresap dari alveolus ke kapilari darah secara resapan berbantu"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Darah yang memasuki kapilari peparu mempunyai tekanan separa karbon dioksida yang lebih tinggi daripada udara dalam alveolus, jadi karbon dioksida meresap keluar dari kapilari ke alveolus secara resapan ringkas. Jawapan: B",
+   "explanations": {
+    "ms": "Darah yang memasuki kapilari peparu mempunyai tekanan separa karbon dioksida yang lebih tinggi daripada udara dalam alveolus, jadi karbon dioksida meresap keluar dari kapilari ke alveolus secara resapan ringkas. Jawapan: B",
+    "en": "Blood entering the pulmonary capillaries has a higher partial pressure of carbon dioxide than the air in the alveoli, so carbon dioxide diffuses out of the capillaries into the alveoli by simple diffusion. Answer: B",
+    "zh": "进入肺毛细血管的血液中二氧化碳分压高于肺泡内的空气，所以 CO2 由毛细血管扩散进肺泡，属简单扩散（resapan ringkas），不需要载体蛋白，也不是协助扩散；氧气方向正好相反。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 10,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q10_f.webp",
+    "w": 285,
+    "h": 348,
+    "sha256": "99212c4ce2e4816c7aa5839bd8b70fd8ba41fc3d9a09d349f38981966515a56a",
+    "alt": {
+     "ms": "Struktur alveolus dan kapilari peparu",
+     "en": "Structure of an alveolus and pulmonary capillary"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-11",
+   "questionNo": 11,
+   "questionText": "Rajah 10 menunjukkan proses penyerapan bahan yang berlaku dalam ileum seorang individu.\n\nRajah 10: dinding ileum dengan vili; asid amino diserap masuk melalui sel X, iaitu kapilari darah di dalam vili.\n\nIndividu itu terambil racun perencat respirasi yang memberi kesan ke atas proses tersebut.\n\nApakah kesannya?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Fungsi komponen dalam sel X: Tenaga tidak dihasilkan untuk pengangkutan aktif | Kuantiti asid amino dalam kapilari darah: Banyak"
+    },
+    {
+     "label": "B",
+     "text": "Fungsi komponen dalam sel X: Hidrolisis asid amino tidak berlaku | Kuantiti asid amino dalam kapilari darah: Banyak"
+    },
+    {
+     "label": "C",
+     "text": "Fungsi komponen dalam sel X: Tenaga tidak dihasilkan untuk pengangkutan aktif | Kuantiti asid amino dalam kapilari darah: Sedikit"
+    },
+    {
+     "label": "D",
+     "text": "Fungsi komponen dalam sel X: Hidrolisis asid amino tidak berlaku | Kuantiti asid amino dalam kapilari darah: Sedikit"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Di ileum, asid amino diserap masuk ke dalam kapilari darah secara pengangkutan aktif yang memerlukan ATP. Racun perencat respirasi menghalang penghasilan ATP, jadi tiada tenaga untuk pengangkutan aktif dan kuantiti asid amino dalam kapilari darah menjadi sedikit. Jawapan: C",
+   "explanations": {
+    "ms": "Di ileum, asid amino diserap masuk ke dalam kapilari darah secara pengangkutan aktif yang memerlukan ATP. Racun perencat respirasi menghalang penghasilan ATP, jadi tiada tenaga untuk pengangkutan aktif dan kuantiti asid amino dalam kapilari darah menjadi sedikit. Jawapan: C",
+    "en": "In the ileum amino acids enter the blood capillaries by active transport, which needs ATP. A respiratory inhibitor stops ATP production, so no energy is left for active transport and only a little amino acid reaches the blood capillary. Answer: C",
+    "zh": "回肠（ileum）中氨基酸靠主动运输（pengangkutan aktif）进入毛细血管，需要 ATP 供能。呼吸抑制剂让线粒体不能产生 ATP，主动运输无法进行，进入毛细血管的氨基酸自然很少；蛋白质水解在肠腔由酶完成，与呼吸抑制剂无关。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 3,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 11,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q11_f.webp",
+    "w": 653,
+    "h": 358,
+    "sha256": "f23697f12c2ef293395bf881b61236b0ea6a6d8e68486d8a3bca4b2f23c2a3cf",
+    "alt": {
+     "ms": "Keratan rentas dinding ileum dengan vili",
+     "en": "Cross-section of the ileum wall with villi"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-14",
+   "questionNo": 14,
+   "questionText": "Rajah 12 menunjukkan sistem peredaran darah bagi satu organisma.\n\nRajah 12: jantung yang terdiri daripada dua atrium (Atrium kanan dan Atrium kiri) dan satu ventrikel (Ventrikel).\n\nApakah organisma tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Penyu"
+    },
+    {
+     "label": "B",
+     "text": "Ikan"
+    },
+    {
+     "label": "C",
+     "text": "Ular"
+    },
+    {
+     "label": "D",
+     "text": "Katak"
+    }
+   ],
+   "correctAnswer": "D",
+   "explanation": "Jantung dalam rajah mempunyai dua atrium dan satu ventrikel, iaitu jantung tiga ruang. Amfibia seperti katak mempunyai jantung tiga ruang, manakala ikan mempunyai dua ruang. Jawapan: D",
+   "explanations": {
+    "ms": "Jantung dalam rajah mempunyai dua atrium dan satu ventrikel, iaitu jantung tiga ruang. Amfibia seperti katak mempunyai jantung tiga ruang, manakala ikan mempunyai dua ruang. Jawapan: D",
+    "en": "The heart shown has two atria and one ventricle, a three-chambered heart. Amphibians such as frogs have three chambers, whereas fish have two. Answer: D",
+    "zh": "图中只有一个心室、两个心房，属于三腔心。两栖类（amfibia）如蛙（katak）正是三腔心；鱼是两腔心，龟与蛇的心室已有部分分隔，不是简单的三腔结构。所以这种生物是蛙。选 D"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 14,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q14_f.webp",
+    "w": 497,
+    "h": 443,
+    "sha256": "06aaaa21e89ddc0dac58e0e24442ed94f437a46e9db4df84581ca41cfd126968",
+    "alt": {
+     "ms": "Skema peredaran darah organisma dengan atrium kanan, atrium kiri dan ventrikel",
+     "en": "Blood circulatory system of an organism with right atrium, left atrium and ventricle"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-15",
+   "questionNo": 15,
+   "questionText": "Rajah 13 menunjukkan graf sejenis keimunan.\n\nAntara yang berikut, pernyataan manakah yang berkaitan dengan graf tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Suntikan yang diberi ialah serum anti-rabies"
+    },
+    {
+     "label": "B",
+     "text": "Suntikan diberi sebelum jangkitan tuberkulosis"
+    },
+    {
+     "label": "C",
+     "text": "Suntikan merangsang sel limfosit untuk menghasilkan antibodi"
+    },
+    {
+     "label": "D",
+     "text": "Suntikan kedua diberikan selepas pesakit sembuh"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Graf menunjukkan aras antibodi naik mendadak selepas suntikan lalu menurun tanpa tindak balas sekunder yang lebih tinggi. Ini keimunan pasif buatan, iaitu antibodi sedia ada daripada serum atau antiserum seperti anti-rabies, anti-tetanus dan antiserum bisa ular. Keimunan aktif (pilihan C) akan menunjukkan aras antibodi meningkat jauh lebih tinggi selepas suntikan kedua kerana sel memori. Jawapan: A",
+   "explanations": {
+    "ms": "Graf menunjukkan aras antibodi naik mendadak selepas suntikan lalu menurun tanpa tindak balas sekunder yang lebih tinggi. Ini keimunan pasif buatan, iaitu antibodi sedia ada daripada serum atau antiserum seperti anti-rabies, anti-tetanus dan antiserum bisa ular. Keimunan aktif (pilihan C) akan menunjukkan aras antibodi meningkat jauh lebih tinggi selepas suntikan kedua kerana sel memori. Jawapan: A",
+    "en": "Antibody level jumps straight after the injection and then falls, with no higher secondary response. That is artificial passive immunity — ready-made antibodies from a serum or antiserum such as anti-rabies, anti-tetanus or snake antivenom. Active immunity (option C) would show a much higher antibody level after the second injection because of memory cells. Answer: A",
+    "zh": "抗体在注射后立刻升高、随后下降，第二次注射也没有出现更高的次级反应——这是人工被动免疫，抗体直接来自血清/抗血清（如抗狂犬病血清、抗破伤风、抗蛇毒血清）。若是主动免疫（选项 C），第二次注射后抗体会因记忆细胞而大幅升高。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 15,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q15_f.webp",
+    "w": 625,
+    "h": 526,
+    "sha256": "4d7e3d848c97deed2c07bcaf2e282dcbfb37a375e82f39c3beca07d514d6764e",
+    "alt": {
+     "ms": "Graf aras antibodi dalam darah selepas suntikan pertama dan kedua",
+     "en": "Graph of antibody level in the blood after a first and a second injection"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-16",
+   "questionNo": 16,
+   "questionText": "Sejenis bakteria berjaya memasuki badan manusia dan menyebabkan penghasilan antibodi dalam sistem keimunannya.\n\nApakah istilah yang boleh dikaitkan dengan bakteria itu?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Toksin"
+    },
+    {
+     "label": "B",
+     "text": "Fagosit"
+    },
+    {
+     "label": "C",
+     "text": "Antigen"
+    },
+    {
+     "label": "D",
+     "text": "Patogen"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Sistem pertahanan badan mengenali bakteria sebagai bendasing yang disebut antigen. Antigen merangsang sel limfosit menghasilkan antibodi ke dalam aliran darah untuk memusnahkannya. Jawapan: C",
+   "explanations": {
+    "ms": "Sistem pertahanan badan mengenali bakteria sebagai bendasing yang disebut antigen. Antigen merangsang sel limfosit menghasilkan antibodi ke dalam aliran darah untuk memusnahkannya. Jawapan: C",
+    "en": "The immune system recognises the bacteria as a foreign body called an antigen. The antigen stimulates lymphocytes to produce antibodies into the bloodstream to destroy it. Answer: C",
+    "zh": "细菌进入人体后，免疫系统把它视为外来物，这类能诱发抗体产生的物质称为抗原（antigen）。抗原刺激淋巴细胞把抗体释放到血液中以消灭它；毒素是细菌产物，吞噬细胞是免疫细胞，病原体泛指致病微生物。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 16,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-17",
+   "questionNo": 17,
+   "questionText": "Rajah 14 menunjukkan struktur bagi sejenis neuron.\n\nAntara bahagian A, B, C dan D, yang manakah merupakan salut mielin?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bahagian A"
+    },
+    {
+     "label": "B",
+     "text": "Bahagian B"
+    },
+    {
+     "label": "C",
+     "text": "Bahagian C"
+    },
+    {
+     "label": "D",
+     "text": "Bahagian D"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Salut mielin ialah membran penebat berlemak yang menyaluti akson, kelihatan sebagai selaput bersegmen di sepanjang serabut saraf. Bahagian C menunjuk kepada selaput bersegmen pada akson itu. Jawapan: C",
+   "explanations": {
+    "ms": "Salut mielin ialah membran penebat berlemak yang menyaluti akson, kelihatan sebagai selaput bersegmen di sepanjang serabut saraf. Bahagian C menunjuk kepada selaput bersegmen pada akson itu. Jawapan: C",
+    "en": "The myelin sheath is the fatty insulating membrane that coats the axon, seen as a segmented sleeve along the nerve fibre. Part C points to that segmented sleeve on the axon. Answer: C",
+    "zh": "髓鞘是包在轴突外的脂肪性绝缘膜，在图上呈一节一节的套状。图中 C 指向轴突上这个节状鞘层。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 17,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q17_f.webp",
+    "w": 395,
+    "h": 330,
+    "sha256": "8196cc1dae0e55206b0e0e90e6d05c48e0e208879b8fc0ff8c350bf6d79dd505",
+    "alt": {
+     "ms": "Struktur neuron dengan label A, B, C dan D",
+     "en": "Neuron structure with labels A, B, C and D"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-19",
+   "questionNo": 19,
+   "questionText": "Rajah 16 menunjukkan mekanisme pengawalaturan tekanan separa karbon dioksida dalam darah seorang individu.\n\nRajah 16: kemoreseptor mengesan perubahan darah dan menghantar isyarat ke pusat kawalan (otak); pusat kawalan menghantar isyarat ke Organ P (jantung) dan Organ Q (peparu).\n\nAntara yang berikut, tindakan manakah yang dilakukan oleh organ P dan organ Q apabila kemoreseptor mengesan penurunan pH darah?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Organ P: Kadar pengecutan otot P meningkat | Organ Q: Kadar ventilasi meningkat"
+    },
+    {
+     "label": "B",
+     "text": "Organ P: Kadar pengecutan otot P menurun | Organ Q: Kadar ventilasi menurun"
+    },
+    {
+     "label": "C",
+     "text": "Organ P: Kadar denyutan jantung menurun | Organ Q: Kadar pernafasan meningkat"
+    },
+    {
+     "label": "D",
+     "text": "Organ P: Kadar denyutan jantung meningkat | Organ Q: Kadar pernafasan menurun"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Apabila pH darah menurun, kemoreseptor menghantar isyarat ke pusat kawalan yang merangsang organ P iaitu jantung dan organ Q iaitu peparu. Kadar pengecutan otot jantung meningkat dan kadar ventilasi peparu juga meningkat supaya lebih banyak karbon dioksida dikeluarkan. Jawapan: A",
+   "explanations": {
+    "ms": "Apabila pH darah menurun, kemoreseptor menghantar isyarat ke pusat kawalan yang merangsang organ P iaitu jantung dan organ Q iaitu peparu. Kadar pengecutan otot jantung meningkat dan kadar ventilasi peparu juga meningkat supaya lebih banyak karbon dioksida dikeluarkan. Jawapan: A",
+    "en": "When blood pH falls the chemoreceptor signals the control centre, which stimulates organ P (heart) and organ Q (lungs). The rate of heart muscle contraction rises and the ventilation rate also rises so that more carbon dioxide is expelled. Answer: A",
+    "zh": "血液 pH 下降时，kemoreseptor 把信号送到控制中枢（脑），中枢再刺激 P（心脏）与 Q（肺）。两者的反应都是加快：心肌收缩频率提高、肺通气率（ventilasi）提高，以便排出更多 CO2。C、D 说一项加快一项变慢，与生理反应相反。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 19,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q19_f.webp",
+    "w": 704,
+    "h": 502,
+    "sha256": "4c3f17d0585d64bd8827af0813410ea5885ff9568c48b66f63cf6bc0c04a435b",
+    "alt": {
+     "ms": "Mekanisme pengawalan tekanan separa karbon dioksida: kemoreseptor, pusat kawalan, organ P dan organ Q",
+     "en": "Regulation of carbon dioxide partial pressure: chemoreceptor, control centre, organ P and organ Q"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-20",
+   "questionNo": 20,
+   "questionText": "Rajah 17 menunjukkan sistem urinari seorang lelaki.\n\nApakah amalan pemakanan yang menyebabkan pembentukan bahan X jika diambil secara berterusan?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Daging, kentang lecek, udang"
+    },
+    {
+     "label": "B",
+     "text": "Roti, buah, telur"
+    },
+    {
+     "label": "C",
+     "text": "Ikan, pasta, kek"
+    },
+    {
+     "label": "D",
+     "text": "Buah, roti, susu"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Bahan X ialah batu karang (batu ginjal), iaitu ketulan keras daripada asid urik, kalsium oksalat atau kalsium fosfat. Ia terbentuk daripada diet tinggi protein dan purin yang diambil berterusan. Antara carta pai itu, pilihan A (daging, kentang lecek, udang) paling tinggi protein haiwan dan purin, manakala pilihan lain lebih banyak karbohidrat, buah atau susu. Jawapan: A",
+   "explanations": {
+    "ms": "Bahan X ialah batu karang (batu ginjal), iaitu ketulan keras daripada asid urik, kalsium oksalat atau kalsium fosfat. Ia terbentuk daripada diet tinggi protein dan purin yang diambil berterusan. Antara carta pai itu, pilihan A (daging, kentang lecek, udang) paling tinggi protein haiwan dan purin, manakala pilihan lain lebih banyak karbohidrat, buah atau susu. Jawapan: A",
+    "en": "Substance X is a kidney stone — a hard lump of uric acid, calcium oxalate or calcium phosphate formed from a sustained high-protein, high-purine diet. Among the pie charts, option A (meat, mashed potato, prawn) is highest in animal protein and purine, while the other options are dominated by carbohydrate, fruit or milk. Answer: A",
+    "zh": "物质 X 是肾结石，由尿酸、草酸钙或磷酸钙结晶形成，长期高蛋白、高嘌呤饮食最容易造成。四张饼图里，A（肉、薯泥、虾）动物蛋白与嘌呤最多，其余以碳水、水果或牛奶为主。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 20,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q20_f.webp",
+    "w": 524,
+    "h": 376,
+    "sha256": "ec9e04cf7dbdc6b530354da63bfe1185532d520ed5aeb2990d2604b46afe1a3a",
+    "alt": {
+     "ms": "Sistem urinari lelaki dengan bahan X, ginjal dan pundi kencing",
+     "en": "Male urinary system with substance X, kidney and urinary bladder"
+    }
+   },
+   "optionsStrip": {
+    "file": "figures/biologi/k1/2023/q20_o.webp",
+    "w": 592,
+    "h": 933,
+    "sha256": "00920d41f7e27634dea771aec967897d7ef7aa2abe0b485e03c5a83c725aa69c",
+    "alt": {
+     "ms": "Empat pilihan A hingga D: komposisi makanan dalam bentuk carta pai",
+     "en": "Options A to D: food composition shown as pie charts"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-21",
+   "questionNo": 21,
+   "questionText": "Rajah 18 menunjukkan kalendar kitaran haid bagi wanita normal yang sudah berkahwin dengan lelaki normal.\n\nAntara yang berikut, pernyataan manakah merupakan kemungkinan masalah kehamilan wanita tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Fetus mempunyai 47 kromosom"
+    },
+    {
+     "label": "B",
+     "text": "Fetus membawa ciri hemofilia"
+    },
+    {
+     "label": "C",
+     "text": "Fetus mempunyai sistem keimunan yang lemah"
+    },
+    {
+     "label": "D",
+     "text": "Fetus mengalami gejala eritroblastosis fetalis"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Kalendar menunjukkan pemeriksaan perubatan yang menggunakan sinar X berlaku dalam kitaran yang sama dengan ovulasi. Sinaran X boleh menyebabkan mutasi semasa oogenesis, lalu menghasilkan oosit sekunder abnormal. Apabila oosit abnormal itu disenyawakan oleh sperma normal, fetus terbentuk dengan bilangan kromosom tidak normal, iaitu 47 kromosom (contohnya sindrom Down). Jawapan: A",
+   "explanations": {
+    "ms": "Kalendar menunjukkan pemeriksaan perubatan yang menggunakan sinar X berlaku dalam kitaran yang sama dengan ovulasi. Sinaran X boleh menyebabkan mutasi semasa oogenesis, lalu menghasilkan oosit sekunder abnormal. Apabila oosit abnormal itu disenyawakan oleh sperma normal, fetus terbentuk dengan bilangan kromosom tidak normal, iaitu 47 kromosom (contohnya sindrom Down). Jawapan: A",
+    "en": "The calendar shows a medical check-up involving X-rays within the same cycle as ovulation. X-rays can cause mutation during oogenesis and produce an abnormal secondary oocyte; if that oocyte is fertilised by a normal sperm, the fetus ends up with an abnormal chromosome number of 47 (for example Down syndrome). Answer: A",
+    "zh": "日历显示在同一个月经周期、也就是排卵期前后做了含 X 光的体检。X 射线可能在卵子发生（oogenesis）时造成突变，产生异常次级卵母细胞；与正常精子受精后，胎儿染色体数就不正常，成为 47 条（例如唐氏综合征）。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 3,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 21,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q21_f.webp",
+    "w": 737,
+    "h": 599,
+    "sha256": "29fb18b215941f6c7869e7f5b3f2aee86ff240f6040e1d2068ac6f81b98df724",
+    "alt": {
+     "ms": "Kalendar kitaran haid Januari hingga Februari 2017 dengan tanda haid, pemeriksaan sinar X dan temu janji doktor",
+     "en": "Menstrual cycle calendar for January to February 2017 with menstruation, X-ray check-up and medical appointment marks"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-22",
+   "questionNo": 22,
+   "questionText": "Rajah 19 menunjukkan keratan rentas batang pokok mapel.\n\nApakah maklumat yang dapat dianalisis oleh seorang pegawai perhutanan dengan kehadiran struktur X?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Menentukan kekerasan tisu berkayu yang dihasilkan"
+    },
+    {
+     "label": "B",
+     "text": "Memberikan perlindungan kepada pokok daripada jangkitan patogen"
+    },
+    {
+     "label": "C",
+     "text": "Menentukan diameter batang pokok"
+    },
+    {
+     "label": "D",
+     "text": "Menganggarkan usia pokok"
+    }
+   ],
+   "correctAnswer": "D",
+   "explanation": "X ialah tisu xilem baharu yang akan menjadi xilem sekunder, iaitu gelang tahunan. Setiap gelang tahunan terbentuk dalam satu musim pertumbuhan, jadi bilangan gelang tahunan pada keratan rentas batang boleh digunakan untuk menganggarkan usia pokok. Jawapan: D",
+   "explanations": {
+    "ms": "X ialah tisu xilem baharu yang akan menjadi xilem sekunder, iaitu gelang tahunan. Setiap gelang tahunan terbentuk dalam satu musim pertumbuhan, jadi bilangan gelang tahunan pada keratan rentas batang boleh digunakan untuk menganggarkan usia pokok. Jawapan: D",
+    "en": "X is new xylem tissue that becomes secondary xylem — an annual ring. One annual ring forms in each growing season, so counting the rings in a trunk cross-section gives an estimate of the tree's age. Answer: D",
+    "zh": "X 是新的木质部组织，日后成为次生木质部，也就是年轮。每个生长季形成一圈年轮，因此数横切面上的年轮数就能估算树龄。选 D"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 22,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q22_f.webp",
+    "w": 642,
+    "h": 261,
+    "sha256": "da827e792566c00991d0810898c64dd78c69b5b24d8c152b6560a18f95fbfed9",
+    "alt": {
+     "ms": "Keratan rentas batang pokok mapel dengan gelang tahunan dan label X",
+     "en": "Cross-section of a maple tree stem with annual rings and label X"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-23",
+   "questionNo": 23,
+   "questionText": "Rajah 20 menunjukkan lengkung pertumbuhan bagi pokok tembikai yang ditanam secara komersial dalam rumah hijau.\n\nPetani tersebut mendapati hasil tuaiannya berkurang berbanding musim sebelumnya. Berdasarkan graf, pada peringkat A, B, C dan D, yang manakah keamatan cahaya perlu ditingkatkan oleh petani untuk meningkatkan hasil tanamannya?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Peringkat A"
+    },
+    {
+     "label": "B",
+     "text": "Peringkat B"
+    },
+    {
+     "label": "C",
+     "text": "Peringkat C"
+    },
+    {
+     "label": "D",
+     "text": "Peringkat D"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Tembikai ialah tumbuhan semusim. Pada peringkat B kadar pertumbuhan meningkat paling cepat kerana daun sudah terbentuk dan fotosintesis sedang giat. Di peringkat inilah keamatan cahaya yang lebih tinggi paling banyak menambah hasil, kerana cahaya ialah faktor pengehad pada fasa pertumbuhan pesat. Jawapan: B",
+   "explanations": {
+    "ms": "Tembikai ialah tumbuhan semusim. Pada peringkat B kadar pertumbuhan meningkat paling cepat kerana daun sudah terbentuk dan fotosintesis sedang giat. Di peringkat inilah keamatan cahaya yang lebih tinggi paling banyak menambah hasil, kerana cahaya ialah faktor pengehad pada fasa pertumbuhan pesat. Jawapan: B",
+    "en": "Watermelon is a seasonal crop. Growth is fastest at stage B because leaves have formed and photosynthesis is at its peak. That is the stage where extra light intensity adds most to yield, since light is the limiting factor during rapid growth. Answer: B",
+    "zh": "西瓜是一年生作物。B 阶段叶片已长出、光合作用最旺，生长速率最快；此时光是限制因子，提高光照强度对增产帮助最大。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 23,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q23_f.webp",
+    "w": 594,
+    "h": 488,
+    "sha256": "53ee32b5dde3705f3f095f396fe6139e24f240dfb8d394f4ce5604f6c6f38be5",
+    "alt": {
+     "ms": "Lengkung pertumbuhan pokok tembikai dengan peringkat A, B, C dan D",
+     "en": "Growth curve of a watermelon plant with stages A, B, C and D"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-25",
+   "questionNo": 25,
+   "questionText": "Rajah 22 menunjukkan satu proses fisiologi yang berlaku pada tumbuhan pada waktu malam.\n\nApakah kepentingan proses tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mencegah urat daun pecah"
+    },
+    {
+     "label": "B",
+     "text": "Mengekalkan suhu optimum tumbuhan"
+    },
+    {
+     "label": "C",
+     "text": "Memastikan pengangkutan sukrosa dari daun ke bahagian lain tumbuhan"
+    },
+    {
+     "label": "D",
+     "text": "Memastikan pengangkutan garam mineral ke seluruh tumbuhan"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Proses itu ialah gutasi, iaitu pengeluaran titisan air melalui hidatod akibat tekanan akar yang tinggi pada waktu malam. Jika gutasi tidak berlaku, tekanan di dalam urat daun akan menjadi terlalu tinggi hingga urat daun pecah. Jawapan: A",
+   "explanations": {
+    "ms": "Proses itu ialah gutasi, iaitu pengeluaran titisan air melalui hidatod akibat tekanan akar yang tinggi pada waktu malam. Jika gutasi tidak berlaku, tekanan di dalam urat daun akan menjadi terlalu tinggi hingga urat daun pecah. Jawapan: A",
+    "en": "The process is guttation — water droplets forced out through hydathodes by high root pressure at night. Without guttation the pressure inside the leaf veins would rise too high and burst them. Answer: A",
+    "zh": "这是吐水现象（gutasi）：夜间根压把水从水孔（hidatod）挤出叶片。若不能吐水，叶脉内压力过高会把叶脉撑裂。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 25,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q25_f.webp",
+    "w": 532,
+    "h": 316,
+    "sha256": "ce951055614d36ec284e87754c0b1210dd9f359743be0222a6680c23aff55dc9",
+    "alt": {
+     "ms": "Tumbuhan mengeluarkan titisan air pada hujung daun pada waktu malam (gutasi)",
+     "en": "Plant releasing water droplets at the leaf tips at night (guttation)"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-26",
+   "questionNo": 26,
+   "questionText": "Rajah 23 menunjukkan pengangkutan molekul air dalam salur xilem.\n\nAntara yang berikut, yang manakah mewakili X?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Daya lekitan"
+    },
+    {
+     "label": "B",
+     "text": "Daya lekatan"
+    },
+    {
+     "label": "C",
+     "text": "Tekanan akar"
+    },
+    {
+     "label": "D",
+     "text": "Tarikan transpirasi"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "X menunjuk kepada tarikan antara molekul air sesama sendiri di dalam salur xilem. Tarikan antara molekul air yang sama disebut daya lekitan (kohesi), dan ia yang mengekalkan turus air berterusan semasa transpirasi. Daya lekatan pula ialah tarikan antara molekul air dengan dinding xilem. Jawapan: A",
+   "explanations": {
+    "ms": "X menunjuk kepada tarikan antara molekul air sesama sendiri di dalam salur xilem. Tarikan antara molekul air yang sama disebut daya lekitan (kohesi), dan ia yang mengekalkan turus air berterusan semasa transpirasi. Daya lekatan pula ialah tarikan antara molekul air dengan dinding xilem. Jawapan: A",
+    "en": "X points to the attraction between water molecules themselves inside the xylem vessel. Attraction between like water molecules is cohesion (daya lekitan), and it keeps an unbroken water column during transpiration. Adhesion is the attraction between water molecules and the xylem wall. Answer: A",
+    "zh": "X 指向木质部导管内水分子彼此之间的吸引力。同种水分子之间的吸引叫内聚力（kohesi/ daya lekitan），它让蒸腾时水柱不断裂；附着力则是水分子与导管壁之间的吸引。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 26,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q26_f.webp",
+    "w": 463,
+    "h": 372,
+    "sha256": "c9b755a0fcbf82c424470c4664d410d64eb89daf28b398a552025d45c76642dc",
+    "alt": {
+     "ms": "Pengangkutan molekul air dalam salur xilem dengan label X",
+     "en": "Transport of water molecules in a xylem vessel with label X"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-27",
+   "questionNo": 27,
+   "questionText": "Rajah 24 menunjukkan dua jenis gerak balas dalam tumbuhan.\n\nRajah 24: P - sulur pokok yang bersentuhan dengan batang kayu terus membelit batang itu; Q - daun menguncup selepas disentuh.\n\nAntara yang berikut, ciri manakah yang betul bagi gerak balas P dan gerak balas Q?",
+   "options": [
+    {
+     "label": "A",
+     "text": "P: Rangsangan cahaya | Q: Rangsangan sentuhan"
+    },
+    {
+     "label": "B",
+     "text": "P: Gerak balas pantas | Q: Gerak balas perlahan"
+    },
+    {
+     "label": "C",
+     "text": "P: Dipengaruhi oleh hormon | Q: Tidak dipengaruhi oleh hormon"
+    },
+    {
+     "label": "D",
+     "text": "P: Gerak balas menyelamatkan diri | Q: Gerak balas pertumbuhan"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "P ialah tigmotropisme, iaitu gerak balas pertumbuhan sulur yang membelit batang kayu selepas bersentuhan, dan ia dipengaruhi hormon seperti auksin dan etilena. Q ialah tigmonasti, iaitu daun menguncup selepas disentuh, dan ia tidak dipengaruhi hormon tumbuhan. Jawapan: C",
+   "explanations": {
+    "ms": "P ialah tigmotropisme, iaitu gerak balas pertumbuhan sulur yang membelit batang kayu selepas bersentuhan, dan ia dipengaruhi hormon seperti auksin dan etilena. Q ialah tigmonasti, iaitu daun menguncup selepas disentuh, dan ia tidak dipengaruhi hormon tumbuhan. Jawapan: C",
+    "en": "P is thigmotropism: a tendril grows around the stick it touches, and it is influenced by hormones such as auxin and ethylene. Q is thigmonasty: a leaf folds after being touched, and it is not influenced by plant hormones. Answer: C",
+    "zh": "P 是接触性向性（tigmotropisme）：卷须碰到木棒后继续缠绕生长，属于生长反应，受生长素、乙烯等激素影响。Q 是接触性感性（tigmonasti）：叶片一被触碰就闭合，属快速膨压反应，不受植物激素影响。所以 P 受激素影响、Q 不受。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 27,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q27_f.webp",
+    "w": 598,
+    "h": 368,
+    "sha256": "bb1f5db21d6de36d292e01d153a1f7e8d0ceac2d9ab288953e79b6b94030bc57",
+    "alt": {
+     "ms": "Dua jenis gerak balas tumbuhan: P dan Q",
+     "en": "Two types of plant responses: P and Q"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-28",
+   "questionNo": 28,
+   "questionText": "Rajah 25 menunjukkan satu teknik pengkulturan tisu.\n\nRajah 25: eksplan → kalus → anak pokok, dengan medium yang mengandungi fitohormon.\n\nApakah fitohormon yang terlibat?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Auksin dan giberelin"
+    },
+    {
+     "label": "B",
+     "text": "Asid absisik dan etilena"
+    },
+    {
+     "label": "C",
+     "text": "Etilena dan sitokinin"
+    },
+    {
+     "label": "D",
+     "text": "Sitokinin dan auksin"
+    }
+   ],
+   "correctAnswer": "D",
+   "explanation": "Dalam teknik pengkulturan tisu, sitokinin digunakan bersama auksin untuk merangsang pembentukan organ tumbuhan seperti akar dan batang daripada kalus. Jawapan: D",
+   "explanations": {
+    "ms": "Dalam teknik pengkulturan tisu, sitokinin digunakan bersama auksin untuk merangsang pembentukan organ tumbuhan seperti akar dan batang daripada kalus. Jawapan: D",
+    "en": "In tissue culture cytokinin is used together with auxin to stimulate the formation of plant organs such as roots and shoots from the callus. Answer: D",
+    "zh": "组织培养（pengkulturan tisu）要让 callus 长出根与茎等器官，需要 auksin 与 sitokinin 配合：生长素促进生根、细胞分裂素促进长芽，两者比例决定器官分化方向。其他激素组合不承担这一功能。选 D"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 28,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q28_f.webp",
+    "w": 619,
+    "h": 269,
+    "sha256": "b1bb12cac87eaa1c5c3ef63dec0638cf6862f4a35decea475965624b62336859",
+    "alt": {
+     "ms": "Teknik kultur tisu: eksplan, kalus dan anak pokok",
+     "en": "Tissue culture technique: explant, callus and plantlet"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-29",
+   "questionNo": 29,
+   "questionText": "Apakah bahan yang sesuai menggantikan nektar pada stigma bagi merangsang pembentukan tiub debunga?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Larutan auksin"
+    },
+    {
+     "label": "B",
+     "text": "Larutan sukrosa"
+    },
+    {
+     "label": "C",
+     "text": "Vaselin"
+    },
+    {
+     "label": "D",
+     "text": "Etanol"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Nektar pada stigma boleh digantikan dengan larutan sukrosa kerana larutan itu membekalkan tekanan osmotik dan tenaga yang diperlukan semasa pertumbuhan tiub debunga secara in vitro. Jawapan: B",
+   "explanations": {
+    "ms": "Nektar pada stigma boleh digantikan dengan larutan sukrosa kerana larutan itu membekalkan tekanan osmotik dan tenaga yang diperlukan semasa pertumbuhan tiub debunga secara in vitro. Jawapan: B",
+    "en": "The nectar on the stigma can be replaced by sucrose solution, which provides the osmotic pressure and the energy needed for pollen tube growth in vitro. Answer: B",
+    "zh": "柱头上的花蜜（nektar）主要给花粉管提供糖分，因此体外诱导花粉管生长可用蔗糖溶液（larutan sukrosa）替代：它同时提供渗透压与萌发所需的能量。生长素、凡士林、乙醇都不提供糖分与合适的渗透条件。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 29,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-30",
+   "questionNo": 30,
+   "questionText": "Rajah 26 menunjukkan sejenis tumbuhan halofit.\n\nAntara yang berikut, proses fisiologi manakah yang dipengaruhi oleh kehadiran struktur Q yang banyak?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Penyejatan air secara berlebihan"
+    },
+    {
+     "label": "B",
+     "text": "Penyingkiran garam yang berlebihan"
+    },
+    {
+     "label": "C",
+     "text": "Pertukaran gas dengan atmosfera bertambah"
+    },
+    {
+     "label": "D",
+     "text": "Resapan air ke dalam sel akar bertambah"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Struktur Q ialah liang lentisel, iaitu liang pada permukaan batang dan daun yang tidak boleh ditutup. Bilangan lentisel yang banyak menambah luas permukaan untuk pertukaran gas dengan atmosfera, dan itulah yang diwakili oleh struktur Q yang banyak. Jawapan: C",
+   "explanations": {
+    "ms": "Struktur Q ialah liang lentisel, iaitu liang pada permukaan batang dan daun yang tidak boleh ditutup. Bilangan lentisel yang banyak menambah luas permukaan untuk pertukaran gas dengan atmosfera, dan itulah yang diwakili oleh struktur Q yang banyak. Jawapan: C",
+    "en": "Structure Q is a lenticel — a pore on the surface of stems and leaves that cannot close. A large number of lenticels increases the surface area for gas exchange with the atmosphere, and that is the effect of structure Q being abundant. Answer: C",
+    "zh": "结构 Q 是皮孔（lentisel），位于茎和叶表面、不能关闭。皮孔数量多就等于扩大与大气进行气体交换的面积。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 30,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q30_f.webp",
+    "w": 511,
+    "h": 328,
+    "sha256": "a0c0ea457639764ad638d5023e934997ca58efb9497a62a511fa8b7b5d8e355b",
+    "alt": {
+     "ms": "Tumbuhan halofit dengan struktur Q berupa liang lentisel pada daun",
+     "en": "Halophyte plant with structure Q, lenticel pores on the leaf"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-31",
+   "questionNo": 31,
+   "questionText": "Rajah 27 menunjukkan struktur homolog anggota hadapan bagi empat haiwan yang berbeza.\n\nApakah kesimpulan yang dibuat berdasarkan struktur homolog tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Keempat-empat haiwan ini berasal dari satu leluhur yang sama"
+    },
+    {
+     "label": "B",
+     "text": "Keempat-empat haiwan ini menunjukkan diversiti spesies dalam populasi yang sama"
+    },
+    {
+     "label": "C",
+     "text": "Keempat-empat haiwan ini berada dalam genus yang sama dalam hierarki taksonomi"
+    },
+    {
+     "label": "D",
+     "text": "Keempat-empat haiwan ini dikelaskan dalam order yang sama"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Struktur homolog ialah struktur anatomi yang susunannya serupa dalam organisma berbeza, tetapi menjalankan fungsi yang berlainan. Persamaan susunan itu menunjukkan keempat-empat haiwan mewarisi struktur tersebut daripada satu leluhur yang sama, bukan genus atau order yang sama. Jawapan: A",
+   "explanations": {
+    "ms": "Struktur homolog ialah struktur anatomi yang susunannya serupa dalam organisma berbeza, tetapi menjalankan fungsi yang berlainan. Persamaan susunan itu menunjukkan keempat-empat haiwan mewarisi struktur tersebut daripada satu leluhur yang sama, bukan genus atau order yang sama. Jawapan: A",
+    "en": "Homologous structures are body structures with a similar layout in different organisms that carry out different functions. That shared layout shows the four animals inherited the structure from one common ancestor — not that they share a genus or an order. Answer: A",
+    "zh": "同源结构是不同生物身上排列方式相似、却执行不同功能的结构。排列相似说明这四个动物继承自同一个祖先，而不是同属或同目。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 31,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q31_f.webp",
+    "w": 434,
+    "h": 407,
+    "sha256": "1c845e642fffc2d12a70aa68e33b4f94e05e8298a28d6e9d9b43096736db4284",
+    "alt": {
+     "ms": "Struktur homolog anggota hadapan empat haiwan berbeza",
+     "en": "Homologous forelimb structures of four different animals"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-32",
+   "questionNo": 32,
+   "questionText": "Maklumat berikut adalah mengenai sejenis mikroorganisma.\n\nCiri-ciri: organisma eukariot; tergolong dalam alam Protista; hidup dalam vektor.\n\nApakah peranan mikroorganisma tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Pengurai"
+    },
+    {
+     "label": "B",
+     "text": "Pengeluar"
+    },
+    {
+     "label": "C",
+     "text": "Parasit"
+    },
+    {
+     "label": "D",
+     "text": "Simbion"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Mikroorganisma eukariot dalam alam Protista yang hidup dalam vektor ialah protozoa parasit, contohnya Plasmodium sp. yang hidup dalam perut nyamuk Anopheles betina dan menyebabkan malaria. Jawapan: C",
+   "explanations": {
+    "ms": "Mikroorganisma eukariot dalam alam Protista yang hidup dalam vektor ialah protozoa parasit, contohnya Plasmodium sp. yang hidup dalam perut nyamuk Anopheles betina dan menyebabkan malaria. Jawapan: C",
+    "en": "The eukaryotic organism of the kingdom Protista that lives inside a vector is a parasitic protozoan, for example Plasmodium sp., which lives in the gut of the female Anopheles mosquito and causes malaria. Answer: C",
+    "zh": "题干的三条特征指向原生动物：真核生物、属 Protista、生活在媒介昆虫体内。典型例子是 Plasmodium sp.，寄生在雌性按蚊消化道内并借它传播疟疾，所以它的角色是寄生（parasit），不是分解者、生产者或共生者。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 32,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-33",
+   "questionNo": 33,
+   "questionText": "Jadual 2 menunjukkan hierarki taksonomi bagi satu organisma.\n\nJadual 2: Alam = Animalia; Filum = Chordata; Kelas = Mammalia; Order = Proboscidea; Famili = Elephantidae; Genus = Elephas; Spesies = Maximus.\n\nApakah nama saintifik bagi organisma tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Animalia elephantidae"
+    },
+    {
+     "label": "B",
+     "text": "Mammalia elephas"
+    },
+    {
+     "label": "C",
+     "text": "Proboscidea elephantidae"
+    },
+    {
+     "label": "D",
+     "text": "Elephas maximus"
+    }
+   ],
+   "correctAnswer": "D",
+   "explanation": "Nama saintifik terdiri daripada dua perkataan: perkataan pertama ialah nama genus (Elephas) dan perkataan kedua ialah nama spesies (maximus), jadi nama saintifiknya Elephas maximus. Jawapan: D",
+   "explanations": {
+    "ms": "Nama saintifik terdiri daripada dua perkataan: perkataan pertama ialah nama genus (Elephas) dan perkataan kedua ialah nama spesies (maximus), jadi nama saintifiknya Elephas maximus. Jawapan: D",
+    "en": "A scientific name has two words: the first is the genus name (Elephas) and the second the species name (maximus), so the answer is Elephas maximus. Answer: D",
+    "zh": "双名法的学名由属名加种名组成：表中 Genus 为 Elephas、Spesies 为 Maximus，因此学名是 Elephas maximus，书写时属名首字母大写、种名小写。A、B、C 把不同阶元的名称拼在一起，都不符合双名法。选 D"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 33,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-34",
+   "questionNo": 34,
+   "questionText": "Sekumpulan murid menjalankan kajian lapangan untuk mengkaji peratus liputan Mimosa pudica di padang sekolah. Jadual 3 menunjukkan keputusan yang diperoleh.\n\nJadual 3 (setiap kuadrat bersaiz 1 m × 1 m): kuadrat 1 = 0.65 m², kuadrat 2 = 0.43 m², kuadrat 3 = 0.00 m², kuadrat 4 = 0.32 m², kuadrat 5 = 0.25 m² kawasan yang diliputi oleh Mimosa pudica.\n\nApakah peratus liputan bagi Mimosa pudica?",
+   "options": [
+    {
+     "label": "A",
+     "text": "33.00%"
+    },
+    {
+     "label": "B",
+     "text": "80.00%"
+    },
+    {
+     "label": "C",
+     "text": "41.25%"
+    },
+    {
+     "label": "D",
+     "text": "125.00%"
+    }
+   ],
+   "correctAnswer": "A",
+   "explanation": "Jumlah kawasan yang diliputi = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Jumlah luas lima kuadrat = 5 × (1 m × 1 m) = 5 m². Peratus liputan = 1.65/5 × 100% = 33.00%. Jawapan: A",
+   "explanations": {
+    "ms": "Jumlah kawasan yang diliputi = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Jumlah luas lima kuadrat = 5 × (1 m × 1 m) = 5 m². Peratus liputan = 1.65/5 × 100% = 33.00%. Jawapan: A",
+    "en": "Total covered area = 0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m². Total area of the five quadrats = 5 × (1 m × 1 m) = 5 m². Coverage = 1.65/5 × 100% = 33.00%. Answer: A",
+    "zh": "先把各样方被覆盖的面积相加：0.65 + 0.43 + 0.00 + 0.32 + 0.25 = 1.65 m²；五块样方的总面积 = 5 × (1 m × 1 m) = 5 m²；覆盖率 = 1.65 ÷ 5 × 100% = 33.00%。80%、41.25%、125% 都是分子或分母取错的结果。选 A"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 34,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-35",
+   "questionNo": 35,
+   "questionText": "Rajah 28 menunjukkan graf keluasan hutan dan bilangan populasi harimau bagi suatu tempoh masa tertentu.\n\nRajah 28: paksi kiri ialah keluasan hutan dalam hektar (50 000 hingga 550 000); paksi kanan ialah bilangan harimau (100 hingga 500); paksi mendatar ialah tahun 2012, 2014, 2016 dan 2018. Keluasan hutan mengikut bar: 2012 lebih kurang 500 000 ha, 2014 lebih kurang 470 000 ha, 2016 lebih kurang 570 000 ha (tertinggi) dan 2018 lebih kurang 450 000 ha. Bilangan harimau mengikut garisan: 2012 = 500, 2014 lebih kurang 375, 2016 lebih kurang 260 dan 2018 lebih kurang 200 (terendah).\n\nAntara yang berikut, pernyataan manakah yang betul?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Penanaman semula hutan dan pemuliharaan in situ dari tahun 2012 hingga 2014"
+    },
+    {
+     "label": "B",
+     "text": "Permintaan produk berasaskan kayu menurun dan imigrasi harimau berlaku dari tahun 2014 hingga 2016"
+    },
+    {
+     "label": "C",
+     "text": "Penanaman semula hutan dan permintaan kulit harimau secara besar-besaran pada tahun 2016"
+    },
+    {
+     "label": "D",
+     "text": "Permintaan produk berasaskan kayu menurun dan kadar kelahiran harimau menurun pada tahun 2018"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Pada tahun 2016 keluasan hutan meningkat kepada nilai tertinggi kerana penanaman semula hutan, manakala bilangan harimau terus menurun kerana permintaan kulit harimau secara besar-besaran masih berlaku. Jawapan: C",
+   "explanations": {
+    "ms": "Pada tahun 2016 keluasan hutan meningkat kepada nilai tertinggi kerana penanaman semula hutan, manakala bilangan harimau terus menurun kerana permintaan kulit harimau secara besar-besaran masih berlaku. Jawapan: C",
+    "en": "In 2016 the forest area rose to its highest value because of reforestation, while tiger numbers kept falling because large-scale demand for tiger skins continued. Answer: C",
+    "zh": "图上 2016 年森林面积升到最高（约 57 万公顷），说明当年有重新造林；同一年虎的数量仍继续下降（约 260 只），原因是虎皮仍被大量需求。A 把 2012–2014 说成造林，实际那段面积在下降；B、D 的归因与曲线走向也不符。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 3,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 35,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q35_f.webp",
+    "w": 618,
+    "h": 472,
+    "sha256": "4b8e33428b1542ede083889a928a3893b0b28f00c70270a9e6c29024975fcfdf",
+    "alt": {
+     "ms": "Graf keluasan hutan dan bilangan populasi harimau 2012 hingga 2018",
+     "en": "Graph of forest area and tiger population 2012 to 2018"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-36",
+   "questionNo": 36,
+   "questionText": "Antara yang berikut, yang manakah adalah sumber bagi tenaga yang boleh diperbaharui?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Gas asli"
+    },
+    {
+     "label": "B",
+     "text": "Biojisim"
+    },
+    {
+     "label": "C",
+     "text": "Petroleum"
+    },
+    {
+     "label": "D",
+     "text": "Unsur nuklear"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Biojisim ialah tenaga yang dijana daripada gas hasil pereputan bahan hidup dan ia boleh diperbaharui. Gas asli, petroleum dan unsur nuklear ialah sumber tenaga tidak boleh diperbaharui yang akan habis. Jawapan: B",
+   "explanations": {
+    "ms": "Biojisim ialah tenaga yang dijana daripada gas hasil pereputan bahan hidup dan ia boleh diperbaharui. Gas asli, petroleum dan unsur nuklear ialah sumber tenaga tidak boleh diperbaharui yang akan habis. Jawapan: B",
+    "en": "Biomass is energy generated from gas produced by the decomposition of living material and it is renewable, whereas natural gas, petroleum and nuclear elements are non-renewable and will run out. Answer: B",
+    "zh": "生物质能（biojisim）来自有机物分解产生的气体，可以持续再生，属可再生能源。天然气、石油、核燃料都会用尽且短期内无法再生，属不可再生能源。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 1,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 36,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-37",
+   "questionNo": 37,
+   "questionText": "Dalam pewarisan bagi warna bulu arnab, B mewakili alel dominan bagi bulu hitam manakala b mewakili alel resesif bagi bulu putih. Kacukan antara dua ekor arnab menghasilkan nisbah genotip F₁, 1Bb : 1bb.\n\nApakah fenotip dan genotip induk?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hitam (BB) dan putih (bb)"
+    },
+    {
+     "label": "B",
+     "text": "Hitam (BB) dan hitam (Bb)"
+    },
+    {
+     "label": "C",
+     "text": "Putih (bb) dan hitam (Bb)"
+    },
+    {
+     "label": "D",
+     "text": "Putih (bb) dan putih (bb)"
+    }
+   ],
+   "correctAnswer": "C",
+   "explanation": "Nisbah genotip F1 1Bb : 1bb bermakna satu induk membawa alel b sahaja (putih, bb) dan satu lagi membawa alel B dan b (hitam, Bb). Kacukan bb × Bb menghasilkan 1Bb : 1bb. Jawapan: C",
+   "explanations": {
+    "ms": "Nisbah genotip F1 1Bb : 1bb bermakna satu induk membawa alel b sahaja (putih, bb) dan satu lagi membawa alel B dan b (hitam, Bb). Kacukan bb × Bb menghasilkan 1Bb : 1bb. Jawapan: C",
+    "en": "A 1Bb : 1bb genotypic ratio in F1 means one parent contributes only allele b (white, bb) and the other contributes B and b (black, Bb); the cross bb × Bb gives 1Bb : 1bb. Answer: C",
+    "zh": "F1 基因型比为 1Bb : 1bb，说明一个亲本只提供 b（即白色 bb），另一个同时提供 B 与 b（即黑色 Bb）。若双亲都是 BB 或都是 bb，子代只会出现单一基因型。所以亲本是白色bb 与黑色 Bb。选 C"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 37,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-38",
+   "questionNo": 38,
+   "questionText": "Rajah 29 menunjukkan mutasi gen yang melibatkan penyelapan bes pada kromosom 16.\n\nAntara yang berikut, genotip ibu bapa manakah yang menghasilkan anak dengan nisbah 50% pembawa : 25% talasemia?",
+   "options": [
+    {
+     "label": "A",
+     "text": "P dengan Q"
+    },
+    {
+     "label": "B",
+     "text": "Q dengan Q"
+    },
+    {
+     "label": "C",
+     "text": "R dengan Q"
+    },
+    {
+     "label": "D",
+     "text": "R dengan R"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "P ialah genotip normal (TT), Q ialah pembawa (Tt) dan R ialah pesakit talasemia (tt). Kacukan dua pembawa (Tt x Tt) memberi 25% TT : 50% Tt : 25% tt, iaitu 50% pembawa dan 25% talasemia. Jawapan: B",
+   "explanations": {
+    "ms": "P ialah genotip normal (TT), Q ialah pembawa (Tt) dan R ialah pesakit talasemia (tt). Kacukan dua pembawa (Tt x Tt) memberi 25% TT : 50% Tt : 25% tt, iaitu 50% pembawa dan 25% talasemia. Jawapan: B",
+    "en": "P is the normal genotype (TT), Q is a carrier (Tt) and R is a thalassaemia patient (tt). A cross between two carriers (Tt x Tt) gives 25% TT : 50% Tt : 25% tt — that is 50% carriers and 25% thalassaemia. Answer: B",
+    "zh": "P 是正常基因型（TT）、Q 是带因者（Tt）、R 是地中海贫血患者（tt）。两个带因者交配（Tt × Tt）得 25% TT：50% Tt：25% tt，即 50% 带因者、25% 患者。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 3,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 38,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q38_f.webp",
+    "w": 602,
+    "h": 444,
+    "sha256": "790f87567bdef778a95378d449fd14f504f14d5cdcba2c802de7214943da1521",
+    "alt": {
+     "ms": "Kromosom 16 dengan genotip P, Q dan R selepas penyelapan bes",
+     "en": "Chromosome 16 with genotypes P, Q and R after base deletion"
+    }
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-39",
+   "questionNo": 39,
+   "questionText": "Pernyataan berikut merupakan ciri-ciri bagi individu yang mengalami keabnormalan dalam kromosom seks.\n\nCiri-ciri: mengalami masalah jerawat yang serius; mengalami hipotonia; menghadapi kesukaran bertutur.\n\nAntara yang berikut, sel sperma manakah yang menghasilkan anak dengan ciri-ciri tersebut?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sperma yang membawa kromosom X"
+    },
+    {
+     "label": "B",
+     "text": "Sperma yang membawa kromosom Y"
+    },
+    {
+     "label": "C",
+     "text": "Sperma yang membawa kromosom XX"
+    },
+    {
+     "label": "D",
+     "text": "Sperma yang membawa kromosom YY"
+    }
+   ],
+   "correctAnswer": "D",
+   "explanation": "Ciri-ciri itu ialah sindrom Jacob iaitu individu XYY. Sperma yang membawa kromosom YY disenyawakan dengan ovum normal X menghasilkan individu XYY, jadi jawapannya ialah sperma YY. Jawapan: D",
+   "explanations": {
+    "ms": "Ciri-ciri itu ialah sindrom Jacob iaitu individu XYY. Sperma yang membawa kromosom YY disenyawakan dengan ovum normal X menghasilkan individu XYY, jadi jawapannya ialah sperma YY. Jawapan: D",
+    "en": "The features describe Jacob's syndrome, an XYY individual. A sperm carrying YY fertilising a normal X ovum produces an XYY child, so the answer is the YY sperm. Answer: D",
+    "zh": "严重痤疮、肌张力低（hipotonia）与说话困难是 XYY（Jacob 综合征）的典型表现，比正常男性多一条 Y 染色体。正常卵子只带 X，所以必须由带 YY 的精子受精才会形成 XYY。选 D"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 2,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 39,
+    "file": "2023 SPM Biologi K1.pdf"
+   }
+  },
+  {
+   "canonicalQuestionId": "spm-biologi-k1-2023-40",
+   "questionNo": 40,
+   "questionText": "Rajah 30 menunjukkan graf perbandingan hasil tanaman antara dua jenis jagung.\n\nRajah 30: paksi menegak ialah hasil tanaman (%) tanpa nilai berangka; paksi mendatar ialah tahun 2019, 2020, 2021 dan 2022. Pada setiap tahun, bar jagung Bt lebih tinggi daripada bar jagung normal, kedua-dua bar meningkat dari tahun ke tahun, dan jurang antara kedua-duanya semakin melebar pada tahun 2022.\n\nApakah kesimpulan yang boleh dibuat berdasarkan graf?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Kerintangan jagung Bt terhadap serangga perosak berkurang"
+    },
+    {
+     "label": "B",
+     "text": "Kerintangan jagung Bt terhadap serangga perosak bertambah"
+    },
+    {
+     "label": "C",
+     "text": "Kerintangan serangga perosak terhadap toksin jagung Bt bertambah"
+    },
+    {
+     "label": "D",
+     "text": "Kerintangan serangga perosak terhadap toksin jagung Bt berkurang"
+    }
+   ],
+   "correctAnswer": "B",
+   "explanation": "Hasil tanaman jagung Bt meningkat setiap tahun dan sentiasa lebih tinggi daripada jagung normal, dengan jurang yang melebar pada tahun 2022. Ini menunjukkan kerintangan jagung Bt terhadap serangga perosak bertambah, jadi penggunaan racun perosak berkurang dan pengeluaran meningkat. Jawapan: B",
+   "explanations": {
+    "ms": "Hasil tanaman jagung Bt meningkat setiap tahun dan sentiasa lebih tinggi daripada jagung normal, dengan jurang yang melebar pada tahun 2022. Ini menunjukkan kerintangan jagung Bt terhadap serangga perosak bertambah, jadi penggunaan racun perosak berkurang dan pengeluaran meningkat. Jawapan: B",
+    "en": "Bt corn yield rises every year and stays above normal corn, with the gap widening by 2022, showing that the resistance of Bt corn to insect pests increased, so less pesticide was needed and output rose. Answer: B",
+    "zh": "图中 2019 到 2022 年 Bt 玉米产量逐年升高，且每年都高于普通玉米，2022 年差距最大。这说明 Bt 品种对害虫的抗性在增强，因而减少农药使用、提高产量；A、C、D 的结论都与产量上升的趋势相反。选 B"
+   },
+   "explanationLanguages": [
+    "ms",
+    "en",
+    "zh"
+   ],
+   "difficulty": 3,
+   "language": "ms",
+   "contentOrigin": "SPM_PAST_PAPER",
+   "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+   "answerBasis": "publisher_key",
+   "bankKey": {
+    "stage": "spm",
+    "level": 0,
+    "subjectCode": "biologi",
+    "paper": "k1",
+    "year": 2023
+   },
+   "contentYear": 2023,
+   "sourceRef": {
+    "paper": "SPM 2023 Biologi Kertas 1 (4551/1)",
+    "questionNo": 40,
+    "file": "2023 SPM Biologi K1.pdf"
+   },
+   "figureRequired": true,
+   "figure": {
+    "file": "figures/biologi/k1/2023/q40_f.webp",
+    "w": 714,
+    "h": 630,
+    "sha256": "451c9599cd125ae0f49a36b91cf2c21f56ddc3c1f48ee3d1aea21061ce95a593",
+    "alt": {
+     "ms": "Graf hasil tuaian melawan kepekatan baja",
+     "en": "Graph of crop yield against fertiliser concentration"
+    }
+   }
+  }
+ ],
+ "packVersion": "2.77.0",
+ "answerBasis": "publisher_key",
+ "omittedFigureQuestions": [
+  12,
+  13,
+  18,
+  24
+ ],
+ "omittedNote": "Empat soalan dalam kertas asal tidak dimasukkan. Q13 (Jadual 1) hanya mencetak tiga pilihan A, B dan C dan tidak mempunyai rajah; Q18 (Rajah 15) dan Q24 (Rajah 21) mempunyai rajah tetapi teks soalan serta pilihannya tidak tercetak dalam salinan kertas yang digunakan (lajur habis); Q12 (Rajah 11) mencetak pilihan A dan D dengan kandungan yang sama (Glukosa / Asid amino), jadi item itu tidak sah untuk dinilai. / Four items are left out. Q13 (Table 1) prints only options A, B and C and has no figure; Q18 (Diagram 15) and Q24 (Diagram 21) have figures but their question and option text is missing from the paper copy used here (the column ran out); Q12 (Diagram 11) prints options A and D with identical content (glucose / amino acid), so the item cannot be scored fairly. / 本卷剔除 4 题：Q13（Jadual 1，只印 A/B/C 且无图）、Q18 与 Q24（有图，但所用纸质版里题干与选项未印出，栏位已满）、Q12（选项 A 与 D 内容完全相同，无法公平判分）。",
+ "answerKeyNote": "Kunci jawapan dan ulasan rujukan diambil daripada buku jawapan pihak ketiga (Pustaka Yakin Pelajar, hlm. J38–J42), bukan skema rasmi Lembaga Peperiksaan. Kesemua 36 soalan dalam pek ini dipadankan dengan kunci itu (36/36). The answer key and reference explanations come from a third-party answer book, not the official Lembaga Peperiksaan marking scheme; all 36 questions in this pack were matched against it (36/36). / 答案键与参考解说取自第三方答案书（Pustaka Yakin Pelajar，J38–J42），非考试局官方评分标准；本卷 36 题全部与该答案键对上（36/36）。",
+ "verbatimSource": "2023 SPM Biologi Kertas 1 (4551/1), 12 halaman (543x841). PDF ini tidak mempunyai lapisan teks langsung (0 aksara), jadi stem dan pilihan Melayu ditranskrip sepenuhnya daripada imej halaman 200-300 dpi; tiada lapisan OCR yang digunakan. The PDF has no text layer at all, so stems/options were transcribed entirely from 200-300 dpi page renders.",
+ "explanations": {
+  "languages": [
+   "ms",
+   "en",
+   "zh"
+  ],
+  "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
+ },
+ "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Biologi (soalan+jawapan), halaman p038-p042 (blok Kertas 1 2023; Kertas 2 bermula p043) - jawapan rujukan penerbit, bukan skema rasmi Lembaga Peperiksaan.",
+ "figureCount": 27,
+ "figureAssetCount": 28,
+ "figureNote": "27 soalan dalam pek ini membawa `figure` (potongan rajah asal, webp) dan 1 daripadanya juga membawa `optionsStrip` kerana keempat-empat pilihannya ialah carta pai bercetak. Pilihan jawapan kekal sebagai teks; teks stem kekal sebagai sandaran jika imej tidak dapat dimuat turun. / 27 items carry a `figure` crop and 1 also carries an `optionsStrip` because all four options are printed pie charts; options stay textual and the stem text stays as the fallback. / 本卷 27 题带 `figure` 裁图，其中 1 题另带 `optionsStrip`（四个选项为印刷饼图）；选项仍保留文字，题干文字作为图片无法加载时的兜底。"
 }
