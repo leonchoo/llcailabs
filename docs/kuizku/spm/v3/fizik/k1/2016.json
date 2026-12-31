@@ -1329,8 +1329,8 @@
       "optionsStrip": {
         "file": "figures/fizik/k1/2016/q24_o.webp",
         "w": 710,
-        "h": 566,
-        "sha256": "65e78274ba81697fe20d1e2c0b3cdac641d57029d56095de9a51c8c7d2d7bf66",
+        "h": 570,
+        "sha256": "0da4c2e48b435982fedd864976c382b2f27062f3156734ac6486b270e7dadc1b",
         "alt": {
           "ms": "Empat gambar rajah A, B, C, D menunjukkan sinar cahaya merambat dari udara sejuk ke udara panas; garis putus-putus ialah garis normal",
           "en": "Four diagrams A, B, C, D show a light ray travelling from cold air into hot air; the broken line is the normal"
@@ -2321,8 +2321,8 @@
       "optionsStrip": {
         "file": "figures/fizik/k1/2016/q40_o.webp",
         "w": 642,
-        "h": 638,
-        "sha256": "0022aadf37a58e8d67ff4ec511d079df0d87fdfe972ab164b16b7a46d1baed1c",
+        "h": 644,
+        "sha256": "0e073ca2fea8b7f54afa626ff58107da86e2fc4b2f83753b2eafb76768a057fe",
         "alt": {
           "ms": "Empat gambar rajah A, B, C, D menunjukkan corak medan magnet paduan dan arah daya F apabila konduktor membawa arus diletakkan di dalam medan magnet kekal",
           "en": "Four diagrams A, B, C, D show the combined magnetic field pattern and the direction of force F when a current-carrying conductor is placed in the permanent magnetic field"
@@ -2891,7 +2891,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.82.0",
+  "packVersion": "2.82.1",
   "stemLanguages": [
     "ms",
     "en"

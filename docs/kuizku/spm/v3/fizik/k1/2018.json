@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2018,
-  "questionCount": 44,
+  "questionCount": 50,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2018-01",
@@ -425,6 +425,77 @@
         "pagesEn": "PDF pages 1-12 (Kertas 1)"
       },
       "questionTextEn": "Diagram 5 shows the forces that are exerted on a cyclist. The mass of the bicycle and the cyclist are 9.5 kg and 70 kg respectively.\n\nDiagram 5: a force of 550 N horizontally forward | a force of 150 N horizontally backward\n\nWhat is the acceleration of the cyclist?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-08",
+      "questionNo": 8,
+      "questionText": "Rajah di bawah menunjukkan eksperimen untuk mengkaji hubungan antara masa hentaman, t dengan daya impuls, F dengan menggunakan troli yang sama jisim.\n\nRajah manakah menghasilkan masa hentaman, t yang paling pendek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Pilihan A meletakkan kepingan besi di hadapan troli. Antara empat bahan itu, besi ialah bahan paling keras dan paling sedikit berubah bentuk, jadi troli berhenti dalam masa yang paling singkat.\nSpan, spring logam dan plastisin semuanya mampat atau melentur semasa hentaman, jadi hubungan antara troli dan dinding berlaku lebih lama dan masa hentaman, t menjadi lebih panjang.\nPerubahan momentum yang sama tetapi masa hentaman lebih pendek menghasilkan daya impuls yang lebih besar. Jawapan: A",
+      "explanations": {
+        "ms": "Pilihan A meletakkan kepingan besi di hadapan troli. Antara empat bahan itu, besi ialah bahan paling keras dan paling sedikit berubah bentuk, jadi troli berhenti dalam masa yang paling singkat.\nSpan, spring logam dan plastisin semuanya mampat atau melentur semasa hentaman, jadi hubungan antara troli dan dinding berlaku lebih lama dan masa hentaman, t menjadi lebih panjang.\nPerubahan momentum yang sama tetapi masa hentaman lebih pendek menghasilkan daya impuls yang lebih besar. Jawapan: A",
+        "en": "Option A puts a metal plate on the front of the trolley. Of the four materials, metal is the hardest and deforms the least, so the trolley is brought to rest in the shortest time.\nThe sponge, the metal spring and the plasticine all compress or bend during the impact, so the contact between trolley and wall lasts longer and the time of impact, t, is longer.\nThe same change of momentum spread over a shorter time of impact gives a larger impulsive force. Answer: A",
+        "zh": "A 图在购物车前装铁片。四种材料里铁最硬、变形最小，所以购物车停下的时间最短。\n海绵会压扁、金属弹簧会压缩、塑胶泥会变形，车与墙的接触被拉长，撞击时间 t 就变长。\n四张图除了车前的材料之外其它条件都一样，所以差别只落在接触时间上；铁片几乎不变形，接触时间最短。动量变化相同而撞击时间越短，冲量力越大，这正是题目要的最短撞击时间。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 8,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 8 (Kertas 1)"
+      },
+      "questionTextEn": "The diagrams below show the experiments conducted to study the relationship between time of impact, t and impulsive force, F by using trolley of the same mass.\n\nWhich diagram produces the shortest time of impact, t?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2018/q08_o.webp",
+        "w": 1080,
+        "h": 1311,
+        "sha256": "2caec21cfe38021118df922215b4e6f92d885f6349fb40bfc6278943bc16a772",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan troli yang sama jisim merempuh dinding konkrit dengan kepingan besi, span, spring logam dan plastisin di hujungnya",
+          "en": "Four diagrams A, B, C, D show the same trolley hitting a concrete wall with a metal plate, a sponge, a metal spring and plasticine at its front"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2018-09",
@@ -1447,6 +1518,87 @@
       "questionTextEn": "Diagram 16 shows a light ray that is incident upon a plane mirror.\n\nDiagram 16: the incident ray meets the plane mirror at 70° to the surface of the mirror\n\nTable: A incidence angle 20° | reflection angle 20°; B 20° | 70°; C 70° | 20°; D 70° | 70°\n\nWhich pair of angle of incidence and angle of reflection is correct?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2018-26",
+      "questionNo": 26,
+      "questionText": "Rajah 17 menunjukkan pembiasan cahaya apabila cahaya merambat dari udara ke dalam kaca.\n\nLintasan cahaya manakah yang betul apabila kaca digantikan dengan medium yang lebih tumpat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laluan A",
+          "textEn": "Path A"
+        },
+        {
+          "label": "B",
+          "text": "Laluan B",
+          "textEn": "Path B"
+        },
+        {
+          "label": "C",
+          "text": "Laluan C",
+          "textEn": "Path C"
+        },
+        {
+          "label": "D",
+          "text": "Laluan D",
+          "textEn": "Path D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cahaya bergerak dari udara ke dalam kaca, iaitu dari medium kurang tumpat ke medium lebih tumpat, jadi sinar biasan membengkok menghampiri garis normal: sudut biasan lebih kecil daripada sudut tuju.\nApabila kaca digantikan dengan medium yang lebih tumpat lagi, pembengkokan itu bertambah, iaitu sudut biasan menjadi lebih kecil lagi.\nRajah D menunjukkan sinar di dalam medium menghampiri garis normal lebih rapat daripada rajah asal, jadi inilah lintasan yang betul. Rajah A membengkok menjauhi garis normal (keadaan medium kurang tumpat), Rajah B menunjukkan sinar kembali ke udara (pantulan, bukan pembiasan), dan Rajah C menunjukkan sinar merambat sepanjang sempadan pada sudut 90°. Jawapan: D",
+      "explanations": {
+        "ms": "Cahaya bergerak dari udara ke dalam kaca, iaitu dari medium kurang tumpat ke medium lebih tumpat, jadi sinar biasan membengkok menghampiri garis normal: sudut biasan lebih kecil daripada sudut tuju.\nApabila kaca digantikan dengan medium yang lebih tumpat lagi, pembengkokan itu bertambah, iaitu sudut biasan menjadi lebih kecil lagi.\nRajah D menunjukkan sinar di dalam medium menghampiri garis normal lebih rapat daripada rajah asal, jadi inilah lintasan yang betul. Rajah A membengkok menjauhi garis normal (keadaan medium kurang tumpat), Rajah B menunjukkan sinar kembali ke udara (pantulan, bukan pembiasan), dan Rajah C menunjukkan sinar merambat sepanjang sempadan pada sudut 90°. Jawapan: D",
+        "en": "The light travels from air into glass, that is from a less dense medium into a denser one, so the refracted ray bends towards the normal: the angle of refraction is smaller than the angle of incidence.\nWhen the glass is replaced by a denser medium, that bending increases, so the angle of refraction becomes even smaller.\nDiagram D shows the ray inside the medium closer to the normal than in the original diagram, which is the correct path. Diagram A bends away from the normal (the less dense case), diagram B shows the ray going back into the air (reflection, not refraction), and diagram C shows the ray travelling along the boundary at 90°. Answer: D",
+        "zh": "光从空气进入玻璃，也就是由疏介质进入密介质，折射光线会向法线偏折，折射角小于入射角。\n把玻璃换成更密的介质后，这种偏折更强，折射角更小。\nD 图里的折射光线比原图更靠近法线，才是正确路径；A 图反而远离法线（那是疏介质的情形）；B 图光线折回空气中，属于反射不是折射；C 图光线沿界面成 90° 走。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 23 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 17 shows a refraction of light when the light propagates from air to glass.\n\nWhich path of light ray is correct when glass is replaced with a denser medium?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2018/q26_f.webp",
+        "w": 599,
+        "h": 618,
+        "sha256": "7f809dd00d817a7ef08134190e325437e7f5485c1c75ed427ca81099c97a1e55",
+        "alt": {
+          "ms": "Rajah 17: sinar cahaya merambat dari udara ke dalam kaca, garis putus-putus ialah garis normal",
+          "en": "Diagram 17: a light ray travelling from air into glass, the broken line is the normal"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2018/q26_o.webp",
+        "w": 1080,
+        "h": 719,
+        "sha256": "bbb67a839a619322dc69d669b03a838db0c3199831204d5178007ff817cb6ceb",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan laluan sinar cahaya apabila kaca digantikan dengan medium yang lebih tumpat",
+          "en": "Four diagrams A, B, C, D show the path of the light ray when the glass is replaced with a denser medium"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2018-27",
       "questionNo": 27,
       "questionText": "Sebuah berlian berkilauan apabila dihentam oleh sinar tuju.\nFenomenon ini disebabkan oleh",
@@ -1505,6 +1657,77 @@
         "pagesEn": "PDF pages 1-12 (Kertas 1)"
       },
       "questionTextEn": "A diamond glitters when struck by incident rays.\nThis phenomenon is caused by"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-28",
+      "questionNo": 28,
+      "questionText": "Rajah 18 menunjukkan kedudukan suatu imej yang terbentuk oleh kanta cembung.\n\nPada kedudukan manakah antara A, B, C dan D, pemerhati tidak dapat melihat imej tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kedudukan A",
+          "textEn": "Position A"
+        },
+        {
+          "label": "B",
+          "text": "Kedudukan B",
+          "textEn": "Position B"
+        },
+        {
+          "label": "C",
+          "text": "Kedudukan C",
+          "textEn": "Position C"
+        },
+        {
+          "label": "D",
+          "text": "Kedudukan D",
+          "textEn": "Position D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Imej yang terbentuk ialah imej maya di sebelah kiri kanta, pada sisi yang sama dengan objek. Sinar biasan yang keluar dari kanta mencapah, dan lanjutan sinar itu (garis putus-putus) bertemu di kedudukan imej.\nOleh sebab sinar yang mencapah hanya keluar ke sebelah kanan kanta, pemerhati mesti berada di sebelah kanan dan melihat melalui kanta untuk nampak imej itu.\nKedudukan A berada di sebelah kiri objek, jauh daripada arah sinar yang keluar dari kanta, jadi pemerhati di A tidak dapat melihat imej tersebut. B, C dan D semuanya berada di sebelah kanan kanta dalam arah sinar biasan, jadi mereka boleh melihat imej itu. Jawapan: A",
+      "explanations": {
+        "ms": "Imej yang terbentuk ialah imej maya di sebelah kiri kanta, pada sisi yang sama dengan objek. Sinar biasan yang keluar dari kanta mencapah, dan lanjutan sinar itu (garis putus-putus) bertemu di kedudukan imej.\nOleh sebab sinar yang mencapah hanya keluar ke sebelah kanan kanta, pemerhati mesti berada di sebelah kanan dan melihat melalui kanta untuk nampak imej itu.\nKedudukan A berada di sebelah kiri objek, jauh daripada arah sinar yang keluar dari kanta, jadi pemerhati di A tidak dapat melihat imej tersebut. B, C dan D semuanya berada di sebelah kanan kanta dalam arah sinar biasan, jadi mereka boleh melihat imej itu. Jawapan: A",
+        "en": "The image formed is a virtual image on the left of the lens, on the same side as the object. The refracted rays leaving the lens diverge, and their backward extensions (the broken lines) meet at the position of the image.\nBecause the diverging rays only come out on the right side of the lens, an observer has to be on the right and look through the lens to see the image.\nPosition A is on the left of the object, away from the direction of the rays leaving the lens, so the observer at A cannot see the image. B, C and D are all on the right of the lens along the refracted rays, so they can see it. Answer: A",
+        "zh": "这里的像是虚像，位置在透镜左侧、与物体同侧。从透镜射出的折射光线发散，把这些光线反向延长（图中虚线）才交于像的位置。\n既然发散光线只从透镜右侧射出，观察者必须站在右侧、透过透镜去看，才能看到这个像。\nA 在物体左侧，背离出射光线的方向，所以在 A 的观察者看不到像；B、C、D 都在透镜右侧的出射光线上，都能看到。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 24 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 18 shows the position of an image formed by a convex lens.\n\nWhich position of A, B, C or D, the observer cannot see the image?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2018/q28_f.webp",
+        "w": 1080,
+        "h": 844,
+        "sha256": "e813157afd4f6d336ee16f6cb4e0477d898d8132a8d4592a1a5fa667ad5f0dc2",
+        "alt": {
+          "ms": "Rajah 18: kanta cembung membentuk imej bagi satu objek; kedudukan pemerhati A, B, C dan D ditandakan pada rajah",
+          "en": "Diagram 18: a convex lens forming an image of an object; observer positions A, B, C and D are marked on the diagram"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2018-29",
@@ -1867,6 +2090,87 @@
       "questionTextEn": "An electric kettle that is labelled 240 V, 550 W is used to boil water for 5 minutes. If the current flow is 2.3 A, calculate the amount of charges that flow in the kettle."
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2018-35",
+      "questionNo": 35,
+      "questionText": "Rajah 23 menunjukkan graf arus-beza keupayaan.\n\nLitar manakah yang digunakan untuk menghasilkan graf tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Litar A",
+          "textEn": "Circuit A"
+        },
+        {
+          "label": "B",
+          "text": "Litar B",
+          "textEn": "Circuit B"
+        },
+        {
+          "label": "C",
+          "text": "Litar C",
+          "textEn": "Circuit C"
+        },
+        {
+          "label": "D",
+          "text": "Litar D",
+          "textEn": "Circuit D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Graf itu garis lurus melalui asalan, jadi arus dan beza keupayaan mesti diukur pada perintang yang sama sambil beza keupayaan merentasi perintang itu diubah dengan perintang boleh ubah. Ammeter mesti bersiri dengan perintang, voltmeter mesti selari merentasi perintang itu sahaja.\nDalam A ammeter disambung selari dengan sel kering dan voltmeter berada dalam cabang, jadi kedua-dua bacaan tidak betul. Dalam B voltmeter mengukur voltan sel, bukan voltan merentasi perintang. Dalam C ammeter disambung selari merentasi perintang tetap, jadi ia memintas arus perintang itu.\nDalam D ammeter bersiri dalam litar dan voltmeter selari merentasi perintang tetap, tepat seperti yang diperlukan untuk graf arus melawan beza keupayaan. Jawapan: D",
+      "explanations": {
+        "ms": "Graf itu garis lurus melalui asalan, jadi arus dan beza keupayaan mesti diukur pada perintang yang sama sambil beza keupayaan merentasi perintang itu diubah dengan perintang boleh ubah. Ammeter mesti bersiri dengan perintang, voltmeter mesti selari merentasi perintang itu sahaja.\nDalam A ammeter disambung selari dengan sel kering dan voltmeter berada dalam cabang, jadi kedua-dua bacaan tidak betul. Dalam B voltmeter mengukur voltan sel, bukan voltan merentasi perintang. Dalam C ammeter disambung selari merentasi perintang tetap, jadi ia memintas arus perintang itu.\nDalam D ammeter bersiri dalam litar dan voltmeter selari merentasi perintang tetap, tepat seperti yang diperlukan untuk graf arus melawan beza keupayaan. Jawapan: D",
+        "en": "The graph is a straight line through the origin, so the current and the potential difference must be measured on the same resistor while the potential difference across that resistor is varied with a variable resistor. The ammeter must be in series with the resistor and the voltmeter in parallel across that resistor only.\nIn A the ammeter is connected in parallel with the dry cell and the voltmeter sits in a branch, so neither reading is right. In B the voltmeter measures the cell voltage, not the voltage across the resistor. In C the ammeter is connected in parallel across the fixed resistor, so it bypasses the resistor's current.\nIn D the ammeter is in series with the circuit and the voltmeter is in parallel across the fixed resistor, exactly what is needed for a current against potential difference graph. Answer: D",
+        "zh": "图象是一条过原点的直线，所以必须在同一个电阻上同时测电流和电压，并用可变电阻改变该电阻两端的电压。电流表要与电阻串联，电压表只与该电阻并联。\nA 图电流表与干电池并联、电压表串在支路里，两个读数都不对；B 图电压表量的是电池电压，不是电阻两端的电压；C 图电流表并联在固定电阻两端，把电阻的电流短路掉了。\nD 图电流表串联在电路里、电压表与固定电阻并联，正是画电流—电压图象所需的接法。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 31 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 23 shows a current-potential difference graph.\n\nWhich circuit is used to produce the graph?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2018/q35_f.webp",
+        "w": 522,
+        "h": 576,
+        "sha256": "ca8b66e85355ccea7f584ff5ed85775ba8b7ed7d7f607e49b31e439eaef50f05",
+        "alt": {
+          "ms": "Rajah 23: graf arus melawan beza keupayaan yang berbentuk garis lurus melalui asalan",
+          "en": "Diagram 23: a straight-line current against potential difference graph passing through the origin"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2018/q35_o.webp",
+        "w": 1080,
+        "h": 722,
+        "sha256": "541d95c6c3899fc8e6186fadffd1d1bb347b5005d4ecc1977ea0b4712204ce15",
+        "alt": {
+          "ms": "Empat gambar rajah litar A, B, C, D menunjukkan susunan ammeter, voltmeter, perintang boleh ubah dan sel kering yang berbeza",
+          "en": "Four circuit diagrams A, B, C, D show different arrangements of the ammeter, voltmeter, variable resistor and dry cell"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2018-36",
       "questionNo": 36,
       "questionText": "Rajah 24 menunjukkan dua mentol yang serupa disambung secara selari.\nPernyataan manakah yang betul tentang litar ini?",
@@ -2045,6 +2349,77 @@
         "pagesEn": "PDF pages 1-12 (Kertas 1)"
       },
       "questionTextEn": "Diagram 26 shows a bulb that has a specification of 240 V, 60 W.\n\nWhat is the electrical energy consumed by the bulb in 5 hours, in kWh?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2018-39",
+      "questionNo": 39,
+      "questionText": "Medan lastik manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Medan magnet kekal di antara kedua-dua kutub menghala dari N/U di kiri ke S/S di kanan, iaitu ke kanan, seperti yang ditunjukkan oleh anak panah medan.\nSimbol ⊗ bermaksud arus masuk ke dalam kertas. Dengan arus masuk ke dalam kertas, medan magnet konduktor mengelilinginya mengikut arah jam; di bahagian atas konduktor arah medan itu sama dengan arah medan magnet kekal, jadi medan paduan bertambah kuat dan garis medan menjadi lebih rapat di atas konduktor.\nRajah C menunjukkan garis medan yang lebih rapat di atas konduktor dan anak panah medan menghala ke kanan, iaitu corak medan lastik yang betul. Rajah A menggunakan ⊙ (arus keluar dari kertas), jadi garis rapat sepatutnya berlaku di bawah konduktor, bukan di atas. Rajah B dan D meletakkan S/S di kiri dan N/U di kanan, sedangkan dalam D anak panah medan masih menghala ke kanan walaupun medan sepatutnya menghala dari N/U di kanan ke S/S di kiri. Jawapan: C",
+      "explanations": {
+        "ms": "Medan magnet kekal di antara kedua-dua kutub menghala dari N/U di kiri ke S/S di kanan, iaitu ke kanan, seperti yang ditunjukkan oleh anak panah medan.\nSimbol ⊗ bermaksud arus masuk ke dalam kertas. Dengan arus masuk ke dalam kertas, medan magnet konduktor mengelilinginya mengikut arah jam; di bahagian atas konduktor arah medan itu sama dengan arah medan magnet kekal, jadi medan paduan bertambah kuat dan garis medan menjadi lebih rapat di atas konduktor.\nRajah C menunjukkan garis medan yang lebih rapat di atas konduktor dan anak panah medan menghala ke kanan, iaitu corak medan lastik yang betul. Rajah A menggunakan ⊙ (arus keluar dari kertas), jadi garis rapat sepatutnya berlaku di bawah konduktor, bukan di atas. Rajah B dan D meletakkan S/S di kiri dan N/U di kanan, sedangkan dalam D anak panah medan masih menghala ke kanan walaupun medan sepatutnya menghala dari N/U di kanan ke S/S di kiri. Jawapan: C",
+        "en": "The permanent field between the two poles points from N/U on the left to S/S on the right, that is to the right, as the field arrows show.\nThe ⊗ symbol means the current goes into the paper. With the current into the paper the conductor's own field circles it clockwise; above the conductor that field points the same way as the permanent field, so the combined field is stronger and the field lines are closer together above the conductor.\nDiagram C draws the lines closer above the conductor with the field arrows pointing right, which is the correct catapult field pattern. Diagram A uses ⊙ (current out of the paper), so its crowding should be below the conductor, not above. Diagrams B and D put S/S on the left and N/U on the right, and in D the field arrows still point right although the field should point from N/U on the right towards S/S on the left. Answer: C",
+        "zh": "两磁极之间的永久磁场由左边 N/U 指向右边 S/S，也就是朝右，图中的场箭头正是这样画的。\n⊗ 表示电流射入纸面。电流射入纸面时，导体自身的磁场顺时针环绕；在导体上方，这一圈磁场与永久磁场方向相同，合成磁场增强，所以导体上方的磁感线更密。\nC 图正是上方线密、场箭头朝右，是唯一正确的磁弹射场图。A 图用的是 ⊙（电流射出纸面），线密的位置应该在导体下方而不是上方；B、D 把 S/S 放左边、N/U 放右边，而 D 图的场箭头还朝右，可磁场本应由右边的 N/U 指向左边的 S/S。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 35 (Kertas 1)"
+      },
+      "questionTextEn": "Which catapult field is correct?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2018/q39_o.webp",
+        "w": 1080,
+        "h": 1232,
+        "sha256": "9907018514d7e5e4670d2de5ebb6acd4f1d004a404fa7debb5ac5a10c263dd3f",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan medan lastik magnet bagi satu konduktor membawa arus di antara dua kutub magnet; anak panah menunjukkan arah medan magnet",
+          "en": "Four diagrams A, B, C, D show the catapult magnetic field of a current-carrying conductor between two magnetic poles; the arrows show the direction of the magnetic field"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2018-40",
@@ -2407,6 +2782,77 @@
       "questionTextEn": "Diagram 32 shows a transistor circuit used to switch on a bulb.\n\nDiagram 32: the LDR (PPC) and resistor R form a voltage divider to the base of the transistor, the bulb is connected at the collector, supply is 6 V\n\nTable: A resistance of LDR high | resistor R high; B high | low; C low | high; D low | low\n\nWhich condition will turn the light bulb on?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2018-46",
+      "questionNo": 46,
+      "questionText": "Rajah 33 menunjukkan kombinasi get logik bagi suatu sistem yang mengandungi mentol LED dengan tiga warna yang berbeza.\n\nJika kedua-dua input X dan Y adalah \"1\", mentol LED manakah yang akan menyala?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kuning",
+          "textEn": "Yellow"
+        },
+        {
+          "label": "B",
+          "text": "Biru",
+          "textEn": "Blue"
+        },
+        {
+          "label": "C",
+          "text": "Merah",
+          "textEn": "Red"
+        },
+        {
+          "label": "D",
+          "text": "Semua menyala",
+          "textEn": "All light up"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Get DAN di tengah menerima kedua-dua input X dan Y, jadi outputnya 1 × 1 = 1 dan mentol Kuning menyala.\nOutput get DAN itu juga disalurkan ke get TAK. Get TAK membalikkan 1 kepada 0, lalu 0 itu masuk ke get DAN di atas (bersama input X = 1) dan ke get DAN di bawah (bersama input Y = 1).\nGet DAN di atas menerima 1 dan 0, jadi outputnya 0 dan mentol Biru tidak menyala. Get DAN di bawah juga menerima 0 dan 1, jadi outputnya 0 dan mentol Merah tidak menyala. Jawapan: A",
+      "explanations": {
+        "ms": "Get DAN di tengah menerima kedua-dua input X dan Y, jadi outputnya 1 × 1 = 1 dan mentol Kuning menyala.\nOutput get DAN itu juga disalurkan ke get TAK. Get TAK membalikkan 1 kepada 0, lalu 0 itu masuk ke get DAN di atas (bersama input X = 1) dan ke get DAN di bawah (bersama input Y = 1).\nGet DAN di atas menerima 1 dan 0, jadi outputnya 0 dan mentol Biru tidak menyala. Get DAN di bawah juga menerima 0 dan 1, jadi outputnya 0 dan mentol Merah tidak menyala. Jawapan: A",
+        "en": "The AND gate in the middle receives both inputs X and Y, so its output is 1 × 1 = 1 and the Yellow LED lights up.\nThat AND output also feeds the NOT gate. The NOT gate turns 1 into 0, and that 0 goes to the top AND gate (together with input X = 1) and to the bottom AND gate (together with input Y = 1).\nThe top AND gate receives 1 and 0, so its output is 0 and the Blue LED stays off. The bottom AND gate receives 0 and 1, so its output is 0 and the Red LED stays off. Answer: A",
+        "zh": "中间的与门同时接收 X 和 Y 两个输入，输出为 1 × 1 = 1，所以黄色（Kuning）LED 亮。\n这个与门的输出又送进非门：非门把 1 反成 0，这个 0 分别送进上面的与门（另一个输入是 X = 1）和下面的与门（另一个输入是 Y = 1）。\n上面的与门拿到 1 和 0，输出 0，蓝色 LED 不亮；下面的与门拿到 0 和 1，输出 0，红色 LED 也不亮。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2018
+      },
+      "contentYear": 2018,
+      "sourceRef": {
+        "paper": "SPM 2018 Fizik Kertas 1 (4531/1)",
+        "questionNo": 46,
+        "file": "SPM - PHYSICS 2018.pdf",
+        "fileEn": "SPM - PHYSICS 2018.pdf",
+        "pagesEn": "PDF page 42 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 33 shows a combination of logic gates for a system with three different colours of LED bulbs.\n\nIf both of the input X and Y are \"1\", which LED bulb will light up?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2018/q46_f.webp",
+        "w": 1080,
+        "h": 695,
+        "sha256": "3ef7767f043c4c5a1f92f8a9c96e7ebdcfb6bb95b2d40573aa7dbfaf20cfde7d",
+        "alt": {
+          "ms": "Rajah 33: kombinasi get logik DAN, TAK DAN dan DAN dengan input X dan Y serta tiga mentol LED berwarna biru, kuning dan merah",
+          "en": "Diagram 33: a combination of AND, NAND and AND logic gates with inputs X and Y and three LED bulbs in blue, yellow and red"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2018-47",
       "questionNo": 47,
       "questionText": "Torium-232 mereput dan memancarkan sinar gama.\nAlat pengesan yang tidak boleh mengesan sinar gama ialah",
@@ -2647,21 +3093,14 @@
       "questionTextEn": "The statements below are the safety precautions taken when using radioactive materials except"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.83.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
-  "omittedFigureQuestions": [
-    8,
-    26,
-    28,
-    35,
-    39,
-    46
-  ],
-  "omittedNote": "6 soalan tidak dimasukkan: Q8 kerana pilihan jawapannya ialah empat gambar eksperimen troli (kepingan besi, span, spring logam dan plastisin) dan yang paling keras itulah jawapannya; Q26 kerana pilihan jawapannya ialah empat gambar laluan sinar, jadi arah pembiasan pada rajah itu jawapannya; Q28 kerana pilihan A, B, C dan D hanyalah kedudukan pemerhati pada rajah kanta cembung, dan jawapannya ditentukan oleh letak imej maya pada rajah; Q35 kerana pilihan jawapannya ialah empat gambar litar elektrik dan susunan ammeter serta voltmeter itulah jawapannya; Q39 kerana pilihan jawapannya ialah empat gambar medan lastik magnet yang perlu dibaca daripada anak panah medan; Q46 kerana susunan get logik (DAN, TAK DAN, DAN) pada rajah mestilah dibaca untuk menentukan LED mana yang menyala. / 6 questions are omitted: Q8 because its options are four pictures of the trolley experiment (metal plate, sponge, metal spring, plasticine) and the hardest one is the answer; Q26 because the options are four pictures of ray paths, so the bending direction in the figure is the answer; Q28 because A, B, C and D are only observer positions on the convex lens diagram and the position of the virtual image decides the answer; Q35 because the options are four circuit pictures and the way the ammeter and voltmeter are arranged is the answer; Q39 because the options are four pictures of a catapult field that must be read from the field arrows; Q46 because the arrangement of the logic gates (AND, NAND, AND) on the diagram must be read to know which LED lights up. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedFigureQuestions": [],
+  "omittedNote": "Tiada lagi soalan yang ditolak daripada kertas ini. Kesemua enam soalan bergambar yang dahulunya ditolak (Q8, Q26, Q28, Q35, Q39, Q46) kini disertakan bersama rajah asal yang dipotong daripada kertas. / No question is omitted from this paper any more. All six figure items that used to be dropped (Q8, Q26, Q28, Q35, Q39, Q46) are now included with their original diagrams cropped from the paper. / 本卷不再剔除任何题目：原先被剔除的 6 道图题（Q8、Q26、Q28、Q35、Q39、Q46）现已连原卷原图收入。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -2671,5 +3110,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2018, page 25 of the answer booklet)."
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2018, page 25 of the answer booklet).",
+  "figureCount": 4,
+  "figureAssetCount": 8,
+  "figureNote": "Enam soalan membawa rajah potongan daripada kertas asal (webp). Q8 dan Q39 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah lukisan; Q28 dan Q46 membawa `figure` sahaja kerana huruf pilihan (Q28) dan perkataan pilihan (Q46) dicetak sebagai teks; Q26 dan Q35 membawa kedua-duanya kerana stem mencetak rajah dan pilihannya pula empat lukisan. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Six items carry crops from the original paper (webp). Q8 and Q39 carry an `optionsStrip` only because all four options are drawings; Q28 and Q46 carry a `figure` only because the option letters (Q28) and option words (Q46) are printed as text; Q26 and Q35 carry both because the stem prints a diagram and the options are four drawings. Stem and option text stay as the fallback when the image cannot be fetched. / 六题带原卷裁图（webp）。Q8、Q39 只带 `optionsStrip`，因为四个选项都是画的；Q28、Q46 只带 `figure`，因为选项字母（Q28）与选项词（Q46）是印刷文字；Q26、Q35 两者都带，因为题干印了图、选项又是四张画。题干与选项文字保留为图片取不到时的兜底。"
 }
