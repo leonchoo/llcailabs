@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2024,
-  "questionCount": 30,
+  "questionCount": 36,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2024-01",
@@ -110,6 +110,70 @@
         "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
         "questionNo": 2,
         "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-03",
+      "questionNo": 3,
+      "questionText": "Berikut merupakan persamaan bagi suatu ayunan bandul ringkas.\n\nT² = 4π² L / g\n\nAntara yang berikut, graf manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persamaan T² = 4π² L / g boleh disusun semula sebagai T² = (4π² / g) L. Ini bermakna T² berkadar terus dengan L, jadi graf yang betul mesti garis lurus yang melalui titik asalan dengan kecerunan tetap 4π² / g. Graf A memang garis lurus, tetapi T² = 0 berlaku pada L > 0, iaitu ada pintasan pada paksi L; graf B bermula pada T² > 0 ketika L = 0, iaitu ada pintasan pada paksi T² — kedua-duanya tidak menunjukkan perkadaran terus. Graf D garis mendatar, iaitu T² tidak berubah dengan L. Hanya graf C ialah garis lurus melalui asalan. Jawapan: C",
+      "explanations": {
+        "ms": "Persamaan T² = 4π² L / g boleh disusun semula sebagai T² = (4π² / g) L. Ini bermakna T² berkadar terus dengan L, jadi graf yang betul mesti garis lurus yang melalui titik asalan dengan kecerunan tetap 4π² / g. Graf A memang garis lurus, tetapi T² = 0 berlaku pada L > 0, iaitu ada pintasan pada paksi L; graf B bermula pada T² > 0 ketika L = 0, iaitu ada pintasan pada paksi T² — kedua-duanya tidak menunjukkan perkadaran terus. Graf D garis mendatar, iaitu T² tidak berubah dengan L. Hanya graf C ialah garis lurus melalui asalan. Jawapan: C",
+        "en": "Rearranging T² = 4π² L / g gives T² = (4π² / g) L, so the square of the period is directly proportional to the length: the correct graph must be a straight line through the origin with the constant gradient 4π² / g. Graph A is a straight line, but it reaches T² = 0 at L > 0, i.e. it cuts the L-axis; graph B starts at T² > 0 when L = 0, i.e. it cuts the T²-axis. Neither shows direct proportion. Graph D is a horizontal line, meaning T² does not change with L. Only graph C is a straight line through the origin. Answer: C",
+        "zh": "把 T² = 4π² L / g 改写成 T² = (4π² / g)·L，可见 T² 与 L 成正比，图象应是过原点、梯度恒为 4π² / g 的直线。Graf A 虽是直线，但在 L > 0 处才出现 T² = 0，有 L 轴截距；Graf B 在 L = 0 时 T² 已大于零，有 T² 轴截距，两者都不是正比关系；Graf D 是水平线，T² 不随 L 改变。只有 Graf C 是过原点的直线。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2024/q03_o.webp",
+        "w": 442,
+        "h": 1201,
+        "sha256": "e0d6ac966c2e458009d7a2493a08e8ffb2c9dda3f55eba0e39113ca93c93f2a9",
+        "alt": {
+          "ms": "Empat graf T² melawan L bagi ayunan bandul ringkas",
+          "en": "Four graphs of T² against L for a simple pendulum"
+        }
       }
     },
     {
@@ -802,6 +866,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2024-19",
+      "questionNo": 19,
+      "questionText": "Rajah 11 menunjukkan lintasan sinar dari seekor ikan (objek) dalam sebuah akuarium apabila sudut tuju, i = 50°.\n[Sudut genting air, c = 48°]\n\nAntara A, B, C dan D yang manakah merupakan lintasan cahaya yang betul selepas melalui titik O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laluan A"
+        },
+        {
+          "label": "B",
+          "text": "Laluan B"
+        },
+        {
+          "label": "C",
+          "text": "Laluan C"
+        },
+        {
+          "label": "D",
+          "text": "Laluan D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Cahaya bergerak dari air (ketumpatan optik lebih tinggi) ke udara (lebih rendah). Sudut tuju i = 50° lebih besar daripada sudut genting air c = 48°, jadi pantulan dalam penuh berlaku: tiada cahaya keluar ke udara, dan sinar dipantulkan semula ke dalam air pada sudut pantulan 50° di sebelah normal yang bertentangan. Laluan A menerus tanpa biasan, laluan B membias keluar ke udara menjauhi normal dan laluan C keluar hampir selari dengan permukaan air; ketiga-tiganya hanya berlaku jika i < c. Hanya laluan D memantul semula ke dalam air. Jawapan: D",
+      "explanations": {
+        "ms": "Cahaya bergerak dari air (ketumpatan optik lebih tinggi) ke udara (lebih rendah). Sudut tuju i = 50° lebih besar daripada sudut genting air c = 48°, jadi pantulan dalam penuh berlaku: tiada cahaya keluar ke udara, dan sinar dipantulkan semula ke dalam air pada sudut pantulan 50° di sebelah normal yang bertentangan. Laluan A menerus tanpa biasan, laluan B membias keluar ke udara menjauhi normal dan laluan C keluar hampir selari dengan permukaan air; ketiga-tiganya hanya berlaku jika i < c. Hanya laluan D memantul semula ke dalam air. Jawapan: D",
+        "en": "Light travels from water (higher optical density) into air (lower). The angle of incidence i = 50° is greater than the critical angle of water c = 48°, so total internal reflection occurs: no light leaves into the air, and the ray is reflected back into the water at 50° on the opposite side of the normal. Path A goes straight on without bending, path B refracts out into the air away from the normal, and path C leaves almost along the water surface; all three happen only when i < c. Only path D is reflected back into the water. Answer: D",
+        "zh": "光从水（光密度大）射向空气（光密度小）。入射角 i = 50° 大于水的 sudut genting（临界角）c = 48°，所以发生全反射：没有光透出水面，光线在法线另一侧以 50° 反射回水中。Laluan A 直穿不折，Laluan B 折射进空气且偏离法线，Laluan C 近乎沿水面透出，这三种都只在 i < c 时才会发生。只有 Laluan D 反射回水中。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 19,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2024/q19_f.webp",
+        "w": 635,
+        "h": 434,
+        "sha256": "339c17f53beb18f83b413e001fcba54f3d175aa8b581ebc828a20f24d13c6a2f",
+        "alt": {
+          "ms": "Akuarium dengan seekor ikan sebagai objek, sinar tuju bersudut 50 darjah dan laluan cahaya A, B, C dan D selepas melalui titik O",
+          "en": "An aquarium with a fish as the object, an incident ray at 50 degrees and light paths A, B, C and D after passing through point O"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2024-20",
       "questionNo": 20,
       "questionText": "Rajah 12 menunjukkan gambar rajah sinar yang tidak lengkap bagi suatu objek di hadapan sebuah kanta cembung.\n[Panjang fokus kanta, f = 12 cm]\nRajah 12: Objek 16 cm di hadapan kanta cembung, f = 12 cm\nApakah jarak imej?",
@@ -908,6 +1036,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2024-22",
+      "questionNo": 22,
+      "questionText": "Antara yang berikut, rajah manakah yang menunjukkan aplikasi Hukum Hooke?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Roket"
+        },
+        {
+          "label": "B",
+          "text": "Busur dan panah"
+        },
+        {
+          "label": "C",
+          "text": "Jengkaut"
+        },
+        {
+          "label": "D",
+          "text": "Belon udara panas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Hukum Hooke menyatakan F = kx, iaitu daya berkadar terus dengan pemanjangan bagi bahan kenyal yang kembali kepada bentuk asal apabila daya dilepaskan. Busur dan panah menyimpan tenaga keupayaan kenyal pada bilah busur dan tali yang dilenturkan, kemudian melepaskannya untuk memanahkan anak panah, jadi ia aplikasi Hukum Hooke. Roket bergerak ke hadapan kerana keabadian momentum, jengkaut menggunakan sistem hidraulik (Prinsip Pascal) dan belon udara panas terapung kerana daya apungan udara (Prinsip Archimedes). Jawapan: B",
+      "explanations": {
+        "ms": "Hukum Hooke menyatakan F = kx, iaitu daya berkadar terus dengan pemanjangan bagi bahan kenyal yang kembali kepada bentuk asal apabila daya dilepaskan. Busur dan panah menyimpan tenaga keupayaan kenyal pada bilah busur dan tali yang dilenturkan, kemudian melepaskannya untuk memanahkan anak panah, jadi ia aplikasi Hukum Hooke. Roket bergerak ke hadapan kerana keabadian momentum, jengkaut menggunakan sistem hidraulik (Prinsip Pascal) dan belon udara panas terapung kerana daya apungan udara (Prinsip Archimedes). Jawapan: B",
+        "en": "Hooke's Law states that F = kx, i.e. the force is directly proportional to the extension of an elastic material that returns to its original shape when the force is released. A bow and arrow stores elastic potential energy in the bent limbs and string, then releases it to launch the arrow, so it is an application of Hooke's Law. A rocket moves forward by conservation of momentum, an excavator works on a hydraulic system (Pascal's principle), and a hot air balloon floats because of upthrust (Archimedes' principle). Answer: B",
+        "zh": "Hukum Hooke 即 F = kx，弹性物体的弹力与形变成正比，撤力后能恢复原状。Busur dan panah（弓箭）把弯曲的弓臂与弦的弹性势能存起来再释放射出箭，正是 Hukum Hooke 的应用。Roket 靠动量守恒前进，Jengkaut（挖掘机）靠液压系统（Prinsip Pascal），Belon udara panas 靠空气浮力上升（Prinsip Archimedes）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 22,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2024/q22_o.webp",
+        "w": 505,
+        "h": 1118,
+        "sha256": "3d01de66681ba709fcf714991af18f535a57fb57e9bb74a1f0735f480bec7ace",
+        "alt": {
+          "ms": "Empat rajah aplikasi Hukum Hooke: roket, busur dan panah, jengkaut serta belon udara panas",
+          "en": "Four diagrams of Hooke's Law applications: rocket, bow and arrow, excavator and hot air balloon"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2024-23",
       "questionNo": 23,
       "questionText": "Antara yang berikut, ciri manakah yang akan meningkatkan kesan negatif oleh inersia di dalam kereta?",
@@ -958,6 +1150,70 @@
         "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
         "questionNo": 23,
         "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-24",
+      "questionNo": 24,
+      "questionText": "Rajah 14 menunjukkan aliran udara pada sayap sebuah kapal terbang.\n\nAntara A, B, C dan D kedudukan yang manakah mengalami tekanan paling tinggi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kedudukan A"
+        },
+        {
+          "label": "B",
+          "text": "Kedudukan B"
+        },
+        {
+          "label": "C",
+          "text": "Kedudukan C"
+        },
+        {
+          "label": "D",
+          "text": "Kedudukan D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bentuk aerofoil sayap menyebabkan garisan aliran udara di bahagian atas lebih rapat, iaitu udara di atas mengalir lebih laju daripada udara di bawah. Menurut Prinsip Bernoulli, di tempat udara mengalir laju, tekanan lebih rendah; di tempat udara mengalir perlahan, tekanan lebih tinggi. A terletak di bahagian bawah sayap, tempat udara paling perlahan, jadi tekanan di A paling tinggi. B, C dan D terletak di bahagian atas sayap yang bertekanan lebih rendah. Jawapan: A",
+      "explanations": {
+        "ms": "Bentuk aerofoil sayap menyebabkan garisan aliran udara di bahagian atas lebih rapat, iaitu udara di atas mengalir lebih laju daripada udara di bawah. Menurut Prinsip Bernoulli, di tempat udara mengalir laju, tekanan lebih rendah; di tempat udara mengalir perlahan, tekanan lebih tinggi. A terletak di bahagian bawah sayap, tempat udara paling perlahan, jadi tekanan di A paling tinggi. B, C dan D terletak di bahagian atas sayap yang bertekanan lebih rendah. Jawapan: A",
+        "en": "The aerofoil shape makes the streamlines on top of the wing closer together, so air above the wing moves faster than air below it. By Bernoulli's principle, faster-moving air has lower pressure and slower-moving air has higher pressure. Position A is below the wing, where the air moves slowest, so the pressure there is highest. B, C and D sit on top of the wing where the pressure is lower. Answer: A",
+        "zh": "Aerofoil 翼型使上表面的流线更密，即上方空气流速比下方快。根据 Prinsip Bernoulli（伯努利原理），流速大处压强低，流速小处压强高。A 位于翼下气流最慢处，压强最高；B、C、D 都在翼上压强较低区域。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2024/q24_f.webp",
+        "w": 544,
+        "h": 434,
+        "sha256": "06a322ec1d810813102c360795091d0c8e5342752f35e8b3d51d9b51509e497f",
+        "alt": {
+          "ms": "Aliran udara pada sayap kapal terbang dengan kedudukan A, B, C dan D",
+          "en": "Air flow over an aeroplane wing with positions A, B, C and D"
+        }
       }
     },
     {
@@ -1332,6 +1588,80 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2024-34",
+      "questionNo": 34,
+      "questionText": "Rajah 21 menunjukkan satu litar elektrik.\n\nAntara yang berikut, yang manakah menunjukkan isyarat output yang dipaparkan pada skrin osiloskop sinar katod?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bentuk A"
+        },
+        {
+          "label": "B",
+          "text": "Bentuk B"
+        },
+        {
+          "label": "C",
+          "text": "Bentuk C"
+        },
+        {
+          "label": "D",
+          "text": "Bentuk D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Litar menggunakan penerus jambatan dengan empat diod, jadi kedua-dua separuh kitaran arus ulang-alik diteruskan ke arah yang sama. Output sudah direktifikasi gelombang penuh, iaitu dua humus bagi setiap kitaran, bukan satu humus. Kapasitor C yang disambung selari dengan perintang R mengecas ketika voltan sampai ke puncak dan menyahcas perlahan apabila voltan masukan menurun, jadi bentuk gelombang menjadi humus gelombang penuh yang diratakan dengan riak kecil. A ialah sinus arus ulang-alik tanpa rektifikasi, B ialah gelombang penuh tanpa kapasitor dan C ialah gelombang separuh dengan kapasitor. Jawapan: D",
+      "explanations": {
+        "ms": "Litar menggunakan penerus jambatan dengan empat diod, jadi kedua-dua separuh kitaran arus ulang-alik diteruskan ke arah yang sama. Output sudah direktifikasi gelombang penuh, iaitu dua humus bagi setiap kitaran, bukan satu humus. Kapasitor C yang disambung selari dengan perintang R mengecas ketika voltan sampai ke puncak dan menyahcas perlahan apabila voltan masukan menurun, jadi bentuk gelombang menjadi humus gelombang penuh yang diratakan dengan riak kecil. A ialah sinus arus ulang-alik tanpa rektifikasi, B ialah gelombang penuh tanpa kapasitor dan C ialah gelombang separuh dengan kapasitor. Jawapan: D",
+        "en": "The circuit is a bridge rectifier with four diodes, so both halves of the a.c. cycle are steered the same way and the output is already full-wave rectified: two humps per cycle, not one. The capacitor C in parallel with resistor R charges up at each peak and discharges slowly as the input voltage falls, so the waveform becomes flattened full-wave humps with a small ripple. A is the unrectified a.c. sine wave, B is full-wave without the capacitor, and C is half-wave with the capacitor. Answer: D",
+        "zh": "电路是四只二极管的桥式整流器，交流的两个半周都被导向同一个方向，输出已经是 gelombang penuh（全波整流）——每个周期两个波峰，不是一个。与电阻 R 并联的电容 C 在每个峰值充电，输入电压下降时慢慢放电，所以波形变成被拉平的双波峰（带小 ripple）。A 是未整流的正弦波，B 是无电容的全波，C 是带电容的半波。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2024/q34_f.webp",
+        "w": 722,
+        "h": 353,
+        "sha256": "79e2f42e70915015270c0ccaeb17785053ae93baa5823275ecf23cdef8289111",
+        "alt": {
+          "ms": "Litar elektrik dengan penerus jambatan, kapasitor C dan perintang R disambung ke osiloskop sinar katod",
+          "en": "An electric circuit with a bridge rectifier, capacitor C and resistor R connected to a cathode ray oscilloscope"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2024/q34_o.webp",
+        "w": 566,
+        "h": 1006,
+        "sha256": "79487063504fb1f56f42eddd8a348fe3898fd86328d53414314d39417c085086",
+        "alt": {
+          "ms": "Empat bentuk gelombang voltan melawan masa bagi keluaran penerus",
+          "en": "Four voltage-time waveforms of rectifier output"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2024-35",
       "questionNo": 35,
       "questionText": "Rajah 22 menunjukkan suatu litar bertransistor. Mentol L menyala dengan terang apabila suis dihidupkan.\nRajah 22: Litar transistor — RB, IB, VBE, IC, IE, mentol L, bekalan 6 V\nAntara yang berikut, pernyataan manakah yang betul?",
@@ -1382,6 +1712,70 @@
         "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
         "questionNo": 35,
         "file": "2024 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2024-36",
+      "questionNo": 36,
+      "questionText": "Rajah 23 menunjukkan lengkung graf bagi reputan radioaktif.\n\nApakah aktiviti nukleus radioaktif tersebut selepas 8 hari?",
+      "options": [
+        {
+          "label": "A",
+          "text": "250"
+        },
+        {
+          "label": "B",
+          "text": "500"
+        },
+        {
+          "label": "C",
+          "text": "750"
+        },
+        {
+          "label": "D",
+          "text": "1 000"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Daripada graf, aktiviti awal ialah 2 000 bilangan per minit. Lengkung turun kepada 1 000 bilangan per minit pada hari ke-8 dan kepada 500 bilangan per minit pada hari ke-16, jadi separuh hayat T½ = 8 hari. Selepas 8 hari, satu separuh hayat telah berlalu: N = N₀ × (1/2)¹ = 2 000 × 1/2 = 1 000 bilangan per minit. Jawapan: D",
+      "explanations": {
+        "ms": "Daripada graf, aktiviti awal ialah 2 000 bilangan per minit. Lengkung turun kepada 1 000 bilangan per minit pada hari ke-8 dan kepada 500 bilangan per minit pada hari ke-16, jadi separuh hayat T½ = 8 hari. Selepas 8 hari, satu separuh hayat telah berlalu: N = N₀ × (1/2)¹ = 2 000 × 1/2 = 1 000 bilangan per minit. Jawapan: D",
+        "en": "The graph starts at an activity of 2 000 counts per minute. The curve falls to 1 000 counts per minute at day 8 and to 500 counts per minute at day 16, so the half-life is 8 days. After 8 days exactly one half-life has passed: N = N₀ × (1/2)¹ = 2 000 × 1/2 = 1 000 counts per minute. Answer: D",
+        "zh": "从 graf 读出：起始 aktiviti 是 2 000 bilangan per minit；第 8 天降到 1 000，第 16 天降到 500，所以 separuh hayat（半衰期）T½ = 8 hari。8 天刚好经过一个半衰期：N = N₀ × (1/2)¹ = 2 000 × 1/2 = 1 000 bilangan per minit。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2024
+      },
+      "contentYear": 2024,
+      "sourceRef": {
+        "paper": "SPM 2024 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "2024 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2024/q36_f.webp",
+        "w": 701,
+        "h": 784,
+        "sha256": "13b1169b67de35628957b85a7a585669aa6767e15485c93e19a4024bddc0f98f",
+        "alt": {
+          "ms": "Lengkung graf reputan radioaktif: aktiviti melawan masa reputan dalam hari",
+          "en": "Radioactive decay curve graph: activity against decay time in days"
+        }
       }
     },
     {
@@ -1597,21 +1991,15 @@
       }
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.80.0",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    3,
     4,
     8,
-    19,
-    22,
-    24,
     26,
-    27,
-    34,
-    36
+    27
   ],
-  "omittedNote": "10 soalan tidak dimasukkan kerana jawapannya hanya boleh ditentukan dengan melihat grafik/gambar, atau pilihan jawapan itu sendiri berupa gambar, atau helaian jawapan bercanggah dengan fizik (Q4: 1.0 cm ÷ 0.02 s = 50 cm s-1, bukan 150 cm s-1). Questions 3, 19, 22, 34 offer pictures/graphs/waveforms as the options; 24 and 36 are answered by reading the drawing; 8, 26 and 27 print only three options (A, B, C) while this app requires four; Q4 is left out because the publisher key contradicts the tape. / 10 questions are omitted: the answer depends on reading a graph or drawing, or the options themselves are pictures, or the publisher key contradicts the physics. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "4 soalan masih tidak dimasukkan: Q4 (kunci penerbit bercanggah dengan pita, 1.0 cm ÷ 0.02 s = 50 cm s-1 bukan 150 cm s-1) dan Q8, Q26, Q27 (hanya tiga pilihan A, B, C dicetak, manakala app ini memerlukan empat). Enam soalan bergambar yang dahulunya ditolak (Q3, Q19, Q22, Q24, Q34, Q36) kini disertakan dengan rajah asal. / 4 questions remain omitted: Q4 (the publisher key contradicts the tape: 1.0 cm ÷ 0.02 s = 50 cm s-1, not 150 cm s-1) and Q8, Q26, Q27 (only three options A, B, C are printed while this app needs four). The six figure items previously dropped (Q3, Q19, Q22, Q24, Q34, Q36) are now included with their original diagrams. / 仍排除 4 题：Q4（出版方答案与纸带数据矛盾：1.0 cm ÷ 0.02 s = 50 cm s-1，不是 150 cm s-1）与 Q8、Q26、Q27（原卷只印 A、B、C 三个选项，本 App 需要四个）。原先被剔除的 6 道图题（Q3、Q19、Q22、Q24、Q34、Q36）现已连原图收入。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -1621,5 +2009,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, 2024 SPM Fizik K1+K2 Jawapan (J41–J45) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+  "answerKeySource": "Pustaka Yakin Pelajar, 2024 SPM Fizik K1+K2 Jawapan (J41–J45) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet.",
+  "figureCount": 3,
+  "figureAssetCount": 7,
+  "figureNote": "Enam soalan membawa rajah potongan daripada kertas asal (webp): Q3, Q19, Q22 dan Q34 membawa `optionsStrip` kerana keempat-empat pilihannya ialah grafik / laluan sinar / rajah aplikasi / bentuk gelombang; Q24 dan Q36 dijawab dengan membaca rajah, jadi ia membawa `figure`. Q34 membawa kedua-duanya: `figure` ialah Rajah 21 (litar) dan `optionsStrip` ialah empat bentuk gelombang output. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Six items carry crops from the original paper (webp): Q3, Q19, Q22 and Q34 carry an `optionsStrip` because their four options are graphs / light paths / application drawings / waveforms; Q24 and Q36 are answered by reading a drawing, so they carry a `figure`. Q34 carries both: `figure` is Rajah 21 (the circuit) and `optionsStrip` is the four output waveforms. Stem and option text stay as the fallback when the image cannot be fetched. / 六题带原卷裁图（webp）：Q3、Q19、Q22、Q34 带 `optionsStrip`，因为四个选项本身就是图（图象 / 光路 / 应用示意图 / 波形）；Q24、Q36 靠读图作答，故带 `figure`。Q34 两个都带：`figure` 是Rajah 21 电路图，`optionsStrip` 是四个输出波形。题干与选项文字保留为图片取不到时的兜底。"
 }

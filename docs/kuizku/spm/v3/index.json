@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.77.0",
+  "packVersion": "2.80.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
   "generatedAt": "2026-12-31",
   "subjects": [
@@ -783,9 +783,9 @@
             {
               "year": 2024,
               "file": "fizik/k1/2024.json",
-              "questionCount": 30,
-              "bytes": 75370,
-              "sha256": "f0030b830cb771680cf5e5143893cd1319f1a25b918b6e4124f77ba71926f956",
+              "questionCount": 36,
+              "bytes": 99076,
+              "sha256": "04cef29480130ba26031ee3d86a6d6959ce387bd00617df3dc38e270e49cd74f",
               "languages": [
                 "ms",
                 "en",
@@ -793,7 +793,8 @@
               ],
               "stemLanguages": [
                 "ms"
-              ]
+              ],
+              "figureCount": 3
             },
             {
               "year": 2023,
