@@ -384,7 +384,17 @@
         "fileEn": "SPM - PHYSICS 2016.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Which situation shows the momentum is not conserved?"
+      "questionTextEn": "Which situation shows the momentum is not conserved?",
+      "figure": {
+        "file": "figures/fizik/k1/2016/q06_f.webp",
+        "w": 668,
+        "h": 844,
+        "sha256": "82c833ddbb4c578867dbf994de3d32cc27069eacb641e863f7387181e5a0d9ef",
+        "alt": {
+          "ms": "Empat situasi A, B, C, D: roket memecut di angkasa lepas, telur jatuh ke lantai dan pecah, kren mengangkat beban berminyak, bola boling menghentam pin di atas permukaan licin",
+          "en": "Four situations A, B, C, D: a rocket accelerating in outer space, an egg falling onto the floor and breaking, a crane lifting an oily load, a bowling ball hitting a pin on a smooth surface"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-07",
@@ -1677,7 +1687,18 @@
         "fileEn": "SPM - PHYSICS 2016.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Diagram 16 shows a Barton's pendulum. Pendulum Q is pushed to oscillate.\n\nDiagram 16: A Barton's pendulum with pendulums P, Q, R, S and T hanging from one string; pendulum Q oscillates\n\nPendulum S is found to oscillate with maximum amplitude because"
+      "questionTextEn": "Diagram 16 shows a Barton's pendulum. Pendulum Q is pushed to oscillate.\n\nDiagram 16: A Barton's pendulum with pendulums P, Q, R, S and T hanging from one string; pendulum Q oscillates\n\nPendulum S is found to oscillate with maximum amplitude because",
+      "figure": {
+        "file": "figures/fizik/k1/2016/q28_f.webp",
+        "w": 604,
+        "h": 369,
+        "sha256": "9109d2901b7d2e163120766c6147ce169877b5ef4edb2882cbed595b25666f89",
+        "alt": {
+          "ms": "Rajah 16: bandul Barton dengan lima bandul P, Q, R, S dan T tergantung pada satu tali; bandul Q sedang berayun dan bandul R lebih pendek",
+          "en": "Diagram 16: a Barton's pendulum with five pendulums P, Q, R, S and T hanging from one string; pendulum Q is oscillating and pendulum R is the shortest"
+        }
+      },
+      "figureRequired": true
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-29",
@@ -2982,7 +3003,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.88.0",
+  "packVersion": "2.89.0",
   "stemLanguages": [
     "ms",
     "en"
@@ -3003,7 +3024,7 @@
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
   "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2016, page 9 of the answer booklet).",
-  "figureCount": 4,
-  "figureAssetCount": 9,
-  "figureNote": "Sembilan aset rajah potongan daripada kertas asal (webp). Q5 membawa `figure` (Rajah 3, troli pasar raya) dan `optionsStrip` (empat cadangan pengubahsuaian troli, A–D); Q13 membawa `optionsStrip` (empat beg) dan ialah satu-satunya soalan yang gambar pilihannya dilabel semula: huruf keempat tercetak \"A\" pada kertas asal, jadi potongan itu dibuat tanpa huruf dan A, B, C, D dilukis semula mengikut susunan; Q24 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah gambar laluan cahaya; Q27 membawa `figure` sahaja kerana pilihannya dicetak sebagai huruf titik sambungan; Q40 membawa `figure` (Rajah 28.1 dan 28.2) dan `optionsStrip` (empat corak medan gabungan); Q44 membawa `figure` (Rajah 30) dan `optionsStrip` (empat paparan osiloskop). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Nine crops from the original paper (webp). Q5 carries a `figure` (Rajah 3, the supermarket trolley) and an `optionsStrip` (the four modification drawings, A–D); Q13 carries an `optionsStrip` (the four bags) and is the only item whose option letters are re-drawn: the paper prints \"A\" for the fourth option, so the crops are cut without letters and A, B, C, D are drawn in order; Q24 carries an `optionsStrip` only; Q27 carries a `figure` only; Q40 and Q44 carry both. The stem and option text stay as the fallback when an image cannot load. / 九张原卷裁图（webp）：Q5 图 + 选项条、Q13 选项条（唯一重编字母的题，原卷第四个选项印成 \"A\"，故裁图避开字母、按顺序重画 A–D）、Q24 仅选项条、Q27 仅图、Q40 与 Q44 图+选项条；题干与选项文字保留作为图片加载失败时的后备。"
+  "figureCount": 6,
+  "figureAssetCount": 11,
+  "figureNote": "Sebelas aset rajah potongan daripada kertas asal (webp). Q5 membawa `figure` (Rajah 3, troli pasar raya) dan `optionsStrip` (empat cadangan pengubahsuaian troli, A–D); Q6 membawa `figure` (empat situasi A–D: roket di angkasa, telur pecah, kren mengangkat beban berminyak, bola boling di permukaan licin) dan teks pilihannya dibiarkan kelihatan; Q13 membawa `optionsStrip` (empat beg) dan ialah satu-satunya soalan yang gambar pilihannya dilabel semula: huruf keempat tercetak \"A\" pada kertas asal, jadi potongan itu dibuat tanpa huruf dan A, B, C, D dilukis semula mengikut susunan; Q24 membawa `optionsStrip` sahaja; Q27 membawa `figure` sahaja; Q28 membawa `figure` (Rajah 16, bandul Barton) kerana panjang setiap bandul hanya ada pada gambar; Q40 membawa `figure` (Rajah 28.1 dan 28.2) dan `optionsStrip`; Q44 membawa `figure` (Rajah 30) dan `optionsStrip` (empat paparan osiloskop). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Eleven crops from the original paper (webp). Q5 carries a `figure` (Rajah 3, the supermarket trolley) and an `optionsStrip`; Q6 carries a `figure` (the four situations A–D: rocket in space, egg breaking on the floor, crane lifting an oily load, bowling ball on a smooth surface) while keeping its option text visible; Q13 carries an `optionsStrip` and is the only item whose option letters are re-drawn (the paper prints \"A\" for the fourth option); Q24 carries an `optionsStrip` only; Q27 carries a `figure` only; Q28 carries a `figure` (Rajah 16, the Barton's pendulum) because each pendulum's length exists only on the drawing; Q40 and Q44 carry both. Stem and option text stay as the fallback when an image cannot load. / 十一张原卷裁图（webp）：Q5 图+选项条、Q6 图（四种情境 A–D，选项文字仍显示）、Q13 选项条（唯一重编字母）、Q24 仅选项条、Q27 仅图、Q28 图（巴顿摆，各摆长度只存在于图中）、Q40 与 Q44 图+选项条；题干与选项文字保留作为图片加载失败时的后备。"
 }
