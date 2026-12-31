@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2016,
-  "questionCount": 47,
+  "questionCount": 48,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-01",
@@ -304,7 +304,27 @@
         "fileEn": "SPM - PHYSICS 2016.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Diagram 3 shows a trolley used in a supermarket.\n\nDiagram 3: An ordinary supermarket trolley with a basket and 4 small wheels\n\nWhich modification increases the inertia of the trolley?"
+      "questionTextEn": "Diagram 3 shows a trolley used in a supermarket.\n\nDiagram 3: An ordinary supermarket trolley with a basket and 4 small wheels\n\nWhich modification increases the inertia of the trolley?",
+      "figure": {
+        "file": "figures/fizik/k1/2016/q05_f.webp",
+        "w": 308,
+        "h": 421,
+        "sha256": "53e725c61fc257875a9c9b04d57a8e79c7cba0b17d784aa8cdf16613cb959ab6",
+        "alt": {
+          "ms": "Rajah 3: sebuah troli pasar raya dengan bakul, pemegang dan empat roda kecil",
+          "en": "Diagram 3: a supermarket trolley with a basket, a handle and four small wheels"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2016/q05_o.webp",
+        "w": 711,
+        "h": 778,
+        "sha256": "c70e0595176a1bdd16caffddefb9cf161e4739c34549d7e905d361ed301cfe26",
+        "alt": {
+          "ms": "Empat pilihan A, B, C, D menunjukkan cara mengubah suai troli: kurangkan bilangan roda, rendahkan pusat graviti, guna roda lebih besar dan lebih berat, guna penyerap hentakan pada roda",
+          "en": "Four options A, B, C, D showing how the trolley is modified: fewer wheels, a lower centre of gravity, bigger and heavier wheels, shock absorbers on the wheels"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-06",
@@ -725,6 +745,77 @@
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
       "questionTextEn": "What is unchanged when a spring is compressed and released repeatedly?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-13",
+      "questionNo": 13,
+      "questionText": "Rajah berikut menunjukkan empat beg berjisim sama tetapi berbeza bentuk yang terletak di atas sebuah meja.\n\nBeg manakah mengenakan tekanan yang paling rendah ke atas meja?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Beg A",
+          "textEn": "Bag A"
+        },
+        {
+          "label": "B",
+          "text": "Beg B",
+          "textEn": "Bag B"
+        },
+        {
+          "label": "C",
+          "text": "Beg C",
+          "textEn": "Bag C"
+        },
+        {
+          "label": "D",
+          "text": "Beg D",
+          "textEn": "Bag D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Keempat-empat beg berjisim sama, jadi berat (daya) yang dikenakan ke atas meja juga sama.\nTekanan = daya ÷ luas permukaan, jadi beg yang tapaknya paling luas mengenakan tekanan paling rendah.\nBeg B ialah beg trapezium yang landai: tapaknya paling lebar dan paling rata, jadi luas permukaan yang menyentuh meja paling besar.\nBeg A berdiri tegak dengan tapak kecil, beg C ialah beg silinder yang menyentuh meja pada jalur nipis, dan beg D beg nipis yang tapaknya lebih sempit daripada B. Jawapan: B",
+      "explanations": {
+        "ms": "Keempat-empat beg berjisim sama, jadi berat (daya) yang dikenakan ke atas meja juga sama.\nTekanan = daya ÷ luas permukaan, jadi beg yang tapaknya paling luas mengenakan tekanan paling rendah.\nBeg B ialah beg trapezium yang landai: tapaknya paling lebar dan paling rata, jadi luas permukaan yang menyentuh meja paling besar.\nBeg A berdiri tegak dengan tapak kecil, beg C ialah beg silinder yang menyentuh meja pada jalur nipis, dan beg D beg nipis yang tapaknya lebih sempit daripada B. Jawapan: B",
+        "en": "All four bags have the same mass, so the weight (force) each exerts on the table is the same.\nPressure = force ÷ surface area, so the bag with the widest base exerts the lowest pressure.\nBag B is the sloping trapezium bag: its base is the widest and flattest, so its contact area is the largest.\nBag A stands upright on a small base, bag C is a cylinder that touches the table along a narrow strip, and bag D is a thin bag whose base is narrower than B's. Answer: B",
+        "zh": "四个袋子质量相同，所以压在桌面上的重量（力）也一样。\n压强 = 力 ÷ 受力面积，所以底面积最大的袋子压强最低。\nB 是斜边梯形的手提包，底部最宽也最平，与桌面的接触面积最大。\nA 是直立的小底袋，C 是圆柱形袋只以一条窄带接触桌面，D 的底面积比 B 窄。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF page 3 (Kertas 1)"
+      },
+      "questionTextEn": "The following diagrams show four bags of the same mass but different shapes on a table.\n\nWhich bag exerts the least pressure on the table?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2016/q13_o.webp",
+        "w": 406,
+        "h": 824,
+        "sha256": "4fe584491eb86610783403dd5a48273d1bcd9d25399a0a9355bae8e5864168de",
+        "alt": {
+          "ms": "Empat beg berjisim sama tetapi berbeza bentuk di atas meja: A beg berbentuk bongkah tegak, B beg trapezium yang landai, C beg silinder mengufuk, D beg nipis mengufuk",
+          "en": "Four bags of the same mass but different shapes on a table: A an upright block-shaped bag, B a sloping trapezium bag, C a horizontal cylindrical bag, D a flat thin bag"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-14",
@@ -2891,18 +2982,17 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.82.1",
+  "packVersion": "2.88.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    13,
     23,
     47
   ],
-  "omittedNote": "3 soalan masih tidak dimasukkan: Q13 kerana keempat-empat pilihan ialah beg yang dilukis dan huruf pilihan keempat tercetak \"A\" (bukan \"D\"), jadi jawapannya hanya boleh dibaca daripada keluasan tapak setiap beg pada rajah; Q23 kerana buku jawapan rasmi memberi B (cermin cembung, u < f) sedangkan fizik hanya membenarkan imej besar dan tegak pada cermin cekung dengan u < f (baris D) — kunci bercanggah dengan buku teks; Q47 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. Empat soalan bergambar yang dahulunya ditolak (Q24, Q27, Q40, Q44) kini disertakan dengan rajah asal. / 3 questions remain omitted: Q13 because the four options are drawn bags and the fourth option letter is printed \"A\" instead of \"D\", so only the base area of each bag decides the answer; Q23 because the publisher key gives B (convex, u < f) while physics only allows a magnified upright image from a concave mirror with u < f (row D), so the key contradicts the textbook; Q47 because the paper prints only three options (A, B, C) while this app requires four. The four figure items previously dropped (Q24, Q27, Q40, Q44) are now included with their original diagrams. / 仍排除 3 题：Q13（四个选项都是画的袋子，而第四项字母印成 \"A\" 而不是 \"D\"，答案只能靠图里每个袋子的底面积比出来）；Q23（出版方答案给 B，即凸面镜 u<f，但物理上只有凹面镜 u<f 才成放大正立虚像，与课本矛盾）；Q47（原卷只印 A、B、C 三个选项，本 App 需要四个）。原先被剔除的 4 道图题（Q24、Q27、Q40、Q44）现已连原图收入。",
+  "omittedNote": "2 soalan masih tidak dimasukkan: Q23 kerana buku jawapan rasmi memberi B (cermin cembung, u < f) sedangkan fizik hanya membenarkan imej besar dan tegak pada cermin cekung dengan u < f (baris D) — kunci bercanggah dengan buku teks; Q47 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. / 2 questions remain omitted: Q23 because the publisher key gives B (convex, u < f) while physics only allows a magnified upright image from a concave mirror with u < f (row D), so the key contradicts the textbook; Q47 because the paper prints only three options (A, B, C) while this app requires four. / 仍排除 2 题：Q23（出版方答案给 B，即凸面镜 u<f，但物理上只有凹面镜 u<f 才成放大正立虚像，与课本矛盾）；Q47（原卷只印 A、B、C 三个选项，本 App 需要四个）。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -2913,7 +3003,7 @@
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
   "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2016, page 9 of the answer booklet).",
-  "figureCount": 3,
-  "figureAssetCount": 6,
-  "figureNote": "Empat soalan membawa rajah potongan daripada kertas asal (webp). Q24 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah gambar laluan cahaya; Q27 membawa `figure` sahaja kerana pilihannya dicetak sebagai huruf titik sambungan; Q40 membawa `figure` (Rajah 28.1 dan 28.2, corak medan magnet kekal dan medan konduktor membawa arus) dan `optionsStrip` (empat corak medan gabungan); Q44 membawa `figure` (Rajah 30, litar bekalan arus ulang-alik dengan satu diod) dan `optionsStrip` (empat paparan osiloskop). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Four items carry crops from the original paper (webp). Q24 carries an `optionsStrip` only because all four options are pictures of light paths; Q27 carries a `figure` only because its options are printed as joining-point letters; Q40 carries a `figure` (Rajah 28.1 and 28.2, the permanent field and the field of a current-carrying conductor) and an `optionsStrip` (four combined field patterns); Q44 carries a `figure` (Rajah 30, an a.c. supply circuit with one diode) and an `optionsStrip` (four oscilloscope displays). Stem and option text stay as the fallback when the image cannot be fetched. / 四题带原卷裁图（webp）。Q24 只带 `optionsStrip`，因为四个选项都是光路图；Q27 只带 `figure`，因为选项是印刷的连接点字母；Q40 带 `figure`（Rajah 28.1/28.2，永久磁场与通电导体磁场）与 `optionsStrip`（四张合成场图）；Q44 带 `figure`（Rajah 30，单二极管交流电路）与 `optionsStrip`（四张示波器波形）。题干与选项文字保留为图片取不到时的兜底。"
+  "figureCount": 4,
+  "figureAssetCount": 9,
+  "figureNote": "Sembilan aset rajah potongan daripada kertas asal (webp). Q5 membawa `figure` (Rajah 3, troli pasar raya) dan `optionsStrip` (empat cadangan pengubahsuaian troli, A–D); Q13 membawa `optionsStrip` (empat beg) dan ialah satu-satunya soalan yang gambar pilihannya dilabel semula: huruf keempat tercetak \"A\" pada kertas asal, jadi potongan itu dibuat tanpa huruf dan A, B, C, D dilukis semula mengikut susunan; Q24 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah gambar laluan cahaya; Q27 membawa `figure` sahaja kerana pilihannya dicetak sebagai huruf titik sambungan; Q40 membawa `figure` (Rajah 28.1 dan 28.2) dan `optionsStrip` (empat corak medan gabungan); Q44 membawa `figure` (Rajah 30) dan `optionsStrip` (empat paparan osiloskop). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Nine crops from the original paper (webp). Q5 carries a `figure` (Rajah 3, the supermarket trolley) and an `optionsStrip` (the four modification drawings, A–D); Q13 carries an `optionsStrip` (the four bags) and is the only item whose option letters are re-drawn: the paper prints \"A\" for the fourth option, so the crops are cut without letters and A, B, C, D are drawn in order; Q24 carries an `optionsStrip` only; Q27 carries a `figure` only; Q40 and Q44 carry both. The stem and option text stay as the fallback when an image cannot load. / 九张原卷裁图（webp）：Q5 图 + 选项条、Q13 选项条（唯一重编字母的题，原卷第四个选项印成 \"A\"，故裁图避开字母、按顺序重画 A–D）、Q24 仅选项条、Q27 仅图、Q40 与 Q44 图+选项条；题干与选项文字保留作为图片加载失败时的后备。"
 }
