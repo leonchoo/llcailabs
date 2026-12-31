@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2015,
-  "questionCount": 43,
+  "questionCount": 47,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2015-01",
@@ -1747,6 +1747,158 @@
       "questionTextEn": "Diagram 26.1 shows the use of the thermometer in measuring body temperature of an infant. Diagram 26.2 shows how the thermometer is used to detect heat in the ear. The probe tip detects the infrared radiation emitted by the ear drum and converts the radiation into temperature reading. Diagram 26.3 shows the electromagnetic spectrum.\n\nDiagram 26.3: Radio waves | J | K | Visible light | L | X-rays | M\n\nWhich position of the radiation detected by the probe is correct?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2015-33",
+      "questionNo": 33,
+      "questionText": "Rajah 27 menunjukkan satu rod logam dan satu plat logam berada di dalam minyak yang diisi di dalam piring petri. Kedua-dua rod dan plat logam itu disambungkan ke bekalan Voltan Lampau Tinggi (V.L.T). Benih rumput kering kemudiannya ditabur di atas permukaan minyak tersebut.\n\nCorak taburan benih rumput kering manakah yang terbentuk apabila suis dihidupkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Corak A",
+          "textEn": "Pattern A"
+        },
+        {
+          "label": "B",
+          "text": "Corak B",
+          "textEn": "Pattern B"
+        },
+        {
+          "label": "C",
+          "text": "Corak C",
+          "textEn": "Pattern C"
+        },
+        {
+          "label": "D",
+          "text": "Corak D",
+          "textEn": "Pattern D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Medan elektrik sentiasa keluar dari cas positif dan masuk ke cas negatif. Dalam Rajah 27 rod logam ditandakan dengan tanda + dan plat logam dengan tanda -, jadi garis medan di antara rod dengan plat mesti menuju dari rod ke plat, dan garis medan di sebelah luar rod mesti menuju keluar meninggalkan rod. Benih rumput kering yang halus akan terpolar dan berbaris mengikut arah medan itu, jadi corak taburannya mesti mengikut arah anak panah yang betul.\nRajah D menunjukkan kedua-dua arah itu dengan betul: anak panah di antara rod dengan plat menuju ke plat (ke kanan) dan anak panah di sebelah kiri rod menuju keluar meninggalkan rod, iaitu arah medan bagi rod bercas positif.\nRajah A dan B salah kerana anak panah di antara rod dengan plat menuju ke rod, arah yang hanya berlaku jika rod bercas negatif. Rajah C betul di antara rod dengan plat tetapi anak panah di sebelah kiri rod menuju ke rod, jadi corak itu tidak lagi sepadan dengan rod bercas positif. Jawapan: D",
+      "explanations": {
+        "ms": "Medan elektrik sentiasa keluar dari cas positif dan masuk ke cas negatif. Dalam Rajah 27 rod logam ditandakan dengan tanda + dan plat logam dengan tanda -, jadi garis medan di antara rod dengan plat mesti menuju dari rod ke plat, dan garis medan di sebelah luar rod mesti menuju keluar meninggalkan rod. Benih rumput kering yang halus akan terpolar dan berbaris mengikut arah medan itu, jadi corak taburannya mesti mengikut arah anak panah yang betul.\nRajah D menunjukkan kedua-dua arah itu dengan betul: anak panah di antara rod dengan plat menuju ke plat (ke kanan) dan anak panah di sebelah kiri rod menuju keluar meninggalkan rod, iaitu arah medan bagi rod bercas positif.\nRajah A dan B salah kerana anak panah di antara rod dengan plat menuju ke rod, arah yang hanya berlaku jika rod bercas negatif. Rajah C betul di antara rod dengan plat tetapi anak panah di sebelah kiri rod menuju ke rod, jadi corak itu tidak lagi sepadan dengan rod bercas positif. Jawapan: D",
+        "en": "The electric field always points away from a positive charge and towards a negative charge. In Diagram 27 the metal rod is marked + and the metal plate is marked -, so the field lines between them must run from the rod to the plate, and the field lines on the far side of the rod must run away from the rod. The fine dry grass seeds become polarised and line up along that field, so the pattern must follow the arrows correctly.\nDiagram D shows both directions correctly: the arrows between the rod and the plate point to the plate (to the right), and the arrows on the left of the rod point away from the rod, which is the field around a positively charged rod.\nDiagrams A and B are wrong because their arrows between the rod and the plate point to the rod, a direction that only fits a negatively charged rod. Diagram C is right between the rod and the plate, but its arrows on the left of the rod point to the rod, so that pattern no longer matches a positively charged rod. Answer: D",
+        "zh": "电场总是从正电荷指向外、往负电荷指进去。图 27 里金属棒标着 +、金属板标着 −，所以棒与板之间的电场线必须由棒指向板，棒外侧的电场线必须背离棒向外。细小的干草种子会被极化并顺着电场排列，所以图案必须跟正确方向的箭头一致。\nD 图两个方向都对：棒与板之间的箭头指向板（向右），棒左侧的箭头背离棒向外，这正是带正电的棒周围的电场。\nA、B 两图棒与板之间的箭头指向棒，那是棒带负电才会有的方向；C 图棒与板之间画对了，但棒左侧的箭头仍指向棒，与带正电的棒不符。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Fizik Kertas 1 (4531/1)",
+        "questionNo": 33,
+        "file": "SPM - PHYSICS 2015.pdf",
+        "fileEn": "SPM - PHYSICS 2015.pdf",
+        "pagesEn": "PDF page 34 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 27 shows a metal rod and a metal plate in an oil filled petri dish. Both rods are connected to the Extra High Tension (E.H.T) supply. Dry grass seeds are then sprinkled on the surface of the oil.\n\nWhich pattern of the distribution for dry grass seed is formed when the switch is on?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2015/q33_f.webp",
+        "w": 1043,
+        "h": 689,
+        "sha256": "df4b41441928dfcc6e92c89a245a78fe99ba9898e19e5f75e5ea1caaebffde84",
+        "alt": {
+          "ms": "Rajah 27: satu rod logam dan satu plat logam di dalam piring petri berminyak, disambungkan ke bekalan Voltan Lampau Tinggi dengan suis, benih rumput kering ditabur di permukaan minyak",
+          "en": "Diagram 27: a metal rod and a metal plate in an oil-filled petri dish connected to an Extra High Tension supply through a switch, with dry grass seeds sprinkled on the oil surface"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2015/q33_o.webp",
+        "w": 1080,
+        "h": 741,
+        "sha256": "58368da027edd58637003b500e42fcecacf786266f27039c4318551c9cb1a434",
+        "alt": {
+          "ms": "Empat corak taburan benih A, B, C, D di sekitar rod dan plat logam, dengan anak panah arah medan elektrik",
+          "en": "Four seed distribution patterns A, B, C, D around the metal rod and plate, with arrows showing the electric field direction"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2015-34",
+      "questionNo": 34,
+      "questionText": "Graf manakah yang mematuhi Hukum Ohm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A",
+          "textEn": "Graph A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B",
+          "textEn": "Graph B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C",
+          "textEn": "Graph C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D",
+          "textEn": "Graph D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hukum Ohm menyatakan bahawa arus yang mengalir melalui satu konduktor berkadar terus dengan beza keupayaan merentasinya pada suhu tetap, jadi V = IR dan graf V melawan I mesti garis lurus yang melalui asalan dengan kecerunan sama dengan rintangan tetap.\nGraf A ialah garis lurus yang bermula dari asalan, jadi kecerunannya tetap dan rintangan tidak berubah apabila arus berubah, iaitu ciri konduktor yang mematuhi Hukum Ohm.\nGraf B melengkung ke atas, bermakna rintangan bertambah apabila arus bertambah; graf C garis lurus tetapi memotong paksi V pada nilai bukan sifar dan kecerunannya negatif, jadi V tidak berkadar terus dengan I; graf D mengufuk, bermakna V tetap walaupun arus berubah, jadi rintangannya tidak tetap. Jawapan: A",
+      "explanations": {
+        "ms": "Hukum Ohm menyatakan bahawa arus yang mengalir melalui satu konduktor berkadar terus dengan beza keupayaan merentasinya pada suhu tetap, jadi V = IR dan graf V melawan I mesti garis lurus yang melalui asalan dengan kecerunan sama dengan rintangan tetap.\nGraf A ialah garis lurus yang bermula dari asalan, jadi kecerunannya tetap dan rintangan tidak berubah apabila arus berubah, iaitu ciri konduktor yang mematuhi Hukum Ohm.\nGraf B melengkung ke atas, bermakna rintangan bertambah apabila arus bertambah; graf C garis lurus tetapi memotong paksi V pada nilai bukan sifar dan kecerunannya negatif, jadi V tidak berkadar terus dengan I; graf D mengufuk, bermakna V tetap walaupun arus berubah, jadi rintangannya tidak tetap. Jawapan: A",
+        "en": "Ohm's law states that the current through a conductor is directly proportional to the potential difference across it at constant temperature, so V = IR and the graph of V against I must be a straight line through the origin whose gradient is the constant resistance.\nGraph A is a straight line starting from the origin, so its gradient is constant and the resistance does not change with current, which is exactly the behaviour of a conductor that obeys Ohm's law.\nGraph B curves upwards, which means the resistance increases as the current increases; graph C is straight but cuts the V axis away from zero and has a negative gradient, so V is not directly proportional to I; graph D is horizontal, so V stays fixed while the current changes and the resistance is not constant. Answer: A",
+        "zh": "欧姆定律说：温度不变时，导体里的电流跟它两端的电势差成正比，即 V = IR，所以 V 对 I 的图象必须是一条过原点的直线，斜率就是恒定电阻。\nA 图正是从原点出发的直线，斜率不变、电阻不随电流改变，符合欧姆定律。\nB 图向上弯，表示电流增大时电阻也增大（例如灯丝）；C 图虽是直线，但在 V 轴上截于非零值、斜率为负，V 并不与 I 成正比；D 图水平，电流变化时 V 不变，电阻不是定值。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "SPM - PHYSICS 2015.pdf",
+        "fileEn": "SPM - PHYSICS 2015.pdf",
+        "pagesEn": "PDF page 35 (Kertas 1)"
+      },
+      "questionTextEn": "Which graph obeys Ohm's Law?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2015/q34_o.webp",
+        "w": 1080,
+        "h": 1030,
+        "sha256": "8de6bcc6e18b08dda09fa7d23809314703789f0d5da300d1d5c2b32582c7bc91",
+        "alt": {
+          "ms": "Empat graf V melawan I: A garis lurus melalui asalan, B lengkung menaik, C garis menurun, D garis mengufuk",
+          "en": "Four graphs of V against I: A a straight line through the origin, B a rising curve, C a falling line, D a horizontal line"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2015-35",
       "questionNo": 35,
       "questionText": "Sebuah pemanas rendam mempunyai beza keupayaan 24 V dengan rintangan 12 Ω. Apakah arus yang mengalir apabila disambung kepada satu bekalan kuasa 24 V?",
@@ -1865,6 +2017,87 @@
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
       "questionTextEn": "As a consumer we are charged for every unit of electrical energy consumed by a sequence rate as shown on Diagram 28 issued by 'Tenaga Nasional Berhad'.\n\nDiagram 28 (Tariff A — Domestic Tariff): first 200 kWh — 21.80 sen/kWh (current rate and new rate); next 100 kWh (201–300 kWh) — 33.40 sen/kWh (current rate and new rate); next 100 kWh (301–400 kWh) — 40.00 sen/kWh (current rate) and 51.60 sen/kWh (new rate). The minimum monthly charge is RM3.00.\n\nTable 1 shows an informative list of electrical consumption of a consumer in the month of April 2014.\n\nTable 1: Air conditioner — 1 unit, 1000 W, 180 hours | Water heater — 1 unit, 1000 W, 60 hours | Lamp — 6 units, 40 W, 200 hours | Food blender — 1 unit, 60 W, 30 hours | Fan — 4 units, 60 W, 100 hours\n\nUsing Diagram 28 and Table 1, how much does the consumer have to pay the electric bill in the month of April 2014?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2015-37",
+      "questionNo": 37,
+      "questionText": "Rajah 29 menunjukkan corak medan magnet dalam satu dawai lurus.\n\nKompas manakah, P dan Q yang menunjukkan arah medan magnet yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P ↓, Q →",
+          "textEn": "P ↓, Q →"
+        },
+        {
+          "label": "B",
+          "text": "P ↓, Q ←",
+          "textEn": "P ↓, Q ←"
+        },
+        {
+          "label": "C",
+          "text": "P ↑, Q →",
+          "textEn": "P ↑, Q →"
+        },
+        {
+          "label": "D",
+          "text": "P ↑, Q ←",
+          "textEn": "P ↑, Q ←"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dawai lurus itu menembusi satah kad secara menegak, jadi garis medan magnetnya ialah bulatan sepusat pada satah itu (dua bulatan yang dilukis dalam Rajah 29) dan jarum kompas sentiasa menyinggung bulatan itu. Arahnya ditentukan oleh petua genggaman tangan kanan: ibu jari menghala sepanjang arus, iaitu dari terminal positif bateri ke bawah melalui satah, maka jari-jari berpusing mengikut arah jam apabila satah dilihat dari atas.\nDengan edaran mengikut arah jam itu, medan di titik P (sebelah kanan dawai) menghala ke arah pemerhati, iaitu ke bawah pada rajah, manakala medan di titik Q (di hadapan dawai) menghala ke kiri. Jadi jarum kompas P menunjuk ke bawah dan jarum kompas Q menunjuk ke kiri.\nPilihan A, C dan D salah kerana jarumnya tidak sepadan dengan edaran medan itu: A dan C meletakkan jarum Q ke kanan, D meletakkan jarum P ke atas, sedangkan P yang berada di sebelah kanan dawai sepatutnya menerima medan yang menghala ke bawah. Jawapan: B",
+      "explanations": {
+        "ms": "Dawai lurus itu menembusi satah kad secara menegak, jadi garis medan magnetnya ialah bulatan sepusat pada satah itu (dua bulatan yang dilukis dalam Rajah 29) dan jarum kompas sentiasa menyinggung bulatan itu. Arahnya ditentukan oleh petua genggaman tangan kanan: ibu jari menghala sepanjang arus, iaitu dari terminal positif bateri ke bawah melalui satah, maka jari-jari berpusing mengikut arah jam apabila satah dilihat dari atas.\nDengan edaran mengikut arah jam itu, medan di titik P (sebelah kanan dawai) menghala ke arah pemerhati, iaitu ke bawah pada rajah, manakala medan di titik Q (di hadapan dawai) menghala ke kiri. Jadi jarum kompas P menunjuk ke bawah dan jarum kompas Q menunjuk ke kiri.\nPilihan A, C dan D salah kerana jarumnya tidak sepadan dengan edaran medan itu: A dan C meletakkan jarum Q ke kanan, D meletakkan jarum P ke atas, sedangkan P yang berada di sebelah kanan dawai sepatutnya menerima medan yang menghala ke bawah. Jawapan: B",
+        "en": "The straight wire passes perpendicularly through the plane of the card, so its magnetic field lines are concentric circles in that plane (the two circles drawn in Diagram 29) and a compass needle always lies along the tangent of those circles. The direction is given by the right-hand grip rule: the thumb points along the current, which runs from the positive terminal of the battery downwards through the plane, so the fingers curl clockwise when the plane is viewed from above.\nWith that clockwise circulation the field at P, to the right of the wire, points towards the viewer, which is downwards on the diagram, while the field at Q, in front of the wire, points to the left. So the needle of compass P points down and the needle of compass Q points left.\nOptions A, C and D are wrong because their needles do not match that circulation: A and C put the Q needle to the right and D puts the P needle upwards, whereas P, sitting to the right of the wire, must receive a field pointing downwards. Answer: B",
+        "zh": "直导线垂直穿过纸板的平面，所以磁感线是板面上以导线为圆心的同心圆（图 29 画的两个椭圆就是这两圈），指南针的针永远沿圆的切线方向。方向用右手螺旋定则判断：拇指顺电流方向，即从电池正极流出、向下穿过板面，从上往下看时四指顺时针转。\n按这个顺时针环流，导线右侧 P 点的磁场指向观察者，也就是图上的下方；导线前方 Q 点的磁场指向左边。所以 P 的针朝下、Q 的针朝左。\nA、C 把 Q 的针画成朝右，D 把 P 的针画成朝上，都与环流方向不符，所以错。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "SPM - PHYSICS 2015.pdf",
+        "fileEn": "SPM - PHYSICS 2015.pdf",
+        "pagesEn": "PDF page 38 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 29 shows a magnetic field pattern in a straight wire.\n\nWhich compasses, P and Q show the correct direction of magnetic field?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2015/q37_f.webp",
+        "w": 773,
+        "h": 545,
+        "sha256": "6c85ce6bef14d2522bfc00da99ef88000a8a76ea12aaf2a26437f883e4def284",
+        "alt": {
+          "ms": "Rajah 29: satu dawai lurus menegak menembusi satu satah mengufuk, dua bulatan garis medan magnet mengelilingi dawai pada satah itu, dengan kompas P di kanan dawai dan kompas Q di hadapan dawai",
+          "en": "Diagram 29: a vertical straight wire passing through a horizontal plane, two circular magnetic field lines around the wire on that plane, with compass P to the right of the wire and compass Q in front of it"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2015/q37_o.webp",
+        "w": 779,
+        "h": 701,
+        "sha256": "0238281b3846d99d4ffd6f63d051bb408c37b984c58ffe70c65002769e56c6ac",
+        "alt": {
+          "ms": "Jadual empat baris A, B, C, D menunjukkan arah jarum kompas P dan Q yang berbeza",
+          "en": "A four-row table A, B, C, D showing different needle directions for compasses P and Q"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2015-38",
@@ -2227,6 +2460,77 @@
       "questionTextEn": "Diagram 34 shows a transistor circuit.\n\nDiagram 34: VT = 3 V; VI = 5 V; RB = 1 kΩ; R = 10 kΩ; diode, relay and alarm in the circuit\n\nWhat is the value of the potential difference, V when VT = 3 V and VI = 5 V?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2015-44",
+      "questionNo": 44,
+      "questionText": "Rajah 35 menunjukkan satu litar elektronik.\n\nApakah jenis get logik yang digunakan dalam litar itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "DAN, TAKDAN, ATAU",
+          "textEn": "AND, NAND, OR"
+        },
+        {
+          "label": "B",
+          "text": "TAKDAN, ATAU, TAKATAU",
+          "textEn": "NAND, OR, NOR"
+        },
+        {
+          "label": "C",
+          "text": "TAK, TAKATAU, DAN",
+          "textEn": "NOT, NOR, AND"
+        },
+        {
+          "label": "D",
+          "text": "TAKDAN, TAK, TAKATAU",
+          "textEn": "NAND, NOT, NOR"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Setiap get logik dikenal pasti daripada bentuk simbolnya: bentuk separuh bulat (bentuk D) ialah get DAN, bentuk hujung melengkung seperti anak panah ialah get ATAU, dan bulatan kecil pada output menandakan penyongsangan, iaitu get TAK.\nDalam Rajah 35 get di bahagian atas berbentuk DAN dengan bulatan kecil pada output, jadi ia get TAKDAN; get di bahagian bawah berbentuk ATAU tanpa bulatan pada output, jadi ia get ATAU; get di hujung kanan berbentuk ATAU dengan bulatan kecil pada output, jadi ia get TAKATAU. Oleh itu jenis get yang digunakan ialah TAKDAN, ATAU dan TAKATAU.\nPilihan A salah kerana menyebut DAN sedangkan get atas membawa bulatan penyongsangan pada output; pilihan C dan D menyebut TAK, sedangkan tiada get penyongsang berbentuk segi tiga dengan bulatan di dalam litar ini. Jawapan: B",
+      "explanations": {
+        "ms": "Setiap get logik dikenal pasti daripada bentuk simbolnya: bentuk separuh bulat (bentuk D) ialah get DAN, bentuk hujung melengkung seperti anak panah ialah get ATAU, dan bulatan kecil pada output menandakan penyongsangan, iaitu get TAK.\nDalam Rajah 35 get di bahagian atas berbentuk DAN dengan bulatan kecil pada output, jadi ia get TAKDAN; get di bahagian bawah berbentuk ATAU tanpa bulatan pada output, jadi ia get ATAU; get di hujung kanan berbentuk ATAU dengan bulatan kecil pada output, jadi ia get TAKATAU. Oleh itu jenis get yang digunakan ialah TAKDAN, ATAU dan TAKATAU.\nPilihan A salah kerana menyebut DAN sedangkan get atas membawa bulatan penyongsangan pada output; pilihan C dan D menyebut TAK, sedangkan tiada get penyongsang berbentuk segi tiga dengan bulatan di dalam litar ini. Jawapan: B",
+        "en": "Each logic gate is identified from the shape of its symbol: the D shape is an AND gate, the shape with a curved input side and a pointed output is an OR gate, and a small circle at the output marks inversion, that is a NOT function.\nIn Diagram 35 the top gate is AND-shaped with a small circle at its output, so it is a NAND gate; the lower gate is OR-shaped with no circle at its output, so it is an OR gate; the gate at the far right is OR-shaped with a small circle at its output, so it is a NOR gate. The three types used are therefore NAND, OR and NOR.\nOption A is wrong because it names AND although the top gate carries an output bubble, and options C and D are wrong because they name NOT although no triangular inverting gate appears anywhere in this circuit. Answer: B",
+        "zh": "看符号形状就能认出逻辑门：D 形（半圆）是 AND 门，输入侧内凹、输出侧成尖的是 OR 门，输出端的小圆圈表示取反（NOT）。\n图 35 里上方的门是 AND 形但输出端带小圆圈，所以是 NAND 门；下方的门是 OR 形、输出端没有圆圈，所以是 OR 门；最右边的门是 OR 形、输出端带小圆圈，所以是 NOR 门。三种门就是 NAND、OR、NOR。\nA 里说有 AND，但上面那个门输出带了圆圈，所以不对；C、D 里说有 NOT，而这张电路里根本没有三角形加圆圈的取反门。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2015
+      },
+      "contentYear": 2015,
+      "sourceRef": {
+        "paper": "SPM 2015 Fizik Kertas 1 (4531/1)",
+        "questionNo": 44,
+        "file": "SPM - PHYSICS 2015.pdf",
+        "fileEn": "SPM - PHYSICS 2015.pdf",
+        "pagesEn": "PDF page 45 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 35 shows an electronic circuit.\n\nWhat are the type of logic gates used in the circuit?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2015/q44_f.webp",
+        "w": 1080,
+        "h": 583,
+        "sha256": "48ec896edd407ccc047acbc033e5942f2409ffaccb358ff1a9d4a09f878d310f",
+        "alt": {
+          "ms": "Rajah 35: satu litar elektronik dengan input X dan Y, gabungan get logik dan satu keluaran",
+          "en": "Diagram 35: an electronic circuit with inputs X and Y, a combination of logic gates and a single output"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2015-45",
       "questionNo": 45,
       "questionText": "Rajah 36 menunjukkan eksperimen Geiger-Marsden.\n\nRajah 36: Kebanyakan zarah alfa menembusi kerajang emas tanpa pesongan; sebilangan zarah alfa melantun balik dari kerajang emas; sebilangan zarah alfa menembusi kerajang emas dan dipesongkan ke arah lain\n\nApakah yang berlaku apabila sinar gama digunakan dalam eksperimen ini?",
@@ -2587,7 +2891,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.85.0",
   "stemLanguages": [
     "ms",
     "en"
@@ -2596,13 +2900,9 @@
   "omittedFigureQuestions": [
     16,
     24,
-    26,
-    33,
-    34,
-    37,
-    44
+    26
   ],
-  "omittedNote": "7 soalan tidak dimasukkan: Q16 kerana titik A, B, C dan D yang menjadi pilihan jawapan tidak tercetak jelas pada imbasan tiub merkuri, jadi jawapannya hanya boleh dibaca daripada kedudukan titik itu pada rajah; Q24 (ikan melihat kumbang) dan Q26 (bandul ringkas) kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q33 (corak taburan benih rumput dalam medan elektrik), Q34 (graf V melawan I) dan Q37 (arah jarum kompas P dan Q) kerana pilihan jawapan itu sendiri berupa gambar atau jadual bergambar; Q44 kerana jenis gerbang logik hanya dapat ditentukan daripada bentuk simbol (termasuk bulatan kecil pada output) yang tercetak dalam leraian litar. / 7 questions are omitted: Q16 because the answer options are the points A-D printed on the mercury-tube scan and those letters are not legible; Q24 and Q26 because the paper prints only three options while this app requires four; Q33, Q34 and Q37 because the options are themselves pictures (seed pattern, V-I graphs, compass table); Q44 because the gate types can only be read from the printed symbols (including the small output bubbles). 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "3 soalan tidak dimasukkan: Q16 kerana titik A, B, C dan D yang menjadi pilihan jawapan tidak tercetak jelas pada imbasan tiub merkuri, jadi jawapannya hanya boleh dibaca daripada kedudukan titik itu pada rajah; Q24 (ikan melihat kumbang) dan Q26 (bandul ringkas) kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. Q33 (corak taburan benih rumput dalam medan elektrik), Q34 (graf V melawan I), Q37 (arah jarum kompas P dan Q) dan Q44 (jenis get logik) kini disertakan bersama rajah asal yang dipotong daripada kertas. / 3 questions are omitted: Q16 because the answer options are the points A-D printed on the mercury-tube scan and those letters are not legible; Q24 and Q26 because the paper prints only three options while this app requires four. Q33 (seed pattern in an electric field), Q34 (V-I graphs), Q37 (compass needles P and Q) and Q44 (logic gate types) are now included with their original diagrams cropped from the paper. / 本卷剔除 3 题：Q16 的选项是水银管扫描图上的 A–D 四点，字母印不清；Q24、Q26 原卷只印三个选项而 app 需要四个。Q33（电场中的草籽图案）、Q34（V–I 图象）、Q37（指南针 P、Q 的指针方向）、Q44（逻辑门种类）现已连原卷原图收入。题干照抄原卷，不补画、不改写成文字。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -2612,5 +2912,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2015, page 1 of the answer booklet)."
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2015, page 1 of the answer booklet).",
+  "figureCount": 3,
+  "figureAssetCount": 6,
+  "figureNote": "Empat soalan membawa rajah potongan daripada kertas asal (webp): Q33 membawa `figure` (Rajah 27) dan `optionsStrip` (empat corak taburan benih), Q34 hanya `optionsStrip` (empat graf V melawan I), Q37 membawa `figure` (Rajah 29) dan `optionsStrip` (jadual empat baris arah jarum kompas), Q44 hanya `figure` (Rajah 35, litar tiga get logik) kerana pilihannya ialah teks. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Four items carry crops from the original paper (webp): Q33 has a `figure` (Diagram 27) and an `optionsStrip` (four seed patterns), Q34 has an `optionsStrip` only (four V-I graphs), Q37 has a `figure` (Diagram 29) and an `optionsStrip` (a four-row compass table), Q44 has a `figure` only (Diagram 35, a three-gate circuit) because its options are text. Stem and option text stay as the fallback when the image cannot be fetched. / 四题带原卷裁图（webp）：Q33 带 `figure`（Rajah 27）与 `optionsStrip`（四个草籽图案），Q34 只带 `optionsStrip`（四个 V–I 图象），Q37 带 `figure`（Rajah 29）与 `optionsStrip`（四行指南针表），Q44 只带 `figure`（Rajah 35，三门的电路），因为它的选项是文字。题干与选项文字保留为图片取不到时的兜底。"
 }

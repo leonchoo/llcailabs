@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2022,
-  "questionCount": 26,
+  "questionCount": 35,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2022-01",
@@ -67,6 +67,77 @@
       "questionTextEn": "Diagram 1 shows an instruction on the food box label.\n\nDiagram 1: label of the “SUPER SOUP” food box — 3 packets inside, total 55.2 g; for each packet, add 150 cm³ of 80 °C hot water, stir until thick, ready in 3 minutes; 9 kJ of energy in each serving; expiry date 02/02/2021\n\nI Mass | II Time | III Temperature | IV Length\n\nWhich of the following basic quantities is stated in the label?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2022-02",
+      "questionNo": 2,
+      "questionText": "Rajah 2 menunjukkan graf P melawan V.\n\nAntara berikut, hubungan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P berkurang secara linear dengan V",
+          "textEn": "P decreases linearly with V"
+        },
+        {
+          "label": "B",
+          "text": "V bertambah secara linear dengan P",
+          "textEn": "V increases linearly with P"
+        },
+        {
+          "label": "C",
+          "text": "P berkadar songsang dengan V",
+          "textEn": "P is inversely proportional to V"
+        },
+        {
+          "label": "D",
+          "text": "P berkadar langsung dengan V",
+          "textEn": "P is directly proportional to V"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Graf P melawan V itu melengkung dengan kecerunan negatif dan tidak menyentuh kedua-dua paksi: apabila V bertambah P berkurang tetapi tidak pernah menjadi sifar, dan apabila V menghampiri sifar P menjadi sangat besar. Itulah bentuk graf bagi dua kuantiti yang berkadar songsang, iaitu P = pemalar / V.\nPilihan C menyatakan P berkadar songsang dengan V, yang sepadan dengan bentuk lengkung itu.\nA salah kerana berkurang secara linear bermaksud garis lurus yang turun dan memotong paksi V, bukan lengkung; B salah kerana jika V berkadar linear dengan P, graf V melawan P ialah garis lurus melalui asalan; D salah kerana perkadaran langsung menghasilkan garis lurus melalui asalan yang menaik, bukan lengkung menurun. Jawapan: C",
+      "explanations": {
+        "ms": "Graf P melawan V itu melengkung dengan kecerunan negatif dan tidak menyentuh kedua-dua paksi: apabila V bertambah P berkurang tetapi tidak pernah menjadi sifar, dan apabila V menghampiri sifar P menjadi sangat besar. Itulah bentuk graf bagi dua kuantiti yang berkadar songsang, iaitu P = pemalar / V.\nPilihan C menyatakan P berkadar songsang dengan V, yang sepadan dengan bentuk lengkung itu.\nA salah kerana berkurang secara linear bermaksud garis lurus yang turun dan memotong paksi V, bukan lengkung; B salah kerana jika V berkadar linear dengan P, graf V melawan P ialah garis lurus melalui asalan; D salah kerana perkadaran langsung menghasilkan garis lurus melalui asalan yang menaik, bukan lengkung menurun. Jawapan: C",
+        "en": "The graph of P against V is a curve with a negative gradient that touches neither axis: as V increases P falls but never reaches zero, and as V approaches zero P becomes very large. That is the shape of a graph for two quantities that are inversely proportional, that is P = constant / V.\nOption C states that P is inversely proportional to V, which matches that curve.\nA is wrong because decreasing linearly would be a straight falling line that crosses the V axis, not a curve; B is wrong because if V were linear in P the graph of V against P would be a straight line through the origin; D is wrong because a direct proportion gives a rising straight line through the origin, not a falling curve. Answer: C",
+        "zh": "P 对 V 的图象是一条斜率为负、与两条轴都不相交的曲线：V 增大时 P 变小但永远到不了零，V 趋近零时 P 变得很大。这正是两个量成反比时的图象形状，即 P = 常数 / V。\nC 项说 P 与 V 成反比，与这条曲线完全对得上。\nA 说「线性减少」，那应是向下斜、会切过 V 轴的直线，不是曲线；B 说 V 与 P 成线性，那 V 对 P 的图象应是过原点的直线；D 说成正比，那应是过原点向上斜的直线。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 2 (Kertas 1, printed page 38)"
+      },
+      "questionTextEn": "Diagram 2 shows a graph of P against V.\n\nWhich of the following relationship is correct?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q02_f.webp",
+        "w": 332,
+        "h": 335,
+        "sha256": "a5676e66182200bf2e89c58aed2e952dfce166edbe7640286d6c75891e4d3782",
+        "alt": {
+          "ms": "Rajah 2: graf P melawan V berbentuk lengkung menurun secara songsang",
+          "en": "Diagram 2: a graph of P against V showing an inversely decreasing curve"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2022-03",
       "questionNo": 3,
       "questionText": "Rajah 3: laluan Ahmad berbasikal dari P ke Q sejauh 6 km, kemudian dari Q ke R sejauh 8 km; PQ berserenjang dengan QR.\n\nAhmad mengambil masa 1 jam untuk berbasikal melalui P, Q dan R seperti yang ditunjukkan dalam Rajah 3.\n\nBerapakah halaju Ahmad berbasikal dari P ke R?",
@@ -125,6 +196,148 @@
         "pagesEn": "38-50"
       },
       "questionTextEn": "Diagram 3: Ahmad cycles from P to Q for 6 km, then from Q to R for 8 km; PQ is perpendicular to QR.\n\nAhmad takes 1 hour to cycle through P, Q and R as shown in Diagram 3.\n\nWhat is the velocity of Ahmad cycling from P to R?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-04",
+      "questionNo": 4,
+      "questionText": "Rajah 4 menunjukkan graf sesaran-masa bagi gerakan suatu objek.\n\nAntara berikut, pasangan manakah yang betul tentang gerakan objek itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "OP halaju bertambah, PQ halaju sifar",
+          "textEn": "OP velocity increases, PQ zero velocity"
+        },
+        {
+          "label": "B",
+          "text": "OP halaju bertambah, PQ halaju seragam",
+          "textEn": "OP velocity increases, PQ uniform velocity"
+        },
+        {
+          "label": "C",
+          "text": "OP halaju seragam, PQ halaju sifar",
+          "textEn": "OP uniform velocity, PQ zero velocity"
+        },
+        {
+          "label": "D",
+          "text": "OP halaju sifar, PQ halaju seragam",
+          "textEn": "OP zero velocity, PQ uniform velocity"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Kecerunan graf sesaran-masa ialah halaju objek itu. Dari O ke P graf ialah garis lurus, jadi kecerunannya tetap: objek bergerak dengan halaju seragam. Dari P ke Q graf mengufuk, jadi kecerunannya sifar: objek berhenti dan sesarannya tidak berubah.\nPasangan C menyatakan OP halaju seragam dan PQ halaju sifar, iaitu bacaan yang betul bagi kedua-dua bahagian graf itu.\nA dan B salah kerana OP ialah garis lurus, bukan lengkung, jadi halajunya tidak bertambah; B juga salah kerana PQ mengufuk, bukan garis menaik, jadi halajunya tidak seragam; D salah kerana OP bukan mengufuk, jadi halajunya bukan sifar. Jawapan: C",
+      "explanations": {
+        "ms": "Kecerunan graf sesaran-masa ialah halaju objek itu. Dari O ke P graf ialah garis lurus, jadi kecerunannya tetap: objek bergerak dengan halaju seragam. Dari P ke Q graf mengufuk, jadi kecerunannya sifar: objek berhenti dan sesarannya tidak berubah.\nPasangan C menyatakan OP halaju seragam dan PQ halaju sifar, iaitu bacaan yang betul bagi kedua-dua bahagian graf itu.\nA dan B salah kerana OP ialah garis lurus, bukan lengkung, jadi halajunya tidak bertambah; B juga salah kerana PQ mengufuk, bukan garis menaik, jadi halajunya tidak seragam; D salah kerana OP bukan mengufuk, jadi halajunya bukan sifar. Jawapan: C",
+        "en": "The gradient of a displacement-time graph is the velocity of the object. From O to P the graph is a straight line, so the gradient is constant: the object moves with uniform velocity. From P to Q the graph is horizontal, so the gradient is zero: the object stops and its displacement does not change.\nPair C states uniform velocity for OP and zero velocity for PQ, which is the correct reading of both parts of the graph.\nA and B are wrong because OP is a straight line, not a curve, so the velocity is not increasing; B is also wrong because PQ is horizontal, not a rising line, so the velocity is not uniform; D is wrong because OP is not horizontal, so its velocity is not zero. Answer: C",
+        "zh": "位移—时间图象的斜率就是物体的速度。从 O 到 P 是直线，斜率不变，所以物体做匀速运动；从 P 到 Q 是水平线，斜率为零，所以物体静止、位移不变。\nC 项说 OP 匀速、PQ 速度为零，正好把两段都读对了。\nA、B 说 OP 速度增大，但 OP 是直线不是曲线，不对；B 还说 PQ 匀速，而 PQ 是水平线不是上升直线，也不对；D 说 OP 速度为零，但 OP 不是水平线，所以错。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 3 (Kertas 1, printed page 39)"
+      },
+      "questionTextEn": "Diagram 4 shows the displacement-time graph of the motion of an object.\n\nWhich of the following pairs is correct about the motion of the object?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q04_f.webp",
+        "w": 606,
+        "h": 388,
+        "sha256": "b69adcc4db8a3970ae58eefb922ac0ead45ef6c59e61e3f89e7f157c4ec032cf",
+        "alt": {
+          "ms": "Rajah 4: graf sesaran melawan masa, garis lurus OP menaik kemudian garis mengufuk PQ",
+          "en": "Diagram 4: a displacement-time graph, straight line OP rising then horizontal line PQ"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-05",
+      "questionNo": 5,
+      "questionText": "Rajah 5 menunjukkan spring keluli X dan spring keluli Y dengan panjang asal yang sama.\n\nPenyataan manakah adalah betul apabila beban 100 g digantung pada setiap spring?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pemanjangan spring keluli X paling besar",
+          "textEn": "Extension of steel spring X is the biggest"
+        },
+        {
+          "label": "B",
+          "text": "Pemalar spring keluli X paling besar",
+          "textEn": "Steel spring X constant is the biggest"
+        },
+        {
+          "label": "C",
+          "text": "Pemanjangan spring keluli Y paling besar",
+          "textEn": "Extension of steel spring Y is the biggest"
+        },
+        {
+          "label": "D",
+          "text": "Pemalar spring keluli X = pemalar spring keluli Y",
+          "textEn": "Steel spring X constant = steel spring Y constant"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Spring yang gegelungnya berdiameter lebih besar lebih lembut, iaitu pemalar springnya lebih kecil, manakala spring berdiameter kecil lebih keras dan pemalar springnya lebih besar. Dengan beban yang sama, F = kx bermakna spring yang lebih lembut mengalami pemanjangan yang lebih besar.\nSpring X berdiameter lebih besar, jadi pemalar springnya lebih kecil dan pemanjangannya paling besar apabila beban 100 g digantung. Itulah pernyataan A.\nB salah kerana pemalar spring X adalah yang paling kecil, bukan paling besar; C salah kerana spring Y lebih keras, jadi pemanjangannya lebih kecil daripada X; D salah kerana kedua-dua spring itu berlainan saiz dan soalan tidak menyatakan keduanya serupa, jadi pemalar springnya tidak boleh dianggap sama. Jawapan: A",
+      "explanations": {
+        "ms": "Spring yang gegelungnya berdiameter lebih besar lebih lembut, iaitu pemalar springnya lebih kecil, manakala spring berdiameter kecil lebih keras dan pemalar springnya lebih besar. Dengan beban yang sama, F = kx bermakna spring yang lebih lembut mengalami pemanjangan yang lebih besar.\nSpring X berdiameter lebih besar, jadi pemalar springnya lebih kecil dan pemanjangannya paling besar apabila beban 100 g digantung. Itulah pernyataan A.\nB salah kerana pemalar spring X adalah yang paling kecil, bukan paling besar; C salah kerana spring Y lebih keras, jadi pemanjangannya lebih kecil daripada X; D salah kerana kedua-dua spring itu berlainan saiz dan soalan tidak menyatakan keduanya serupa, jadi pemalar springnya tidak boleh dianggap sama. Jawapan: A",
+        "en": "A spring with a larger coil diameter is softer, so its spring constant is smaller, while a spring with a smaller diameter is stiffer and has a larger spring constant. For the same load, F = kx means that the softer spring stretches more.\nSpring X has the larger diameter, so its spring constant is smaller and its extension is the biggest when the 100 g load hangs on it. That is statement A.\nB is wrong because the spring constant of X is the smallest, not the biggest; C is wrong because spring Y is stiffer, so its extension is smaller than that of X; D is wrong because the two springs are not the same size and the question does not say they are identical, so their constants may not be assumed equal. Answer: A",
+        "zh": "线圈直径大的弹簧比较软，弹性系数（弹簧常数）小；直径小的弹簧比较硬，弹簧常数大。挂上同样的重物时，由 F = kx 可知越软的弹簧伸长越多。\nX 的线圈直径较大，所以它的弹簧常数较小，挂 100 g 时伸长量最大，正合 A。\nB 说 X 的弹簧常数最大，实际是最小；C 说 Y 伸长得最多，但 Y 更硬、伸长反而较少；D 说两者弹簧常数相等，题目只说都是钢弹簧、并没有说两支一模一样，不能假设常数相同。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 3 (Kertas 1, printed page 39)"
+      },
+      "questionTextEn": "Diagram 5 shows steel springs X and Y with the same initial length.\n\nWhich statements is correct when 100 g load is hung to each spring?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q05_f.webp",
+        "w": 461,
+        "h": 434,
+        "sha256": "4629a3cabade02d01ebd68ad6236894956772cdc9e99d6527416711f8507fee6",
+        "alt": {
+          "ms": "Rajah 5: dua spring keluli X dan Y tergantung dengan panjang asal yang sama",
+          "en": "Diagram 5: two steel springs X and Y hanging with the same initial length"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2022-06",
@@ -427,6 +640,77 @@
       "questionTextEn": "Diagram 9 shows a condition of a shirt that is ironed with a steam iron. Clothes that are ironed using a steam iron are smoother and neater.\n\nWhich of the following statements is correct?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2022-13",
+      "questionNo": 13,
+      "questionText": "Situasi manakah yang melibatkan Hukum Charles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bola ping pong dalam air sejuk dan air panas",
+          "textEn": "Ping pong ball in cold water and hot water"
+        },
+        {
+          "label": "B",
+          "text": "Picagari pada lengan",
+          "textEn": "Syringe on the arm"
+        },
+        {
+          "label": "C",
+          "text": "Belon udara panas",
+          "textEn": "Hot air balloon"
+        },
+        {
+          "label": "D",
+          "text": "Mentol menyala",
+          "textEn": "Bulb lights up"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hukum Charles menyatakan bahawa bagi satu jisim gas yang tetap pada tekanan malar, isi padu gas berkadar terus dengan suhu mutlaknya. Bola ping pong yang kemek dimasukkan ke dalam air panas: udara di dalam bola dipanaskan, suhu mutlaknya bertambah dan isi padunya bertambah sehingga bola kembali bulat.\nSituasi A menunjukkan tepat proses itu, iaitu isi padu gas bertambah apabila suhunya bertambah, jadi ia melibatkan Hukum Charles.\nB salah kerana picagari melibatkan tekanan dan isi padu gas pada suhu tetap, iaitu Hukum Boyle; C salah kerana belon udara panas naik akibat daya apungan ke atas udara panas yang kurang tumpat, jadi penjelasan utamanya ialah Prinsip Archimedes; D salah kerana mentol menyala ialah kesan pemanasan oleh arus elektrik, bukan hukum bagi gas. Jawapan: A",
+      "explanations": {
+        "ms": "Hukum Charles menyatakan bahawa bagi satu jisim gas yang tetap pada tekanan malar, isi padu gas berkadar terus dengan suhu mutlaknya. Bola ping pong yang kemek dimasukkan ke dalam air panas: udara di dalam bola dipanaskan, suhu mutlaknya bertambah dan isi padunya bertambah sehingga bola kembali bulat.\nSituasi A menunjukkan tepat proses itu, iaitu isi padu gas bertambah apabila suhunya bertambah, jadi ia melibatkan Hukum Charles.\nB salah kerana picagari melibatkan tekanan dan isi padu gas pada suhu tetap, iaitu Hukum Boyle; C salah kerana belon udara panas naik akibat daya apungan ke atas udara panas yang kurang tumpat, jadi penjelasan utamanya ialah Prinsip Archimedes; D salah kerana mentol menyala ialah kesan pemanasan oleh arus elektrik, bukan hukum bagi gas. Jawapan: A",
+        "en": "Charles' law states that for a fixed mass of gas at constant pressure the volume of the gas is directly proportional to its absolute temperature. A dented ping pong ball is put into hot water: the air inside is heated, its absolute temperature rises and its volume increases until the ball becomes round again.\nSituation A shows exactly that process, volume increasing as temperature increases, so it involves Charles' law.\nB is wrong because a syringe involves pressure and volume at constant temperature, which is Boyle's law; C is wrong because a hot air balloon rises from the buoyant force on the less dense hot air, so its main explanation is Archimedes' principle; D is wrong because a lit bulb is the heating effect of an electric current, not a gas law. Answer: A",
+        "zh": "查理定律说：一定质量的气体在压强不变时，体积跟热力学温度成正比。凹陷的乒乓球放进热水里，球内空气被加热、温度升高、体积变大，球就重新鼓圆。\nA 项正是这个过程——温度升高、气体体积增大，所以它涉及查理定律。\nB 的注射器讲的是温度不变时压强与体积的关系，属于玻意耳定律；C 的热气球是靠热空气密度较小产生浮力而上升，主要用阿基米德原理解释；D 的灯泡发光是电流的热效应，与气体定律无关。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 5 (Kertas 1, printed page 41)"
+      },
+      "questionTextEn": "Which situations involved Charles' Law?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2022/q13_o.webp",
+        "w": 417,
+        "h": 1213,
+        "sha256": "d676992bacb3e9e1c07e4383bde0b540425d3ae65180db604b08657f5f040776",
+        "alt": {
+          "ms": "Empat situasi A, B, C, D: bola ping pong dalam air sejuk dan air panas, picagari, belon udara panas, mentol menyala",
+          "en": "Four situations A, B, C, D: a ping pong ball in cold and hot water, a syringe, a hot air balloon, a lit bulb"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2022-14",
       "questionNo": 14,
       "questionText": "Rajah 10 menunjukkan seorang nenek yang duduk di atas kerusi goyang. Ayunan kerusi goyang akan berkurang dan akhirnya berhenti.\n\nKonsep manakah yang menerangkan situasi tersebut?",
@@ -485,6 +769,148 @@
         "pagesEn": "38-50"
       },
       "questionTextEn": "Diagram 10 shows a grandmother is sitting on a rocking chair. The swing of the rocking chair will decrease and eventually stop.\n\nWhich of the following concepts describes the situation?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-15",
+      "questionNo": 15,
+      "questionText": "Rajah 11(a) dan Rajah 11(b) menunjukkan dua gelas yang serupa diisikan dengan isi padu air yang berbeza. Apabila alas meja disentap secara mengufuk, gelas dalam Rajah 11(a) tidak bergerak tetapi gelas dalam Rajah 11(b) bergerak sedikit.\n\nPernyataan manakah yang menerangkan situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Apabila jisim air berkurang, inersia gelas bertambah",
+          "textEn": "When the mass of the water decreases, the inertia of the glass increases"
+        },
+        {
+          "label": "B",
+          "text": "Apabila jisim air bertambah, inersia gelas bertambah",
+          "textEn": "When the mass of the water increases, the inertia of the glass increases"
+        },
+        {
+          "label": "C",
+          "text": "Apabila jisim air bertambah, inersia gelas berkurang",
+          "textEn": "When the mass of the water increases, the inertia of the glass decreases"
+        },
+        {
+          "label": "D",
+          "text": "Apabila jisim air berkurang, daya bersih berkurang",
+          "textEn": "When the mass of water decreases, the net force decreases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Inersia ialah kecenderungan objek mengekalkan keadaan asalnya, dan inersia bertambah apabila jisim objek bertambah. Apabila alas meja disentap dengan cepat, daya geseran antara alas meja dengan gelas hanya bertindak dalam masa yang sangat singkat, jadi gelas yang berjisim lebih besar lebih sukar diubah daripada keadaan pegun.\nGelas dalam Rajah 11(a) mengandungi lebih banyak air, jadi jisimnya lebih besar dan inersianya lebih besar, dan gelas itu kekal pegun. Gelas dalam Rajah 11(b) berisi air lebih sedikit, jadi inersianya lebih kecil dan ia bergerak sedikit. Pernyataan B betul.\nA salah kerana jisim yang berkurang bermakna inersia berkurang, bukan bertambah; C salah kerana inersia bertambah, bukan berkurang, apabila jisim bertambah; D salah kerana sebab gelas itu tidak bergerak ialah inersianya yang besar, bukan daya bersih yang berkurang. Jawapan: B",
+      "explanations": {
+        "ms": "Inersia ialah kecenderungan objek mengekalkan keadaan asalnya, dan inersia bertambah apabila jisim objek bertambah. Apabila alas meja disentap dengan cepat, daya geseran antara alas meja dengan gelas hanya bertindak dalam masa yang sangat singkat, jadi gelas yang berjisim lebih besar lebih sukar diubah daripada keadaan pegun.\nGelas dalam Rajah 11(a) mengandungi lebih banyak air, jadi jisimnya lebih besar dan inersianya lebih besar, dan gelas itu kekal pegun. Gelas dalam Rajah 11(b) berisi air lebih sedikit, jadi inersianya lebih kecil dan ia bergerak sedikit. Pernyataan B betul.\nA salah kerana jisim yang berkurang bermakna inersia berkurang, bukan bertambah; C salah kerana inersia bertambah, bukan berkurang, apabila jisim bertambah; D salah kerana sebab gelas itu tidak bergerak ialah inersianya yang besar, bukan daya bersih yang berkurang. Jawapan: B",
+        "en": "Inertia is the tendency of an object to keep its original state, and inertia increases when the mass of the object increases. When the table cloth is pulled quickly the friction between the cloth and the glass acts for only a very short time, so the heavier glass is harder to move from rest.\nThe glass in Diagram 11(a) holds more water, so its mass is larger and its inertia is larger, and that glass stays at rest. The glass in Diagram 11(b) holds less water, so its inertia is smaller and it moves a little. Statement B is correct.\nA is wrong because less mass means less inertia, not more; C is wrong because inertia increases, not decreases, when the mass increases; D is wrong because the reason the glass stays put is its large inertia, not a smaller net force. Answer: B",
+        "zh": "惯性是物体保持原来状态的倾向，质量越大惯性越大。桌布被快速抽走时，桌布与玻璃杯之间的摩擦力只作用极短时间，所以质量大的杯子更难被改变原来的静止状态。\n图 11(a) 的杯子里水更多，质量更大、惯性更大，所以杯子保持不动；图 11(b) 的杯子里水较少，惯性较小，所以移动了一点。B 项正确。\nA 说水变少惯性变大，方向反了；C 说水变多惯性变小，也反了；D 说水变少合力变小，但杯子不动的原因是惯性大，不是合力变小。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 15,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 6 (Kertas 1, printed page 42)"
+      },
+      "questionTextEn": "Diagram 11(a) and Diagram 11(b) show two identical glasses filled with different volume of water. When the table cloth is pulled horizontally, the glass in Diagram 11(a) is not moving but the glass in Diagram 11(b) moves slightly.\n\nWhich statements explains the situation?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q15_f.webp",
+        "w": 801,
+        "h": 352,
+        "sha256": "6a1bae83935c6c640aea521ecf95e073ddeb9967cd309afcb0b101627eda1f2f",
+        "alt": {
+          "ms": "Rajah 11(a) dan 11(b): dua gelas berisi air berbeza pada alas meja yang sama, sebelum alas meja disentap",
+          "en": "Diagram 11(a) and 11(b): two glasses holding different amounts of water on the same table cloth before the cloth is pulled"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-16",
+      "questionNo": 16,
+      "questionText": "Rajah 12 menunjukkan dua buah rumah banglo yang dibuat daripada bahan yang sama.\n\nAntara berikut, pernyataan yang manakah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketinggian rumah mempengaruhi suhu",
+          "textEn": "The height of the house affects the temperature"
+        },
+        {
+          "label": "B",
+          "text": "Suhu dipengaruhi oleh keamatan cahaya matahari",
+          "textEn": "The temperature is affected by the intensity of sunlight"
+        },
+        {
+          "label": "C",
+          "text": "Keamatan cahaya dipengaruhi oleh lebar rumah",
+          "textEn": "The intensity of light is affected by the width of the house"
+        },
+        {
+          "label": "D",
+          "text": "Lebar rumah mempengaruhi suhu",
+          "textEn": "The width of the house affects the temperature"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Kedua-dua rumah banglo itu diperbuat daripada bahan yang sama dan menerima cahaya matahari yang sama, jadi perbezaan suhu di dalam rumah hanya boleh berpunca daripada bentuk rumah, iaitu ketinggiannya. Udara panas sentiasa naik ke bahagian atas sesuatu ruang; rumah yang lebih tinggi memberi ruang kepada udara panas untuk naik lebih jauh dan keluar melalui bukaan di bawah bumbung, jadi haba tidak terperangkap di aras tempat orang duduk dan udara di dalam rumah menjadi lebih sejuk.\nPernyataan A, iaitu ketinggian rumah mempengaruhi suhu, ialah kesimpulan yang betul daripada perbandingan itu.\nB salah kerana keamatan cahaya matahari adalah sama bagi kedua-dua rumah dan bukan faktor yang diubah dalam Rajah 12; C dan D salah kerana lebar rumah tidak mengubah keamatan cahaya matahari dan tidak menerangkan perbezaan suhu yang ditunjukkan. Jawapan: A",
+      "explanations": {
+        "ms": "Kedua-dua rumah banglo itu diperbuat daripada bahan yang sama dan menerima cahaya matahari yang sama, jadi perbezaan suhu di dalam rumah hanya boleh berpunca daripada bentuk rumah, iaitu ketinggiannya. Udara panas sentiasa naik ke bahagian atas sesuatu ruang; rumah yang lebih tinggi memberi ruang kepada udara panas untuk naik lebih jauh dan keluar melalui bukaan di bawah bumbung, jadi haba tidak terperangkap di aras tempat orang duduk dan udara di dalam rumah menjadi lebih sejuk.\nPernyataan A, iaitu ketinggian rumah mempengaruhi suhu, ialah kesimpulan yang betul daripada perbandingan itu.\nB salah kerana keamatan cahaya matahari adalah sama bagi kedua-dua rumah dan bukan faktor yang diubah dalam Rajah 12; C dan D salah kerana lebar rumah tidak mengubah keamatan cahaya matahari dan tidak menerangkan perbezaan suhu yang ditunjukkan. Jawapan: A",
+        "en": "Both bungalows are built from the same material and receive the same sunlight, so the difference in the indoor temperature can only come from the shape of the house, that is its height. Warm air always rises to the top of a space; a taller house lets the warm air rise further and leave through openings under the roof, so heat is not trapped at the level where people sit and the air inside is cooler.\nStatement A, that the height of the house affects the temperature, is the correct conclusion from that comparison.\nB is wrong because the intensity of the sunlight is the same for both houses and is not the factor changed in Diagram 12; C and D are wrong because the width of the house does not change the intensity of sunlight and does not explain the temperature difference shown. Answer: A",
+        "zh": "两栋房子用同样的材料、晒到同样的太阳，所以屋内温度的差别只能来自房子的形状，也就是高度。热空气总是往上升；房子越高，热空气能升得越高并从屋檐下的开口散出去，热就不会闷在人坐的高度，屋里也比较凉。\nA 项说「房子的高度影响温度」，正是从这张图得出的正确结论。\nB 说温度受太阳光强度影响，但两栋房子受到的阳光强度一样，图里也没有改变这个量；C、D 说房子的宽度影响光强或温度，宽度既不改变太阳光强度，也解释不了图中的温度差。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 6 (Kertas 1, printed page 42)"
+      },
+      "questionTextEn": "Diagram 12 shows two bungalows which are made from the same material.\n\nWhich of the following statements is correct?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q16_f.webp",
+        "w": 620,
+        "h": 425,
+        "sha256": "0f3f51a6fda023623016a5545af6a19020a028cdad75b0b93ff0a19363e7f5d5",
+        "alt": {
+          "ms": "Rajah 12: dua buah rumah banglo berbumbung tinggi dan rendah di bawah matahari",
+          "en": "Diagram 12: two bungalows with high and low roofs under the sun"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2022-17",
@@ -785,6 +1211,77 @@
         "pagesEn": "38-50"
       },
       "questionTextEn": "Diagram 18 shows an experiment about the resolution of force.\n\nWhich variable needs to be added to increase the readings of both spring balances?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-23",
+      "questionNo": 23,
+      "questionText": "Antara berikut, rajah manakah yang mematuhi Hukum Hooke?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Penyepit spring",
+          "textEn": "Spring clamp"
+        },
+        {
+          "label": "B",
+          "text": "Tukul besi",
+          "textEn": "Hammer"
+        },
+        {
+          "label": "C",
+          "text": "Gerudi elektrik",
+          "textEn": "Electric drill"
+        },
+        {
+          "label": "D",
+          "text": "Plastisin",
+          "textEn": "Plasticine"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hukum Hooke menyatakan bahawa pemanjangan atau pemampatan sesuatu bahan kenyal berkadar terus dengan daya yang dikenakan, F = kx, dan hukum ini hanya berlaku pada objek kenyal yang kembali kepada bentuk asal apabila daya dilepaskan, seperti spring.\nAntara empat gambar itu, hanya penyepit spring (A) mengandungi spring gegelung yang meregang dan memampat secara kenyal apabila digunakan, jadi hanya rajah A mematuhi Hukum Hooke.\nB (tukul) dan C (gerudi elektrik) ialah alat logam tegar yang tidak meregang secara kenyal apabila daya dikenakan, manakala D (plastisin) berubah bentuk secara plastik dan tidak kembali kepada bentuk asal, jadi kedua-duanya tidak mematuhi Hukum Hooke. Jawapan: A",
+      "explanations": {
+        "ms": "Hukum Hooke menyatakan bahawa pemanjangan atau pemampatan sesuatu bahan kenyal berkadar terus dengan daya yang dikenakan, F = kx, dan hukum ini hanya berlaku pada objek kenyal yang kembali kepada bentuk asal apabila daya dilepaskan, seperti spring.\nAntara empat gambar itu, hanya penyepit spring (A) mengandungi spring gegelung yang meregang dan memampat secara kenyal apabila digunakan, jadi hanya rajah A mematuhi Hukum Hooke.\nB (tukul) dan C (gerudi elektrik) ialah alat logam tegar yang tidak meregang secara kenyal apabila daya dikenakan, manakala D (plastisin) berubah bentuk secara plastik dan tidak kembali kepada bentuk asal, jadi kedua-duanya tidak mematuhi Hukum Hooke. Jawapan: A",
+        "en": "Hooke's law states that the extension or compression of an elastic material is directly proportional to the force applied, F = kx, and the law applies only to elastic objects that return to their original shape when the force is removed, such as a spring.\nAmong the four pictures only the spring clamp (A) contains a coiled spring that stretches and compresses elastically in use, so only diagram A obeys Hooke's law.\nB, the hammer, and C, the electric drill, are rigid metal tools that do not stretch elastically when a force is applied, while D, the plasticine, deforms plastically and does not return to its original shape, so neither obeys Hooke's law. Answer: A",
+        "zh": "胡克定律说：弹性材料的伸长或压缩量跟所受的力成正比，F = kx；它只适用于受力后能恢复原状的弹性物体，例如弹簧。\n四张图里只有弹簧夹（A）内部有受力时会弹性伸长、压缩的螺旋弹簧，所以只有 A 图遵守胡克定律。\nB 的铁锤、C 的电钻都是刚性金属工具，受力不会弹性伸长；D 的橡皮泥发生塑性形变、不会恢复原状，两者都不遵守胡克定律。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 8 (Kertas 1, printed page 44)"
+      },
+      "questionTextEn": "Which of the following diagram obeys Hooke Law?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2022/q23_o.webp",
+        "w": 367,
+        "h": 644,
+        "sha256": "f2597dd985e2bc0798b1a0d68411827a79ff53ac45f68f58cb6a48b721ce07ed",
+        "alt": {
+          "ms": "Empat gambar A, B, C, D: penyepit spring, tukul besi, gerudi elektrik dan sekotak plastisin",
+          "en": "Four pictures A, B, C, D: a spring clamp, a hammer, an electric drill and a box of plasticine"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2022-24",
@@ -1327,6 +1824,158 @@
       "questionTextEn": "Which of the following statements is the correct method to reduce energy loss in a transformer?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2022-35",
+      "questionNo": 35,
+      "questionText": "Rajah 28 menunjukkan isyarat input diod apabila ia disambungkan pada litar.\n\nGelombang manakah yang betul pada skrin OSK?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gelombang A",
+          "textEn": "Wave A"
+        },
+        {
+          "label": "B",
+          "text": "Gelombang B",
+          "textEn": "Wave B"
+        },
+        {
+          "label": "C",
+          "text": "Gelombang C",
+          "textEn": "Wave C"
+        },
+        {
+          "label": "D",
+          "text": "Gelombang D",
+          "textEn": "Wave D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diod hanya membenarkan arus mengalir dalam satu arah, jadi separuh kitaran isyarat input yang songsang disekat dan output menjadi rektifikasi separuh gelombang. Kapasitor yang dipasang selari dengan beban dicas ketika voltan naik dan menyahcas perlahan-lahan ketika voltan turun, jadi voltan output tidak turun sampai sifar dan bentuk gelombangnya menjadi lebih rata, iaitu riak.\nGelombang A menunjukkan tepat kesan itu: separuh gelombang yang dipotong oleh diod dan voltan yang diratakan oleh kapasitor, dengan isyarat input asal dilukis sebagai garis putus-putus sebagai rujukan.\nB salah kerana kedua-dua separuh kitaran hadir, iaitu rektifikasi gelombang penuh yang memerlukan empat diod atau transformer berketuk tengah, bukan satu diod; C salah kerana output masih turun sampai sifar tanpa diratakan walaupun kapasitor ada dalam litar; D salah kerana kapasitor sahaja tidak dapat menghasilkan voltan yang betul-betul rata, dan gelombang itu tidak menunjukkan riak berkala yang sepatutnya. Jawapan: A",
+      "explanations": {
+        "ms": "Diod hanya membenarkan arus mengalir dalam satu arah, jadi separuh kitaran isyarat input yang songsang disekat dan output menjadi rektifikasi separuh gelombang. Kapasitor yang dipasang selari dengan beban dicas ketika voltan naik dan menyahcas perlahan-lahan ketika voltan turun, jadi voltan output tidak turun sampai sifar dan bentuk gelombangnya menjadi lebih rata, iaitu riak.\nGelombang A menunjukkan tepat kesan itu: separuh gelombang yang dipotong oleh diod dan voltan yang diratakan oleh kapasitor, dengan isyarat input asal dilukis sebagai garis putus-putus sebagai rujukan.\nB salah kerana kedua-dua separuh kitaran hadir, iaitu rektifikasi gelombang penuh yang memerlukan empat diod atau transformer berketuk tengah, bukan satu diod; C salah kerana output masih turun sampai sifar tanpa diratakan walaupun kapasitor ada dalam litar; D salah kerana kapasitor sahaja tidak dapat menghasilkan voltan yang betul-betul rata, dan gelombang itu tidak menunjukkan riak berkala yang sepatutnya. Jawapan: A",
+        "en": "A diode conducts in one direction only, so the reversed half of each input cycle is blocked and the output is a half-wave rectified signal. The capacitor in parallel with the load charges while the voltage rises and discharges slowly while the voltage falls, so the output voltage never drops fully to zero and the waveform becomes flatter, that is a ripple.\nWaveform A shows exactly that: the half cycles cut off by the diode with the voltage smoothed by the capacitor, and the original input drawn as a dotted line for reference.\nB is wrong because both halves of each cycle are present, which is full-wave rectification and needs four diodes or a centre-tapped transformer, not one diode; C is wrong because the output still falls to zero with no smoothing even though a capacitor is in the circuit; D is wrong because a capacitor alone cannot give a perfectly flat voltage, and that waveform shows no periodic ripple at all. Answer: A",
+        "zh": "二极管只让电流单向通过，所以每个周期被反向的那半被挡住，输出是半波整流。与负载并联的电容器在电压上升时充电、电压下降时慢慢放电，所以输出电压不会掉到零，波形被拉平一些，也就是出现纹波。\nA 图正是这个效果：被二极管切掉一半的波形、又被电容拉平，虚线则画出原来的输入信号作对照。\nB 图两个半周都在，那需要四个二极管或中心抽头变压器的全波整流，单颗二极管做不到；C 图虽然也是半波，但输出仍掉到零、没有被电容拉平，与电路里有电容器不符；D 图是一条完全平坦的线，单靠电容器不可能做到，也没有任何周期性纹波。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 13 (Kertas 1, printed page 49)"
+      },
+      "questionTextEn": "Diagram 28 shows the diode input signal when it is connected to a circuit.\n\nWhich wave is correct on the CRO screen?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q35_f.webp",
+        "w": 582,
+        "h": 280,
+        "sha256": "b4f3e03d27e81d2792ea4b6996fb61d05afdbd47a8e710f95616168532d81c0c",
+        "alt": {
+          "ms": "Rajah 28: diod dan kapasitor bersambung ke osiloskop sinar katod, dengan skrin OSK di sebelah kanan",
+          "en": "Diagram 28: a diode and capacitor connected to a cathode ray oscilloscope, with the CRO screen on the right"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2022/q35_o.webp",
+        "w": 386,
+        "h": 675,
+        "sha256": "679e54b47ffa2e1fc2cef534f5c9eaa5cfa0c4032c596f093a649b63cf0d0684",
+        "alt": {
+          "ms": "Empat bentuk gelombang pada skrin OSK: A separuh gelombang berselang, B gelombang separuh diperbetulkan penuh, C dua denyut separuh gelombang, D garis mengufuk rata",
+          "en": "Four waveforms on the CRO screen: A half-wave pulses, B fully rectified waves, C two half-wave humps, D a flat horizontal line"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2022-36",
+      "questionNo": 36,
+      "questionText": "Rajah 29 menunjukkan litar transistor yang berfungsi sebagai penguat arus.\n\nMengapakah mentol P menyala dengan malap berbanding mentol Q apabila suis S dihidupkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Arus pengumpul, IC adalah rendah",
+          "textEn": "Collector current, IC is low"
+        },
+        {
+          "label": "B",
+          "text": "Arus tapak, IB adalah rendah",
+          "textEn": "Base current, IB is low"
+        },
+        {
+          "label": "C",
+          "text": "Arus pengeluar, IE adalah tinggi",
+          "textEn": "Emitter current, IE is high"
+        },
+        {
+          "label": "D",
+          "text": "Arus tapak, IB = arus pengeluar, IE + arus pengumpul, IC",
+          "textEn": "Base current, IB = emitter current, IE + collector current, IC"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam litar penguat arus ini mentol P disambungkan pada litar tapak dan mentol Q pada litar pengumpul. Perintang pada litar tapak bernilai tinggi untuk mengehadkan arus tapak supaya transistor tidak menjadi panas, jadi arus tapak IB sangat kecil dan mentol P menyala malap.\nTransistor menguatkan arus tapak menjadi arus pengumpul yang jauh lebih besar, iaitu IC = beta x IB, jadi arus pengumpul IC besar dan mentol Q menyala terang. Itulah sebabnya pernyataan B betul.\nA salah kerana arus pengumpul IC sebenarnya besar, bukan rendah; C salah kerana arus pengeluar IE yang tinggi tidak menerangkan mengapa mentol P malap, kerana P berada pada litar tapak; D salah kerana hubungan arus yang betul ialah IE = IB + IC, bukan IB = IE + IC. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam litar penguat arus ini mentol P disambungkan pada litar tapak dan mentol Q pada litar pengumpul. Perintang pada litar tapak bernilai tinggi untuk mengehadkan arus tapak supaya transistor tidak menjadi panas, jadi arus tapak IB sangat kecil dan mentol P menyala malap.\nTransistor menguatkan arus tapak menjadi arus pengumpul yang jauh lebih besar, iaitu IC = beta x IB, jadi arus pengumpul IC besar dan mentol Q menyala terang. Itulah sebabnya pernyataan B betul.\nA salah kerana arus pengumpul IC sebenarnya besar, bukan rendah; C salah kerana arus pengeluar IE yang tinggi tidak menerangkan mengapa mentol P malap, kerana P berada pada litar tapak; D salah kerana hubungan arus yang betul ialah IE = IB + IC, bukan IB = IE + IC. Jawapan: B",
+        "en": "In this current-amplifier circuit bulb P is in the base circuit and bulb Q is in the collector circuit. The resistor in the base circuit has a high resistance so that the base current is limited and the transistor does not overheat, so the base current IB is very small and bulb P glows dimly.\nThe transistor amplifies that base current into a much larger collector current, IC = beta x IB, so the collector current IC is large and bulb Q glows brightly. That is why statement B is correct.\nA is wrong because the collector current IC is actually large, not low; C is wrong because a high emitter current IE does not explain why bulb P is dim, since P is in the base circuit; D is wrong because the correct current relation is IE = IB + IC, not IB = IE + IC. Answer: B",
+        "zh": "在这个电流放大电路里，灯泡 P 接在基极电路、灯泡 Q 接在集电极电路。基极上的电阻阻值很大，用来限制基极电流、避免晶体管过热，所以基极电流 IB 很小，灯泡 P 只发出暗光。\n晶体管把这个很小的基极电流放大成大得多的集电极电流，即 IC = beta x IB，所以集电极电流 IC 很大，灯泡 Q 很亮。这就是 B 项正确的原因。\nA 说集电极电流 IC 很小，实际上很大；C 说发射极电流 IE 很大，但 P 接在基极电路，IE 大并不能解释 P 为什么暗；D 的电流关系写错了，正确的是 IE = IB + IC，不是 IB = IE + IC。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2022
+      },
+      "contentYear": 2022,
+      "sourceRef": {
+        "paper": "SPM 2022 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "2022 SPM Fizik K1+K2.pdf",
+        "fileEn": "2022 SPM Fizik K1+K2.pdf",
+        "pagesEn": "PDF page 13 (Kertas 1, printed page 49)"
+      },
+      "questionTextEn": "Diagram 29 shows a transistor circuit that functions as a current amplifier.\n\nWhy does bulb P light up dimmer than bulb Q when switch S is turned on?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2022/q36_f.webp",
+        "w": 513,
+        "h": 321,
+        "sha256": "950ef34512ed8cee99c738ed0cec9cc281d0ce907f1d1cd2a26ddec1f1e93d50",
+        "alt": {
+          "ms": "Rajah 29: litar transistor sebagai penguat arus dengan suis S, perintang, dua mentol P dan Q serta bateri",
+          "en": "Diagram 29: a transistor circuit as a current amplifier with switch S, a resistor, two bulbs P and Q and a battery"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2022-37",
       "questionNo": 37,
       "questionText": "Persamaan di bawah menunjukkan pereputan nukleus Uranium yang membebaskan sinaran radioaktif.\n\n²³⁸U₉₂ → ²³⁴U₉₂ + X + 2Y\n\nAntara pasangan yang berikut, yang manakah mewakili X dan Y?",
@@ -1567,29 +2216,20 @@
       "questionTextEn": "The formula below shows the equation of Einstein's Photoelectric Theory.\n\nhf = W + ½mv²\n\nh = Planck constant | m = mass of electron | f = threshold frequency | v = velocity of electron | W = minimum energy\n\nWhich of the statements describe the equation?"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.85.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    2,
-    4,
-    5,
     9,
     10,
-    13,
-    15,
-    16,
     19,
-    23,
     25,
-    33,
-    35,
-    36
+    33
   ],
-  "omittedNote": "14 soalan tidak dimasukkan: Q2 dan Q4 kerana jawapannya hanya boleh dibaca daripada bentuk lengkung atau kecerunan graf; Q5 (dua spring keluli) dan Q15/Q16 (perbandingan dua gambar) memerlukan perbandingan visual yang tidak boleh ditulis semula tanpa membocorkan jawapan; Q9 hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q10 kerana kedua-dua C dan D adalah ciri satelit geopegun yang betul sehingga jawapan tidak unik; Q13 dan Q23 memberikan gambar sebagai pilihan jawapan; Q19 kerana sudut pada Rajah 15 (54.8°) tidak sepadan dengan pengiraan kunci penerbit (sin 60° / sin 35.2°), jadi kunci dan rajah bercanggah; Q25 kerana luas omboh pada rajah (200 cm² dan 2 m²) memberi jawapan 1 N manakala kunci penerbit menulis 100 N dan keempat-empat pilihan (10 N, 500 N, 1000 N, 100 000 N) tiada yang betul; Q33 kerana kunci penerbit menjawab A (menambah jarak magnet dengan gegelung) sedangkan jarak yang lebih besar mengurangkan kadar pemotongan fluks, jadi kunci itu bercanggah dengan fizik; Q35 (pilihan berupa bentuk gelombang pada skrin OSK) dan Q36 (litar transistor) hanya boleh dijawab daripada susunan litar yang dicetak. / 14 questions are omitted: Q2 and Q4 can only be answered from the shape or gradient of a graph; Q5, Q15 and Q16 need a visual comparison of two drawings; Q9 prints only three options (A, B, C) while this app requires four; Q10 has two correct options (C and D) so the answer is not unique; Q13 and Q23 offer pictures as the options; Q19's printed angle (54.8°) does not match the publisher's sin 60° / sin 35.2° working, so key and figure disagree; Q25's piston areas (200 cm² and 2 m²) give 1 N while the publisher writes 100 N and none of the four printed options is right; Q33's publisher key (A, increasing the magnet-coil distance) contradicts physics; Q35 offers CRO waveforms and Q36 a transistor circuit. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "5 soalan tidak dimasukkan: Q9 hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q10 kerana kedua-dua C dan D adalah ciri satelit geopegun yang betul sehingga jawapan tidak unik; Q19 kerana sudut pada Rajah 15 (54.8 darjah) tidak sepadan dengan pengiraan kunci penerbit (sin 60 darjah dengan sin 35.2 darjah), jadi kunci dan rajah bercanggah; Q25 kerana luas omboh pada rajah (200 cm2 dan 2 m2) memberi jawapan 1 N manakala kunci penerbit menulis 100 N dan keempat-empat pilihan (10 N, 500 N, 1000 N, 100 000 N) tiada yang betul; Q33 kerana kunci penerbit menjawab A (menambah jarak magnet dengan gegelung) sedangkan jarak yang lebih besar mengurangkan kadar pemotongan fluks, jadi kunci itu bercanggah dengan fizik. Q2, Q4, Q5, Q13, Q15, Q16, Q23, Q35 dan Q36 kini disertakan bersama rajah asal. / 5 questions are omitted: Q9 prints only three options (A, B, C) while this app requires four; Q10 has two correct options (C and D) so the answer is not unique; Q19's printed angle (54.8 degrees) does not match the publisher's sin 60 and sin 35.2 working, so key and figure disagree; Q25's piston areas (200 cm2 and 2 m2) give 1 N while the publisher writes 100 N and none of the four printed options is right; Q33's publisher key (A, increasing the magnet-coil distance) contradicts physics. Q2, Q4, Q5, Q13, Q15, Q16, Q23, Q35 and Q36 are now included with their original diagrams. / 本卷剔除 5 题：Q9 只印三个选项；Q10 的 C、D 都是地球同步卫星的正确特征，答案不唯一；Q19 图上 54.8° 与出版方 key 的 sin 60° 与 sin 35.2° 对不上；Q25 图上活塞面积（200 cm² 与 2 m²）算出 1 N，而出版方写 100 N，四个选项都不对；Q33 出版方答 A（增大磁铁与线圈的距离）与物理相反。Q2、Q4、Q5、Q13、Q15、Q16、Q23、Q35、Q36 现已连原卷原图收入。题干照抄原卷，不补画、不改写成文字。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -1599,5 +2239,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, \"SPM 2021 - SPM 2025 Fizik K1 + K2 Jawapan\" (pages 13-17 = 2022 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+  "answerKeySource": "Pustaka Yakin Pelajar, \"SPM 2021 - SPM 2025 Fizik K1 + K2 Jawapan\" (pages 13-17 = 2022 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet.",
+  "figureCount": 7,
+  "figureAssetCount": 10,
+  "figureNote": "Sembilan soalan membawa rajah potongan daripada kertas asal (webp): Q2, Q4, Q5, Q15, Q16, Q35 dan Q36 membawa `figure` kerana stem mencetak satu rajah; Q13 dan Q23 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah gambar; Q35 membawa kedua-duanya kerana stem mencetak Rajah 28 dan pilihannya empat bentuk gelombang pada skrin OSK. Rajah Q13 dicantum daripada tiga keratan kerana pilihannya melintasi dua lajur, dan Rajah Q23 diambil dengan garis lajur kanan dipadamkan. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Nine items carry crops from the original paper (webp): Q2, Q4, Q5, Q15, Q16, Q35 and Q36 carry a `figure` because the stem prints a diagram; Q13 and Q23 carry an `optionsStrip` only because all four options are drawings; Q35 carries both because its stem prints Diagram 28 and its options are four CRO waveforms. The Q13 strip is stitched from three crops because its options cross a column, and the Q23 crop had the column rule masked out. Stem and option text stay as the fallback when the image cannot be fetched. / 九题带原卷裁图（webp）：Q2、Q4、Q5、Q15、Q16、Q35、Q36 带 `figure`，因为题干印了图；Q13、Q23 只带 `optionsStrip`，因为四个选项都是画的；Q35 两者都带，因为题干印了 Rajah 28、选项是四条 OSK 波形。Q13 的选项跨栏，由三段拼接；Q23 裁图抹掉了右侧分栏竖线。题干与选项文字保留为图片取不到时的兜底。"
 }
