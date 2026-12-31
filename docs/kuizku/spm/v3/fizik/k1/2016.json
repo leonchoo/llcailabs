@@ -1632,7 +1632,7 @@
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-28",
       "questionNo": 28,
-      "questionText": "Rajah 16 menunjukkan bandul Barton. Bandul Q ditolak supaya berayun.\n\nRajah 16: Bandul Barton dengan bandul P, Q, R, S dan T tergantung pada satu tali; bandul Q berayun\n\nBandul S didapati berayun dengan amplitud maksimum kerana",
+      "questionText": "Rajah 16 menunjukkan bandul Barton. Bandul Q ditolak supaya berayun.\n\nRajah 16: Bandul Barton dengan bandul P, Q, R, S dan T tergantung pada satu tali; P dan S sama panjang, R paling pendek, dan bandul Q berayun\n\nBandul S didapati berayun dengan amplitud maksimum kerana",
       "options": [
         {
           "label": "A",
@@ -1687,7 +1687,7 @@
         "fileEn": "SPM - PHYSICS 2016.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Diagram 16 shows a Barton's pendulum. Pendulum Q is pushed to oscillate.\n\nDiagram 16: A Barton's pendulum with pendulums P, Q, R, S and T hanging from one string; pendulum Q oscillates\n\nPendulum S is found to oscillate with maximum amplitude because",
+      "questionTextEn": "Diagram 16 shows a Barton's pendulum. Pendulum Q is pushed to oscillate.\n\nDiagram 16: A Barton's pendulum with pendulums P, Q, R, S and T hanging from one string; P and S are the same length, R is the shortest, and pendulum Q oscillates\n\nPendulum S is found to oscillate with maximum amplitude because",
       "figure": {
         "file": "figures/fizik/k1/2016/q28_f.webp",
         "w": 604,
@@ -3003,7 +3003,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.89.0",
+  "packVersion": "2.90.0",
   "stemLanguages": [
     "ms",
     "en"
