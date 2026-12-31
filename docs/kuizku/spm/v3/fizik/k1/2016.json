@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2016,
-  "questionCount": 43,
+  "questionCount": 47,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-01",
@@ -1267,6 +1267,77 @@
       "questionTextEn": "Diagram 11 shows a syringe connected to a Bourdon Gauge.\n\nDiagram 11: A syringe with a piston and air inside, connected by a tube to the Bourdon Gauge\n\nThe reading on Bourdon Gauge is 1.0 × 10⁵ Pa when the volume of air in the syringe is 40 cm³.\n\nWhat is the new reading when the volume of air is 10 cm³?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2016-24",
+      "questionNo": 24,
+      "questionText": "Rajah manakah yang menunjukkan laluan cahaya yang betul apabila cahaya merambat melalui dua lapisan udara yang berbeza suhu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Udara panas kurang tumpat daripada udara sejuk, jadi cahaya merambat lebih laju di dalam lapisan udara panas dan indeks biasan lapisan panas lebih kecil daripada lapisan sejuk.\nApabila cahaya bergerak dari lapisan lebih tumpat ke lapisan kurang tumpat, sinar dibiaskan menjauhi garis normal, iaitu sudut biasan lebih besar daripada sudut tuju.\nRajah A menunjukkan sinar dipantulkan balik ke udara sejuk — itu pantulan, bukan pembiasan.\nRajah B dan Rajah C pula menunjukkan sinar membengkok menghampiri garis normal; itu yang berlaku apabila cahaya masuk dari udara panas ke udara sejuk, iaitu arah yang bertentangan dengan soalan.\nRajah D menunjukkan sinar keluar dari lapisan sejuk lalu membengkok menjauhi garis normal di dalam lapisan panas, jadi laluan itu betul. Jawapan: D",
+      "explanations": {
+        "ms": "Udara panas kurang tumpat daripada udara sejuk, jadi cahaya merambat lebih laju di dalam lapisan udara panas dan indeks biasan lapisan panas lebih kecil daripada lapisan sejuk.\nApabila cahaya bergerak dari lapisan lebih tumpat ke lapisan kurang tumpat, sinar dibiaskan menjauhi garis normal, iaitu sudut biasan lebih besar daripada sudut tuju.\nRajah A menunjukkan sinar dipantulkan balik ke udara sejuk — itu pantulan, bukan pembiasan.\nRajah B dan Rajah C pula menunjukkan sinar membengkok menghampiri garis normal; itu yang berlaku apabila cahaya masuk dari udara panas ke udara sejuk, iaitu arah yang bertentangan dengan soalan.\nRajah D menunjukkan sinar keluar dari lapisan sejuk lalu membengkok menjauhi garis normal di dalam lapisan panas, jadi laluan itu betul. Jawapan: D",
+        "en": "Hot air is less dense than cold air, so light travels faster in the hot layer and the refractive index of the hot layer is smaller than that of the cold layer.\nWhen light travels from the denser layer into the less dense layer it is refracted away from the normal, i.e. the angle of refraction is larger than the angle of incidence.\nDiagram A shows the ray reflected back into the cold air — that is reflection, not refraction.\nDiagrams B and C show the ray bending towards the normal, which is what happens when light enters cold air from hot air, the opposite of the situation in the question.\nDiagram D shows the ray leaving the cold layer and bending away from the normal inside the hot layer, so that path is correct. Answer: D",
+        "zh": "热空气密度比冷空气小，光在热空气层里跑得更快，所以热空气层折射率更小。\n光从较密的层射入较疏的层会偏离法线，也就是折射角大于入射角。\nA 图是把光线反射回冷空气，属于反射不是折射。\nB、C 图都画成偏向法线，那是光从热空气进冷空气（疏到密）才会有的弯曲，方向正好和题目相反。\nD 图光线离开冷空气层后在热空气里偏离法线，这个光路才对。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF page 6 (Kertas 1)"
+      },
+      "questionTextEn": "Which diagram shows the correct light path when light propagates through two layers of air with different temperature?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2016/q24_o.webp",
+        "w": 710,
+        "h": 566,
+        "sha256": "65e78274ba81697fe20d1e2c0b3cdac641d57029d56095de9a51c8c7d2d7bf66",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan sinar cahaya merambat dari udara sejuk ke udara panas; garis putus-putus ialah garis normal",
+          "en": "Four diagrams A, B, C, D show a light ray travelling from cold air into hot air; the broken line is the normal"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2016-25",
       "questionNo": 25,
       "questionText": "Rajah 13 menunjukkan seorang budak lelaki sedang memerhati seekor ikan dalam sebuah kolam. Ikan itu kelihatan lebih dekat dengan permukaan air.\n\nRajah 13: Budak lelaki berdiri di tepi kolam memerhati ikan di dalam air\n\nAlasan manakah yang betul untuk menerangkan situasi tersebut?",
@@ -1385,6 +1456,77 @@
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
       "questionTextEn": "Diagram 14 shows light rays passing through a convex lens.\n\nDiagram 14: An object arrow standing at A on the principal axis; B is a point on the principal axis between the object and the lens; C is the centre of the lens; a ray parallel to the principal axis and a ray through the optical centre converge on the right of the lens; D is a point on the principal axis on the right of the lens, where those rays converge\n\nWhich point, A, B, C or D, is the focal point?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-27",
+      "questionNo": 27,
+      "questionText": "Rajah 15 menunjukkan gelombang air yang dihasilkan oleh suatu penggetar satah.\n\nTitik-titik sambungan manakah adalah muka gelombang?",
+      "options": [
+        {
+          "label": "A",
+          "text": "VWX",
+          "textEn": "VWX"
+        },
+        {
+          "label": "B",
+          "text": "VTR",
+          "textEn": "VTR"
+        },
+        {
+          "label": "C",
+          "text": "PSV",
+          "textEn": "PSV"
+        },
+        {
+          "label": "D",
+          "text": "STU",
+          "textEn": "STU"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Muka gelombang ialah garis yang menyambungkan titik-titik yang bergetar dalam fasa yang sama, iaitu titik-titik yang terletak pada puncak gelombang yang sama.\nDalam Rajah 15, puncak gelombang kelihatan sebagai jalur gelap yang melengkung melintasi permukaan air. Titik S, T dan U semuanya terletak pada jalur puncak yang sama, jadi STU ialah satu muka gelombang.\nPilihan A, B dan C masing-masing menggabungkan titik yang tidak terletak pada jalur puncak yang sama, jadi ketiga-tiganya tidak membentuk satu muka gelombang. Jawapan: D",
+      "explanations": {
+        "ms": "Muka gelombang ialah garis yang menyambungkan titik-titik yang bergetar dalam fasa yang sama, iaitu titik-titik yang terletak pada puncak gelombang yang sama.\nDalam Rajah 15, puncak gelombang kelihatan sebagai jalur gelap yang melengkung melintasi permukaan air. Titik S, T dan U semuanya terletak pada jalur puncak yang sama, jadi STU ialah satu muka gelombang.\nPilihan A, B dan C masing-masing menggabungkan titik yang tidak terletak pada jalur puncak yang sama, jadi ketiga-tiganya tidak membentuk satu muka gelombang. Jawapan: D",
+        "en": "A wave front is a line joining points that oscillate in phase, that is points lying on the same crest.\nIn Diagram 15 the crests appear as the dark bands curving across the water surface. Points S, T and U all lie on the same crest band, so STU is one wave front.\nOptions A, B and C each mix points that do not lie on the same crest band, so none of them forms a single wave front. Answer: D",
+        "zh": "波前是把同相振动的点连起来的线，也就是落在同一条波峰上的点。\nRajah 15 里那条横过水面、带弧度的深色带就是波峰；S、T、U 三点都落在这条波峰带上，所以 STU 是一个波前。\nA、B、C 三个选项各自把不在同一条波峰带上的点凑在一起，都构不成一个波前。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 27,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF page 7 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 15 shows water waves produced by a plane vibrator.\n\nWhich joining points is the wave front?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2016/q27_f.webp",
+        "w": 671,
+        "h": 618,
+        "sha256": "680bd36fbc2e415cc95cd34147f134d642b1569ede04f30699bc35aa8f90ad84",
+        "alt": {
+          "ms": "Rajah 15: tangki riak dengan penggetar satah menghasilkan gelombang air; titik sambungan P, Q, R, S, T, U, V, W, K dan L ditandakan pada muka gelombang",
+          "en": "Diagram 15: a ripple tank with a plane vibrator producing water waves; joining points P, Q, R, S, T, U, V, W, K and L are marked on the wavefronts"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-28",
@@ -2107,6 +2249,87 @@
       "questionTextEn": "Diagram 27 shows a magnetic field pattern.\n\nDiagram 27: Circles of magnetic field around a point; the arrow mark at the centre means the current goes into the plane of the paper\n\nThe direction of the magnetic field is determined by using"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2016-40",
+      "questionNo": 40,
+      "questionText": "Rajah 28.1 menunjukkan suatu corak medan magnet kekal.\nRajah 28.2 menunjukkan suatu corak medan magnet yang dihasilkan oleh satu konduktor membawa arus.\n\nRajah manakah betul apabila konduktor membawa arus itu diletakkan ke dalam medan magnet kekal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Medan magnet kekal antara kutub N/U di atas dan S di bawah menghala ke bawah, dari kutub utara ke kutub selatan. Simbol ⊙ pada konduktor bermaksud arus masuk ke dalam kertas.\nDengan petua tangan kiri Fleming (medan ke bawah, arus masuk ke kertas), daya F bertindak ke kiri — ini terus menolak Rajah C dan Rajah D yang menunjukkan F ke kanan.\nMedan magnet konduktor membentuk bulatan mengelilingi konduktor. Di sebelah kanan konduktor arah medan bulatan itu sama dengan arah medan magnet kekal, jadi medan paduan bertambah kuat dan garis medan menjadi lebih rapat; di sebelah kiri arahnya berlawanan, jadi medan menjadi lemah dan garis medan lebih renggang.\nRajah B menunjukkan garis medan yang lebih rapat di sebelah kanan dan lebih renggang di sebelah kiri serta anak panah F ke kiri. Rajah A melukis corak yang hampir simetri, tanpa perbezaan ketumpatan garis medan itu. Jawapan: B",
+      "explanations": {
+        "ms": "Medan magnet kekal antara kutub N/U di atas dan S di bawah menghala ke bawah, dari kutub utara ke kutub selatan. Simbol ⊙ pada konduktor bermaksud arus masuk ke dalam kertas.\nDengan petua tangan kiri Fleming (medan ke bawah, arus masuk ke kertas), daya F bertindak ke kiri — ini terus menolak Rajah C dan Rajah D yang menunjukkan F ke kanan.\nMedan magnet konduktor membentuk bulatan mengelilingi konduktor. Di sebelah kanan konduktor arah medan bulatan itu sama dengan arah medan magnet kekal, jadi medan paduan bertambah kuat dan garis medan menjadi lebih rapat; di sebelah kiri arahnya berlawanan, jadi medan menjadi lemah dan garis medan lebih renggang.\nRajah B menunjukkan garis medan yang lebih rapat di sebelah kanan dan lebih renggang di sebelah kiri serta anak panah F ke kiri. Rajah A melukis corak yang hampir simetri, tanpa perbezaan ketumpatan garis medan itu. Jawapan: B",
+        "en": "The permanent field between the N/U pole at the top and the S pole at the bottom points downwards, from the north pole to the south pole. The ⊙ symbol on the conductor means the current goes into the paper.\nBy Fleming's left-hand rule (field downwards, current into the paper) the force F acts to the left, which rules out diagrams C and D straight away because they draw F to the right.\nThe conductor's own field circles the conductor. On the right of the conductor that circular field points the same way as the permanent field, so the combined field is stronger and the field lines are closer together; on the left the two fields oppose, so the combined field is weaker and the lines are further apart.\nDiagram B draws the lines closer on the right and further apart on the left with F pointing left. Diagram A draws a nearly symmetric pattern without that difference in line density. Answer: B",
+        "zh": "上方 N/U 极与下方 S 极之间的永久磁场由上往下，从北极指向南极；导体上的 ⊙ 表示电流射入纸面。\n按弗莱明左手定则（磁场向下、电流射入纸面），安培力 F 指向左边——这一条直接排除把 F 画向右边的 C、D。\n导体自身的磁场是一圈圈环绕导体的圆场。导体右侧，圆场方向与永久磁场同向，合成磁场增强、磁感线更密；左侧方向相反，合成磁场减弱、磁感线更疏。\nB 图正是右侧线密、左侧线疏，且 F 朝左；A 图画成左右几乎对称，没有这种疏密差别。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF page 10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 28.1 shows a permanent magnetic field pattern.\nDiagram 28.2 shows a magnetic field pattern produced by a current carrying conductor.\n\nWhich diagram is correct when the current carrying conductor is placed into the permanent magnetic field?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2016/q40_f.webp",
+        "w": 507,
+        "h": 502,
+        "sha256": "d8972b02d7db0f2361965d35e25b090cda4d3f1e83c4d3ee34ad16a07f9ad6dc",
+        "alt": {
+          "ms": "Rajah 28.1: corak medan magnet satu magnet kekal (kutub N/U di atas, S di bawah); Rajah 28.2: corak medan magnet yang dihasilkan oleh satu konduktor membawa arus",
+          "en": "Diagram 28.1: magnetic field pattern of a permanent magnet (N/U pole above, S pole below); Diagram 28.2: magnetic field pattern produced by a current-carrying conductor"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2016/q40_o.webp",
+        "w": 642,
+        "h": 638,
+        "sha256": "0022aadf37a58e8d67ff4ec511d079df0d87fdfe972ab164b16b7a46d1baed1c",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan corak medan magnet paduan dan arah daya F apabila konduktor membawa arus diletakkan di dalam medan magnet kekal",
+          "en": "Four diagrams A, B, C, D show the combined magnetic field pattern and the direction of force F when a current-carrying conductor is placed in the permanent magnetic field"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2016-41",
       "questionNo": 41,
       "questionText": "\"Arah arus aruhan yang terhasil sentiasa menentang arah daya yang menghasilkannya\".\n\nPenyataan di atas menerangkan",
@@ -2285,6 +2508,87 @@
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
       "questionTextEn": "The function of a transformer in an electrical energy transmission system is to"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2016-44",
+      "questionNo": 44,
+      "questionText": "Rajah 30 menunjukkan suatu litar yang disambungkan ke bekalan kuasa arus ulang alik.\n\nPaparan yang ditunjukkan di atas skrin osiloskop sinar katod adalah",
+      "options": [
+        {
+          "label": "A",
+          "text": "Paparan A",
+          "textEn": "Display A"
+        },
+        {
+          "label": "B",
+          "text": "Paparan B",
+          "textEn": "Display B"
+        },
+        {
+          "label": "C",
+          "text": "Paparan C",
+          "textEn": "Display C"
+        },
+        {
+          "label": "D",
+          "text": "Paparan D",
+          "textEn": "Display D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Litar dalam Rajah 30 hanya mempunyai satu diod, dan diod hanya membenarkan arus mengalir dalam satu arah, iaitu semasa dipincang hadapan.\nDalam satu kitaran penuh arus ulang alik, hanya separuh kitaran yang dapat melalui diod dan separuh kitaran yang lain disekat. Ini dipanggil penerusan separuh gelombang.\nJadi skrin osiloskop hanya menunjukkan separuh gelombang yang berulang dengan ruang kosong di antaranya — dua separuh gelombang yang berasingan, seperti dalam Paparan C.\nPaparan A menunjukkan gelombang penuh (arus ulang alik tanpa penerusan); Paparan B menunjukkan separuh gelombang berturutan tanpa ruang kosong; Paparan D menunjukkan separuh gelombang positif dan negatif, iaitu gelombang penuh yang diteruskan. Jawapan: C",
+      "explanations": {
+        "ms": "Litar dalam Rajah 30 hanya mempunyai satu diod, dan diod hanya membenarkan arus mengalir dalam satu arah, iaitu semasa dipincang hadapan.\nDalam satu kitaran penuh arus ulang alik, hanya separuh kitaran yang dapat melalui diod dan separuh kitaran yang lain disekat. Ini dipanggil penerusan separuh gelombang.\nJadi skrin osiloskop hanya menunjukkan separuh gelombang yang berulang dengan ruang kosong di antaranya — dua separuh gelombang yang berasingan, seperti dalam Paparan C.\nPaparan A menunjukkan gelombang penuh (arus ulang alik tanpa penerusan); Paparan B menunjukkan separuh gelombang berturutan tanpa ruang kosong; Paparan D menunjukkan separuh gelombang positif dan negatif, iaitu gelombang penuh yang diteruskan. Jawapan: C",
+        "en": "The circuit in Diagram 30 has only one diode, and a diode lets current flow in one direction only, namely when it is forward biased.\nDuring one complete a.c. cycle only half the cycle can pass through the diode while the other half is blocked. This is half-wave rectification.\nThe oscilloscope screen therefore shows the repeated half cycles with gaps in between — two separate half waves, as in Display C.\nDisplay A shows the full wave (a.c. with no rectification); Display B shows consecutive half waves with no gap; Display D shows both positive and negative half waves, i.e. a fully rectified wave. Answer: C",
+        "zh": "Rajah 30 的电路里只有一只二极管，二极管只让电流单向通过，也就是正向偏置时才导通。\n交流电一个完整周期里，只有半个周期能穿过二极管，另一半被挡住，这叫半波整流。\n所以示波器屏幕上只看到重复的半个波，中间有空隙——就是 C 图那种两个分开的半波。\nA 图是完整交流波（没有整流）；B 图的半波一个接一个没有空隙；D 图正负半波都在，那是全波整流的样子。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2016
+      },
+      "contentYear": 2016,
+      "sourceRef": {
+        "paper": "SPM 2016 Fizik Kertas 1 (4531/1)",
+        "questionNo": 44,
+        "file": "SPM - PHYSICS 2016.pdf",
+        "fileEn": "SPM - PHYSICS 2016.pdf",
+        "pagesEn": "PDF page 11 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 30 shows a circuit connected to an alternating current power supply.\n\nThe display shown on the cathode ray oscilloscope is",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2016/q44_f.webp",
+        "w": 757,
+        "h": 327,
+        "sha256": "7d5317a810173b5695cf2a0954363509142bc1018b7bba7527193e7b3a0f32de",
+        "alt": {
+          "ms": "Rajah 30: litar bekalan kuasa arus ulang-alik dengan satu diod, disambungkan ke osiloskop sinar katod",
+          "en": "Diagram 30: a circuit of an alternating current power supply with one diode, connected to a cathode ray oscilloscope"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2016/q44_o.webp",
+        "w": 641,
+        "h": 389,
+        "sha256": "6e83e9a1e178b0428fdce35024ac6774c4a9d981cd759530d6b666262f9b94fc",
+        "alt": {
+          "ms": "Empat paparan skrin osiloskop A, B, C, D yang mungkin terhasil daripada litar itu",
+          "en": "Four possible cathode ray oscilloscope screen displays A, B, C, D produced by the circuit"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2016-45",
@@ -2587,7 +2891,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.82.0",
   "stemLanguages": [
     "ms",
     "en"
@@ -2596,13 +2900,9 @@
   "omittedFigureQuestions": [
     13,
     23,
-    24,
-    27,
-    40,
-    44,
     47
   ],
-  "omittedNote": "7 soalan tidak dimasukkan: Q13 kerana pilihan jawapannya hanya empat beg yang dilukis dan huruf pilihan keempat tercetak \"A\" (bukan \"D\"), jadi jawapannya hanya boleh dibaca daripada keluasan tapak setiap beg pada rajah; Q23 kerana buku jawapan rasmi memberi B (cermin cembung, u < f) sedangkan fizik hanya membenarkan imej besar dan tegak pada cermin cekung dengan u < f (baris D) — kunci bercanggah dengan buku teks, jadi soalan ini dikeluarkan dan tidak disalin; Q24 (laluan cahaya melalui dua lapisan udara) dan Q44 (paparan osiloskop selepas diod) kerana pilihan jawapannya sendiri ialah gambar laluan sinar dan bentuk gelombang, dan arah biasan atau bilangan separuh kitaran itulah jawapannya; Q27 (titik-titik sambungan muka gelombang) dan Q40 (konduktor dalam medan magnet kekal) kerana pilihan jawapan hanya berupa huruf atau gambar corak medan yang perlu dibaca daripada rajah; Q47 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. / 7 questions are omitted: Q13 because the four options are drawn bags and the fourth option letter is printed \"A\" instead of \"D\", so only the base area in the picture decides the answer; Q23 because the publisher key gives B (convex, u < f) while physics only allows a magnified upright image from a concave mirror with u < f (row D), so the key contradicts the textbook and the item is left out instead of copied; Q24 (light path through two air layers) and Q44 (oscilloscope trace after a diode) because the options themselves are ray-path and waveform pictures, and the bending direction or half-cycle count is the answer; Q27 (wave-front joining points) and Q40 (conductor in a permanent magnetic field) because the options are bare letters or field patterns that must be read off the diagram; Q47 because the paper prints only three options while this app requires four. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "3 soalan masih tidak dimasukkan: Q13 kerana keempat-empat pilihan ialah beg yang dilukis dan huruf pilihan keempat tercetak \"A\" (bukan \"D\"), jadi jawapannya hanya boleh dibaca daripada keluasan tapak setiap beg pada rajah; Q23 kerana buku jawapan rasmi memberi B (cermin cembung, u < f) sedangkan fizik hanya membenarkan imej besar dan tegak pada cermin cekung dengan u < f (baris D) — kunci bercanggah dengan buku teks; Q47 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat. Empat soalan bergambar yang dahulunya ditolak (Q24, Q27, Q40, Q44) kini disertakan dengan rajah asal. / 3 questions remain omitted: Q13 because the four options are drawn bags and the fourth option letter is printed \"A\" instead of \"D\", so only the base area of each bag decides the answer; Q23 because the publisher key gives B (convex, u < f) while physics only allows a magnified upright image from a concave mirror with u < f (row D), so the key contradicts the textbook; Q47 because the paper prints only three options (A, B, C) while this app requires four. The four figure items previously dropped (Q24, Q27, Q40, Q44) are now included with their original diagrams. / 仍排除 3 题：Q13（四个选项都是画的袋子，而第四项字母印成 \"A\" 而不是 \"D\"，答案只能靠图里每个袋子的底面积比出来）；Q23（出版方答案给 B，即凸面镜 u<f，但物理上只有凹面镜 u<f 才成放大正立虚像，与课本矛盾）；Q47（原卷只印 A、B、C 三个选项，本 App 需要四个）。原先被剔除的 4 道图题（Q24、Q27、Q40、Q44）现已连原图收入。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -2612,5 +2912,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2016, page 9 of the answer booklet)."
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2016, page 9 of the answer booklet).",
+  "figureCount": 3,
+  "figureAssetCount": 6,
+  "figureNote": "Empat soalan membawa rajah potongan daripada kertas asal (webp). Q24 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah gambar laluan cahaya; Q27 membawa `figure` sahaja kerana pilihannya dicetak sebagai huruf titik sambungan; Q40 membawa `figure` (Rajah 28.1 dan 28.2, corak medan magnet kekal dan medan konduktor membawa arus) dan `optionsStrip` (empat corak medan gabungan); Q44 membawa `figure` (Rajah 30, litar bekalan arus ulang-alik dengan satu diod) dan `optionsStrip` (empat paparan osiloskop). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Four items carry crops from the original paper (webp). Q24 carries an `optionsStrip` only because all four options are pictures of light paths; Q27 carries a `figure` only because its options are printed as joining-point letters; Q40 carries a `figure` (Rajah 28.1 and 28.2, the permanent field and the field of a current-carrying conductor) and an `optionsStrip` (four combined field patterns); Q44 carries a `figure` (Rajah 30, an a.c. supply circuit with one diode) and an `optionsStrip` (four oscilloscope displays). Stem and option text stay as the fallback when the image cannot be fetched. / 四题带原卷裁图（webp）。Q24 只带 `optionsStrip`，因为四个选项都是光路图；Q27 只带 `figure`，因为选项是印刷的连接点字母；Q40 带 `figure`（Rajah 28.1/28.2，永久磁场与通电导体磁场）与 `optionsStrip`（四张合成场图）；Q44 带 `figure`（Rajah 30，单二极管交流电路）与 `optionsStrip`（四张示波器波形）。题干与选项文字保留为图片取不到时的兜底。"
 }
