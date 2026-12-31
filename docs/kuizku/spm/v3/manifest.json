@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.86.0",
+  "packVersion": "2.87.0",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
   "files": [
     {
@@ -300,7 +300,7 @@
     {
       "path": "fizik/k1/2017.json",
       "bytes": 165127,
-      "sha256": "3e43adda48cbd353b95c9c710575ed2039d3fd57eb394d65a09b7936bc3d7c5c",
+      "sha256": "0066c6338afdd0134f815aa6fba62e414a7554a6b9c480c89352cafaacca724b",
       "questionCount": 46
     },
     {
@@ -403,6 +403,6 @@
   "index": {
     "path": "index.json",
     "bytes": 34260,
-    "sha256": "c0cda499c7b9bb5c5c07c6cbfec6ed84f5e5695d20556de510c1be9396f22e51"
+    "sha256": "98582f34dd1e26b68342743515f053df9efa8e78910da7d8391bcee1731349fe"
   }
 }

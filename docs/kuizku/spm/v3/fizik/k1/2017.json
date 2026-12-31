@@ -617,9 +617,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/fizik/k1/2017/q10_f.webp",
-        "w": 645,
-        "h": 478,
-        "sha256": "e004739192ea7c8f410d6b6c108f3a1ceacb3c27f15f17b4faef466fbb43edc2",
+        "w": 618,
+        "h": 462,
+        "sha256": "8ae7b8f4a89edbdb5d0918da5dfc67afa2286f93e9375e978c8b337ec3020487",
         "alt": {
           "ms": "Rajah 7: satu pemberat digantung di dalam silinder vakum di bawah magnet, digunakan untuk mengukur masa jatuh bagi jisim yang berbeza",
           "en": "Diagram 7: a load hanging inside a vacuum cylinder below an electromagnet, used to time the fall of different masses"
@@ -627,9 +627,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q10_o.webp",
-        "w": 800,
-        "h": 473,
-        "sha256": "39851d40802a9b7eb74dea27d21caed4f36ad32ef231d4a5217cfe0c7f33707f",
+        "w": 810,
+        "h": 478,
+        "sha256": "b7c483cf7769cba8dd36b40251e1206cdac2c2c5f05ba9e7ec5a568ac3df1fa2",
         "alt": {
           "ms": "Empat graf pecutan graviti, g melawan jisim, m: A garis lurus melalui asalan, B garis lurus bermula pada nilai g, C lengkung menurun, D garis mengufuk",
           "en": "Four graphs of gravitational acceleration, g against mass, m: A a straight line through the origin, B a straight line starting at a non-zero g, C a falling curve, D a horizontal line"
@@ -1398,9 +1398,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q26_o.webp",
-        "w": 781,
-        "h": 956,
-        "sha256": "d1757ebde7fa488052964f34ac033f878a3cd4a1b4d7862df29f72c54543ff77",
+        "w": 701,
+        "h": 974,
+        "sha256": "cefd335b84fd716f287470500c13a68ad61cb7c17bb91b21ce4f9690529d695a",
         "alt": {
           "ms": "Empat rajah sinar kanta cembung A, B, C, D, setiap satu dengan objek di sebelah kiri kanta dan imej yang berbeza",
           "en": "Four convex lens ray diagrams A, B, C, D, each with the object on the left of the lens and a different image"
@@ -2108,9 +2108,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q38_o.webp",
-        "w": 598,
+        "w": 612,
         "h": 455,
-        "sha256": "df34f9b004057e054f06221dd4c14f473788f02f3dbcc81f8c1d88f87f1755a7",
+        "sha256": "1cf6c0a9a9ae9ed632d8e5de5003b4eeea7760009f61a56b3c667ae91b648239",
         "alt": {
           "ms": "Empat corak medan magnet A, B, C, D di sekitar wayar: bulatan sepusat mengelilingi wayar dengan arah yang berbeza",
           "en": "Four magnetic field patterns A, B, C, D around a wire: concentric circles around the wire with different directions"
@@ -2642,9 +2642,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q46_o.webp",
-        "w": 762,
+        "w": 721,
         "h": 350,
-        "sha256": "dacda4e5285a05ddd1aca6831c5072cf6cb707cf0564611ce7014343c150766a",
+        "sha256": "51d89e062cfbd29fe5c60057cfab63c2ee4dbd9a0e4c0de9fd6b3dfcfb832a30",
         "alt": {
           "ms": "Empat simbol get logik A, B, C, D dengan input X dan Y serta output Z",
           "en": "Four logic gate symbols A, B, C, D with inputs X and Y and output Z"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.86.0",
+  "packVersion": "2.87.0",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,
