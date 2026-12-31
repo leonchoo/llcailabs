@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2017,
-  "questionCount": 29,
+  "questionCount": 46,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2017-01",
@@ -57,6 +57,148 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 1,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-02",
+      "questionNo": 2,
+      "questionText": "Alat pengukur manakah mengukur kuantiti vektor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammeter",
+          "textEn": "Ammeter"
+        },
+        {
+          "label": "B",
+          "text": "Neraca spring",
+          "textEn": "Spring balance"
+        },
+        {
+          "label": "C",
+          "text": "Termometer",
+          "textEn": "Thermometer"
+        },
+        {
+          "label": "D",
+          "text": "Jam randik",
+          "textEn": "Stopwatch"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Kuantiti vektor ialah kuantiti yang mempunyai magnitud dan arah, dan berat ialah satu daya, iaitu kuantiti vektor. Jadi alat yang mengukur berat ialah alat yang mengukur kuantiti vektor.\nNeraca spring (B) mengukur berat objek melalui pemanjangan springnya, dan berat itu bertindak pada arah tarikan graviti, jadi bacaan neraca spring ialah kuantiti vektor.\nAmmeter (A) mengukur arus, termometer (C) mengukur suhu dan jam randik (D) mengukur masa; ketiga-tiganya hanya mempunyai magnitud, iaitu kuantiti skalar. Jawapan: B",
+      "explanations": {
+        "ms": "Kuantiti vektor ialah kuantiti yang mempunyai magnitud dan arah, dan berat ialah satu daya, iaitu kuantiti vektor. Jadi alat yang mengukur berat ialah alat yang mengukur kuantiti vektor.\nNeraca spring (B) mengukur berat objek melalui pemanjangan springnya, dan berat itu bertindak pada arah tarikan graviti, jadi bacaan neraca spring ialah kuantiti vektor.\nAmmeter (A) mengukur arus, termometer (C) mengukur suhu dan jam randik (D) mengukur masa; ketiga-tiganya hanya mempunyai magnitud, iaitu kuantiti skalar. Jawapan: B",
+        "en": "A vector quantity has both magnitude and direction, and weight is a force, so weight is a vector quantity; an instrument that measures weight therefore measures a vector quantity.\nThe spring balance (B) measures the weight of an object from the extension of its spring, and that weight acts along the direction of gravity, so a spring balance reading is a vector quantity.\nThe ammeter (A) measures current, the thermometer (C) measures temperature and the stopwatch (D) measures time; each of them has magnitude only, so they are scalar quantities. Answer: B",
+        "zh": "矢量是既有大小又有方向的量，重量是一种力，所以重量是矢量；能测重量的仪器测的就是矢量。\n弹簧秤（B）靠弹簧的伸长量读出物体的重量，而重量沿重力方向作用，所以弹簧秤的读数是一个矢量。\n电流表（A）测电流、温度计（C）测温度、秒表（D）测时间，它们只有大小，都是标量。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 2,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 1 (Kertas 1)"
+      },
+      "questionTextEn": "Which measuring instrument measures vector quantity?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q02_o.webp",
+        "w": 416,
+        "h": 959,
+        "sha256": "1d8cc9a465894f2fc8a6a8fd28025a7e8059ca32b0cd2ec40aea889987d37601",
+        "alt": {
+          "ms": "Empat pilihan A, B, C, D berupa gambar alat pengukur: ammeter, neraca spring, termometer dan jam randik",
+          "en": "Four options A, B, C, D showing measuring instruments: an ammeter, a spring balance, a thermometer and a stopwatch"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-03",
+      "questionNo": 3,
+      "questionText": "Rajah 1.1 menunjukkan bacaan angkup vernier pada ketika rahangnya tertutup rapat.\nRajah 1.2 menunjukkan angkup vernier tersebut digunakan untuk mengukur diameter luar sebuah tabung uji.\n\nBerapakah diameter luar tabung uji itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.96 cm",
+          "textEn": "0.96 cm"
+        },
+        {
+          "label": "B",
+          "text": "1.00 cm",
+          "textEn": "1.00 cm"
+        },
+        {
+          "label": "C",
+          "text": "1.03 cm",
+          "textEn": "1.03 cm"
+        },
+        {
+          "label": "D",
+          "text": "1.06 cm",
+          "textEn": "1.06 cm"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bacaan angkup vernier ialah bacaan skala utama ditambah bacaan skala vernier, dan selepas itu ralat sifarnya mesti dibetulkan. Rajah 1.1 diambil ketika rahang tertutup rapat, jadi bacaannya ialah ralat sifar angkup ini, iaitu bacaan yang bukan sifar walaupun tiada objek di antara rahang.\nRajah 1.2 menunjukkan bacaan 1.03 cm, iaitu skala utama 1.0 cm ditambah 0.03 cm pada skala vernier. Diameter luar sebenar ialah bacaan itu ditolak ralat sifar: 1.03 cm - 0.03 cm = 1.00 cm.\nPilihan C (1.03 cm) ialah bacaan yang belum dibetulkan, iaitu perangkap bagi murid yang terlupa ralat sifar; A dan D terhasil daripada menolak atau menambah nilai yang salah. Jawapan: B",
+      "explanations": {
+        "ms": "Bacaan angkup vernier ialah bacaan skala utama ditambah bacaan skala vernier, dan selepas itu ralat sifarnya mesti dibetulkan. Rajah 1.1 diambil ketika rahang tertutup rapat, jadi bacaannya ialah ralat sifar angkup ini, iaitu bacaan yang bukan sifar walaupun tiada objek di antara rahang.\nRajah 1.2 menunjukkan bacaan 1.03 cm, iaitu skala utama 1.0 cm ditambah 0.03 cm pada skala vernier. Diameter luar sebenar ialah bacaan itu ditolak ralat sifar: 1.03 cm - 0.03 cm = 1.00 cm.\nPilihan C (1.03 cm) ialah bacaan yang belum dibetulkan, iaitu perangkap bagi murid yang terlupa ralat sifar; A dan D terhasil daripada menolak atau menambah nilai yang salah. Jawapan: B",
+        "en": "A vernier calipers reading is the main scale reading plus the vernier scale reading, and the zero error must then be corrected. Diagram 1.1 is taken with the jaws closed tightly, so its reading is the zero error of this calipers, that is a reading which is not zero even though nothing is held between the jaws.\nDiagram 1.2 reads 1.03 cm, that is a main scale reading of 1.0 cm plus 0.03 cm on the vernier scale. The true outer diameter is that reading minus the zero error: 1.03 cm - 0.03 cm = 1.00 cm.\nOption C (1.03 cm) is the uncorrected reading and is the trap for a student who forgets the zero error, while A and D come from subtracting or adding the wrong amount. Answer: B",
+        "zh": "游标卡尺的读数等于主尺读数加游标读数，之后还必须修正零误差。图 1.1 是在钳口完全闭合时拍的，所以它的读数就是这把卡尺的零误差，也就是钳口之间没有东西时读数并不为零。\n图 1.2 的读数是 1.03 cm，即主尺 1.0 cm 加游标上的 0.03 cm。真实的外径要用这个读数减去零误差：1.03 cm 减 0.03 cm 得 1.00 cm。\nC 项 1.03 cm 是还没修正的读数，是忘记零误差的陷阱；A 和 D 则是减错或加错了量。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 3,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 1 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 1.1 shows the vernier calipers reading when the jaws are closed tightly.\nDiagram 1.2 shows the vernier calipers is used to measure the outer diameter of a test tube.\n\nWhat is the outer diameter of the test tube?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q03_f.webp",
+        "w": 794,
+        "h": 903,
+        "sha256": "51fb94ce9e7d7e08f5bc72aa1b3505aa4874af1ef01405b51f4164669afe8ab6",
+        "alt": {
+          "ms": "Rajah 1.1: bacaan angkup vernier ketika rahangnya tertutup rapat; Rajah 1.2: angkup vernier digunakan untuk mengukur diameter luar sebuah tabung uji",
+          "en": "Diagram 1.1: the vernier caliper reading with its jaws closed tightly; Diagram 1.2: the vernier caliper used to measure the outer diameter of a test tube"
+        }
       }
     },
     {
@@ -113,6 +255,77 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2017-05",
+      "questionNo": 5,
+      "questionText": "Rajah 3 menunjukkan pita detik bagi gerakan suatu objek.\n\nPernyataan manakah menerangkan situasi tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Objek itu memecut kemudian halaju seragam",
+          "textEn": "The object accelerates then constant velocity"
+        },
+        {
+          "label": "B",
+          "text": "Objek itu menyahpecut kemudian halaju seragam",
+          "textEn": "The object decelerates then constant velocity"
+        },
+        {
+          "label": "C",
+          "text": "Objek itu halaju seragam kemudian memecut",
+          "textEn": "The object constant velocity then accelerates"
+        },
+        {
+          "label": "D",
+          "text": "Objek itu halaju seragam kemudian menyahpecut",
+          "textEn": "The object constant velocity then decelerates"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pita detik membuat satu titik bagi setiap selang masa yang tetap, jadi jarak antara dua titik berturutan ialah sesaran objek dalam selang masa itu, iaitu kelajuan objek ketika itu.\nPita detik itu bergerak bersama objek ke arah kiri, jadi titik paling kanan ialah titik yang paling baharu. Jarak antara titik paling besar di bahagian kiri pita dan mengecil ke arah kanan sehingga beberapa titik terakhir mempunyai jarak yang sama. Ini bermakna objek mula-mula bergerak laju, kelajuannya berkurang dan kemudian objek bergerak dengan halaju seragam.\nA salah kerana jarak antara titik mengecil, bukan membesar, jadi objek tidak memecut; C dan D salah kerana halaju seragam berlaku pada hujung gerakan, bukan pada permulaannya. Jawapan: B",
+      "explanations": {
+        "ms": "Pita detik membuat satu titik bagi setiap selang masa yang tetap, jadi jarak antara dua titik berturutan ialah sesaran objek dalam selang masa itu, iaitu kelajuan objek ketika itu.\nPita detik itu bergerak bersama objek ke arah kiri, jadi titik paling kanan ialah titik yang paling baharu. Jarak antara titik paling besar di bahagian kiri pita dan mengecil ke arah kanan sehingga beberapa titik terakhir mempunyai jarak yang sama. Ini bermakna objek mula-mula bergerak laju, kelajuannya berkurang dan kemudian objek bergerak dengan halaju seragam.\nA salah kerana jarak antara titik mengecil, bukan membesar, jadi objek tidak memecut; C dan D salah kerana halaju seragam berlaku pada hujung gerakan, bukan pada permulaannya. Jawapan: B",
+        "en": "The ticker tape timer makes one dot in every fixed time interval, so the distance between two consecutive dots is the displacement of the object in that interval, that is its speed at that moment.\nThe tape moves with the object to the left, so the rightmost dot is the newest one. The spacing is largest at the left of the tape and it shrinks towards the right until the last few dots are evenly spaced. The object therefore starts fast, slows down and then moves with uniform velocity.\nA is wrong because the spacing shrinks instead of growing, so the object is not accelerating; C and D are wrong because the uniform velocity comes at the end of the motion, not at the start. Answer: B",
+        "zh": "打点计时器每隔固定时间打一个点，所以相邻两点之间的距离就是物体在这段时间内的位移，也就是它那时的速度。\n纸带随物体一起向左移动，所以最右边的点是最新打出的。纸带左端的点距最大，往右逐渐变小，最后几个点距相等。也就是说物体一开始很快，然后减速，最后做匀速运动。\nA 说先加速，但点距是变小不是变大；C、D 把匀速放在开头，而匀速出现在运动的末段。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 5,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 2 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 3 shows a ticker tape for a motion of an object.\n\nWhich statement describes the situation?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q05_f.webp",
+        "w": 772,
+        "h": 300,
+        "sha256": "2352b3f7f657180ae71f8bc87b46dbffabb069924af69b9b0f4aa2a3f0790642",
+        "alt": {
+          "ms": "Rajah 3: satu pita detik bagi gerakan suatu objek, titik-titik makin rapat ke arah kanan dengan anak panah arah gerakan",
+          "en": "Diagram 3: a ticker tape of a moving object, the dots getting closer towards the right, with an arrow showing the direction of motion"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2017-06",
       "questionNo": 6,
       "questionText": "Hukum Gerakan Newton Pertama juga dikenali sebagai",
@@ -163,6 +376,77 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 6,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-07",
+      "questionNo": 7,
+      "questionText": "Rajah 4 menunjukkan suatu graf halaju-masa seorang penerjun selepas melompat keluar dari kapal terbang.\n\nAntara bahagian A, B, C dan D yang manakah pada graf menunjukkan momentum yang paling tinggi dialami oleh penerjun itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bahagian A",
+          "textEn": "Part A"
+        },
+        {
+          "label": "B",
+          "text": "Bahagian B",
+          "textEn": "Part B"
+        },
+        {
+          "label": "C",
+          "text": "Bahagian C",
+          "textEn": "Part C"
+        },
+        {
+          "label": "D",
+          "text": "Bahagian D",
+          "textEn": "Part D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Momentum ialah p = mv. Jisim penerjun tidak berubah, jadi momentum paling tinggi berlaku ketika halajunya paling tinggi, iaitu titik tertinggi pada graf halaju-masa.\nDi bahagian B graf mencapai halaju maksimum, iaitu halaju terminal sebelum payung terjun dibuka, jadi momentum di B paling tinggi.\nA ialah bahagian penerjun baru melompat dan halajunya masih kecil; C ialah selepas payung dibuka dan halajunya menurun; D ialah halaju seragam yang rendah semasa turun. Jawapan: B",
+      "explanations": {
+        "ms": "Momentum ialah p = mv. Jisim penerjun tidak berubah, jadi momentum paling tinggi berlaku ketika halajunya paling tinggi, iaitu titik tertinggi pada graf halaju-masa.\nDi bahagian B graf mencapai halaju maksimum, iaitu halaju terminal sebelum payung terjun dibuka, jadi momentum di B paling tinggi.\nA ialah bahagian penerjun baru melompat dan halajunya masih kecil; C ialah selepas payung dibuka dan halajunya menurun; D ialah halaju seragam yang rendah semasa turun. Jawapan: B",
+        "en": "Momentum is p = mv. The mass of the parachutist does not change, so the highest momentum occurs where the velocity is highest, that is at the peak of the velocity-time graph.\nAt part B the graph reaches its maximum velocity, the terminal velocity before the parachute opens, so the momentum at B is the highest.\nA is where the parachutist has just jumped and the velocity is still small; C is after the parachute opens, where the velocity falls; D is the low uniform velocity during the descent. Answer: B",
+        "zh": "动量 p = mv。跳伞者的质量不变，所以速度最大时动量最大，也就是速度-时间图象的最高点。\n在 B 段图象达到最大速度，即开伞前的收尾速度，所以 B 处动量最大。\nA 是刚跳下、速度还很小的时候；C 是开伞后速度下降的阶段；D 是最后匀速下降的低速阶段。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 2 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 4 shows a velocity-time graph of a parachutist after jumping out from an aeroplane.\n\nWhich part, A, B, C or D of the graph shows the highest momentum experienced by the parachutist?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q07_f.webp",
+        "w": 668,
+        "h": 600,
+        "sha256": "48221211b3f235148207cb36866a63c779d1bb9f02f175dd4571a78252e2d918",
+        "alt": {
+          "ms": "Rajah 4: graf halaju melawan masa seorang penerjun payung, ditandakan bahagian A, B, C dan D",
+          "en": "Diagram 4: a velocity-time graph of a parachutist, marked with parts A, B, C and D"
+        }
       }
     },
     {
@@ -269,6 +553,87 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 9,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-10",
+      "questionNo": 10,
+      "questionText": "Rajah 7 menunjukkan sebuah pemberat berjisim 20 g dijatuhkan ke dalam satu silinder vakum apabila magnet dialihkan. Masa pemberat untuk jatuh dicatatkan. Eksperimen ini diulangi dengan pemberat berjisim 40 g, 60 g, 80 g dan 100 g.\n\nGraf manakah yang menunjukkan hubungan yang betul antara pecutan graviti, g dan jisim, m?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A",
+          "textEn": "Graph A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B",
+          "textEn": "Graph B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C",
+          "textEn": "Graph C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D",
+          "textEn": "Graph D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Di dalam silinder vakum tiada udara, jadi tiada rintangan udara dan satu-satunya daya pada pemberat ialah beratnya. Dengan F = ma dan W = mg, pecutan pemberat ialah a = g tanpa mengira jisimnya.\nOleh itu pecutan graviti g adalah tetap bagi semua jisim, iaitu graf g melawan m ialah garis mengufuk, seperti D.\nA menunjukkan g berkadar terus dengan m, B menunjukkan g bertambah dengan m bermula daripada nilai bukan sifar, dan C menunjukkan g berkurang apabila m bertambah; ketiga-tiganya bercanggah dengan keputusan bahawa setiap jisim jatuh dengan pecutan yang sama di dalam vakum. Jawapan: D",
+      "explanations": {
+        "ms": "Di dalam silinder vakum tiada udara, jadi tiada rintangan udara dan satu-satunya daya pada pemberat ialah beratnya. Dengan F = ma dan W = mg, pecutan pemberat ialah a = g tanpa mengira jisimnya.\nOleh itu pecutan graviti g adalah tetap bagi semua jisim, iaitu graf g melawan m ialah garis mengufuk, seperti D.\nA menunjukkan g berkadar terus dengan m, B menunjukkan g bertambah dengan m bermula daripada nilai bukan sifar, dan C menunjukkan g berkurang apabila m bertambah; ketiga-tiganya bercanggah dengan keputusan bahawa setiap jisim jatuh dengan pecutan yang sama di dalam vakum. Jawapan: D",
+        "en": "Inside the vacuum cylinder there is no air, so there is no air resistance and the only force on the load is its weight. With F = ma and W = mg the acceleration of the load is a = g whatever its mass is.\nThe gravitational acceleration g is therefore the same for every mass, that is the graph of g against m is a horizontal line, as in D.\nA makes g directly proportional to m, B makes g grow with m from a non-zero value, and C makes g fall as m grows; all three contradict the result that every mass falls with the same acceleration in a vacuum. Answer: D",
+        "zh": "真空筒里没有空气，也就没有空气阻力，重物只受重力。由 F = ma 与 W = mg 得 a = g，与质量无关。\n所以重力加速度 g 对所有质量都是定值，g 对 m 的图象是一条水平线，就是 D。\nA 把 g 画成与 m 成正比，B 画成 g 随 m 从非零值增大，C 画成 g 随 m 增大而减小；三者都与真空中任何质量下落加速度相同这一结论矛盾。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 10,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 3 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 7 shows a load of mass 20 g dropped into a vacuum cylinder when the magnet is removed. The time for the load to fall is recorded. This experiment is repeated with the masses of the load, 40 g, 60 g, 80 g and 100 g.\n\nWhich graph shows the correct relationship between gravitational acceleration, g and mass, m?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q10_f.webp",
+        "w": 645,
+        "h": 478,
+        "sha256": "e004739192ea7c8f410d6b6c108f3a1ceacb3c27f15f17b4faef466fbb43edc2",
+        "alt": {
+          "ms": "Rajah 7: satu pemberat digantung di dalam silinder vakum di bawah magnet, digunakan untuk mengukur masa jatuh bagi jisim yang berbeza",
+          "en": "Diagram 7: a load hanging inside a vacuum cylinder below an electromagnet, used to time the fall of different masses"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q10_o.webp",
+        "w": 800,
+        "h": 473,
+        "sha256": "39851d40802a9b7eb74dea27d21caed4f36ad32ef231d4a5217cfe0c7f33707f",
+        "alt": {
+          "ms": "Empat graf pecutan graviti, g melawan jisim, m: A garis lurus melalui asalan, B garis lurus bermula pada nilai g, C lengkung menurun, D garis mengufuk",
+          "en": "Four graphs of gravitational acceleration, g against mass, m: A a straight line through the origin, B a straight line starting at a non-zero g, C a falling curve, D a horizontal line"
+        }
       }
     },
     {
@@ -696,6 +1061,229 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2017-21",
+      "questionNo": 21,
+      "questionText": "Rajah 18 menunjukkan suatu perubahan fasa dalam empat proses, P, Q, R dan S.\n\nAntara berikut, yang manakah padanan yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P, Q - Dibebaskan",
+          "textEn": "P, Q - Released"
+        },
+        {
+          "label": "B",
+          "text": "R, S - Dibebaskan",
+          "textEn": "R, S - Released"
+        },
+        {
+          "label": "C",
+          "text": "Q, S - Diserap",
+          "textEn": "Q, S - Absorbed"
+        },
+        {
+          "label": "D",
+          "text": "P, R - Diserap",
+          "textEn": "P, R - Absorbed"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perubahan fasa yang membebaskan haba ialah proses yang menyusun zarah dengan lebih teratur, iaitu gas kepada cecair dan cecair kepada pepejal. Perubahan fasa yang menyerap haba pula memecahkan ikatan antara zarah, iaitu pepejal kepada cecair dan cecair kepada gas.\nDalam Rajah 18, P ialah stim kepada air, iaitu kondensasi yang membebaskan haba; R ialah air kepada ais, iaitu pembekuan yang membebaskan haba; Q ialah air kepada stim, iaitu pendidihan yang menyerap haba; S ialah ais kepada air, iaitu peleburan yang menyerap haba. Pasangan yang menyerap haba ialah Q dan S.\nA salah kerana Q menyerap haba, bukan membebaskannya; B salah kerana R membebaskan haba; D salah kerana P membebaskan haba. Jawapan: C",
+      "explanations": {
+        "ms": "Perubahan fasa yang membebaskan haba ialah proses yang menyusun zarah dengan lebih teratur, iaitu gas kepada cecair dan cecair kepada pepejal. Perubahan fasa yang menyerap haba pula memecahkan ikatan antara zarah, iaitu pepejal kepada cecair dan cecair kepada gas.\nDalam Rajah 18, P ialah stim kepada air, iaitu kondensasi yang membebaskan haba; R ialah air kepada ais, iaitu pembekuan yang membebaskan haba; Q ialah air kepada stim, iaitu pendidihan yang menyerap haba; S ialah ais kepada air, iaitu peleburan yang menyerap haba. Pasangan yang menyerap haba ialah Q dan S.\nA salah kerana Q menyerap haba, bukan membebaskannya; B salah kerana R membebaskan haba; D salah kerana P membebaskan haba. Jawapan: C",
+        "en": "A phase change releases heat when the particles become more orderly, that is gas to liquid and liquid to solid. A phase change absorbs heat when the bonds between the particles are broken, that is solid to liquid and liquid to gas.\nIn Diagram 18, P is steam to water, condensation that releases heat; R is water to ice, freezing that releases heat; Q is water to steam, boiling that absorbs heat; S is ice to water, melting that absorbs heat. The pair that absorbs heat is Q and S.\nA is wrong because Q absorbs heat instead of releasing it; B is wrong because R releases heat; D is wrong because P releases heat. Answer: C",
+        "zh": "放热的相变是粒子排列变得更整齐的过程，即气到液、液到固；吸热的相变则是粒子间的结合被拆开的过程，即固到液、液到气。\n图 18 中 P 是水蒸气到水，凝结放热；R 是水到冰，凝固放热；Q 是水到水蒸气，沸腾吸热；S 是冰到水，熔化吸热。吸热的一组是 Q 和 S。\nA 错在 Q 是吸热不是放热；B 错在 R 是放热；D 错在 P 是放热。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 6 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 18 shows the phase changes in four processes, P, Q, R and S.\n\nWhich of the following is matched correctly?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q21_f.webp",
+        "w": 789,
+        "h": 667,
+        "sha256": "b4f3c602267fa12f14056b01b930629f105322d9337bb23fc1e53b0c2f98af31",
+        "alt": {
+          "ms": "Rajah 18: perubahan fasa air, ais dan stim dalam empat proses P, Q, R dan S dengan anak panah arah proses",
+          "en": "Diagram 18: the phase changes of water, ice and steam in four processes P, Q, R and S with arrows showing the direction of each process"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-23",
+      "questionNo": 23,
+      "questionText": "Rajah 20 menunjukkan dua cermin satah yang disusun pada sudut 60 darjah. Satu alur cahaya ditujukan pada suatu cermin satah yang condong.\n\nRajah sinar manakah yang betul untuk menunjukkan lintasan cahaya selepas cahaya itu terpantul oleh dua cermin satah itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lintasan A",
+          "textEn": "Path A"
+        },
+        {
+          "label": "B",
+          "text": "Lintasan B",
+          "textEn": "Path B"
+        },
+        {
+          "label": "C",
+          "text": "Lintasan C",
+          "textEn": "Path C"
+        },
+        {
+          "label": "D",
+          "text": "Lintasan D",
+          "textEn": "Path D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Setiap pantulan pada cermin satah mesti mematuhi hukum pantulan: sudut tuju sama dengan sudut pantulan, dan sinar tuju dengan sinar pantul berada di kedua-dua belah normal pada sudut yang sama besar.\nDalam Rajah 20 sudut antara kedua-dua cermin itu ialah 60 darjah, jadi alur cahaya dipantulkan dua kali: sekali pada cermin yang condong dan sekali lagi pada cermin yang mengufuk. Rajah C melukis kedua-dua pantulan itu dengan betul: pada cermin condong sinar tuju yang mengufuk dan sinar pantulnya simetri terhadap normal yang dilukis, dan pada cermin mengufuk sinar yang tiba pada sudut tertentu dipantulkan pada sudut yang sama di sebelah normal yang lain, lalu cahaya keluar ke arah atas kanan.\nA salah kerana pada kedua-dua cermin sinar pantulnya dilukis jauh lebih curam daripada sinar tuju, jadi sudutnya tidak sama. B dan D pula melukis sinar di antara dua cermin itu menegak, iaitu tepat sepanjang normal cermin mengufuk, dan sinar yang tujuannya sepanjang normal mesti dipantulkan balik sepanjang garis menegak yang sama, sedangkan kedua-duanya melukiskannya keluar secara senget. Jawapan: C",
+      "explanations": {
+        "ms": "Setiap pantulan pada cermin satah mesti mematuhi hukum pantulan: sudut tuju sama dengan sudut pantulan, dan sinar tuju dengan sinar pantul berada di kedua-dua belah normal pada sudut yang sama besar.\nDalam Rajah 20 sudut antara kedua-dua cermin itu ialah 60 darjah, jadi alur cahaya dipantulkan dua kali: sekali pada cermin yang condong dan sekali lagi pada cermin yang mengufuk. Rajah C melukis kedua-dua pantulan itu dengan betul: pada cermin condong sinar tuju yang mengufuk dan sinar pantulnya simetri terhadap normal yang dilukis, dan pada cermin mengufuk sinar yang tiba pada sudut tertentu dipantulkan pada sudut yang sama di sebelah normal yang lain, lalu cahaya keluar ke arah atas kanan.\nA salah kerana pada kedua-dua cermin sinar pantulnya dilukis jauh lebih curam daripada sinar tuju, jadi sudutnya tidak sama. B dan D pula melukis sinar di antara dua cermin itu menegak, iaitu tepat sepanjang normal cermin mengufuk, dan sinar yang tujuannya sepanjang normal mesti dipantulkan balik sepanjang garis menegak yang sama, sedangkan kedua-duanya melukiskannya keluar secara senget. Jawapan: C",
+        "en": "Every reflection at a plane mirror must obey the law of reflection: the angle of incidence equals the angle of reflection, and the incident ray and the reflected ray lie on opposite sides of the normal at equal angles.\nIn Diagram 20 the angle between the two mirrors is 60 degrees, so the beam is reflected twice: once at the tilted mirror and once again at the horizontal mirror. Diagram C draws both reflections correctly: at the tilted mirror the horizontal incident ray and its reflected ray are symmetrical about the normal that is drawn, and at the horizontal mirror the arriving ray is reflected at the same angle on the other side of the normal, so the light leaves upwards to the right.\nA is wrong because at both mirrors its reflected ray is drawn far steeper than the incident ray, so the two angles are not equal. B and D draw the ray between the two mirrors vertically, that is exactly along the normal of the horizontal mirror, and a ray that arrives along the normal must be reflected straight back along the same vertical line, yet both draw it leaving at a slant. Answer: C",
+        "zh": "平面镜上的每一次反射都必须遵守反射定律：入射角等于反射角，入射光线与反射光线分居法线两侧、与法线的夹角相等。\n图 20 里两块平面镜的夹角是 60 度，所以光束被反射两次：一次在斜放的镜面上，一次在水平的镜面上。C 图把两次反射都画对了：在斜镜上，水平的入射光线与它的反射光线关于画出的法线对称；在水平镜面上，斜着射来的光线在法线另一侧以相同角度反射出去，光从右上方离开。\nA 错在两块镜上都把反射光线画得比入射边陡得多，夹角并不相等。B、D 把两镜之间那段光线画成竖直的，也就是正好沿水平镜面的法线入射，而沿法线入射的光线必须沿同一条竖直线原路反射回去，两图却都画成斜着出去。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 6 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 20 shows two plane mirrors arranged in 60 degrees. A beam of light is directed towards a tilted plane mirror.\n\nWhich ray diagram is correct to show the light path after the light is reflected by the two plane mirrors?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q23_f.webp",
+        "w": 676,
+        "h": 272,
+        "sha256": "8ea70b7f55b9ea6a3ca02a97709b9f654383e55bd876bd66cd81f99abaff8edc",
+        "alt": {
+          "ms": "Rajah 20: dua cermin satah disusun pada sudut 60 darjah, dengan satu alur cahaya ditujukan pada cermin yang condong",
+          "en": "Diagram 20: two plane mirrors arranged at 60 degrees, with a beam of light directed at the tilted mirror"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q23_o.webp",
+        "w": 821,
+        "h": 998,
+        "sha256": "2496acad1f8aa58da19721f823337c81e4c8aba8975bff5a35e401bfbe339e89",
+        "alt": {
+          "ms": "Empat rajah sinar A, B, C, D menunjukkan lintasan cahaya selepas dipantulkan oleh dua cermin satah pada sudut 60 darjah",
+          "en": "Four ray diagrams A, B, C, D showing the light path after reflection by the two plane mirrors at 60 degrees"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-24",
+      "questionNo": 24,
+      "questionText": "Rajah 21 menunjukkan dua bongkah kaca, K dan L yang bersentuhan antara satu sama lain. Indeks biasan bongkah kaca K lebih besar daripada bongkah kaca L.\n\nLintasan manakah A, B, C dan D menunjukkan perambatan yang betul bagi sinar cahaya P selepas melalui titik O?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lintasan A",
+          "textEn": "Path A"
+        },
+        {
+          "label": "B",
+          "text": "Lintasan B",
+          "textEn": "Path B"
+        },
+        {
+          "label": "C",
+          "text": "Lintasan C",
+          "textEn": "Path C"
+        },
+        {
+          "label": "D",
+          "text": "Lintasan D",
+          "textEn": "Path D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Apabila cahaya merambat dari medium yang lebih tumpat ke medium yang kurang tumpat, ia membias menjauhi normal, dan apabila sinar itu merambat tepat sepanjang normal, tiada pembiasan berlaku langsung.\nIndeks biasan bongkah K lebih besar daripada bongkah L, jadi cahaya dari K ke L membias menjauhi normal manakala cahaya dari L ke K membias mendekati normal. Sinar P dalam Rajah 21 merambat mengufuk dan mengenai sempadan K-L tepat pada arah normal, kerana sempadan itu menegak dan normalnya mengufuk, jadi sinar P diteruskan lurus tanpa pembiasan, iaitu lintasan B.\nA membengkokkan sinar ke bawah dan C membengkokkannya ke atas, sedangkan sinar yang merambat sepanjang normal tidak dibiaskan; D pula memantulkan sinar balik ke dalam K, sedangkan tiada pantulan dalaman penuh berlaku di sini. Jawapan: B",
+      "explanations": {
+        "ms": "Apabila cahaya merambat dari medium yang lebih tumpat ke medium yang kurang tumpat, ia membias menjauhi normal, dan apabila sinar itu merambat tepat sepanjang normal, tiada pembiasan berlaku langsung.\nIndeks biasan bongkah K lebih besar daripada bongkah L, jadi cahaya dari K ke L membias menjauhi normal manakala cahaya dari L ke K membias mendekati normal. Sinar P dalam Rajah 21 merambat mengufuk dan mengenai sempadan K-L tepat pada arah normal, kerana sempadan itu menegak dan normalnya mengufuk, jadi sinar P diteruskan lurus tanpa pembiasan, iaitu lintasan B.\nA membengkokkan sinar ke bawah dan C membengkokkannya ke atas, sedangkan sinar yang merambat sepanjang normal tidak dibiaskan; D pula memantulkan sinar balik ke dalam K, sedangkan tiada pantulan dalaman penuh berlaku di sini. Jawapan: B",
+        "en": "When light travels from a denser medium into a less dense one it bends away from the normal, and when the ray travels exactly along the normal there is no bending at all.\nThe refractive index of block K is larger than that of block L, so light going from K into L bends away from the normal while light going from L into K bends towards the normal. Ray P in Diagram 21 travels horizontally and meets the K-L boundary exactly along the normal, because that boundary is vertical and its normal is horizontal, so P carries straight on without bending, which is path B.\nA bends the ray downwards and C bends it upwards, although a ray along the normal is not bent at all, and D turns the ray back into K even though there is no total internal reflection here. Answer: B",
+        "zh": "光从光密介质进入光疏介质时要偏离法线折射；如果光线正好沿法线方向传播，就完全不折射。\n玻璃块 K 的折射率大于 L，所以光从 K 进 L 时偏离法线，从 L 进 K 时偏向法线。图 21 中的光线 P 水平传播，垂直打在 K 与 L 的分界面上，因为分界面竖直、法线就是水平方向，所以 P 沿原方向直穿过去不偏折，即路径 B。\nA 把光线往下折，C 往上折，而沿法线入射的光线根本不偏折；D 把光线折回 K 内，但这里并没有发生全反射。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 24,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 7 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 21 shows two glass blocks, K and L touching each other. The refractive index of glass block K is greater than glass block L.\n\nWhich path A, B, C or D shows the correct propagation of light ray P after passing through point O?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q24_f.webp",
+        "w": 456,
+        "h": 519,
+        "sha256": "d04187a9835aef471f109150b2b5710624143daa55b130590e464d8a80c0e544",
+        "alt": {
+          "ms": "Rajah 21: dua bongkah kaca K dan L bersentuhan, dengan lintasan sinar P melalui titik O ditandakan A, B, C dan D",
+          "en": "Diagram 21: two glass blocks K and L touching each other, with the path of ray P through point O marked A, B, C and D"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2017-25",
       "questionNo": 25,
       "questionText": "Logamaya dilihat di atas jalan raya pada suatu hari yang panas.\nFenomena manakah menyebabkan kemunculan logamaya?",
@@ -746,6 +1334,77 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 25,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-26",
+      "questionNo": 26,
+      "questionText": "Rajah sinar manakah yang betul bagi kanta cembung?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah sinar A",
+          "textEn": "Ray diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah sinar B",
+          "textEn": "Ray diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah sinar C",
+          "textEn": "Ray diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah sinar D",
+          "textEn": "Ray diagram D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bagi kanta cembung, sinar yang selari dengan paksi utama dibiaskan melalui titik fokus F, sinar yang melalui pusat optik diteruskan lurus tanpa pembiasan, dan imej terbentuk di tempat dua sinar terbias itu bertemu.\nDalam Rajah D objek terletak di antara F dan 2F. Sinar selari dibiaskan melalui F di sebelah kanan dan sinar melalui pusat optik terus lurus, jadi kedua-duanya bertemu di luar 2F dan membentuk imej nyata yang songsang dan lebih besar daripada objek, seperti yang ditandakan.\nA dan B salah kerana sinar terbiasnya mencapah dan sinar kedua tidak melalui pusat optik, jadi tiada imej nyata terbentuk; C salah kerana titik pertemuan dilukis pada 2F dengan imej yang lebih kecil daripada objek, sedangkan objek di antara F dan 2F mesti memberi imej di luar 2F yang lebih besar daripada objek. Jawapan: D",
+      "explanations": {
+        "ms": "Bagi kanta cembung, sinar yang selari dengan paksi utama dibiaskan melalui titik fokus F, sinar yang melalui pusat optik diteruskan lurus tanpa pembiasan, dan imej terbentuk di tempat dua sinar terbias itu bertemu.\nDalam Rajah D objek terletak di antara F dan 2F. Sinar selari dibiaskan melalui F di sebelah kanan dan sinar melalui pusat optik terus lurus, jadi kedua-duanya bertemu di luar 2F dan membentuk imej nyata yang songsang dan lebih besar daripada objek, seperti yang ditandakan.\nA dan B salah kerana sinar terbiasnya mencapah dan sinar kedua tidak melalui pusat optik, jadi tiada imej nyata terbentuk; C salah kerana titik pertemuan dilukis pada 2F dengan imej yang lebih kecil daripada objek, sedangkan objek di antara F dan 2F mesti memberi imej di luar 2F yang lebih besar daripada objek. Jawapan: D",
+        "en": "For a convex lens a ray parallel to the principal axis is refracted through the focal point F, a ray through the optical centre goes straight on without bending, and the image is formed where two refracted rays meet.\nIn Diagram D the object stands between F and 2F. The parallel ray is refracted through F on the right and the ray through the optical centre goes straight, so the two meet beyond 2F and form a real, inverted image larger than the object, exactly as marked.\nA and B are wrong because their refracted rays diverge and the second ray does not pass through the optical centre, so no real image is formed; C is wrong because it puts the meeting point at 2F with an image smaller than the object, whereas an object between F and 2F must give an image beyond 2F that is larger than the object. Answer: D",
+        "zh": "凸透镜作图用三条特殊光线：平行主光轴的光线折射后过焦点 F，过光心的光线不偏折直行，两条折射光线的交点就是像的位置。\nD 图里物体位于 F 与 2F 之间：平行光线折射后过右侧的 F，过光心的光线直行，两者在 2F 之外相交，形成倒立、放大的实像，与图上标注一致。\nA、B 的折射光线是发散的，而且第二条光线没有穿过光心，所以成不了实像；C 把交点画在 2F 上、像又比物体小，而物体在 F 与 2F 之间时像必须落在 2F 之外并比物体大。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 26,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 7 (Kertas 1)"
+      },
+      "questionTextEn": "Which ray diagram is correct for convex lens?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q26_o.webp",
+        "w": 781,
+        "h": 956,
+        "sha256": "d1757ebde7fa488052964f34ac033f878a3cd4a1b4d7862df29f72c54543ff77",
+        "alt": {
+          "ms": "Empat rajah sinar kanta cembung A, B, C, D, setiap satu dengan objek di sebelah kiri kanta dan imej yang berbeza",
+          "en": "Four convex lens ray diagrams A, B, C, D, each with the object on the left of the lens and a different image"
+        }
       }
     },
     {
@@ -855,6 +1514,87 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2017-29",
+      "questionNo": 29,
+      "questionText": "Rajah 22 menunjukkan suatu tangki riak dengan plat perspeks dan penggetar lurus.\n\nApabila penggetar itu dihidupkan, corak gelombang manakah yang dilihat pada skrin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Corak A",
+          "textEn": "Pattern A"
+        },
+        {
+          "label": "B",
+          "text": "Corak B",
+          "textEn": "Pattern B"
+        },
+        {
+          "label": "C",
+          "text": "Corak C",
+          "textEn": "Pattern C"
+        },
+        {
+          "label": "D",
+          "text": "Corak D",
+          "textEn": "Pattern D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Laju gelombang di air cetek lebih kecil daripada di air dalam, manakala frekuensi gelombang ditentukan oleh penggetar dan tidak berubah. Oleh itu panjang gelombang di kawasan yang lebih cetek menjadi lebih pendek.\nPlat perspeks dalam Rajah 22 terletak di dasar tangki pada bahagian tengah, jadi air di atas plat itu lebih cetek daripada air di kedua-dua belahnya. Apabila penggetar dihidupkan, corak pada skrin menunjukkan jalur yang lebih rapat di bahagian tengah dan lebih jarang di kedua-dua belah, iaitu corak A.\nB menunjukkan jalur yang makin jarang dari satu hujung ke hujung yang lain, C menunjukkan dua kumpulan jalur rapat dengan bahagian tengah kosong, dan D menunjukkan jalur yang sama jarak sepanjang skrin, sedangkan hanya bahagian tengah tangki yang lebih cetek. Jawapan: A",
+      "explanations": {
+        "ms": "Laju gelombang di air cetek lebih kecil daripada di air dalam, manakala frekuensi gelombang ditentukan oleh penggetar dan tidak berubah. Oleh itu panjang gelombang di kawasan yang lebih cetek menjadi lebih pendek.\nPlat perspeks dalam Rajah 22 terletak di dasar tangki pada bahagian tengah, jadi air di atas plat itu lebih cetek daripada air di kedua-dua belahnya. Apabila penggetar dihidupkan, corak pada skrin menunjukkan jalur yang lebih rapat di bahagian tengah dan lebih jarang di kedua-dua belah, iaitu corak A.\nB menunjukkan jalur yang makin jarang dari satu hujung ke hujung yang lain, C menunjukkan dua kumpulan jalur rapat dengan bahagian tengah kosong, dan D menunjukkan jalur yang sama jarak sepanjang skrin, sedangkan hanya bahagian tengah tangki yang lebih cetek. Jawapan: A",
+        "en": "The speed of a water wave is smaller in shallow water than in deep water, while the frequency is set by the vibrator and does not change. The wavelength in the shallower region is therefore shorter.\nThe perspex plate in Diagram 22 lies on the bottom of the tank in the middle, so the water above it is shallower than the water on both sides. When the vibrator is turned on, the pattern on the screen shows bands that are closer together in the middle and farther apart on both sides, which is pattern A.\nB shows bands that become steadily wider from one end to the other, C shows two dense groups of bands with an empty middle, and D shows evenly spaced bands across the whole screen, although only the middle of the tank is shallower. Answer: A",
+        "zh": "水波在浅水区比在深水区走得慢，而频率由振子决定、不会改变，所以浅水区的波长变短。\n图 22 中的有机玻璃板放在水槽底部的中段，它上面的水就比两侧浅。振子一开，屏幕上中间一段条纹变密、两侧较疏，就是 A 的图案。\nB 是从一端到另一端条纹越来越疏，C 是两边密、中间空，D 是整屏条纹等距，而水槽只有中段比较浅。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 29,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 7 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 22 shows a ripple tank with a perspex plate and a plane vibrator.\n\nWhen the vibrator is turned on, which wave pattern is seen on the screen?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q29_f.webp",
+        "w": 724,
+        "h": 533,
+        "sha256": "8408a0fe47a290460c62f43d803e4425cd0544bc372c3abdc1ff3500aed91755",
+        "alt": {
+          "ms": "Rajah 22: tangki riak dengan plat perspeks dan penggetar lurus, lampu di atas dan skrin di sebelah kanan",
+          "en": "Diagram 22: a ripple tank with a perspex plate and a plane vibrator, a lamp above and a screen on the right"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q29_o.webp",
+        "w": 664,
+        "h": 820,
+        "sha256": "af5afc33ee48ba2e7df998bcf4839c692b1d7e6a1e88dfe09db9c416a8c277e5",
+        "alt": {
+          "ms": "Empat corak gelombang A, B, C, D yang dilihat pada skrin: garis lurus rapat, garis jarang, dua kumpulan garis dan garis bertukar kerapatan",
+          "en": "Four wave patterns A, B, C, D seen on the screen: closely spaced straight lines, widely spaced lines, two groups of lines and lines of changing spacing"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2017-30",
       "questionNo": 30,
       "questionText": "Rajah 23: Kedudukan sebuah stesen radio dan suatu penerima, dipisahkan oleh sebuah gunung.\nPenerima boleh menerima gelombang dari stesen radio kerana",
@@ -958,6 +1698,77 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 31,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-32",
+      "questionNo": 32,
+      "questionText": "Rajah 25 menunjukkan kawasan regangan, R dan mampatan, C bagi gelombang bunyi.\n\nPanjang gelombang diwakili oleh",
+      "options": [
+        {
+          "label": "A",
+          "text": "K",
+          "textEn": "K"
+        },
+        {
+          "label": "B",
+          "text": "L",
+          "textEn": "L"
+        },
+        {
+          "label": "C",
+          "text": "M",
+          "textEn": "M"
+        },
+        {
+          "label": "D",
+          "text": "N",
+          "textEn": "N"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Panjang gelombang ialah jarak antara dua titik yang sama fasa, contohnya dari satu pusat mampatan ke pusat mampatan yang berikutnya, atau dari satu pusat regangan ke pusat regangan yang berikutnya.\nDalam Rajah 25, anak panah L bermula pada satu pusat mampatan dan berakhir pada pusat mampatan yang berikutnya, jadi L mewakili satu panjang gelombang yang lengkap.\nK dan M hanya meliputi jarak dari satu mampatan ke regangan yang berjiran, iaitu setengah panjang gelombang, manakala N meliputi lebih daripada satu kitaran penuh. Jawapan: B",
+      "explanations": {
+        "ms": "Panjang gelombang ialah jarak antara dua titik yang sama fasa, contohnya dari satu pusat mampatan ke pusat mampatan yang berikutnya, atau dari satu pusat regangan ke pusat regangan yang berikutnya.\nDalam Rajah 25, anak panah L bermula pada satu pusat mampatan dan berakhir pada pusat mampatan yang berikutnya, jadi L mewakili satu panjang gelombang yang lengkap.\nK dan M hanya meliputi jarak dari satu mampatan ke regangan yang berjiran, iaitu setengah panjang gelombang, manakala N meliputi lebih daripada satu kitaran penuh. Jawapan: B",
+        "en": "The wavelength is the distance between two points in the same phase, for example from one centre of compression to the next centre of compression, or from one centre of rarefaction to the next.\nIn Diagram 25 the arrow L starts at one centre of compression and ends at the next centre of compression, so L represents one complete wavelength.\nK and M cover only the distance from a compression to the neighbouring rarefaction, that is half a wavelength, while N covers more than one complete cycle. Answer: B",
+        "zh": "波长是相位相同的两点之间的距离，例如从一个密部中心到下一个密部中心，或从一个疏部中心到下一个疏部中心。\n图 25 中箭头 L 从一个密部中心量到下一个密部中心，所以 L 表示一个完整波长。\nK 和 M 只量到相邻的密部与疏部之间，也就是半个波长；N 则跨过了一个以上的完整周期。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 8 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 25 shows the regions of rarefaction, R and compression, C of a sound wave.\n\nThe wave length is represented by",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q32_f.webp",
+        "w": 794,
+        "h": 358,
+        "sha256": "cecc2e76521ff65830139881b395e6c36c6b3f4749a1a211fe1e8ac0c0d78df5",
+        "alt": {
+          "ms": "Rajah 25: gelombang bunyi daripada pembesar suara, dengan kawasan regangan R dan mampatan C serta anak panah K, L, M dan N",
+          "en": "Diagram 25: a sound wave from a loudspeaker, with rarefaction regions R and compression regions C and arrows K, L, M and N"
+        }
       }
     },
     {
@@ -1226,6 +2037,87 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2017-38",
+      "questionNo": 38,
+      "questionText": "Rajah 29 menunjukkan suatu susunan radas untuk memerhati garisian medan magnet yang terhasil apabila arus mengalir melalui konduktor nikrom.\n\nCorak medan magnet manakah yang betul apabila nikrom digantikan dengan kuprum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Corak A",
+          "textEn": "Pattern A"
+        },
+        {
+          "label": "B",
+          "text": "Corak B",
+          "textEn": "Pattern B"
+        },
+        {
+          "label": "C",
+          "text": "Corak C",
+          "textEn": "Pattern C"
+        },
+        {
+          "label": "D",
+          "text": "Corak D",
+          "textEn": "Pattern D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Kuprum mempunyai rintangan yang jauh lebih kecil daripada nikrom, jadi arus yang mengalir melalui konduktor kuprum menjadi lebih besar apabila voltan bekalan kekal sama.\nMedan magnet di sekeliling wayar lurus bertambah kuat apabila arus bertambah, manakala bentuk garis medannya kekal sebagai bulatan sepusat mengelilingi wayar. Corak yang betul mesti menunjukkan bulatan sepusat yang lebih banyak dan lebih rapat, iaitu D.\nA, B dan C menunjukkan garis medan yang terlalu sedikit, iaitu keadaan bagi arus kecil dalam konduktor nikrom, malah C menunjukkan hampir tiada medan. Jawapan: D",
+      "explanations": {
+        "ms": "Kuprum mempunyai rintangan yang jauh lebih kecil daripada nikrom, jadi arus yang mengalir melalui konduktor kuprum menjadi lebih besar apabila voltan bekalan kekal sama.\nMedan magnet di sekeliling wayar lurus bertambah kuat apabila arus bertambah, manakala bentuk garis medannya kekal sebagai bulatan sepusat mengelilingi wayar. Corak yang betul mesti menunjukkan bulatan sepusat yang lebih banyak dan lebih rapat, iaitu D.\nA, B dan C menunjukkan garis medan yang terlalu sedikit, iaitu keadaan bagi arus kecil dalam konduktor nikrom, malah C menunjukkan hampir tiada medan. Jawapan: D",
+        "en": "Copper has a much smaller resistance than nichrome, so the current through the copper conductor becomes larger when the supply voltage stays the same.\nThe magnetic field around a straight wire becomes stronger as the current grows, while the shape of the field lines stays the same, concentric circles around the wire. The correct pattern must therefore show more, and more closely spaced, concentric circles, which is D.\nA, B and C show too few field lines, which is the situation for the small current in the nichrome conductor, and C even shows almost no field. Answer: D",
+        "zh": "铜的电阻比镍铬合金小得多，所以在电源电压不变时，通过铜导线的电流会大得多。\n直导线周围的磁场随电流增大而变强，但磁感线的形状不变，仍是以导线为圆心的同心圆。正确的图案应当画出更多、更密的同心圆，也就是 D。\nA、B、C 画的磁感线太少，那是镍铬导线里小电流的情形；C 甚至几乎没有磁场。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 38,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 9 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 29 shows an arrangement of apparatus to observe the magnetic field lines produced when current flows through a nichrome conductor.\n\nWhich magnetic field pattern is correct when nichrome is replaced with copper?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q38_f.webp",
+        "w": 706,
+        "h": 483,
+        "sha256": "8e88d1779cad92db967bb0be31cbddc6fdce8f086c276820bb6b6e32da693455",
+        "alt": {
+          "ms": "Rajah 29: susunan radas untuk memerhati garis medan magnet, dengan bekalan 2 V, bekas serbuk besi dan konduktor nikrom",
+          "en": "Diagram 29: an apparatus set-up to observe magnetic field lines, with a 2 V supply, an iron filing container and a nichrome conductor"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q38_o.webp",
+        "w": 598,
+        "h": 455,
+        "sha256": "df34f9b004057e054f06221dd4c14f473788f02f3dbcc81f8c1d88f87f1755a7",
+        "alt": {
+          "ms": "Empat corak medan magnet A, B, C, D di sekitar wayar: bulatan sepusat mengelilingi wayar dengan arah yang berbeza",
+          "en": "Four magnetic field patterns A, B, C, D around a wire: concentric circles around the wire with different directions"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2017-39",
       "questionNo": 39,
       "questionText": "Rajah 30: Suatu gelung dawai dalam suatu medan magnet, dengan putaran gelung itu.\nKadar putaran gelung bertambah apabila",
@@ -1276,6 +2168,148 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 39,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-40",
+      "questionNo": 40,
+      "questionText": "Rajah 31 menunjukkan susunan radas bagi aruhan elektromagnet.\n\nAntara gabungan berikut, manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ke kanan; P ke Q",
+          "textEn": "To the right; P to Q"
+        },
+        {
+          "label": "B",
+          "text": "Ke bawah; Q ke P",
+          "textEn": "Downward; Q to P"
+        },
+        {
+          "label": "C",
+          "text": "Ke kiri; P ke Q",
+          "textEn": "To the left; P to Q"
+        },
+        {
+          "label": "D",
+          "text": "Ke atas; Q ke P",
+          "textEn": "Upward; Q to P"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Arah arus aruhan ditentukan oleh petua tangan kanan Fleming: jari pertama menunjuk arah medan magnet, ibu jari menunjuk arah gerakan dawai, dan jari kedua menunjuk arah arus aruhan.\nDalam Rajah 31 medan magnet keluar dari kutub N di sebelah kanan dan masuk ke kutub S di sebelah kiri, jadi medan itu menghala ke kiri. Apabila dawai PQ digerakkan ke atas, jari kedua menunjuk keluar dari satah kad, iaitu dari Q ke P, jadi arus mengalir dari Q ke P.\nA dan C memasangkan gerakan mengufuk dengan arus dari P ke Q, sedangkan dawai yang bergerak mengufuk memotong medan dalam arah yang memberi arus bertentangan dengan pasangan itu; B memasangkan gerakan ke bawah dengan arus dari Q ke P, sedangkan gerakan ke bawah membalikkan arah arus itu. Jawapan: D",
+      "explanations": {
+        "ms": "Arah arus aruhan ditentukan oleh petua tangan kanan Fleming: jari pertama menunjuk arah medan magnet, ibu jari menunjuk arah gerakan dawai, dan jari kedua menunjuk arah arus aruhan.\nDalam Rajah 31 medan magnet keluar dari kutub N di sebelah kanan dan masuk ke kutub S di sebelah kiri, jadi medan itu menghala ke kiri. Apabila dawai PQ digerakkan ke atas, jari kedua menunjuk keluar dari satah kad, iaitu dari Q ke P, jadi arus mengalir dari Q ke P.\nA dan C memasangkan gerakan mengufuk dengan arus dari P ke Q, sedangkan dawai yang bergerak mengufuk memotong medan dalam arah yang memberi arus bertentangan dengan pasangan itu; B memasangkan gerakan ke bawah dengan arus dari Q ke P, sedangkan gerakan ke bawah membalikkan arah arus itu. Jawapan: D",
+        "en": "The direction of the induced current is given by Fleming's right-hand rule: the first finger points along the magnetic field, the thumb along the motion of the wire, and the second finger along the induced current.\nIn Diagram 31 the magnetic field leaves the N pole on the right and enters the S pole on the left, so the field points to the left. When the wire PQ is moved upwards the second finger points out of the plane of the card, that is from Q to P, so the current flows from Q to P.\nA and C pair a horizontal motion with a current from P to Q, although a wire moving horizontally cuts the field in the direction that gives the opposite current, and B pairs a downward motion with a current from Q to P, although moving down reverses the current. Answer: D",
+        "zh": "感应电流的方向用弗莱明右手定则判断：食指指磁场方向，拇指指导线运动方向，中指指感应电流方向。\n图 31 中磁场从右侧的 N 极出来、进入左侧的 S 极，所以磁场指向左。导线 PQ 向上运动时，中指指向纸面外，也就是从 Q 指向 P，所以电流由 Q 流向 P。\nA、C 把水平方向运动配成 P 到 Q，但导线水平运动切割磁场所产生的电流方向正好相反；B 把向下运动配成 Q 到 P，而向下运动会把电流方向倒过来。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 40,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 10 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 31 shows an apparatus for electromagnetic induction.\n\nWhich of the following combinations is correct?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q40_f.webp",
+        "w": 709,
+        "h": 362,
+        "sha256": "8d5897d2e4b6488538092ce4737708cc6653454fe15475d340e7e0b43a3c9de6",
+        "alt": {
+          "ms": "Rajah 31: susunan radas aruhan elektromagnet, dengan magnet kekutuban S dan N, dawai PQ dan galvanometer G",
+          "en": "Diagram 31: an electromagnetic induction apparatus, with S and N pole magnets, a wire PQ and a galvanometer G"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-41",
+      "questionNo": 41,
+      "questionText": "Rajah manakah yang menunjukkan transformer injak turun yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Transformer injak turun menurunkan voltan, jadi bilangan lilitan gegelung primer mesti lebih banyak daripada bilangan lilitan gegelung sekunder. Transformer hanya berfungsi apabila gegelung primer disambung kepada bekalan arus ulang-alik, dan beban disambung pada gegelung sekunder.\nRajah A memenuhi ketiga-tiga syarat itu: gegelung primer mempunyai empat lilitan dan disambung kepada bekalan arus ulang-alik, manakala gegelung sekunder hanya dua lilitan dan disambung kepada beban.\nB menyambung bateri pada gegelung sekunder dan beban pada gegelung primer, D menyambung bateri pada gegelung primer, sedangkan arus terus tidak dapat menghasilkan fluks yang berubah untuk aruhan; C menyambung bekalan arus ulang-alik pada gegelung sekunder dan beban pada gegelung primer, iaitu susunan yang terbalik. Jawapan: A",
+      "explanations": {
+        "ms": "Transformer injak turun menurunkan voltan, jadi bilangan lilitan gegelung primer mesti lebih banyak daripada bilangan lilitan gegelung sekunder. Transformer hanya berfungsi apabila gegelung primer disambung kepada bekalan arus ulang-alik, dan beban disambung pada gegelung sekunder.\nRajah A memenuhi ketiga-tiga syarat itu: gegelung primer mempunyai empat lilitan dan disambung kepada bekalan arus ulang-alik, manakala gegelung sekunder hanya dua lilitan dan disambung kepada beban.\nB menyambung bateri pada gegelung sekunder dan beban pada gegelung primer, D menyambung bateri pada gegelung primer, sedangkan arus terus tidak dapat menghasilkan fluks yang berubah untuk aruhan; C menyambung bekalan arus ulang-alik pada gegelung sekunder dan beban pada gegelung primer, iaitu susunan yang terbalik. Jawapan: A",
+        "en": "A step-down transformer lowers the voltage, so the primary coil must have more turns than the secondary coil. A transformer works only when the primary coil is connected to an alternating current supply, and the load is connected to the secondary coil.\nDiagram A meets all three conditions: the primary coil has four turns and is connected to the a.c. supply, while the secondary coil has only two turns and is connected to the load.\nB connects the battery to the secondary coil and the load to the primary, and D connects the battery to the primary, although direct current cannot produce the changing flux needed for induction; C connects the a.c. supply to the secondary and the load to the primary, which is the wrong way round. Answer: A",
+        "zh": "降压变压器要把电压降下来，所以初级线圈的匝数必须多于次级线圈。变压器只有在初级接交流电时才能工作，负载接在次级。\nA 图三条都满足：初级 4 匝接交流电源，次级只有 2 匝并接负载。\nB 把电池接在次级、负载接在初级，D 把电池接在初级，而直流电无法产生变化的磁通、不能感应；C 把交流电源接在次级、负载接在初级，顺序正好颠倒。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 41,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 10 (Kertas 1)"
+      },
+      "questionTextEn": "Which diagram shows the correct step-down transformer?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q41_o.webp",
+        "w": 635,
+        "h": 377,
+        "sha256": "743cc380906be58bcede0e7109f756aa884e566780f76954ef381764be6bf603",
+        "alt": {
+          "ms": "Empat rajah transformer A, B, C, D dengan bilangan lilitan gegelung primer dan sekunder yang berbeza",
+          "en": "Four transformer diagrams A, B, C, D with different numbers of primary and secondary coil turns"
+        }
       }
     },
     {
@@ -1382,6 +2416,239 @@
         "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
         "questionNo": 43,
         "file": "2017 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-44",
+      "questionNo": 44,
+      "questionText": "Rajah 34 menunjukkan satu litar elektrik.\n\nPenyataan manakah yang betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hanya mentol P menyala",
+          "textEn": "Only bulb P lights up"
+        },
+        {
+          "label": "B",
+          "text": "Hanya mentol Q menyala",
+          "textEn": "Only bulb Q lights up"
+        },
+        {
+          "label": "C",
+          "text": "Kedua-dua mentol P dan Q menyala",
+          "textEn": "Both bulbs P and Q light up"
+        },
+        {
+          "label": "D",
+          "text": "Kedua-dua mentol P dan Q tidak menyala",
+          "textEn": "Both bulbs P and Q do not light up"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diod hanya membenarkan arus mengalir dari hujung yang leper ke arah palang, iaitu arah anak panahnya, dan menyekat arus dalam arah yang bertentangan.\nDalam Rajah 34 terminal positif bateri, iaitu garis panjang, berada di sebelah kanan, jadi arus keluar dari terminal itu, turun ke hujung kanan bahagian selari dan mengalir ke kiri melalui kedua-dua cabang. Diod pada cabang P menghala ke kiri, jadi ia mengalirkan arus itu dan mentol P menyala; diod pada cabang Q menghala ke kanan, jadi ia menyekat arus itu dan mentol Q tidak menyala.\nOleh itu hanya mentol P menyala, seperti A; B salah kerana diod pada Q menyekat arus, C salah kerana hanya satu cabang dapat mengalirkan arus, dan D salah kerana cabang P memang membenarkan arus. Jawapan: A",
+      "explanations": {
+        "ms": "Diod hanya membenarkan arus mengalir dari hujung yang leper ke arah palang, iaitu arah anak panahnya, dan menyekat arus dalam arah yang bertentangan.\nDalam Rajah 34 terminal positif bateri, iaitu garis panjang, berada di sebelah kanan, jadi arus keluar dari terminal itu, turun ke hujung kanan bahagian selari dan mengalir ke kiri melalui kedua-dua cabang. Diod pada cabang P menghala ke kiri, jadi ia mengalirkan arus itu dan mentol P menyala; diod pada cabang Q menghala ke kanan, jadi ia menyekat arus itu dan mentol Q tidak menyala.\nOleh itu hanya mentol P menyala, seperti A; B salah kerana diod pada Q menyekat arus, C salah kerana hanya satu cabang dapat mengalirkan arus, dan D salah kerana cabang P memang membenarkan arus. Jawapan: A",
+        "en": "A diode lets current flow only from the flat side towards the bar, that is the direction of its arrow, and blocks current in the opposite direction.\nIn Diagram 34 the positive terminal of the battery, the long line, is on the right, so the current leaves that terminal, goes down the right-hand lead and flows to the left through both branches. The diode in branch P points to the left, so it passes that current and bulb P lights up; the diode in branch Q points to the right, so it blocks the current and bulb Q stays dark.\nOnly bulb P lights up, which is A; B is wrong because the diode in Q blocks the current, C is wrong because only one branch can conduct, and D is wrong because branch P does pass the current. Answer: A",
+        "zh": "二极管只允许电流从平面一侧流向带横线的一侧，也就是箭头方向，反向则截止。\n图 34 中电池的正极，也就是长线，在右边，电流从正极流出，沿右侧导线向下到并联部分的右端，再向左流过两条支路。P 支路的二极管朝左，正好导通，灯泡 P 亮；Q 支路的二极管朝右，被反向截止，灯泡 Q 不亮。\n所以只有 P 亮，就是 A；B 错在 Q 支路被二极管挡住，C 错在只有一条支路能导通，D 错在 P 支路确实能通电流。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 44,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 11 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 34 shows an electric circuit.\n\nWhich statement is correct?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q44_f.webp",
+        "w": 355,
+        "h": 453,
+        "sha256": "a1642b68037de2ded5953a35f8bbea23ccd7abfb419338e383ae566aaacc6697",
+        "alt": {
+          "ms": "Rajah 34: satu litar elektrik dengan dua mentol P dan Q, setiap satu bersiri dengan satu diod, disambung ke bateri",
+          "en": "Diagram 34: an electric circuit with two bulbs P and Q, each in series with a diode, connected to a battery"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-45",
+      "questionNo": 45,
+      "questionText": "Rajah 35 menunjukkan suatu transistor digunakan sebagai penguat arus.\n\nSimbol manakah mewakili X?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diod",
+          "textEn": "Diode"
+        },
+        {
+          "label": "B",
+          "text": "Suis",
+          "textEn": "Switch"
+        },
+        {
+          "label": "C",
+          "text": "Perintang",
+          "textEn": "Resistor"
+        },
+        {
+          "label": "D",
+          "text": "Kapasitor",
+          "textEn": "Capacitor"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam litar penguat arus, isyarat arus ulang-alik daripada mikrofon dihantar ke tapak transistor sambil arus pincang arus terus pada tapak dikekalkan tetap. Komponen yang boleh memisahkan kedua-duanya ialah kapasitor, yang mengalirkan arus ulang-alik tetapi menyekat arus terus.\nSimbol X dalam Rajah 35 ialah kapasitor, jadi isyarat arus ulang-alik daripada mikrofon dapat masuk ke tapak dan arus pincang arus terus daripada perintang tidak terganggu.\nA ialah diod yang hanya membenarkan arus satu arah dan akan memotong separuh isyarat, B ialah suis yang hanya membuka atau menutup litar, dan C ialah perintang yang mengalirkan kedua-dua arus ulang-alik dan arus terus sehingga titik pincang tapak berubah. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam litar penguat arus, isyarat arus ulang-alik daripada mikrofon dihantar ke tapak transistor sambil arus pincang arus terus pada tapak dikekalkan tetap. Komponen yang boleh memisahkan kedua-duanya ialah kapasitor, yang mengalirkan arus ulang-alik tetapi menyekat arus terus.\nSimbol X dalam Rajah 35 ialah kapasitor, jadi isyarat arus ulang-alik daripada mikrofon dapat masuk ke tapak dan arus pincang arus terus daripada perintang tidak terganggu.\nA ialah diod yang hanya membenarkan arus satu arah dan akan memotong separuh isyarat, B ialah suis yang hanya membuka atau menutup litar, dan C ialah perintang yang mengalirkan kedua-dua arus ulang-alik dan arus terus sehingga titik pincang tapak berubah. Jawapan: D",
+        "en": "In a current amplifier the alternating signal from the microphone is fed to the base of the transistor while the direct current bias of the base is kept steady. The component that separates the two is a capacitor, which passes alternating current but blocks direct current.\nSymbol X in Diagram 35 is a capacitor, so the alternating signal from the microphone can reach the base while the direct current bias from the resistors is not disturbed.\nA is a diode, which conducts in one direction only and would cut off half of the signal; B is a switch, which only opens or closes the circuit; C is a resistor, which passes both alternating and direct current so the base bias point would shift. Answer: D",
+        "zh": "在电流放大电路里，麦克风来的交流信号要送入晶体管基极，同时基极的直流偏置电流要保持稳定。能把两者分开的元件是电容器：它通交流、阻直流。\n图 35 中的 X 就是电容器，这样麦克风的交流信号能进入基极，而电阻提供的直流偏置不受影响。\nA 是二极管，只单向导通，会把信号切掉一半；B 是开关，只能通断电路；C 是电阻，交直流都通，基极偏置点会跟着变动。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 45,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 11 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 35 shows a transistor used as a current amplifier.\n\nWhich symbol represents X?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q45_f.webp",
+        "w": 796,
+        "h": 566,
+        "sha256": "5eb454bf3cbdf8391eda0b3afecb15ea0b876765860469f8ea17047de2602268",
+        "alt": {
+          "ms": "Rajah 35: transistor digunakan sebagai penguat arus, dengan perintang 40 kiloohm, 10 kiloohm dan 1 kiloohm, mikrofon, pembesar suara dan bekalan 6 V",
+          "en": "Diagram 35: a transistor used as a current amplifier, with 40 kiloohm, 10 kiloohm and 1 kiloohm resistors, a microphone, a loudspeaker and a 6 V supply"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q45_o.webp",
+        "w": 794,
+        "h": 361,
+        "sha256": "b89dc144dc99d454c3bf16bf2cfd0110fd6cbedefb070052eed0f0db5447c2da",
+        "alt": {
+          "ms": "Empat simbol A, B, C, D: diod, suis, perintang dan kapasitor",
+          "en": "Four symbols A, B, C, D: a diode, a switch, a resistor and a capacitor"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2017-46",
+      "questionNo": 46,
+      "questionText": "Rajah 36 menunjukkan jadual kebenaran bagi suatu get logik.\n\nSimbol get logik manakah yang betul untuk mewakili jadual kebenaran itu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Simbol A",
+          "textEn": "Symbol A"
+        },
+        {
+          "label": "B",
+          "text": "Simbol B",
+          "textEn": "Symbol B"
+        },
+        {
+          "label": "C",
+          "text": "Simbol C",
+          "textEn": "Symbol C"
+        },
+        {
+          "label": "D",
+          "text": "Simbol D",
+          "textEn": "Symbol D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Jadual kebenaran dalam Rajah 36 memberi output 1 bagi 00, 10 dan 01, dan output 0 hanya apabila kedua-dua input X dan Y ialah 1. Itu ialah ciri get TAKDAN, iaitu get DAN yang outputnya disongsangkan.\nSimbol get TAKDAN ialah bentuk DAN dengan bulatan kecil pada output, iaitu simbol A.\nB ialah get DAN yang memberi output 0 untuk 00, C ialah get TAKATAU yang memberi output 1 untuk 00, dan D ialah get ATAU yang memberi output 0 untuk 00; ketiga-tiganya tidak sepadan dengan jadual kebenaran itu. Jawapan: A",
+      "explanations": {
+        "ms": "Jadual kebenaran dalam Rajah 36 memberi output 1 bagi 00, 10 dan 01, dan output 0 hanya apabila kedua-dua input X dan Y ialah 1. Itu ialah ciri get TAKDAN, iaitu get DAN yang outputnya disongsangkan.\nSimbol get TAKDAN ialah bentuk DAN dengan bulatan kecil pada output, iaitu simbol A.\nB ialah get DAN yang memberi output 0 untuk 00, C ialah get TAKATAU yang memberi output 1 untuk 00, dan D ialah get ATAU yang memberi output 0 untuk 00; ketiga-tiganya tidak sepadan dengan jadual kebenaran itu. Jawapan: A",
+        "en": "The truth table in Diagram 36 gives an output of 1 for 00, 10 and 01, and an output of 0 only when both inputs X and Y are 1. That is the NAND gate, an AND gate whose output is inverted.\nThe NAND symbol is the AND shape with a small circle at its output, which is symbol A.\nB is an AND gate that gives 0 for 00, C is a NOR gate that gives 1 for 00, and D is an OR gate that gives 0 for 00, so none of them matches the truth table. Answer: A",
+        "zh": "图 36 的真值表在 00、10、01 时输出 1，只有 X、Y 都为 1 时输出 0，这正是与非门，也就是输出取反的与门。\n与非门的符号是与门形状加输出端一个小圆圈，即符号 A。\nB 是与门，00 时输出 0；C 是或非门，00 时输出 1；D 是或门，00 时输出 0，三者都对不上这张真值表。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2017
+      },
+      "contentYear": 2017,
+      "sourceRef": {
+        "paper": "SPM 2017 Fizik Kertas 1 (4531/1)",
+        "questionNo": 46,
+        "file": "2017 SPM Fizik K1.pdf",
+        "fileEn": "2017 SPM Fizik K1.pdf",
+        "pagesEn": "PDF page 11 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 36 shows a truth table of a logic gate.\n\nWhich logic gate symbol is correct to represent the truth table?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2017/q46_f.webp",
+        "w": 716,
+        "h": 514,
+        "sha256": "5bd9b5fb588e650d931a3fab8ae16e4046f0eafe49439ee10a60abd3f9eec530",
+        "alt": {
+          "ms": "Rajah 36: jadual kebenaran bagi suatu get logik dengan input X dan Y serta output Z",
+          "en": "Diagram 36: the truth table of a logic gate with inputs X and Y and output Z"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2017/q46_o.webp",
+        "w": 762,
+        "h": 350,
+        "sha256": "dacda4e5285a05ddd1aca6831c5072cf6cb707cf0564611ce7014343c150766a",
+        "alt": {
+          "ms": "Empat simbol get logik A, B, C, D dengan input X dan Y serta output Z",
+          "en": "Four logic gate symbols A, B, C, D with inputs X and Y and output Z"
+        }
       }
     },
     {
@@ -1544,32 +2811,15 @@
       }
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.86.0",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    2,
-    3,
-    5,
-    7,
-    10,
     16,
     17,
-    21,
     22,
-    23,
-    24,
-    26,
-    29,
-    32,
-    38,
-    40,
-    41,
-    44,
-    45,
-    46,
     47
   ],
-  "omittedNote": "21 soalan tidak dimasukkan. Q2 (pilihan jawapan berupa gambar alat pengukur), Q7 (graf halaju-masa dengan bahagian A, B, C, D), Q10 (empat graf g melawan m sebagai pilihan), Q23 (empat rajah sinar sebagai pilihan), Q26 (empat rajah sinar kanta sebagai pilihan), Q29 (empat corak gelombang sebagai pilihan), Q32 (anak panah K, L, M, N pada rajah gelombang bunyi), Q38 (empat corak medan magnet sebagai pilihan), Q41 (empat rajah transformer sebagai pilihan), Q45 (empat simbol sebagai pilihan), Q46 (empat simbol get logik sebagai pilihan) dan Q47 (empat struktur atom sebagai pilihan) — jawapannya hanya boleh dibaca daripada gambar. Q3 (angkup vernier) dan Q24 (lintasan sinar dalam dua bongkah kaca) bergantung pada bacaan rajah. Q5 (pita detik) memerlukan perbandingan jarak titik yang tidak dapat ditulis sebagai ayat. Q21 (Rajah 18, arah anak panah proses P, Q, R, S) dan Q40 (arah gerakan dawai PQ melawan arah arus) bergantung pada arah anak panah dalam rajah. Q44 bergantung pada orientasi diod dalam litar. Q16 dan Q17 hanya mencetak tiga pilihan (A, B, C) sedangkan app memerlukan empat, dan Q22 juga hanya mencetak tiga pilihan (Hukum Boyle, Hukum Charles, Hukum Tekanan). / 21 questions are omitted: 12 of them offer pictures, graphs, ray diagrams, field patterns, transformer layouts or symbols as the four options; Q3 and Q24 need a reading of the drawing; Q5 (ticker tape) cannot be expressed as a sentence; Q21 and Q40 depend on printed arrow directions; Q44 depends on the diode orientation in the circuit; Q16, Q17 and Q22 print only three options while this app requires four. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "4 soalan tidak dimasukkan: Q16, Q17 dan Q22 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q47 kerana hanya tiga gambar atom dicetak sebagai pilihan, jadi pilihan keempat tidak ada dalam kertas asal. Q2, Q3, Q5, Q7, Q10, Q21, Q23, Q24, Q26, Q29, Q32, Q38, Q40, Q41, Q44, Q45 dan Q46 kini disertakan bersama rajah asal yang dipotong daripada kertas. / 4 questions are omitted: Q16, Q17 and Q22 because the paper prints only three options (A, B and C) while this app requires four; Q47 because only three atom diagrams are printed as options, so a fourth option does not exist in the original paper. Q2, Q3, Q5, Q7, Q10, Q21, Q23, Q24, Q26, Q29, Q32, Q38, Q40, Q41, Q44, Q45 and Q46 are now included with their original diagrams cropped from the paper. / 本卷剔除 4 题：Q16、Q17、Q22 原卷只印三个选项（A、B、C），而 app 需要四个；Q47 原卷只印三张原子图当选项，第四个选项在卷面上不存在。Q2、Q3、Q5、Q7、Q10、Q21、Q23、Q24、Q26、Q29、Q32、Q38、Q40、Q41、Q44、Q45、Q46 现已连原卷原图收入。题干照抄原卷，不补画、不改写成文字。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -1579,5 +2829,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, \"2017 SPM Fizik K1 Jawapan\" (satu halaman, grid PAPER 1 soalan 1-50) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+  "answerKeySource": "Pustaka Yakin Pelajar, \"2017 SPM Fizik K1 Jawapan\" (satu halaman, grid PAPER 1 soalan 1-50) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet.",
+  "figureCount": 14,
+  "figureAssetCount": 23,
+  "figureNote": "Tujuh belas soalan membawa rajah potongan daripada kertas asal (webp): Q3, Q5, Q7, Q10, Q21, Q23, Q24, Q29, Q32, Q38, Q40, Q44, Q45 dan Q46 membawa figure kerana stem mencetak satu rajah; Q2, Q26 dan Q41 membawa optionsStrip sahaja kerana keempat-empat pilihannya ialah gambar; Q10, Q23, Q29, Q38, Q45 dan Q46 membawa kedua-duanya kerana stem mencetak rajah dan pilihannya juga gambar. Rajah Q26 dicantum daripada dua keratan kerana pilihannya melintasi dua lajur, dan Q38 serta Q40 diambil dengan garis lajur atau teks jiran dipadamkan. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Seventeen items carry crops from the original paper (webp): Q3, Q5, Q7, Q10, Q21, Q23, Q24, Q29, Q32, Q38, Q40, Q44, Q45 and Q46 carry a figure because the stem prints a diagram; Q2, Q26 and Q41 carry an optionsStrip only because all four options are drawings; Q10, Q23, Q29, Q38, Q45 and Q46 carry both because the stem prints a diagram and the options are drawings too. The Q26 strip is stitched from two crops because its options cross a column, and the Q38 and Q40 crops had the column rule or the neighbouring text masked out. Stem and option text stay as the fallback when the image cannot be fetched. / 十七题带原卷裁图（webp）：Q3、Q5、Q7、Q10、Q21、Q23、Q24、Q29、Q32、Q38、Q40、Q44、Q45、Q46 带 figure，因为题干印了图；Q2、Q26、Q41 只带 optionsStrip，因为四个选项都是画的；Q10、Q23、Q29、Q38、Q45、Q46 两者都带。Q26 的选项跨栏，由两段拼接；Q38、Q40 的裁图抹掉了分栏竖线或邻栏文字。题干与选项文字保留为图片取不到时的兜底。"
 }
