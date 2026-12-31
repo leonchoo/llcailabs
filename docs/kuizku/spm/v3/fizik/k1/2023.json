@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2023,
-  "questionCount": 32,
+  "questionCount": 37,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2023-01",
@@ -537,6 +537,80 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2023-13",
+      "questionNo": 13,
+      "questionText": "Rajah 9 menunjukkan sebahagian corak interferens. S₁ dan S₂ adalah dua sumber koheren.\n\nAntara yang berikut, graf manakah yang betul menunjukkan gerakan gelombang dari P ke Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Dalam Rajah 9, P terletak pada titik pertemuan dua garis lembangan, iaitu antinod lembangan — sesaran di P ialah maksimum negatif. Q terletak pada titik persilangan garis puncak dengan garis lembangan, iaitu nod (kedudukan keseimbangan) — sesaran di Q ialah sifar.\nJadi graf sesaran melawan jarak dari P ke Q mesti bermula pada nilai maksimum negatif (lembangan) di P dan berakhir pada sifar (paksi) di Q.\nGraf A dan B bermula pada sesaran sifar di P, iaitu menganggap P sebagai kedudukan keseimbangan — salah. Graf C bermula pada puncak (sesaran maksimum positif) — bertentangan dengan Rajah 9. Hanya graf D bermula pada lembangan di P dan berakhir pada paksi sifar di Q. Jawapan: D",
+      "explanations": {
+        "ms": "Dalam Rajah 9, P terletak pada titik pertemuan dua garis lembangan, iaitu antinod lembangan — sesaran di P ialah maksimum negatif. Q terletak pada titik persilangan garis puncak dengan garis lembangan, iaitu nod (kedudukan keseimbangan) — sesaran di Q ialah sifar.\nJadi graf sesaran melawan jarak dari P ke Q mesti bermula pada nilai maksimum negatif (lembangan) di P dan berakhir pada sifar (paksi) di Q.\nGraf A dan B bermula pada sesaran sifar di P, iaitu menganggap P sebagai kedudukan keseimbangan — salah. Graf C bermula pada puncak (sesaran maksimum positif) — bertentangan dengan Rajah 9. Hanya graf D bermula pada lembangan di P dan berakhir pada paksi sifar di Q. Jawapan: D",
+        "en": "In Diagram 9, P sits where two trough lines meet, i.e. a trough antinode — the displacement at P is a maximum in the negative direction. Q sits where a crest line crosses a trough line, i.e. a node (equilibrium position) — the displacement at Q is zero.\nSo the displacement-distance graph from P to Q must start at a negative maximum (trough) at P and end at zero (the axis) at Q.\nGraphs A and B start at zero displacement at P, which would make P an equilibrium position — wrong. Graph C starts at a crest (positive maximum) — the opposite of Diagram 9. Only graph D starts at a trough at P and ends on the axis at Q. Answer: D",
+        "zh": "Rajah 9 里 P 是两条 lembangan（波谷）线的交点，即波谷的 antinod —— P 处位移是负的最大值；Q 是 puncak 线与 lembangan 线的交点，即 nod（平衡位置）—— Q 处位移为零。\n所以从 P 到 Q 的 sesaran–jarak 图必须从负最大值（波谷）出发，在 Q 处回到零轴。\nA、B 都在 P 处从零出发（把 P 当成平衡位置），错；C 从 puncak（正最大值）出发，与 Rajah 9 相反；只有 D 从 P 处的波谷出发、到 Q 处落在零轴。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 13,
+        "file": "2023 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2023/q13_f.webp",
+        "w": 637,
+        "h": 575,
+        "sha256": "36dced224058898f8ff5c0d28f5efad137f020a576e528a49309925a4d4cccfd",
+        "alt": {
+          "ms": "Corak interferens dua sumber koheren S1 dan S2, dengan titik P di antinod (lembangan) dan titik Q di kedudukan keseimbangan",
+          "en": "Interference pattern of two coherent sources S1 and S2, with point P at an antinode (trough) and point Q at the equilibrium position"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2023/q13_o.webp",
+        "w": 615,
+        "h": 1516,
+        "sha256": "4d2067c0c2305812c732926c06dc4dec98d45c33e611b331219634179524f102",
+        "alt": {
+          "ms": "Empat graf sesaran melawan jarak A, B, C dan D yang menunjukkan gerakan gelombang dari P ke Q",
+          "en": "Four displacement against distance graphs A, B, C and D showing the wave motion from P to Q"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2023-14",
       "questionNo": 14,
       "questionText": "Jadual 1 menunjukkan sebahagian daripada spektrum gelombang elektromagnet.\nJadual 1: Q | Infra merah | Cahaya nampak | R | Sinar-X\nAntara yang berikut, yang manakah betul?",
@@ -640,6 +714,70 @@
         "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
         "questionNo": 15,
         "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-16",
+      "questionNo": 16,
+      "questionText": "Rajah 11 menunjukkan sebutir berlian yang bersinar apabila terkena cahaya. Sudut genting bagi berlian ialah 25°.\n\nAntara A, B, C, dan D, yang manakah menunjukkan laluan sinar yang betul selepas sinar tuju melalui titik P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Laluan A"
+        },
+        {
+          "label": "B",
+          "text": "Laluan B"
+        },
+        {
+          "label": "C",
+          "text": "Laluan C"
+        },
+        {
+          "label": "D",
+          "text": "Laluan D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Sinar tuju masuk ke dalam berlian, sampai ke permukaan dalam di titik P, dan sudut tuju i diukur dari garis normal N. Sudut genting berlian hanya 25°, manakala sudut i di P jauh lebih besar daripada 25°.\nKerana i > c, sinar tidak boleh keluar ke udara: pantulan dalam penuh berlaku dan sinar dipantulkan semula ke dalam berlian dengan sudut pantulan sama dengan sudut tuju. Sifat inilah yang membuat berlian bersinar.\nJadi laluan yang betul ialah C, iaitu sinar dipantulkan ke dalam badan berlian. A meneruskan sinar keluar tanpa pembiasan, B membias keluar melalui sisi itu (tidak mungkin kerana i > c), dan D berpatah ke arah sisi atas dengan sudut pantulan yang tidak sama dengan sudut tuju. Jawapan: C",
+      "explanations": {
+        "ms": "Sinar tuju masuk ke dalam berlian, sampai ke permukaan dalam di titik P, dan sudut tuju i diukur dari garis normal N. Sudut genting berlian hanya 25°, manakala sudut i di P jauh lebih besar daripada 25°.\nKerana i > c, sinar tidak boleh keluar ke udara: pantulan dalam penuh berlaku dan sinar dipantulkan semula ke dalam berlian dengan sudut pantulan sama dengan sudut tuju. Sifat inilah yang membuat berlian bersinar.\nJadi laluan yang betul ialah C, iaitu sinar dipantulkan ke dalam badan berlian. A meneruskan sinar keluar tanpa pembiasan, B membias keluar melalui sisi itu (tidak mungkin kerana i > c), dan D berpatah ke arah sisi atas dengan sudut pantulan yang tidak sama dengan sudut tuju. Jawapan: C",
+        "en": "The incident ray enters the diamond, reaches the inner surface at point P, and the angle of incidence i is measured from the normal N. The critical angle of diamond is only 25°, while the angle i at P is far larger than 25°.\nBecause i > c the ray cannot leave into the air: total internal reflection occurs and the ray is reflected back into the diamond at an angle of reflection equal to the angle of incidence. This is what makes a diamond sparkle.\nThe correct path is therefore C, the ray reflected back into the body of the diamond. A carries the ray straight out without refraction, B refracts out through that facet (impossible because i > c), and D bends up towards the upper facet at an angle of reflection that is not equal to the angle of incidence. Answer: C",
+        "zh": "入射光线在钻石内部走到 P 点，入射角 i 从法线 N 量起。钻石的 sudut genting 只有 25°，而 P 点的 i 远大于 25°。\n因为 i > c，光线不可能折射出空气 —— 发生全内反射（pantulan dalam penuh），反射角等于入射角，光线被反射回钻石内部，这正是钻石会闪的原因。\n所以正确路径是 C（反射回钻石体内）。A 让光线不偏折直接穿出；B 从那一面折射出去（i > c 时不可能）；D 折向上方那一面，但反射角与入射角不相等。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 16,
+        "file": "2023 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2023/q16_f.webp",
+        "w": 547,
+        "h": 651,
+        "sha256": "f86088f103492ceb161062930e4ee382299f386f5e30a6127dbdeea1bb4e3667",
+        "alt": {
+          "ms": "Sebuah berlian dengan sinar tuju melalui titik P serta laluan sinar A, B, C dan D",
+          "en": "A diamond with an incident ray passing through point P and ray paths A, B, C and D"
+        }
       }
     },
     {
@@ -852,6 +990,144 @@
         "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
         "questionNo": 20,
         "file": "2023 SPM Fizik K1.pdf"
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-21",
+      "questionNo": 21,
+      "questionText": "Rajah 14.1 menunjukkan sebuah troli diletakkan di hadapan spring yang dimampatkan. Rajah 14.2 menunjukkan troli tersebut selepas spring dilepaskan dan terhenti seketika di hujung landasan.\n\nGraf manakah yang menunjukkan hubungan antara halaju, v troli dengan masa gerakan troli, t tersebut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Troli mula dari keadaan pegun, jadi pada t = 0 halaju v = 0. Semasa ditolak oleh spring troli memecut dan halajunya bertambah dari sifar ke satu nilai maksimum. Selepas meninggalkan spring, troli menaiki landasan condong sehingga berhenti seketika di hujung landasan, iaitu halajunya berkurang sehingga menjadi sifar.\nJadi graf v melawan t mesti bermula pada v = 0, naik ke satu puncak, kemudian turun semula ke sifar — itulah graf B.\nGraf A bermula dan berakhir dengan halaju tinggi (troli tidak mula dari pegun dan tidak berhenti), graf C bermula dengan halaju tetap yang tinggi (seolah-olah troli sudah bergerak sebelum spring dilepaskan) dan graf D berakhir dengan halaju tetap (troli tidak berhenti di hujung landasan). Jawapan: B",
+      "explanations": {
+        "ms": "Troli mula dari keadaan pegun, jadi pada t = 0 halaju v = 0. Semasa ditolak oleh spring troli memecut dan halajunya bertambah dari sifar ke satu nilai maksimum. Selepas meninggalkan spring, troli menaiki landasan condong sehingga berhenti seketika di hujung landasan, iaitu halajunya berkurang sehingga menjadi sifar.\nJadi graf v melawan t mesti bermula pada v = 0, naik ke satu puncak, kemudian turun semula ke sifar — itulah graf B.\nGraf A bermula dan berakhir dengan halaju tinggi (troli tidak mula dari pegun dan tidak berhenti), graf C bermula dengan halaju tetap yang tinggi (seolah-olah troli sudah bergerak sebelum spring dilepaskan) dan graf D berakhir dengan halaju tetap (troli tidak berhenti di hujung landasan). Jawapan: B",
+        "en": "The trolley starts from rest, so at t = 0 the velocity v = 0. While the spring pushes it the trolley accelerates and its velocity increases from zero to a maximum. After leaving the spring the trolley climbs the inclined track until it stops momentarily at the end of the track, so its velocity decreases back to zero.\nThe v-t graph must therefore start at v = 0, rise to a peak, then fall back to zero — graph B.\nGraph A starts and ends at a high velocity (the trolley neither starts from rest nor stops), graph C starts at a high constant velocity (as if the trolley was already moving before the spring was released), and graph D ends at a constant velocity (the trolley never stops at the end of the track). Answer: B",
+        "zh": "troli 从静止开始，所以 t = 0 时 v = 0；被 spring 推动时加速，速度由零升到最大；离开 spring 后沿斜坡上行直到在 landasan 末端「terhenti seketika」，速度再降到零。\n所以 v–t 图必须从 v = 0 出发、升到一个峰值、再降回零 —— 即 Graf B。\nA 首尾都是高速度（既不是从静止开始，也没有停下）；C 一开始就是一段高的恒定速度（好像 spring 还没放开 troli 就已经在跑）；D 最后停在恒定速度（没有在末端停下）。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 21,
+        "file": "2023 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2023/q21_f.webp",
+        "w": 673,
+        "h": 558,
+        "sha256": "c3efded7882880d48d1a7fdde20b3fde59e1e1b1b13e3ebbf850599a967cd942",
+        "alt": {
+          "ms": "Rajah 14.1 menunjukkan troli di hadapan spring termampat di atas landasan; Rajah 14.2 menunjukkan troli itu menaiki landasan selepas spring dilepaskan",
+          "en": "Diagram 14.1 shows a trolley in front of a compressed spring on a track; Diagram 14.2 shows the trolley climbing the track after the spring is released"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2023/q21_o.webp",
+        "w": 363,
+        "h": 1225,
+        "sha256": "02eb4d40f4b2ac2fcec1d5998339c4fa1e045d9df7e758222886045294bec1ec",
+        "alt": {
+          "ms": "Empat graf halaju melawan masa A, B, C dan D bagi gerakan troli di atas landasan condong",
+          "en": "Four velocity against time graphs A, B, C and D for the motion of a trolley on an inclined track"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2023-23",
+      "questionNo": 23,
+      "questionText": "Rajah 16 menunjukkan sistem bekalan air dari sebuah menara air ke tangki air rumah.\n\nBerapakah tekanan yang bertindak ke atas permukaan air di Q?\n\n[Ketumpatan air = 1 000 kg m⁻³]",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.7 × 10⁵ Pa"
+        },
+        {
+          "label": "B",
+          "text": "3.3 × 10⁵ Pa"
+        },
+        {
+          "label": "C",
+          "text": "4.9 × 10⁵ Pa"
+        },
+        {
+          "label": "D",
+          "text": "6.7 × 10⁵ Pa"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Tekanan yang bertindak pada permukaan air di Q ialah tekanan hidrostatik akibat perbezaan ketinggian antara permukaan air di menara air dengan permukaan air di Q, iaitu h = 50 m (bukan 17 m, kerana 17 m hanya ketinggian struktur menara dari aras tanah).\nP = hρg = 50 m × 1 000 kg m⁻³ × 9.81 m s⁻² = 490 500 Pa ≈ 4.9 × 10⁵ Pa.\nPenghurai lain: 1.7 × 10⁵ Pa menggunakan 17 m sahaja, 3.3 × 10⁵ Pa menggunakan 50 m − 17 m = 33 m, dan 6.7 × 10⁵ Pa menggunakan 50 m + 17 m = 67 m. Jawapan: C",
+      "explanations": {
+        "ms": "Tekanan yang bertindak pada permukaan air di Q ialah tekanan hidrostatik akibat perbezaan ketinggian antara permukaan air di menara air dengan permukaan air di Q, iaitu h = 50 m (bukan 17 m, kerana 17 m hanya ketinggian struktur menara dari aras tanah).\nP = hρg = 50 m × 1 000 kg m⁻³ × 9.81 m s⁻² = 490 500 Pa ≈ 4.9 × 10⁵ Pa.\nPenghurai lain: 1.7 × 10⁵ Pa menggunakan 17 m sahaja, 3.3 × 10⁵ Pa menggunakan 50 m − 17 m = 33 m, dan 6.7 × 10⁵ Pa menggunakan 50 m + 17 m = 67 m. Jawapan: C",
+        "en": "The pressure on the water surface at Q is the hydrostatic pressure due to the height difference between the water surface in the tower and the water surface at Q, i.e. h = 50 m (not 17 m — the 17 m is only the height of the tower structure above ground level).\nP = hρg = 50 m × 1 000 kg m⁻³ × 9.81 m s⁻² = 490 500 Pa ≈ 4.9 × 10⁵ Pa.\nThe distractors: 1.7 × 10⁵ Pa uses 17 m alone, 3.3 × 10⁵ Pa uses 50 m − 17 m = 33 m, and 6.7 × 10⁵ Pa uses 50 m + 17 m = 67 m. Answer: C",
+        "zh": "Q 处水面受到的压强，来自水塔水面与 Q 水面的高度差，h = 50 m（不是 17 m，17 m 只是塔身结构离地的高度）。\nP = hρg = 50 × 1 000 × 9.81 = 490 500 Pa ≈ 4.9 × 10⁵ Pa。\n其余三项：1.7 × 10⁵ 只用 17 m；3.3 × 10⁵ 用 50 − 17 = 33 m；6.7 × 10⁵ 用 50 + 17 = 67 m。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 23,
+        "file": "2023 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2023/q23_f.webp",
+        "w": 617,
+        "h": 525,
+        "sha256": "a3356042949bc251b569f80b6cc1e05cbcb2805e2bb964e228737119e9db6817",
+        "alt": {
+          "ms": "Sistem bekalan air dari menara air ke tangki air rumah, dengan ketinggian 50 m dan 17 m serta tangki Q",
+          "en": "Water supply system from a water tower to a house water tank, with heights 50 m and 17 m and tank Q"
+        }
       }
     },
     {
@@ -1279,6 +1555,70 @@
       }
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2023-32",
+      "questionNo": 32,
+      "questionText": "Rajah 23 menunjukkan empat jenis komponen elektronik.\n\nAntara yang berikut, komponen manakah yang boleh digunakan sebagai penguat arus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P dan Q"
+        },
+        {
+          "label": "B",
+          "text": "Q dan R"
+        },
+        {
+          "label": "C",
+          "text": "R dan S"
+        },
+        {
+          "label": "D",
+          "text": "P dan S"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Penguat arus dibina daripada transistor. Transistor mempunyai tiga terminal (tapak, pengumpul dan pengeluar) dan boleh mengawal arus yang besar dengan arus tapak yang kecil — itulah sebabnya ia digunakan sebagai penguat.\nDalam Rajah 23, P dan Q ialah transistor: kedua-duanya mempunyai tiga kaki. R dan S hanya mempunyai dua kaki — R ialah diod pemancar cahaya dan S ialah komponen dua terminal yang lain — jadi kedua-duanya tidak boleh menggiatkan arus.\nMaka pasangan yang betul ialah P dan Q. Jawapan: A",
+      "explanations": {
+        "ms": "Penguat arus dibina daripada transistor. Transistor mempunyai tiga terminal (tapak, pengumpul dan pengeluar) dan boleh mengawal arus yang besar dengan arus tapak yang kecil — itulah sebabnya ia digunakan sebagai penguat.\nDalam Rajah 23, P dan Q ialah transistor: kedua-duanya mempunyai tiga kaki. R dan S hanya mempunyai dua kaki — R ialah diod pemancar cahaya dan S ialah komponen dua terminal yang lain — jadi kedua-duanya tidak boleh menggiatkan arus.\nMaka pasangan yang betul ialah P dan Q. Jawapan: A",
+        "en": "A current amplifier is built from a transistor. A transistor has three terminals (base, collector and emitter) and can control a large current with a small base current — that is why it is used as an amplifier.\nIn Diagram 23, P and Q are transistors: both have three leads. R and S have only two leads each — R is a light emitting diode and S is a two-terminal component — so neither can amplify current.\nThe correct pair is therefore P and Q. Answer: A",
+        "zh": "电流放大器是用 transistor（晶体管）做的。晶体管有三个引脚（tapak 基极、pengumpul 集电极、pengeluar 发射极），能用很小的基极电流控制很大的电流，所以可以当 penguat arus。\nRajah 23 里 P 和 Q 都是晶体管（各有三只脚）；R 和 S 都只有两只脚（R 是 LED，S 也是两端元件），不能放大电流。\n所以正确组合是 P dan Q。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 1,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2023
+      },
+      "contentYear": 2023,
+      "sourceRef": {
+        "paper": "SPM 2023 Fizik Kertas 1 (4531/1)",
+        "questionNo": 32,
+        "file": "2023 SPM Fizik K1.pdf"
+      },
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2023/q32_o.webp",
+        "w": 605,
+        "h": 308,
+        "sha256": "4acdf04006bbf50b240470407e1a06e40ef2a16580ebeab0333bbf3aaf4b3e15",
+        "alt": {
+          "ms": "Empat jenis komponen elektronik P, Q, R dan S",
+          "en": "Four types of electronic components P, Q, R and S"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2023-33",
       "questionNo": 33,
       "questionText": "Rajah 24.1 dan Rajah 24.2 menunjukkan struktur sebuah transistor dan simbolnya.\nRajah 24.1: Struktur transistor tiga lapisan n-p-n; X ialah terminal di bahagian atas, Y ialah terminal di bahagian tengah, Z ialah terminal di bahagian bawah\nRajah 24.2: Simbol transistor dengan anak panah menghala keluar pada terminal Z\nAntara yang berikut, manakah yang betul bagi X, Y dan Z?",
@@ -1703,19 +2043,14 @@
       }
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.81.0",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     5,
     8,
-    13,
-    16,
-    21,
-    22,
-    23,
-    32
+    22
   ],
-  "omittedNote": "8 soalan tidak dimasukkan: Q5, Q8 dan Q22 hanya mencetak tiga pilihan jawapan (A, B, C) manakala aplikasi ini memerlukan empat; Q13 dan Q21 menggunakan graf sebagai pilihan jawapan; Q32 menggunakan gambar komponen elektronik sebagai pilihan jawapan; Q16 memerlukan kedudukan sinar dalam Rajah 11; Q23 memerlukan bacaan ketinggian dalam Rajah 16. / 8 questions are omitted: 5, 8 and 22 print only three options (A, B, C) while this app requires four; 13 and 21 offer graphs as the options; 32 offers pictures of electronic components as the options; 16 depends on the position of the ray in Diagram 11; 23 depends on reading the heights in Diagram 16. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "3 soalan masih tidak dimasukkan: Q5, Q8 dan Q22 kerana kertas hanya mencetak tiga pilihan jawapan (A, B, C) manakala aplikasi ini memerlukan empat. Lima soalan bergambar yang dahulunya ditolak (Q13, Q16, Q21, Q23, Q32) kini disertakan dengan rajah asal. / 3 questions remain omitted: Q5, Q8 and Q22 print only three options (A, B, C) while this app needs four. The five figure items previously dropped (Q13, Q16, Q21, Q23, Q32) are now included with their original diagrams. / 仍排除 3 题：Q5、Q8、Q22 原卷只印 A、B、C 三个选项，本 App 需要四个。原先被剔除的 5 道图题（Q13、Q16、Q21、Q23、Q32）现已连原图收入。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -1725,5 +2060,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Fizik (soalan+jawapan), section SPM 2023 Kertas 1 (J28–J40) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+  "answerKeySource": "Pustaka Yakin Pelajar, SPM 2018-2024 Fizik (soalan+jawapan), section SPM 2023 Kertas 1 (J28–J40) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet.",
+  "figureCount": 5,
+  "figureAssetCount": 7,
+  "figureNote": "Lima soalan membawa rajah potongan daripada kertas asal (webp). Q13 membawa `figure` (Rajah 9, corak interferens) dan `optionsStrip` (empat graf sesaran melawan jarak); Q21 membawa `figure` (Rajah 14.1 dan 14.2) dan `optionsStrip` (empat graf halaju melawan masa); Q16, Q23 dan Q32 membawa `figure` sahaja kerana pilihannya dicetak sebagai teks (laluan sinar A–D, nilai tekanan, pasangan komponen). Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Five items carry crops from the original paper (webp). Q13 carries a `figure` (Rajah 9, the interference pattern) and an `optionsStrip` (four displacement against distance graphs); Q21 carries a `figure` (Rajah 14.1 and 14.2) and an `optionsStrip` (four velocity-time graphs); Q16, Q23 and Q32 carry a `figure` only because their options are printed as text (ray paths A–D, pressure values, component pairs). Stem and option text stay as the fallback when the image cannot be fetched. / 五题带原卷裁图（webp）。Q13 带 `figure`（Rajah 9 干涉图）与 `optionsStrip`（四张位移-距离图）；Q21 带 `figure`（Rajah 14.1/14.2）与 `optionsStrip`（四张速度-时间图）；Q16、Q23、Q32 只带 `figure`，因为选项是印刷文字（光路 A–D、压强数值、元件组合）。题干与选项文字保留为图片取不到时的兜底。"
 }

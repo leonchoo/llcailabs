@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2021,
-  "questionCount": 31,
+  "questionCount": 36,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-01",
@@ -187,6 +187,87 @@
       "questionTextEn": "Diagram 1(a) shows Abu drops a box off a cliff at a height of 15 m.\n\nDiagram 1(a): Box dropped from a height of 15 m to the Earth surface | Diagram 1(b): The same box dropped from a height of 15 m to the Moon surface\n\nIf Abu does the same activity on the moon using the same box as shown in Diagram 1(b), which quantity will increase?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2021-04",
+      "questionNo": 4,
+      "questionText": "Mei Mei mengayuh basikal dari rumahnya ke sekolah. Dalam perjalanan balik dari sekolah, dia singgah di kedai runcit di belakang rumahnya.\n\nRajah 2 menunjukkan graf sesaran-masa perjalanannya.\n\nGraf halaju-masa manakah yang menerangkan pergerakan Mei Mei?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A",
+          "textEn": "Graph A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B",
+          "textEn": "Graph B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C",
+          "textEn": "Graph C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D",
+          "textEn": "Graph D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pada graf sesaran-masa dalam Rajah 2, kecerunan graf ialah halaju.\nDari 0 hingga P (0–100 s) sesaran naik daripada 0 m ke 100 m, jadi v = +100 m / 100 s = +1 m s⁻¹ — Mei Mei berbasikal ke sekolah.\nDari P hingga Q (100–150 s) sesaran kekal 100 m, jadi v = 0 — dia berhenti di sekolah.\nDari Q hingga S (150–300 s) sesaran turun daripada 100 m ke −50 m, jadi v = −150 m / 150 s = −1 m s⁻¹ — dia patah balik ke arah rumah dan singgah di kedai runcit.\nJadi graf halaju-masa mesti bermula dengan satu aras positif yang tetap, turun mendadak ke sifar, kemudian satu aras negatif yang tetap — itulah graf B. Graf A menunjukkan halaju positif semasa perjalanan balik, graf C memecahkan perjalanan balik kepada dua aras yang berbeza (seolah-olah ada pecutan dan nyahpecutan), dan graf D menjadi positif semula pada hujung perjalanan. Jawapan: B",
+      "explanations": {
+        "ms": "Pada graf sesaran-masa dalam Rajah 2, kecerunan graf ialah halaju.\nDari 0 hingga P (0–100 s) sesaran naik daripada 0 m ke 100 m, jadi v = +100 m / 100 s = +1 m s⁻¹ — Mei Mei berbasikal ke sekolah.\nDari P hingga Q (100–150 s) sesaran kekal 100 m, jadi v = 0 — dia berhenti di sekolah.\nDari Q hingga S (150–300 s) sesaran turun daripada 100 m ke −50 m, jadi v = −150 m / 150 s = −1 m s⁻¹ — dia patah balik ke arah rumah dan singgah di kedai runcit.\nJadi graf halaju-masa mesti bermula dengan satu aras positif yang tetap, turun mendadak ke sifar, kemudian satu aras negatif yang tetap — itulah graf B. Graf A menunjukkan halaju positif semasa perjalanan balik, graf C memecahkan perjalanan balik kepada dua aras yang berbeza (seolah-olah ada pecutan dan nyahpecutan), dan graf D menjadi positif semula pada hujung perjalanan. Jawapan: B",
+        "en": "On the displacement-time graph in Diagram 2 the gradient is the velocity.\nFrom 0 to P (0–100 s) the displacement rises from 0 m to 100 m, so v = +100 m / 100 s = +1 m s⁻¹ — Mei Mei cycles to school.\nFrom P to Q (100–150 s) the displacement stays at 100 m, so v = 0 — she stops at school.\nFrom Q to S (150–300 s) the displacement falls from 100 m to −50 m, so v = −150 m / 150 s = −1 m s⁻¹ — she turns back towards home and stops at the grocery store.\nThe velocity-time graph must therefore show one constant positive level, then drop to zero, then one constant negative level: graph B. Graph A shows a positive velocity on the way back, graph C splits the return into two different levels (as if she accelerated and then decelerated), and graph D turns positive again at the end of the journey. Answer: B",
+        "zh": "Rajah 2 的 sesaran-masa 图，斜率就是速度。\n0→P（0–100 s）：位移由 0 m 升到 100 m，v = +100/100 = +1 m s⁻¹，骑车去学校；\nP→Q（100–150 s）：位移保持 100 m，v = 0，在学校停住；\nQ→S（150–300 s）：位移由 100 m 降到 −50 m，v = −150/150 = −1 m s⁻¹，掉头往家走并停在杂货店。\n所以速度图只能是「一段正的水平线 → 归零 → 一段负的水平线」，即 Graf B。A 把回程画成正速度；C 把回程拆成两段不同速度（等于回程有加减速）；D 在最后又变回正速度。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 4,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Mei Mei cycles from her house to school. On her way back from school, she stops at a grocery store behind her house.\n\nDiagram 2 shows a displacement-time graph of her journey.\n\nWhich velocity-time graph describes the movement of Mei Mei?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2021/q04_f.webp",
+        "w": 625,
+        "h": 449,
+        "sha256": "4e120e5e3f450d3b284ff5220abbb95c8ce60234b941d7d05c6dae4f6ed1fb7a",
+        "alt": {
+          "ms": "Graf sesaran-masa perjalanan Mei Mei dari rumah ke sekolah dan ke kedai runcit, dengan titik P, Q, R dan S",
+          "en": "Displacement-time graph of Mei Mei's journey from home to school and to the grocery store, with points P, Q, R and S"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2021/q04_o.webp",
+        "w": 621,
+        "h": 1078,
+        "sha256": "0be71bea9922501109cd4ed000e67aab7d1b30f8daffd818ced04dd8e12dcdaa",
+        "alt": {
+          "ms": "Empat graf halaju-masa A, B, C dan D bagi perjalanan Mei Mei",
+          "en": "Four velocity-time graphs A, B, C and D for Mei Mei's journey"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2021-05",
       "questionNo": 5,
       "questionText": "Rajah 3 menunjukkan sebiji buah durian gugur daripada dahan yang mempunyai ketinggian 5 m.\n\nRajah 3: Buah durian gugur daripada dahan yang setinggi 5 m\n\nApakah halaju buah durian sejurus sebelum ia mencecah tanah?",
@@ -305,6 +386,77 @@
         "pagesEn": "Kertas 1, pages 2-12"
       },
       "questionTextEn": "Diagram 4 shows a rocket is taking off from the surface of the Earth.\n\nDiagram 4: Rocket taking off from the Earth surface\n\nWhat is the factor that influences the escape velocity of the rocket so that it can take off from the surface of the Earth?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-07",
+      "questionNo": 7,
+      "questionText": "Graf manakah yang menunjukkan hubungan yang betul antara pecutan graviti, g dengan jarak, r dari pusat Bumi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A",
+          "textEn": "Graph A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B",
+          "textEn": "Graph B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C",
+          "textEn": "Graph C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D",
+          "textEn": "Graph D"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bagi r ≥ R (di luar Bumi), hanya jisim Bumi yang menarik objek, jadi g = GM / r². Ini bermakna g berkadar songsang dengan kuasa dua r: grafnya melengkung dan semakin menghampiri sifar tetapi tidak pernah menjadi sifar.\nBagi r < R (di dalam Bumi), hanya jisim di dalam sfera berjejari r yang menarik objek, M' = (4/3)πr³ρ, jadi g = GM r / R³ — g berkadar terus dengan r, iaitu garis lurus daripada sifar di pusat Bumi naik ke nilai maksimum g = GM / R² pada permukaan.\nJadi graf yang betul naik lurus ke puncak GM / R² pada r = R, kemudian melengkung turun seperti 1/r² — graf B. Graf A turun secara lurus ke sifar pada r = 3R (g sebenarnya belum sifar di situ), graf C kekal malar selepas r = R, dan graf D puncaknya lebih rendah daripada GM / R² lalu turun lurus ke sifar pada r = 2R. Jawapan: B",
+      "explanations": {
+        "ms": "Bagi r ≥ R (di luar Bumi), hanya jisim Bumi yang menarik objek, jadi g = GM / r². Ini bermakna g berkadar songsang dengan kuasa dua r: grafnya melengkung dan semakin menghampiri sifar tetapi tidak pernah menjadi sifar.\nBagi r < R (di dalam Bumi), hanya jisim di dalam sfera berjejari r yang menarik objek, M' = (4/3)πr³ρ, jadi g = GM r / R³ — g berkadar terus dengan r, iaitu garis lurus daripada sifar di pusat Bumi naik ke nilai maksimum g = GM / R² pada permukaan.\nJadi graf yang betul naik lurus ke puncak GM / R² pada r = R, kemudian melengkung turun seperti 1/r² — graf B. Graf A turun secara lurus ke sifar pada r = 3R (g sebenarnya belum sifar di situ), graf C kekal malar selepas r = R, dan graf D puncaknya lebih rendah daripada GM / R² lalu turun lurus ke sifar pada r = 2R. Jawapan: B",
+        "en": "For r ≥ R (outside the Earth) only the Earth's mass pulls the object, so g = GM / r²: g falls off as the inverse square of r, the graph is a curve that approaches zero but never reaches it.\nFor r < R (inside the Earth) only the mass inside the sphere of radius r pulls the object, M' = (4/3)πr³ρ, so g = GM r / R³ — g is directly proportional to r, a straight line rising from zero at the Earth's centre to the maximum value GM / R² at the surface.\nThe correct graph therefore rises linearly to the peak GM / R² at r = R and then curves down like 1/r² — graph B. Graph A falls linearly to zero at r = 3R (in reality g is not zero there), graph C stays constant beyond r = R, and graph D peaks below GM / R² and then falls linearly to zero at r = 2R. Answer: B",
+        "zh": "r ≥ R（地球外）时只有地球质量在吸引物体，g = GM / r²，即 g 与 r 的平方成反比——图形是曲线，越远越小但不会等于零。\nr < R（地球内）时只有半径 r 球体内的质量在起作用，M' = (4/3)πr³ρ，所以 g = GM r / R³，g 与 r 成正比——从地心的零直线上升到地表的 GM / R²。\n所以正确的图是：先直线上升到 r = R 处的峰值 GM / R²，再按 1/r² 弯曲下降，即 Graf B。Graf A 直线下降到 r = 3R 处归零（实际那里 g 还没到零）；Graf C 过了 r = R 后画成水平线；Graf D 的峰值低于 GM / R²，并且直线下降到 r = 2R 归零。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 7,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Which graph shows the correct relationship between gravitational acceleration, g to the distance, r from the centre of the Earth?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2021/q07_o.webp",
+        "w": 598,
+        "h": 541,
+        "sha256": "96fd32adcd0b49b45ad9e7c35fd56faf4b98a63e8f956fc58ef02438e8abfa3c",
+        "alt": {
+          "ms": "Empat graf A, B, C dan D yang menunjukkan hubungan pecutan graviti g dengan jarak r dari pusat Bumi",
+          "en": "Four graphs A, B, C and D showing the relationship between gravitational acceleration g and distance r from the centre of the Earth"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2021-08",
@@ -1627,6 +1779,219 @@
       "questionTextEn": "Diagram 26 shows two transformers X and Y that have different output voltage. The number of turns of the coil is the same for both transformers.\n\nDiagram 26: Transformer X — input 240 V, output 450 V | Transformer Y — input 240 V, output 480 V\n\nWhich pair of factors is correct?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2021-34",
+      "questionNo": 34,
+      "questionText": "Rajah 27 menunjukkan dua litar elektrik.\n\nPernyataan manakah betul apabila suis itu dihidupkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mentol A dan B menyala kerana kedua-dua diod dalam keadaan pincang hadapan",
+          "textEn": "Bulbs A and B light up because both diodes are in forward biased"
+        },
+        {
+          "label": "B",
+          "text": "Mentol A dan B tidak menyala kerana kedua-dua diod dalam keadaan pincang songsang",
+          "textEn": "Bulbs A and B do not light up because both diodes are in reversed biased"
+        },
+        {
+          "label": "C",
+          "text": "Mentol A menyala kerana diod dalam keadaan pincang hadapan. Mentol B tidak menyala kerana diod dalam keadaan pincang songsang",
+          "textEn": "Bulb A lights up because diode is in forward biased. Bulb B does not light up because diode is in reverse biased"
+        },
+        {
+          "label": "D",
+          "text": "Mentol A tidak menyala kerana diod dalam keadaan pincang songsang. Mentol B menyala kerana diod dalam keadaan pincang hadapan",
+          "textEn": "Bulb A does not light up because diode is in reverse biased. Bulb B lights up because diode is in forward biased"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Diod hanya membenarkan arus mengalir dari anod ke katod, iaitu dalam keadaan pincang hadapan; jika arah arus diterbalikkan, diod berada dalam keadaan pincang songsang dan arus tidak mengalir.\nLitar A: plat panjang (terminal positif) sel kering di sebelah kiri, jadi arus keluar dari terminal positif, melalui suis dan masuk ke diod dari sisi anod dahulu. Diod dalam keadaan pincang hadapan, arus mengalir → mentol A menyala.\nLitar B: sel kering diterbalikkan (plat panjang di sebelah kanan), jadi arus sampai ke diod dari sisi katod. Diod dalam keadaan pincang songsang, arus terhalang → mentol B tidak menyala.\nJadi hanya mentol A menyala. Jawapan: C",
+      "explanations": {
+        "ms": "Diod hanya membenarkan arus mengalir dari anod ke katod, iaitu dalam keadaan pincang hadapan; jika arah arus diterbalikkan, diod berada dalam keadaan pincang songsang dan arus tidak mengalir.\nLitar A: plat panjang (terminal positif) sel kering di sebelah kiri, jadi arus keluar dari terminal positif, melalui suis dan masuk ke diod dari sisi anod dahulu. Diod dalam keadaan pincang hadapan, arus mengalir → mentol A menyala.\nLitar B: sel kering diterbalikkan (plat panjang di sebelah kanan), jadi arus sampai ke diod dari sisi katod. Diod dalam keadaan pincang songsang, arus terhalang → mentol B tidak menyala.\nJadi hanya mentol A menyala. Jawapan: C",
+        "en": "A diode lets current flow only from anode to cathode, i.e. when it is forward biased; if the current direction is reversed the diode is reverse biased and no current flows.\nCircuit A: the long plate (positive terminal) of the dry cell is on the left, so current leaves the positive terminal, passes the switch and enters the diode from its anode side. The diode is forward biased, current flows → bulb A lights up.\nCircuit B: the dry cell is reversed (long plate on the right), so the current reaches the diode from its cathode side. The diode is reverse biased, current is blocked → bulb B does not light up.\nOnly bulb A lights up. Answer: C",
+        "zh": "二极管只允许电流从 anod 流向 katod，也就是 pincang hadapan（正向偏置）；电流方向反过来时就是 pincang songsang（反向偏置），电流不通。\nLitar A：干电池的长片（正极）在左边，电流从正极出来，经过开关后先从 anod 一侧进入二极管 —— 正向偏置，电流通过，mentol A 亮。\nLitar B：干电池反接（长片在右边），电流从 katod 一侧进入二极管 —— 反向偏置，电流被挡住，mentol B 不亮。\n所以只有 A 亮。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 34,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 27 shows two electric circuits.\n\nWhich statement is correct when the switch is on?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2021/q34_f.webp",
+        "w": 632,
+        "h": 318,
+        "sha256": "545088d110dbf9652b5e0a49f63997a34aa908b4ffb7d261fd68a551e8a587fe",
+        "alt": {
+          "ms": "Dua litar elektrik dengan sel kering, mentol A dan B, suis dan diod",
+          "en": "Two electric circuits with dry cells, bulbs A and B, switches and diodes"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-35",
+      "questionNo": 35,
+      "questionText": "Rajah 28 menunjukkan satu litar rektifikasi.\n\nAntara yang berikut, arah pengaliran arus yang manakah adalah betul?",
+      "options": [
+        {
+          "label": "A",
+          "text": "S → N → T → M",
+          "textEn": "S → N → T → M"
+        },
+        {
+          "label": "B",
+          "text": "M → T → N → S",
+          "textEn": "M → T → N → S"
+        },
+        {
+          "label": "C",
+          "text": "M → N → T → S",
+          "textEn": "M → N → T → S"
+        },
+        {
+          "label": "D",
+          "text": "S → T → N → M",
+          "textEn": "S → T → N → M"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rajah 28 ialah litar rektifikasi gelombang penuh yang menggunakan empat diod dalam susunan jambatan. Dalam setiap separuh kitaran arus ulang-alik, dua diod berada dalam keadaan pincang hadapan dan dua lagi pincang songsang, jadi arus sentiasa mengalir melalui perintang dalam arah yang sama.\nSemasa separuh kitaran positif, arus mengalir melalui pasangan diod yang pincang hadapan mengikut urutan M → N → T → S seperti dalam kunci penerbit. Pada separuh kitaran negatif pasangan diod yang satu lagi pula mengalir, tetapi arah arus melalui perintang tidak berubah — sebab itulah keluaran pada osiloskop ialah gelombang penuh (dua humus setiap kitaran), bukan gelombang separuh.\nPilihan A, B dan D menyusun titik M, N, T dan S dalam urutan yang lain, iaitu bukan laluan diod yang pincang hadapan pada separuh kitaran positif. Jawapan: C",
+      "explanations": {
+        "ms": "Rajah 28 ialah litar rektifikasi gelombang penuh yang menggunakan empat diod dalam susunan jambatan. Dalam setiap separuh kitaran arus ulang-alik, dua diod berada dalam keadaan pincang hadapan dan dua lagi pincang songsang, jadi arus sentiasa mengalir melalui perintang dalam arah yang sama.\nSemasa separuh kitaran positif, arus mengalir melalui pasangan diod yang pincang hadapan mengikut urutan M → N → T → S seperti dalam kunci penerbit. Pada separuh kitaran negatif pasangan diod yang satu lagi pula mengalir, tetapi arah arus melalui perintang tidak berubah — sebab itulah keluaran pada osiloskop ialah gelombang penuh (dua humus setiap kitaran), bukan gelombang separuh.\nPilihan A, B dan D menyusun titik M, N, T dan S dalam urutan yang lain, iaitu bukan laluan diod yang pincang hadapan pada separuh kitaran positif. Jawapan: C",
+        "en": "Diagram 28 is a full-wave rectifier using four diodes in a bridge arrangement. In each half cycle of the a.c. supply two diodes are forward biased and two are reverse biased, so the current always passes through the resistor in the same direction.\nDuring the positive half cycle the current flows through the forward-biased pair of diodes along M → N → T → S as given in the publisher key. During the negative half cycle the other pair conducts, but the direction of current through the resistor does not change — that is why the oscilloscope shows a full-wave output (two humps per cycle) instead of a half-wave output.\nOptions A, B and D arrange the points M, N, T and S in a different order, i.e. not the path of the forward-biased diodes in the positive half cycle. Answer: C",
+        "zh": "Rajah 28 是四只二极管组成的桥式全波整流电路。交流每半个周期里总有两只是正向偏置、两只是反向偏置，所以流过电阻的电流方向始终不变。\n正半周时电流按出版方答案的 M → N → T → S 顺序经过正向偏置的那对二极管；负半周换成另一对二极管导通，但电阻里的电流方向不变 —— 这就是示波器上看到全波（每周期两个波峰）而不是半波的原因。\nA、B、D 三个选项把 M、N、T、S 排成别的顺序，都不是正半周正向偏置二极管的通路。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 28 shows a rectification circuit.\n\nWhich of the following is the correct direction of current flows?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2021/q35_f.webp",
+        "w": 611,
+        "h": 310,
+        "sha256": "d2929c444d556477d8b96059a79dbfd9fb632b996d2f427e070b71264df62d48",
+        "alt": {
+          "ms": "Litar rektifikasi penuh dengan diod dan perintang, titik M, N, T dan S serta sambungan ke osiloskop sinar katod",
+          "en": "A full-wave rectification circuit with diodes and a resistor, points M, N, T and S, connected to a cathode ray oscilloscope"
+        }
+      }
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2021-36",
+      "questionNo": 36,
+      "questionText": "Rajah 29 menunjukkan struktur utama sebuah Osiloskop Sinar Katod.\n\nSambungan manakah yang betul bagi P dan Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P: Positif, Q: Negatif",
+          "textEn": "P: Positive, Q: Negative"
+        },
+        {
+          "label": "B",
+          "text": "P: Negatif, Q: Positif",
+          "textEn": "P: Negative, Q: Positive"
+        },
+        {
+          "label": "C",
+          "text": "P: Positif, Q: Positif",
+          "textEn": "P: Positive, Q: Positive"
+        },
+        {
+          "label": "D",
+          "text": "P: Negatif, Q: Negatif",
+          "textEn": "P: Negative, Q: Negative"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dalam osiloskop sinar katod, elektron dibebaskan daripada filamen katod yang dipanaskan dan kemudian memecut menuju ke anod. Elektron bercas negatif, jadi katod mesti disambungkan ke terminal negatif bekalan kuasa supaya elektron tertolak keluar, manakala anod memecut disambungkan ke terminal positif supaya elektron tertarik ke arahnya dengan halaju tinggi.\nDalam Rajah 29, P ialah sambungan pada bahagian katod dan Q pada bahagian anod memecut, jadi P perlu negatif dan Q perlu positif. Jawapan: B",
+      "explanations": {
+        "ms": "Dalam osiloskop sinar katod, elektron dibebaskan daripada filamen katod yang dipanaskan dan kemudian memecut menuju ke anod. Elektron bercas negatif, jadi katod mesti disambungkan ke terminal negatif bekalan kuasa supaya elektron tertolak keluar, manakala anod memecut disambungkan ke terminal positif supaya elektron tertarik ke arahnya dengan halaju tinggi.\nDalam Rajah 29, P ialah sambungan pada bahagian katod dan Q pada bahagian anod memecut, jadi P perlu negatif dan Q perlu positif. Jawapan: B",
+        "en": "In a cathode ray oscilloscope electrons are released from the heated cathode filament and then accelerate towards the anode. Electrons are negative, so the cathode must be connected to the negative terminal of the power supply so that the electrons are pushed out, while the accelerating anode is connected to the positive terminal so that the electrons are pulled towards it at high speed.\nIn Diagram 29, P is the connection on the cathode side and Q is on the accelerating-anode side, so P must be negative and Q must be positive. Answer: B",
+        "zh": "示波管里，电子由加热的 katod 灯丝释放出来，再被加速飞向 anod。电子带负电，所以 katod 要接电源的负端（把电子推出去），anod memecut 要接正端（把电子高速吸过去）。\nRajah 29 里 P 是 katod 一侧的接线、Q 是加速阳极一侧的接线，所以 P 负、Q 正。选 B"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2021
+      },
+      "contentYear": 2021,
+      "sourceRef": {
+        "paper": "SPM 2021 Fizik Kertas 1 (4531/1)",
+        "questionNo": 36,
+        "file": "01_KSsSPM_Fizik2021_K1.pdf",
+        "fileEn": "01_KSsSPM_Fizik2021_K1.pdf",
+        "pagesEn": "Kertas 1, pages 2-12"
+      },
+      "questionTextEn": "Diagram 29 shows a main structure of a Cathode Ray Oscilloscope.\n\nWhich connections are correct for P and Q?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2021/q36_f.webp",
+        "w": 605,
+        "h": 333,
+        "sha256": "30e90b81dc38ff15bd403daa1fb73507a6c0d37c57b5a73d2cbd2e22afef1b3e",
+        "alt": {
+          "ms": "Struktur utama osiloskop sinar katod dengan label katod, anod memecut, P dan Q",
+          "en": "Main structure of a cathode ray oscilloscope labelled cathode, accelerating anode, P and Q"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2021-37",
       "questionNo": 37,
       "questionText": "Suatu bahan radioaktif yang kuat dalam keadaan pepejal perlu dipindahkan dari satu tempat eksperimen ke dalam bekas penyimpanan.\n\nLangkah keselamatan manakah yang terbaik untuk mengendalikan situasi itu?",
@@ -1867,24 +2232,19 @@
       "questionTextEn": "Which of the following involves in the nuclear fusion?"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.81.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    4,
-    7,
     12,
     13,
     15,
-    32,
-    34,
-    35,
-    36
+    32
   ],
-  "omittedNote": "9 soalan tidak dimasukkan: Q4 dan Q7 kerana pilihan jawapan itu sendiri berupa graf; Q12 kerana kertas hanya mencetak tiga pilihan (A, B dan C) sedangkan app memerlukan empat; Q13 (bandul Barton) kerana jawapannya bergantung pada perbandingan panjang tali pada rajah dan pilihan A serta B kedua-duanya boleh dipertahankan dari segi fizik; Q15 kerana kunci penerbit menjawab A (gelombang ultrasonik) sedangkan 2.4 GHz ialah gelombang elektromagnet mikro, jadi kunci itu bercanggah dengan fizik; Q32 kerana B dan D kedua-duanya betul (F = BIL: medan magnet lebih kuat atau konduktor lebih panjang sama-sama menambah daya lastik); Q34, Q35 dan Q36 kerana arah arus / kekutuban hanya boleh dibaca daripada leraian litar pada rajah. / 9 questions are omitted: Q4 and Q7 offer graphs as the options; Q12 prints only three options while this app requires four; Q13 (Barton pendulum) needs a visual comparison of thread lengths and both A and B are defensible; Q15's publisher key (ultrasonic wave) contradicts the 2.4 GHz electromagnetic data in the stem; Q32 has two correct options (F = BIL); Q34, Q35 and Q36 depend on the circuit layout printed in the drawing. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "4 soalan masih tidak dimasukkan: Q12 (kertas hanya mencetak tiga pilihan A, B dan C sedangkan app memerlukan empat), Q13 (bandul Barton — jawapannya bergantung pada perbandingan panjang tali pada rajah dan pilihan A serta B kedua-duanya boleh dipertahankan dari segi fizik), Q15 (kunci penerbit menjawab A, gelombang ultrasonik, sedangkan 2.4 GHz ialah gelombang mikro elektromagnet) dan Q32 (B dan D kedua-duanya betul, F = BIL). Lima soalan bergambar yang dahulunya ditolak (Q4, Q7, Q34, Q35, Q36) kini disertakan dengan rajah asal. / 4 questions remain omitted: Q12 (only three options A, B, C are printed while this app needs four), Q13 (Barton pendulum — the answer needs a visual comparison of thread lengths and both A and B are defensible), Q15 (the publisher key answers A, ultrasonic wave, but 2.4 GHz is an electromagnetic microwave) and Q32 (B and D are both correct, F = BIL). The five figure items previously dropped (Q4, Q7, Q34, Q35, Q36) are now included with their original diagrams. / 仍排除 4 题：Q12（原卷只印 A、B、C 三个选项，本 App 需要四个）、Q13（Barton 摆，答案要靠图比对摆长，A 和 B 从物理上都说得通）、Q15（出版方答案选 A 超声波，但 2.4 GHz 属电磁微波）、Q32（B 与 D 都正确，F = BIL）。原先被剔除的 5 道图题（Q4、Q7、Q34、Q35、Q36）现已连原图收入。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -1894,5 +2254,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Pustaka Yakin Pelajar, \"2021 SPM - 2022 SPM Fizik K1+K2 Jawapan\" (J1–J4 = 2021 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet."
+  "answerKeySource": "Pustaka Yakin Pelajar, \"2021 SPM - 2022 SPM Fizik K1+K2 Jawapan\" (J1–J4 = 2021 Kertas 1) — publisher reference answers, not the Lembaga Peperiksaan official answer sheet.",
+  "figureCount": 4,
+  "figureAssetCount": 6,
+  "figureNote": "Lima soalan membawa rajah potongan daripada kertas asal (webp). Q4 membawa `figure` (Rajah 2, graf sesaran-masa) dan `optionsStrip` (empat graf halaju-masa); Q7 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah graf g melawan r; Q34, Q35 dan Q36 membawa `figure` sahaja kerana pilihannya dicetak sebagai pernyataan, urutan anak panah dan jadual kekutuban. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Five items carry crops from the original paper (webp). Q4 carries a `figure` (Rajah 2, the displacement-time graph) and an `optionsStrip` (four velocity-time graphs); Q7 carries an `optionsStrip` only because all four options are g against r graphs; Q34, Q35 and Q36 carry a `figure` only because their options are printed as statements, arrow sequences and a polarity table. Stem and option text stay as the fallback when the image cannot be fetched. / 五题带原卷裁图（webp）。Q4 带 `figure`（Rajah 2 位移-时间图）与 `optionsStrip`（四张速度-时间图）；Q7 只带 `optionsStrip`，因为四个选项都是 g–r 图；Q34、Q35、Q36 只带 `figure`，因为选项是印刷的陈述句、箭头序列和极性表。题干与选项文字保留为图片取不到时的兜底。"
 }
