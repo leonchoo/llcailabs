@@ -4,7 +4,7 @@
   "subjectCode": "fizik",
   "paperCode": "k1",
   "year": 2019,
-  "questionCount": 44,
+  "questionCount": 49,
   "questions": [
     {
       "canonicalQuestionId": "spm-fizik-k1-2019-01",
@@ -1627,6 +1627,77 @@
       "questionTextEn": "Diagram 21 shows a motion graph of an oscillating spring with a load.\n\nDiagram 21: displacement against time graph of the oscillating spring with a load; A marks the first peak, B the horizontal distance between two peaks, C the first trough and D the second peak.\n\nWhich of A, B, C or D is an amplitude?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2019-28",
+      "questionNo": 28,
+      "questionText": "Antara rajah berikut, yang manakah betul untuk menunjukkan pantulan gelombang air?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Gelombang air merambat ke kanan (anak panah mendatar) dan mengenai penghalang yang condong, jadi sudut pantulan sama dengan sudut tuju: gelombang pantulan merambat ke atas (anak panah menegak) dan muka gelombangnya mendatar. Pantulan tidak mengubah panjang gelombang, jadi jarak antara muka gelombang pantulan mesti sama dengan jarak antara muka gelombang datang, dan setiap muka gelombang mesti kekal berserenjang dengan arah perambatannya serta bertemu penghalang pada kedudukan yang berterusan dengan muka gelombang datang.\nRajah C memenuhi semua syarat itu: muka gelombang datang menegak, muka gelombang pantulan mendatar dengan jarak yang sama, kedua-duanya bersambung pada penghalang, dan arah pantulan dilukis ke atas.\nRajah D salah kerana muka gelombang pantulannya senget dan tidak berserenjang dengan arah perambatan; Rajah A dan Rajah B pula tidak memadankan kedudukan dan jarak muka gelombang pantulan dengan muka gelombang datang, jadi corak itu tidak mungkin terhasil daripada pantulan gelombang tersebut. Jawapan: C",
+      "explanations": {
+        "ms": "Gelombang air merambat ke kanan (anak panah mendatar) dan mengenai penghalang yang condong, jadi sudut pantulan sama dengan sudut tuju: gelombang pantulan merambat ke atas (anak panah menegak) dan muka gelombangnya mendatar. Pantulan tidak mengubah panjang gelombang, jadi jarak antara muka gelombang pantulan mesti sama dengan jarak antara muka gelombang datang, dan setiap muka gelombang mesti kekal berserenjang dengan arah perambatannya serta bertemu penghalang pada kedudukan yang berterusan dengan muka gelombang datang.\nRajah C memenuhi semua syarat itu: muka gelombang datang menegak, muka gelombang pantulan mendatar dengan jarak yang sama, kedua-duanya bersambung pada penghalang, dan arah pantulan dilukis ke atas.\nRajah D salah kerana muka gelombang pantulannya senget dan tidak berserenjang dengan arah perambatan; Rajah A dan Rajah B pula tidak memadankan kedudukan dan jarak muka gelombang pantulan dengan muka gelombang datang, jadi corak itu tidak mungkin terhasil daripada pantulan gelombang tersebut. Jawapan: C",
+        "en": "The water waves travel to the right (horizontal arrow) and meet a slanted barrier, so the angle of reflection equals the angle of incidence: the reflected waves travel upwards (vertical arrow) and their wavefronts are horizontal. Reflection does not change the wavelength, so the spacing of the reflected wavefronts must be the same as the spacing of the incident wavefronts, and every wavefront must stay perpendicular to its own direction of travel and meet the barrier where the incident wavefronts meet it.\nDiagram C satisfies all of these conditions: vertical incident wavefronts, horizontal reflected wavefronts with the same spacing, the two sets joined at the barrier, and the reflected direction drawn upwards.\nDiagram D is wrong because its reflected wavefronts are slanted and not perpendicular to the direction of travel; diagrams A and B do not match the position and spacing of the reflected wavefronts to the incident ones, so that pattern cannot come from a reflection of these waves. Answer: C",
+        "zh": "水波向右传播（水平箭头），斜着撞上屏障，所以反射角等于入射角：反射波朝上传播（竖直箭头），它的波面是水平的。反射不会改变波长，所以反射波面的间距必须与入射波面的间距相同；每一条波面还要与自己的传播方向垂直，并且在屏障处与入射波面连续地接上。\nC 图符合这些条件：入射波面竖直、反射波面水平且间距相同，两组波面在屏障处接上，反射方向画成朝上。\nD 图的反射波面是斜的，不垂直于传播方向，所以错；A、B 图的反射波面在位置和间距上都与入射波面对不上，那种图样不可能由这列波的反射产生。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Fizik Kertas 1 (4531/1)",
+        "questionNo": 28,
+        "file": "SPM - PHYSICS 2019.pdf",
+        "fileEn": "SPM - PHYSICS 2019.pdf",
+        "pagesEn": "PDF page 28 (Kertas 1)"
+      },
+      "questionTextEn": "Which of the following diagrams is correct to show the reflection of water waves?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2019/q28_o.webp",
+        "w": 1080,
+        "h": 1498,
+        "sha256": "639889dc522e22880ec231c832805ef65f65a7a0c8984be89cd05064e7e726fd",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan pantulan gelombang air pada satu penghalang serong; anak panah menunjukkan arah perambatan gelombang",
+          "en": "Four diagrams A, B, C, D show water waves reflecting from a slanted barrier; the arrows show the direction of wave travel"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2019-29",
       "questionNo": 29,
       "questionText": "Kuantiti manakah tidak berubah apabila gelombang bunyi dibiaskan?",
@@ -1927,6 +1998,77 @@
       "questionTextEn": "Diagram 25 shows an electric circuit. When switch S is closed, the reading of ammeter is 50 mA.\n\nDiagram 25: a 12 V dc cell, an ammeter, switch S, a variable resistor and one bulb are connected in series.\n\nWhat is the quantity of charge flows through the bulb in 10 s?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2019-35",
+      "questionNo": 35,
+      "questionText": "Graf yang manakah menerangkan Hukum Ohm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graf A",
+          "textEn": "Graph A"
+        },
+        {
+          "label": "B",
+          "text": "Graf B",
+          "textEn": "Graph B"
+        },
+        {
+          "label": "C",
+          "text": "Graf C",
+          "textEn": "Graph C"
+        },
+        {
+          "label": "D",
+          "text": "Graf D",
+          "textEn": "Graph D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hukum Ohm menyatakan bahawa bagi satu konduktor pada suhu tetap, arus I berkadar terus dengan beza keupayaan V, iaitu nisbah V/I adalah malar. Graf V melawan I mesti garis lurus melalui asalan, dan kecerunannya ialah rintangan R konduktor itu.\nGraf C ialah garis lurus melalui asalan dengan kecerunan positif, jadi V berkadar terus dengan I dan R = V/I malar — inilah satu-satunya graf yang menerangkan Hukum Ohm.\nGraf A mendatar, iaitu V tidak berubah walaupun I bertambah, jadi R = V/I mengecil dan bukan tetap; Graf B menurun, iaitu V mengecil apabila I bertambah (kecerunan negatif), yang tidak mungkin bagi satu konduktor; Graf D melengkung ke atas, iaitu R bertambah apabila I bertambah, iaitu ciri konduktor bukan ohmik seperti filamen mentol. Jawapan: C",
+      "explanations": {
+        "ms": "Hukum Ohm menyatakan bahawa bagi satu konduktor pada suhu tetap, arus I berkadar terus dengan beza keupayaan V, iaitu nisbah V/I adalah malar. Graf V melawan I mesti garis lurus melalui asalan, dan kecerunannya ialah rintangan R konduktor itu.\nGraf C ialah garis lurus melalui asalan dengan kecerunan positif, jadi V berkadar terus dengan I dan R = V/I malar — inilah satu-satunya graf yang menerangkan Hukum Ohm.\nGraf A mendatar, iaitu V tidak berubah walaupun I bertambah, jadi R = V/I mengecil dan bukan tetap; Graf B menurun, iaitu V mengecil apabila I bertambah (kecerunan negatif), yang tidak mungkin bagi satu konduktor; Graf D melengkung ke atas, iaitu R bertambah apabila I bertambah, iaitu ciri konduktor bukan ohmik seperti filamen mentol. Jawapan: C",
+        "en": "Ohm's Law states that for a conductor at constant temperature the current I is directly proportional to the potential difference V, that is the ratio V/I is constant. The V against I graph must therefore be a straight line through the origin, and its gradient is the resistance R of the conductor.\nGraph C is a straight line through the origin with a positive gradient, so V is directly proportional to I and R = V/I is constant — the only graph that explains Ohm's Law.\nGraph A is horizontal, so V does not change while I increases and R = V/I falls instead of staying constant; graph B falls, so V decreases as I increases (a negative gradient), which cannot happen for a conductor; graph D curves upwards, so R increases as I increases, the behaviour of a non-ohmic conductor such as a bulb filament. Answer: C",
+        "zh": "欧姆定律说：对温度固定的导体，电流 I 与电压 V 成正比，也就是 V/I 是一个常数。所以 V 对 I 的图象必须是一条过原点的直线，斜率就是该导体的电阻 R。\nC 图是过原点、斜率为正的直线，V 与 I 成正比、R = V/I 恒定，是唯一能表达欧姆定律的图象。\nA 图是水平线，I 增大而 V 不变，R = V/I 越来越小、不是常数；B 图向下斜，I 增大而 V 减小（斜率为负），导体不可能这样；D 图向上弯曲，I 增大时 R 越来越大，那是灯丝这类非欧姆导体的特征。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 2,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Fizik Kertas 1 (4531/1)",
+        "questionNo": 35,
+        "file": "SPM - PHYSICS 2019.pdf",
+        "fileEn": "SPM - PHYSICS 2019.pdf",
+        "pagesEn": "PDF page 34 (Kertas 1)"
+      },
+      "questionTextEn": "Which graph explains Ohm's Law?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2019/q35_o.webp",
+        "w": 1080,
+        "h": 1409,
+        "sha256": "48ee00ee2b6e03e6fbcc4d6177de8a3ddb60323b46695ec9e29b68a61d33db50",
+        "alt": {
+          "ms": "Empat graf A, B, C, D bagi V melawan I dengan bentuk berbeza: garis mengufuk, garis menurun, garis lurus melalui asalan dan lengkung menaik",
+          "en": "Four graphs A, B, C, D of V against I with different shapes: a horizontal line, a falling line, a straight line through the origin and a rising curve"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2019-36",
       "questionNo": 36,
       "questionText": "Rajah 26 menunjukkan satu litar elektrik.\n\nRajah 26: sel 12 V disambung secara bersiri dengan ammeter dan dua perintang 4 Ω dan 2 Ω yang disambung selari, dengan suis pada cabang 2 Ω.\n\nBerapakah bacaan ammeter apabila suis dihidupkan?",
@@ -1987,6 +2129,77 @@
       "questionTextEn": "Diagram 26 shows an electric circuit.\n\nDiagram 26: a 12 V cell is connected in series with an ammeter and two resistors of 4 Ω and 2 Ω connected in parallel, with a switch on the 2 Ω branch.\n\nWhat is the ammeter reading when the switch is 'ON'?"
     },
     {
+      "canonicalQuestionId": "spm-fizik-k1-2019-37",
+      "questionNo": 37,
+      "questionText": "Litar yang manakah digunakan untuk menentukan daya gerak elektrik, (d.g.e) satu sel kering?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Litar A",
+          "textEn": "Circuit A"
+        },
+        {
+          "label": "B",
+          "text": "Litar B",
+          "textEn": "Circuit B"
+        },
+        {
+          "label": "C",
+          "text": "Litar C",
+          "textEn": "Circuit C"
+        },
+        {
+          "label": "D",
+          "text": "Litar D",
+          "textEn": "Circuit D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Daya gerak elektrik (d.g.e) ialah beza keupayaan merentasi sel ketika tiada arus mengalir, jadi sel kering mesti disambung kepada voltmeter sahaja. Rintangan voltmeter sangat tinggi, arus dalam litar hampir sifar, maka bacaan voltmeter hampir sama dengan d.g.e sel itu.\nLitar C menunjukkan sel kering dalam satu gelung tertutup dengan voltmeter sahaja, jadi arus hampir tiada dan voltmeter membaca d.g.e. — inilah litar yang betul.\nLitar A meletakkan ammeter dan voltmeter bersiri dalam gelung yang sama, jadi voltmeter tidak mengukur merentasi sel dan bacaannya tidak sah; Litar B hanya mempunyai ammeter, jadi ia mengukur arus dan bukan d.g.e, dan arus yang besar menyebabkan beza keupayaan terminal lebih kecil daripada d.g.e (V = E − Ir); Litar D meletakkan voltmeter selari dengan cabang sel dan ammeter, jadi voltmeter membaca beza keupayaan terminal semasa arus mengalir, bukan d.g.e. Jawapan: C",
+      "explanations": {
+        "ms": "Daya gerak elektrik (d.g.e) ialah beza keupayaan merentasi sel ketika tiada arus mengalir, jadi sel kering mesti disambung kepada voltmeter sahaja. Rintangan voltmeter sangat tinggi, arus dalam litar hampir sifar, maka bacaan voltmeter hampir sama dengan d.g.e sel itu.\nLitar C menunjukkan sel kering dalam satu gelung tertutup dengan voltmeter sahaja, jadi arus hampir tiada dan voltmeter membaca d.g.e. — inilah litar yang betul.\nLitar A meletakkan ammeter dan voltmeter bersiri dalam gelung yang sama, jadi voltmeter tidak mengukur merentasi sel dan bacaannya tidak sah; Litar B hanya mempunyai ammeter, jadi ia mengukur arus dan bukan d.g.e, dan arus yang besar menyebabkan beza keupayaan terminal lebih kecil daripada d.g.e (V = E − Ir); Litar D meletakkan voltmeter selari dengan cabang sel dan ammeter, jadi voltmeter membaca beza keupayaan terminal semasa arus mengalir, bukan d.g.e. Jawapan: C",
+        "en": "The electromotive force (e.m.f.) is the potential difference across the cell when no current flows, so the dry cell must be connected to a voltmeter only. A voltmeter has a very high resistance, the current in the circuit is almost zero, and the voltmeter reading is therefore almost equal to the e.m.f. of the cell.\nCircuit C shows the dry cell in a closed loop with the voltmeter only, so almost no current flows and the voltmeter reads the e.m.f. — this is the correct circuit.\nCircuit A puts the ammeter and the voltmeter in series in the same loop, so the voltmeter is not measuring across the cell and its reading is meaningless; circuit B has an ammeter only, so it measures current and not e.m.f., and the large current makes the terminal potential difference smaller than the e.m.f. (V = E − Ir); circuit D puts the voltmeter in parallel with the cell-and-ammeter branch, so the voltmeter reads the terminal potential difference while current flows, not the e.m.f. Answer: C",
+        "zh": "电动势（d.g.e）是不通电时电池两端的电压，所以干电池只能单独接一个电压表：电压表电阻很大，电路里几乎没有电流，读数就接近电动势。\nC 图把干电池和电压表单独连成一个闭合回路，几乎没有电流，电压表读到的就是电动势，是正确接法。\nA 图把电流表和电压表一起串在同一个回路里，电压表并不是量电池两端，读数没有意义；B 图只有电流表，量的是电流而不是电动势，而且电流大会让端电压明显低于电动势（V = E − Ir）；D 图电压表与「电池＋电流表」这条支路并联，量的是通电时的端电压，不是电动势。选 C"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Fizik Kertas 1 (4531/1)",
+        "questionNo": 37,
+        "file": "SPM - PHYSICS 2019.pdf",
+        "fileEn": "SPM - PHYSICS 2019.pdf",
+        "pagesEn": "PDF page 36 (Kertas 1)"
+      },
+      "questionTextEn": "Which circuit is used to determine the electromotive force, (e.m.f) of a dry cell?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2019/q37_o.webp",
+        "w": 1080,
+        "h": 1323,
+        "sha256": "29c72fcdc2f1a4136073ca5293a9bc639d32b28244b82f427cb3d14e30b78d05",
+        "alt": {
+          "ms": "Empat gambar rajah litar A, B, C, D menunjukkan susunan ammeter dan voltmeter yang berbeza pada satu sel kering",
+          "en": "Four circuit diagrams A, B, C, D show different arrangements of an ammeter and a voltmeter with a dry cell"
+        }
+      }
+    },
+    {
       "canonicalQuestionId": "spm-fizik-k1-2019-38",
       "questionNo": 38,
       "questionText": "Rajah 27 menunjukkan sebuah mentol di mana filamennya dibuat daripada dawai tungsten.\n\nRajah 27: gambar mentol dengan filamen dawai tungsten yang bergulung.\n\nFungsi dawai tungsten bergulung adalah untuk",
@@ -2045,6 +2258,77 @@
         "pagesEn": "PDF pages 1-12 (Kertas 1)"
       },
       "questionTextEn": "Diagram 27 shows a light bulb which the filament is made of tungsten wire.\n\nDiagram 27: a picture of the bulb with a coiled tungsten wire filament.\n\nThe function of coiled tungsten wire is to"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2019-39",
+      "questionNo": 39,
+      "questionText": "Rajah yang manakah betul menunjukkan arah medan magnet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Arus keluar dari terminal positif sel kering (garis panjang pada simbol sel) dan mengalir di sepanjang wayar atas, kemudian turun melalui konduktor menegak yang menembusi satah mendatar itu. Di satah tersebut arus menuju ke bawah, iaitu masuk ke dalam satah apabila dilihat dari atas.\nMengikut petua genggaman tangan kanan, medan magnet mengelilingi konduktor itu mengikut arah jam apabila dilihat dari atas, jadi pada kedudukan kompas (di sebelah kanan konduktor) medan magnet adalah tangen kepada bulatan medan, iaitu berserenjang dengan garis yang menyambungkan kompas dengan konduktor, dan menghala ke sisi yang lebih dekat dengan pemerhati. Jarum kompas menunjuk ke arah medan itu, dan hanya Rajah A melukis jarum pada paksi tangen tersebut dengan hujungnya menghala ke sisi itu.\nRajah C melukis jarum menghala terus ke kanan, iaitu mengikut garis dari konduktor ke kompas (arah jejari), sedangkan medan magnet konduktor lurus tidak pernah menghala keluar dari wayar; Rajah B melukis jarum pada paksi yang tidak tangen; Rajah D melukis jarum menghala ke arah konduktor, juga arah jejari tetapi bertentangan. Jawapan: A",
+      "explanations": {
+        "ms": "Arus keluar dari terminal positif sel kering (garis panjang pada simbol sel) dan mengalir di sepanjang wayar atas, kemudian turun melalui konduktor menegak yang menembusi satah mendatar itu. Di satah tersebut arus menuju ke bawah, iaitu masuk ke dalam satah apabila dilihat dari atas.\nMengikut petua genggaman tangan kanan, medan magnet mengelilingi konduktor itu mengikut arah jam apabila dilihat dari atas, jadi pada kedudukan kompas (di sebelah kanan konduktor) medan magnet adalah tangen kepada bulatan medan, iaitu berserenjang dengan garis yang menyambungkan kompas dengan konduktor, dan menghala ke sisi yang lebih dekat dengan pemerhati. Jarum kompas menunjuk ke arah medan itu, dan hanya Rajah A melukis jarum pada paksi tangen tersebut dengan hujungnya menghala ke sisi itu.\nRajah C melukis jarum menghala terus ke kanan, iaitu mengikut garis dari konduktor ke kompas (arah jejari), sedangkan medan magnet konduktor lurus tidak pernah menghala keluar dari wayar; Rajah B melukis jarum pada paksi yang tidak tangen; Rajah D melukis jarum menghala ke arah konduktor, juga arah jejari tetapi bertentangan. Jawapan: A",
+        "en": "The current leaves the positive terminal of the dry cell (the long line of the cell symbol), flows along the top wire and then downwards through the vertical conductor that pierces the horizontal plane. At that plane the current points downwards, that is into the plane when viewed from above.\nBy the right-hand grip rule the magnetic field circles that conductor clockwise as seen from above, so at the position of the compass (to the right of the conductor) the field is tangent to the field circle: it is perpendicular to the line joining the compass to the conductor and points towards the side nearer the observer. The compass needle points along the field, and only diagram A draws the needle on that tangent axis with its end pointing to that side.\nDiagram C draws the needle pointing straight to the right, that is along the line from the conductor to the compass (radial direction), while the field of a straight conductor never points away from the wire; diagram B draws the needle on an axis that is not tangent; diagram D draws the needle pointing at the conductor, again a radial direction but reversed. Answer: A",
+        "zh": "电流从干电池的正极（电池符号里那条长线）流出，沿上方导线走到右侧，再沿穿过水平面的竖直导体向下。在这个平面上电流是朝下的，从上方看就是射入平面。\n按右手握拳定则，该导体周围的磁感线从上往下看是顺时针的，所以在罗盘所在的位置（导体右侧）磁场与磁感线圆相切：它与「导体—罗盘」的连线垂直，并指向靠近观察者的一侧。罗盘指针便指向这个磁场方向，只有 A 图把指针画在这条切线方向上、且针头朝这一侧。\nC 图把指针画成朝正右，正是从导体指向罗盘的径向，而直导线的磁场永远不会沿半径向外；B 图的指针方向不在切线轴上；D 图的指针指向导体，也是径向只是反向。选 A"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Fizik Kertas 1 (4531/1)",
+        "questionNo": 39,
+        "file": "SPM - PHYSICS 2019.pdf",
+        "fileEn": "SPM - PHYSICS 2019.pdf",
+        "pagesEn": "PDF page 38 (Kertas 1)"
+      },
+      "questionTextEn": "Which diagram is correct to show the direction of magnetic field?",
+      "figureRequired": true,
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2019/q39_o.webp",
+        "w": 909,
+        "h": 1545,
+        "sha256": "b1b6c141800bba81b5e91c9d15a72d1ccaf03e0dd99e9210610015edd1f4d2ce",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan arah medan magnet di sekeliling satu gelung membawa arus, dengan kompas di atas gelung",
+          "en": "Four diagrams A, B, C, D show the direction of the magnetic field around a current-carrying coil, with a compass above the coil"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2019-40",
@@ -2225,6 +2509,87 @@
         "pagesEn": "PDF pages 1-12 (Kertas 1)"
       },
       "questionTextEn": "Diagram 30 shows an ideal transformer used to charge a laptop.\n\nDiagram 30: the primary coil is connected to a 240 V supply and the secondary coil to the laptop labelled 19.5 V, 90 W.\n\nWhat is the current in the primary coil?"
+    },
+    {
+      "canonicalQuestionId": "spm-fizik-k1-2019-43",
+      "questionNo": 43,
+      "questionText": "Rajah 31 menunjukkan nyalaan lilin yang terletak antara dua plat logam yang disambungkan ke bekalan Voltan Lampau Tinggi (V.L.T).\n\nRajah yang manakah menunjukkan nyalaan lilin yang betul apabila suis dihidupkan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rajah A",
+          "textEn": "Diagram A"
+        },
+        {
+          "label": "B",
+          "text": "Rajah B",
+          "textEn": "Diagram B"
+        },
+        {
+          "label": "C",
+          "text": "Rajah C",
+          "textEn": "Diagram C"
+        },
+        {
+          "label": "D",
+          "text": "Rajah D",
+          "textEn": "Diagram D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Nyalaan lilin mengandungi zarah bercas, iaitu ion positif dan elektron, kerana gas panas itu terion. Dalam medan elektrik yang sangat kuat antara dua plat V.L.T, ion positif yang jauh lebih berat tertarik ke plat negatif, jadi badan nyalaan terpesong dan menjadi leper ke arah plat negatif.\nDalam rajah, terminal positif (+) disambung ke plat kiri dan terminal negatif (−) ke plat kanan, jadi nyalaan yang betul mesti terpesong ke kanan. Rajah D menunjukkan nyalaan yang terpesong dan leper ke arah plat negatif di sebelah kanan — inilah nyalaan yang betul.\nRajah A dan Rajah C memesongkan nyalaan ke kiri, iaitu ke arah plat positif, bertentangan dengan arah daya ke atas ion positif; Rajah B hanya mencondongkan hujung nyalaan sedikit tetapi badan nyalaan masih tegak dan tidak dileperkan, jadi ia tidak menunjukkan kesan medan elektrik yang kuat antara plat. Jawapan: D",
+      "explanations": {
+        "ms": "Nyalaan lilin mengandungi zarah bercas, iaitu ion positif dan elektron, kerana gas panas itu terion. Dalam medan elektrik yang sangat kuat antara dua plat V.L.T, ion positif yang jauh lebih berat tertarik ke plat negatif, jadi badan nyalaan terpesong dan menjadi leper ke arah plat negatif.\nDalam rajah, terminal positif (+) disambung ke plat kiri dan terminal negatif (−) ke plat kanan, jadi nyalaan yang betul mesti terpesong ke kanan. Rajah D menunjukkan nyalaan yang terpesong dan leper ke arah plat negatif di sebelah kanan — inilah nyalaan yang betul.\nRajah A dan Rajah C memesongkan nyalaan ke kiri, iaitu ke arah plat positif, bertentangan dengan arah daya ke atas ion positif; Rajah B hanya mencondongkan hujung nyalaan sedikit tetapi badan nyalaan masih tegak dan tidak dileperkan, jadi ia tidak menunjukkan kesan medan elektrik yang kuat antara plat. Jawapan: D",
+        "en": "A candle flame contains charged particles, positive ions and electrons, because the hot gas is ionised. In the very strong electric field between the two E.H.T. plates the much heavier positive ions are pulled towards the negative plate, so the body of the flame is pushed over and flattened towards the negative plate.\nIn the diagrams the positive terminal (+) is connected to the left plate and the negative terminal (−) to the right plate, so the correct flame must be pushed to the right. Diagram D shows the flame pushed over and flattened towards the negative plate on the right — this is the correct flame.\nDiagrams A and C push the flame to the left, towards the positive plate, which is opposite to the force on the positive ions; diagram B only tips the tip of the flame slightly while the body of the flame still stands upright and is not flattened, so it does not show the effect of the strong field between the plates. Answer: D",
+        "zh": "烛焰里有带电粒子——正离子和电子，因为高温气体被电离了。在两块 V.L.T 板之间很强的电场里，重得多的正离子被拉向负极板，所以焰的主体被推过去、压扁，偏向负极板。\n图里正极（+）接左边的板、负极（−）接右边的板，所以正确的焰必须偏向右边。D 图的焰被推得扁平、倒向右侧的负极板，这才是正确的焰。\nA 图和 C 图把焰推向左边，也就是推向正极板，与正离子受力的方向相反；B 图只是把焰尖稍微歪了一点，焰的主体还是直立的、没有被压扁，看不出强电场的作用。选 D"
+      },
+      "explanationLanguages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "difficulty": 3,
+      "language": "ms",
+      "contentOrigin": "SPM_PAST_PAPER",
+      "licenseStatus": "past_paper_stem_verbatim_custom_explanation",
+      "answerBasis": "publisher_key",
+      "bankKey": {
+        "stage": "spm",
+        "level": 0,
+        "subjectCode": "fizik",
+        "paper": "k1",
+        "year": 2019
+      },
+      "contentYear": 2019,
+      "sourceRef": {
+        "paper": "SPM 2019 Fizik Kertas 1 (4531/1)",
+        "questionNo": 43,
+        "file": "SPM - PHYSICS 2019.pdf",
+        "fileEn": "SPM - PHYSICS 2019.pdf",
+        "pagesEn": "PDF page 42 (Kertas 1)"
+      },
+      "questionTextEn": "Diagram 31 shows a candle flame placed between two metal plates that are connected to the Extra High Tension(E.H.T) supply.\n\nWhich diagram shows the correct candle flame when the switch is 'ON'?",
+      "figureRequired": true,
+      "figure": {
+        "file": "figures/fizik/k1/2019/q43_f.webp",
+        "w": 658,
+        "h": 472,
+        "sha256": "9483a1f750c80ea488a5166ebfa51d9b7792e83ace4900dc44e7fec96fe07cc4",
+        "alt": {
+          "ms": "Rajah 31: nyalaan lilin di antara dua plat logam yang disambungkan ke bekalan Voltan Lampau Tinggi, dengan terminal + dan - ditandakan",
+          "en": "Diagram 31: a candle flame between two metal plates connected to an Extra High Tension supply, with the + and - terminals marked"
+        }
+      },
+      "optionsStrip": {
+        "file": "figures/fizik/k1/2019/q43_o.webp",
+        "w": 1080,
+        "h": 661,
+        "sha256": "d56a8a00506b007a9c658e2a1a73f9e751d8887c39940d4f8c72cdf74d35a309",
+        "alt": {
+          "ms": "Empat gambar rajah A, B, C, D menunjukkan bentuk nyalaan lilin yang berbeza apabila suis dihidupkan",
+          "en": "Four diagrams A, B, C, D show different shapes of the candle flame when the switch is turned on"
+        }
+      }
     },
     {
       "canonicalQuestionId": "spm-fizik-k1-2019-44",
@@ -2647,21 +3012,16 @@
       "questionTextEn": "The equation below represents a nuclear reaction.\n\n²₁H + ²₁H → ³₂He + ¹₀n\n\nWhat is the amount of energy released through this nuclear reaction?\n\n[ ²₁H = 2.015 a.m.u., ³₂He = 3.017 a.m.u., ¹₀n = 1.009 a.m.u., 1 a.m.u. = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹ ]"
     }
   ],
-  "packVersion": "2.75.0",
+  "packVersion": "2.84.0",
   "stemLanguages": [
     "ms",
     "en"
   ],
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
-    28,
-    31,
-    35,
-    37,
-    39,
-    43
+    31
   ],
-  "omittedNote": "6 soalan tidak dimasukkan: Q28 kerana pilihan jawapannya ialah empat gambar pantulan gelombang air dan sudut pantulan pada rajah itulah jawapannya; Q31 kerana kunci jawapan （A: menambah jarak a）tidak sesuai dengan fizik interferens — menambah jarak antara pembesar suara mengurangkan lebar jalur kuat, manakala menambah jarak D atau menambah panjang gelombang λ kedua-duanya boleh menjadikan semua barisan mendengar lebih kuat, jadi dua pilihan sama boleh diterima; Q35 kerana pilihan jawapannya ialah empat graf V melawan I; Q37 kerana pilihan jawapannya ialah empat gambar litar elektrik dan susunan meter itulah jawapannya; Q39 kerana pilihan jawapannya ialah empat gambar arah medan magnet di sekeliling wayar yang mesti dibaca daripada arah jarum kompas; Q43 kerana pilihan jawapannya ialah empat gambar bentuk nyalaan lilin antara dua plat. / 6 questions are omitted: Q28 because its options are four pictures of reflected water waves and the reflected angle in the figure is the answer; Q31 because the booklet key (A: increase distance a) does not fit interference physics — increasing the distance between the two loudspeakers narrows the loud bands, while increasing distance D or increasing the wavelength λ can both make every row hear louder, so two options are equally acceptable; Q35 because its options are four V against I graphs; Q37 because its options are four circuit pictures and the way the meters are placed is the answer; Q39 because its options are four pictures of the magnetic field direction around a wire that must be read from the compass needle; Q43 because its options are four pictures of the candle flame shape between two plates. 题干照抄原卷，不补画、不改写成文字。",
+  "omittedNote": "1 soalan tidak dimasukkan: Q31 kerana kunci jawapan （A: menambah jarak a）tidak sesuai dengan fizik interferens — menambah jarak antara pembesar suara mengurangkan lebar jalur kuat, manakala menambah jarak D atau menambah panjang gelombang λ kedua-duanya boleh menjadikan semua barisan mendengar lebih kuat, jadi dua pilihan sama boleh diterima. Kertas jawapan yang sama (PAPER 2 Soalan 2) menggunakan x = Dλ/a dan menyatakan jarak antara dua garis antinod berturutan berkurang apabila a ditambah, jadi kunci A memang tidak boleh diterima. Soalan Q28, Q35, Q37, Q39 dan Q43 kini disertakan bersama rajah asal yang dipotong daripada kertas. / 1 question is omitted: Q31 because the booklet key (A: increase distance a) does not fit interference physics — increasing the distance between the two loudspeakers narrows the loud bands, while increasing distance D or increasing the wavelength λ can both make every row hear louder, so two options are equally acceptable. The same answer booklet (PAPER 2 Question 2) uses x = Dλ/a and states that the distance between two consecutive antinodal lines decreases when a is increased, so key A is indeed untenable. Q28, Q35, Q37, Q39 and Q43 are now included with their original diagrams cropped from the paper. / 本卷剔除 1 题：Q31 的答案册 key（A：增大 a）与干涉物理不符——增大两喇叭间距会让响亮带变窄，而增大 D 或增大波长 λ 都能让每一排都听得更响，B、D 两个选项都成立；同一份答案册 PAPER 2 第 2 题就用 x = Dλ/a，并写明 a 增大时相邻腹线间距减小，可见 key A 站不住。Q28、Q35、Q37、Q39、Q43 现已连原卷原图收入。题干照抄原卷，不补画、不改写成文字。",
   "answerKeyNote": null,
   "explanations": {
     "languages": [
@@ -2671,5 +3031,8 @@
     ],
     "rule": "Malay subject terms are kept verbatim; only the explanatory prose is translated."
   },
-  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2019); cross-checked 50/50 with out/r3_keys_2015_2019.json -> keys.fizik['2019']."
+  "answerKeySource": "Answer block PAPER 1 of \"SPM - PHYSICS (ANSWER) 2015-2019.pdf\" (SIJIL PELAJARAN MALAYSIA 2019); cross-checked 50/50 with out/r3_keys_2015_2019.json -> keys.fizik['2019'].",
+  "figureCount": 1,
+  "figureAssetCount": 6,
+  "figureNote": "Lima soalan membawa rajah potongan daripada kertas asal (webp). Q28, Q35, Q37 dan Q39 membawa `optionsStrip` sahaja kerana keempat-empat pilihannya ialah lukisan; Q43 membawa `figure` (Rajah 31) dan `optionsStrip` (empat bentuk nyalaan lilin) kerana stem mencetak rajah dan pilihannya pula empat lukisan. Teks stem dan teks pilihan kekal sebagai sandaran jika imej tidak dapat dimuat turun. / Five items carry crops from the original paper (webp). Q28, Q35, Q37 and Q39 carry an `optionsStrip` only because all four options are drawings; Q43 carries both a `figure` (Diagram 31) and an `optionsStrip` (four candle flame shapes) because the stem prints a diagram and the options are four drawings. Stem and option text stay as the fallback when the image cannot be fetched. / 五题带原卷裁图（webp）。Q28、Q35、Q37、Q39 只带 `optionsStrip`，因为四个选项都是画的；Q43 两者都带，因为题干印了 Rajah 31 的图、选项又是四张焰形画。题干与选项文字保留为图片取不到时的兜底。"
 }
