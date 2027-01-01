@@ -121,9 +121,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q02_o.webp",
-        "w": 416,
-        "h": 959,
-        "sha256": "1d8cc9a465894f2fc8a6a8fd28025a7e8059ca32b0cd2ec40aea889987d37601",
+        "w": 872,
+        "h": 547,
+        "sha256": "9467ac31f2499672462c78109fed76ab79489018523db9d23d2b702c4d60add5",
         "alt": {
           "ms": "Empat pilihan A, B, C, D berupa gambar alat pengukur: ammeter, neraca spring, termometer dan jam randik",
           "en": "Four options A, B, C, D showing measuring instruments: an ammeter, a spring balance, a thermometer and a stopwatch"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.87.0",
+  "packVersion": "2.95.3",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,

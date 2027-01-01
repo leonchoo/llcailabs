@@ -818,9 +818,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2016/q13_o.webp",
-        "w": 406,
-        "h": 824,
-        "sha256": "4fe584491eb86610783403dd5a48273d1bcd9d25399a0a9355bae8e5864168de",
+        "w": 852,
+        "h": 484,
+        "sha256": "31003a9f32e75928c05bc0ec0d578fb95d2fa08e5ccd0c2e153b125db20c3a6e",
         "alt": {
           "ms": "Empat beg berjisim sama tetapi berbeza bentuk di atas meja: A beg berbentuk bongkah tegak, B beg trapezium yang landai, C beg silinder mengufuk, D beg nipis mengufuk",
           "en": "Four bags of the same mass but different shapes on a table: A an upright block-shaped bag, B a sloping trapezium bag, C a horizontal cylindrical bag, D a flat thin bag"
@@ -3003,7 +3003,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.90.0",
+  "packVersion": "2.95.3",
   "stemLanguages": [
     "ms",
     "en"
