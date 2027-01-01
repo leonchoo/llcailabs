@@ -1099,7 +1099,7 @@
     {
       "canonicalQuestionId": "spm-fizik-k1-2015-20",
       "questionNo": 20,
-      "questionText": "Rajah 15 menunjukkan lengkung pemanasan suatu cecair.\n\nRajah 15: Graf suhu melawan masa — P ke Q suhu naik, Q ke R suhu mendatar, R naik semula\n\nPenyataan manakah menerangkan apa yang berlaku dalam bahagian QR?",
+      "questionText": "Rajah 15 menunjukkan lengkung pemanasan suatu cecair.\n\nRajah 15: Graf suhu melawan masa — P ke Q suhu naik, Q ke R suhu mendatar dan graf tamat pada R\n\nPenyataan manakah menerangkan apa yang berlaku dalam bahagian QR?",
       "options": [
         {
           "label": "A",
@@ -1154,15 +1154,15 @@
         "fileEn": "SPM - PHYSICS 2015.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Diagram 15 shows a heating curve of a liquid.\n\nDiagram 15: Graph of temperature against time — P to Q temperature rises, Q to R flat, R rises again\n\nWhich statement explains what happens in section QR?",
+      "questionTextEn": "Diagram 15 shows a heating curve of a liquid.\n\nDiagram 15: Graph of temperature against time — P to Q temperature rises, Q to R flat and the graph ends at R\n\nWhich statement explains what happens in section QR?",
       "figure": {
         "file": "figures/fizik/k1/2015/q20_f.webp",
         "w": 921,
         "h": 686,
         "sha256": "bf70ac741aa94ba0178b445b0592a7b1524877d683899e90c725d0bf73720e84",
         "alt": {
-          "ms": "Rajah 15: graf suhu melawan masa bagi suatu cecair; PQ suhu menaik, QR mendatar, RS menaik semula",
-          "en": "Diagram 15: graph of temperature against time for a liquid; PQ temperature rises, QR is flat, RS rises again"
+          "ms": "Rajah 15: graf suhu melawan masa bagi suatu cecair; P ke Q suhu menaik, Q ke R mendatar dan graf tamat pada R",
+          "en": "Diagram 15: graph of temperature against time for a liquid; P to Q temperature rises, Q to R is flat and the graph ends at R"
         }
       }
     },
@@ -2991,7 +2991,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.92.1",
+  "packVersion": "2.92.2",
   "stemLanguages": [
     "ms",
     "en"
