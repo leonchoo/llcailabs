@@ -1679,7 +1679,7 @@
     {
       "canonicalQuestionId": "spm-fizik-k1-2015-31",
       "questionNo": 31,
-      "questionText": "Rajah 25.1 dan Rajah 25.2 menunjukkan paparan gelombang terbentuk pada skrin osiloskop sinar katod daripada dua sumber berbeza.\n\nRajah 25.1: 8 kitaran penuh meliputi 10 bahagian mengufuk; amplitud 1 bahagian menegak\n\nRajah 25.2: 2 kitaran penuh meliputi 10 bahagian mengufuk; amplitud 2 bahagian menegak\n\nPasangan amplitud dan frekuensi manakah yang betul untuk menerangkan Rajah 25.2 jika dibandingkan dengan Rajah 25.1?",
+      "questionText": "Rajah 25.1 dan Rajah 25.2 menunjukkan paparan gelombang terbentuk pada skrin osiloskop sinar katod daripada dua sumber berbeza.\n\nRajah 25.1: kira-kira 5 kitaran penuh meliputi 10 bahagian mengufuk; amplitud kira-kira 1 bahagian menegak\n\nRajah 25.2: kira-kira 1 kitaran penuh meliputi 10 bahagian mengufuk; amplitud kira-kira 3 bahagian menegak\n\nPasangan amplitud dan frekuensi manakah yang betul untuk menerangkan Rajah 25.2 jika dibandingkan dengan Rajah 25.1?",
       "options": [
         {
           "label": "A",
@@ -1703,11 +1703,11 @@
         }
       ],
       "correctAnswer": "D",
-      "explanation": "Bandingkan kiraan grid: Rajah 25.1 mempunyai 8 kitaran dalam 10 bahagian mengufuk dengan amplitud 1 bahagian, Rajah 25.2 hanya 2 kitaran dalam 10 bahagian yang sama tetapi amplitud 2 bahagian. Bilangan kitaran lebih sedikit bermakna frekuensi lebih rendah; amplitud lebih besar bermakna amplitud lebih tinggi. Jawapan: D",
+      "explanation": "Bandingkan kiraan grid: Rajah 25.1 mempunyai kira-kira 5 kitaran dalam 10 bahagian mengufuk dengan amplitud kira-kira 1 bahagian, Rajah 25.2 hanya kira-kira 1 kitaran dalam 10 bahagian yang sama tetapi amplitud kira-kira 3 bahagian. Bilangan kitaran lebih sedikit bermakna frekuensi lebih rendah; amplitud lebih besar bermakna amplitud lebih tinggi. Jawapan: D",
       "explanations": {
-        "ms": "Bandingkan kiraan grid: Rajah 25.1 mempunyai 8 kitaran dalam 10 bahagian mengufuk dengan amplitud 1 bahagian, Rajah 25.2 hanya 2 kitaran dalam 10 bahagian yang sama tetapi amplitud 2 bahagian. Bilangan kitaran lebih sedikit bermakna frekuensi lebih rendah; amplitud lebih besar bermakna amplitud lebih tinggi. Jawapan: D",
-        "en": "Compare the grid counts: Diagram 25.1 has 8 cycles across 10 horizontal divisions with amplitude 1 division, while Diagram 25.2 has only 2 cycles across the same 10 divisions but amplitude 2 divisions. Fewer cycles means a lower frequency; a taller trace means a higher amplitude. Answer: D",
-        "zh": "比较格数：图 25.1 在 10 个横向格内有 8 个完整波，振幅 1 格；图 25.2 在同样 10 格内只有 2 个波，振幅 2 格。波数少表示频率低，波形高表示振幅大。选 D"
+        "ms": "Bandingkan kiraan grid: Rajah 25.1 mempunyai kira-kira 5 kitaran dalam 10 bahagian mengufuk dengan amplitud kira-kira 1 bahagian, Rajah 25.2 hanya kira-kira 1 kitaran dalam 10 bahagian yang sama tetapi amplitud kira-kira 3 bahagian. Bilangan kitaran lebih sedikit bermakna frekuensi lebih rendah; amplitud lebih besar bermakna amplitud lebih tinggi. Jawapan: D",
+        "en": "Compare the grid: Diagram 25.1 has about 5 cycles in 10 horizontal divisions with an amplitude of about 1 division, while Diagram 25.2 has only about 1 cycle in the same 10 divisions but an amplitude of about 3 divisions. Fewer cycles means a lower frequency; a taller wave means a larger amplitude. Answer: D",
+        "zh": "比较格数：图 25.1 在 10 个横向格内约有 5 个完整波，振幅约 1 格；图 25.2 在同一 10 格内只有约 1 个波，振幅约 3 格。波数少表示频率低，波形高表示振幅大。选 D"
       },
       "explanationLanguages": [
         "ms",
@@ -1734,7 +1734,7 @@
         "fileEn": "SPM - PHYSICS 2015.pdf",
         "pagesEn": "PDF pages 1-13 (Kertas 1)"
       },
-      "questionTextEn": "Diagram 25.1 and Diagram 25.2 show a display of wave formed on cathode ray oscilloscope screen from two different sources.\n\nDiagram 25.1: 8 complete cycles across 10 horizontal divisions; amplitude 1 vertical division\n\nDiagram 25.2: 2 complete cycles across 10 horizontal divisions; amplitude 2 vertical divisions\n\nWhich pair of amplitude and frequency is correct to explain Diagram 25.2 if compare with Diagram 25.1?",
+      "questionTextEn": "Diagram 25.1 and Diagram 25.2 show a display of wave formed on cathode ray oscilloscope screen from two different sources.\n\nDiagram 25.1: about 5 complete cycles across 10 horizontal divisions; amplitude about 1 vertical division\n\nDiagram 25.2: about 1 complete cycle across 10 horizontal divisions; amplitude about 3 vertical divisions\n\nWhich pair of amplitude and frequency is correct to explain Diagram 25.2 if compare with Diagram 25.1?",
       "figure": {
         "file": "figures/fizik/k1/2015/q31_f.webp",
         "w": 476,
@@ -2991,7 +2991,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.92.0",
+  "packVersion": "2.92.1",
   "stemLanguages": [
     "ms",
     "en"
