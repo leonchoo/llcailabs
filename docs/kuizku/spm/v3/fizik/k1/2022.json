@@ -334,8 +334,8 @@
         "h": 434,
         "sha256": "4629a3cabade02d01ebd68ad6236894956772cdc9e99d6527416711f8507fee6",
         "alt": {
-          "ms": "Rajah 5: dua spring keluli X dan Y tergantung dengan panjang asal yang sama",
-          "en": "Diagram 5: two steel springs X and Y hanging with the same initial length"
+          "ms": "Rajah 5: dua spring keluli X dan Y tergantung dengan panjang asal yang sama; spring X mempunyai gegelung yang lebih besar dan lebih sedikit bilangannya berbanding spring Y",
+          "en": "Diagram 5: two steel springs X and Y hanging with the same initial length; spring X has fewer and larger coils than spring Y"
         }
       }
     },
@@ -836,8 +836,8 @@
         "h": 352,
         "sha256": "6a1bae83935c6c640aea521ecf95e073ddeb9967cd309afcb0b101627eda1f2f",
         "alt": {
-          "ms": "Rajah 11(a) dan 11(b): dua gelas berisi air berbeza pada alas meja yang sama, sebelum alas meja disentap",
-          "en": "Diagram 11(a) and 11(b): two glasses holding different amounts of water on the same table cloth before the cloth is pulled"
+          "ms": "Rajah 11(a) dan 11(b): dua meja bulat berlapik kain, masing-masing dengan segelas air; gelas dalam 11(a) hampir penuh manakala gelas dalam 11(b) kira-kira separuh penuh",
+          "en": "Diagram 11(a) and 11(b): two round tables each covered with a tablecloth and each holding a glass of water; the glass in 11(a) is nearly full while the glass in 11(b) is about half full"
         }
       }
     },
@@ -1889,8 +1889,8 @@
         "h": 280,
         "sha256": "b4f3e03d27e81d2792ea4b6996fb61d05afdbd47a8e710f95616168532d81c0c",
         "alt": {
-          "ms": "Rajah 28: diod dan kapasitor bersambung ke osiloskop sinar katod, dengan skrin OSK di sebelah kanan",
-          "en": "Diagram 28: a diode and capacitor connected to a cathode ray oscilloscope, with the CRO screen on the right"
+          "ms": "Rajah 28: bekalan a.u. bersiri dengan diod, kemudian kapasitor yang selari dengan perintang, disambungkan ke osiloskop sinar katod (OSK); muka skrin OSK dilukis sebagai bulatan dengan garis mengufuk melintang",
+          "en": "Diagram 28: an a.c. supply in series with a diode, then a capacitor in parallel with a resistor, connected to a cathode ray oscilloscope (CRO); the CRO face is drawn as a circle crossed by a horizontal line"
         }
       },
       "optionsStrip": {
@@ -1899,8 +1899,8 @@
         "h": 675,
         "sha256": "679e54b47ffa2e1fc2cef534f5c9eaa5cfa0c4032c596f093a649b63cf0d0684",
         "alt": {
-          "ms": "Empat bentuk gelombang pada skrin OSK: A separuh gelombang berselang, B gelombang separuh diperbetulkan penuh, C dua denyut separuh gelombang, D garis mengufuk rata",
-          "en": "Four waveforms on the CRO screen: A half-wave pulses, B fully rectified waves, C two half-wave humps, D a flat horizontal line"
+          "ms": "Empat bentuk gelombang pada skrin OSK: A separuh gelombang dengan lengkung nyahcas kapasitor (garis putus-putus melandai), B gelombang diperbetulkan penuh empat puncak tanpa selang, C dua denyut separuh gelombang berasingan, D garis mengufuk lurus di atas paksi",
+          "en": "Four CRO screen waveforms: A half-wave pulses with a capacitor discharge curve (a sloping dashed line), B fully rectified humps with no gaps, C two separate half-wave humps, D a straight horizontal line above the axis"
         }
       }
     },
@@ -1970,8 +1970,8 @@
         "h": 321,
         "sha256": "950ef34512ed8cee99c738ed0cec9cc281d0ce907f1d1cd2a26ddec1f1e93d50",
         "alt": {
-          "ms": "Rajah 29: litar transistor sebagai penguat arus dengan suis S, perintang, dua mentol P dan Q serta bateri",
-          "en": "Diagram 29: a transistor circuit as a current amplifier with switch S, a resistor, two bulbs P and Q and a battery"
+          "ms": "Rajah 29: litar transistor sebagai penguat arus; litar tapak mengandungi bateri, suis S, perintang dan mentol P, litar pengumpul mengandungi bateri dan mentol Q; arus dilabel I_B, I_C dan I_E",
+          "en": "Diagram 29: a transistor current-amplifier circuit; the base circuit has a battery, switch S, a resistor and bulb P, the collector circuit has a battery and bulb Q; the currents are labelled I_B, I_C and I_E"
         }
       }
     },
@@ -2216,7 +2216,7 @@
       "questionTextEn": "The formula below shows the equation of Einstein's Photoelectric Theory.\n\nhf = W + ½mv²\n\nh = Planck constant | m = mass of electron | f = threshold frequency | v = velocity of electron | W = minimum energy\n\nWhich of the statements describe the equation?"
     }
   ],
-  "packVersion": "2.85.0",
+  "packVersion": "2.92.4",
   "stemLanguages": [
     "ms",
     "en"
