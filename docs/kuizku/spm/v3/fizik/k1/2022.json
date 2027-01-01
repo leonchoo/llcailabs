@@ -1274,9 +1274,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2022/q23_o.webp",
-        "w": 367,
-        "h": 644,
-        "sha256": "f2597dd985e2bc0798b1a0d68411827a79ff53ac45f68f58cb6a48b721ce07ed",
+        "w": 774,
+        "h": 376,
+        "sha256": "f58f1fc67644628270e2a64d42b2a0ea628ed0c2ecdbc0cb05971cfeff2bab89",
         "alt": {
           "ms": "Empat gambar A, B, C, D: penyepit spring, tukul besi, gerudi elektrik dan sekotak plastisin",
           "en": "Four pictures A, B, C, D: a spring clamp, a hammer, an electric drill and a box of plasticine"
@@ -1895,9 +1895,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2022/q35_o.webp",
-        "w": 386,
-        "h": 675,
-        "sha256": "679e54b47ffa2e1fc2cef534f5c9eaa5cfa0c4032c596f093a649b63cf0d0684",
+        "w": 812,
+        "h": 395,
+        "sha256": "94bd215c719a85881b3af962a7c3548157f7ed2fb4ad61df41a081e69d0fedc5",
         "alt": {
           "ms": "Empat bentuk gelombang pada skrin OSK: A separuh gelombang dengan lengkung nyahcas kapasitor (garis putus-putus melandai), B gelombang diperbetulkan penuh empat puncak tanpa selang, C dua denyut separuh gelombang berasingan, D garis mengufuk lurus di atas paksi",
           "en": "Four CRO screen waveforms: A half-wave pulses with a capacitor discharge curve (a sloping dashed line), B fully rectified humps with no gaps, C two separate half-wave humps, D a straight horizontal line above the axis"
@@ -2216,7 +2216,7 @@
       "questionTextEn": "The formula below shows the equation of Einstein's Photoelectric Theory.\n\nhf = W + ½mv²\n\nh = Planck constant | m = mass of electron | f = threshold frequency | v = velocity of electron | W = minimum energy\n\nWhich of the statements describe the equation?"
     }
   ],
-  "packVersion": "2.95.4",
+  "packVersion": "2.95.7",
   "stemLanguages": [
     "ms",
     "en"
