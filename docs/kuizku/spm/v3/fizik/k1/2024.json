@@ -167,9 +167,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2024/q03_o.webp",
-        "w": 442,
-        "h": 1201,
-        "sha256": "e0d6ac966c2e458009d7a2493a08e8ffb2c9dda3f55eba0e39113ca93c93f2a9",
+        "w": 924,
+        "h": 663,
+        "sha256": "d85ad844591b5c3e6623985ac0d1f177625294f60061396347876798cab9b1f4",
         "alt": {
           "ms": "Empat graf T² melawan L bagi ayunan bandul ringkas",
           "en": "Four graphs of T² against L for a simple pendulum"
@@ -1991,7 +1991,7 @@
       }
     }
   ],
-  "packVersion": "2.80.0",
+  "packVersion": "2.95.5",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     4,
