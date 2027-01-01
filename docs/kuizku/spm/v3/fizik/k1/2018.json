@@ -2847,8 +2847,8 @@
         "h": 695,
         "sha256": "3ef7767f043c4c5a1f92f8a9c96e7ebdcfb6bb95b2d40573aa7dbfaf20cfde7d",
         "alt": {
-          "ms": "Rajah 33: kombinasi get logik DAN, TAK DAN dan DAN dengan input X dan Y serta tiga mentol LED berwarna biru, kuning dan merah",
-          "en": "Diagram 33: a combination of AND, NAND and AND logic gates with inputs X and Y and three LED bulbs in blue, yellow and red"
+          "ms": "Rajah 33: kombinasi get logik DAN, TAK dan DAN dengan input X dan Y serta tiga mentol LED berwarna biru, kuning dan merah; output get DAN di tengah masuk ke get TAK, dan output get TAK itu masuk ke get DAN di atas dan di bawah",
+          "en": "Diagram 33: a combination of AND, NOT and AND logic gates with inputs X and Y and three LED bulbs in blue, yellow and red; the output of the middle AND gate feeds the NOT gate, and the NOT output feeds the top and bottom AND gates"
         }
       }
     },
@@ -3093,7 +3093,7 @@
       "questionTextEn": "The statements below are the safety precautions taken when using radioactive materials except"
     }
   ],
-  "packVersion": "2.83.0",
+  "packVersion": "2.92.3",
   "stemLanguages": [
     "ms",
     "en"
