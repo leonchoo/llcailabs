@@ -61,9 +61,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2019/q01_f.webp",
-        "w": 254,
+        "w": 458,
         "h": 673,
-        "sha256": "d67517bf23d6aef99e62c3fb42c9d8e2a243829b76eff29a559a78ece82071b3",
+        "sha256": "ca6bd758484365faf4101b57770bd385767c6b1625a03f5641091b57b043e42b",
         "alt": {
           "ms": "Rajah 1 — struktur sistem dalam badan manusia",
           "en": "Figure 1 — a structure in a human body system"
@@ -358,9 +358,9 @@
       },
       "optionsStrip": {
         "file": "figures/biologi/k1/2019/q06_o.webp",
-        "w": 583,
-        "h": 1037,
-        "sha256": "472ee5e31c01ae7a44b5e652e78a143ed5a48cd4be8e7ab81555f887f2b292a7",
+        "w": 1080,
+        "h": 398,
+        "sha256": "0ea6b0dd22c299e70b6479900cd1c5f90f0a3bfb35e226f4be66aec926cab71a",
         "alt": {
           "ms": "Pilihan A hingga D — struktur protein",
           "en": "Options A to D — protein structures"
@@ -592,9 +592,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/biologi/k1/2019/q10_o.webp",
-        "w": 814,
-        "h": 1703,
-        "sha256": "430c871fcf144e74884952c798be1055947eab6c094ba5c0e58328d59d65c36c",
+        "w": 1080,
+        "h": 532,
+        "sha256": "9420613b90a9e157a317cdbe35269f570a664c5f7942a989301f966fe5a86e9b",
         "alt": {
           "ms": "Pilihan A hingga D — padanan rajah pembahagian sel dengan fasanya",
           "en": "Options A to D — cell division diagrams matched with their phases"
@@ -1559,8 +1559,8 @@
       "optionsStrip": {
         "file": "figures/biologi/k1/2019/q27_o.webp",
         "w": 1080,
-        "h": 2073,
-        "sha256": "e9bbe22d91779d6e660029d95111e653c7344f58bd3b31293a1d0ad729823201",
+        "h": 482,
+        "sha256": "b885821699bcb7090f648ad72b200b1e4223f87ba3b11a2f061176d78b86b08c",
         "alt": {
           "ms": "Pilihan A hingga D — graf aras keperluan oksigen biokimia (BOD)",
           "en": "Options A to D — graphs of the biochemical oxygen demand (BOD) level"
@@ -2842,7 +2842,7 @@
       }
     }
   ],
-  "packVersion": "2.76.0",
+  "packVersion": "2.95.0",
   "stemLanguages": [
     "ms"
   ],
