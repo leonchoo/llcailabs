@@ -1585,9 +1585,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q29_o.webp",
-        "w": 664,
-        "h": 820,
-        "sha256": "af5afc33ee48ba2e7df998bcf4839c692b1d7e6a1e88dfe09db9c416a8c277e5",
+        "w": 1080,
+        "h": 373,
+        "sha256": "f8398310e71122dcaa57a7c2cad5f18eac4559ab894af7059b17a7d8b8acedef",
         "alt": {
           "ms": "Empat corak gelombang A, B, C, D yang dilihat pada skrin: garis lurus rapat, garis jarang, dua kumpulan garis dan garis bertukar kerapatan",
           "en": "Four wave patterns A, B, C, D seen on the screen: closely spaced straight lines, widely spaced lines, two groups of lines and lines of changing spacing"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.95.3",
+  "packVersion": "2.95.9",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,
