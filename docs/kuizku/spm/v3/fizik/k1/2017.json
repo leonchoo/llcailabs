@@ -1203,9 +1203,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q23_o.webp",
-        "w": 821,
-        "h": 998,
-        "sha256": "2496acad1f8aa58da19721f823337c81e4c8aba8975bff5a35e401bfbe339e89",
+        "w": 1080,
+        "h": 356,
+        "sha256": "153317047d178684d76ec229dd37de3faf4baa306bf0763489c800fd638a7b9e",
         "alt": {
           "ms": "Empat rajah sinar A, B, C, D menunjukkan lintasan cahaya selepas dipantulkan oleh dua cermin satah pada sudut 60 darjah",
           "en": "Four ray diagrams A, B, C, D showing the light path after reflection by the two plane mirrors at 60 degrees"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.95.9",
+  "packVersion": "2.95.10",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,
