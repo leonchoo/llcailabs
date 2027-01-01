@@ -1737,9 +1737,9 @@
       "questionTextEn": "Diagram 25.1 and Diagram 25.2 show a display of wave formed on cathode ray oscilloscope screen from two different sources.\n\nDiagram 25.1: about 5 complete cycles across 10 horizontal divisions; amplitude about 1 vertical division\n\nDiagram 25.2: about 1 complete cycle across 10 horizontal divisions; amplitude about 3 vertical divisions\n\nWhich pair of amplitude and frequency is correct to explain Diagram 25.2 if compare with Diagram 25.1?",
       "figure": {
         "file": "figures/fizik/k1/2015/q31_f.webp",
-        "w": 476,
+        "w": 668,
         "h": 980,
-        "sha256": "01923f7c84323d55c70837ec63b60713e6dd833eacf49da8f4c37e4ac5f68c15",
+        "sha256": "008b2f6ad5ec930f6a63b67a9f8f4361a3eda9dfe7c8713cac70e43fbefea2eb",
         "alt": {
           "ms": "Rajah 25.1 dan Rajah 25.2: dua paparan gelombang pada skrin osiloskop sinar katod daripada dua sumber berbeza; Rajah 25.1 menunjukkan gelombang berfrekuensi lebih tinggi dengan amplitud lebih kecil, Rajah 25.2 menunjukkan gelombang berfrekuensi lebih rendah dengan amplitud lebih besar",
           "en": "Diagram 25.1 and Diagram 25.2: two wave traces on a cathode-ray oscilloscope screen from two different sources; Diagram 25.1 shows a higher-frequency wave with a smaller amplitude, Diagram 25.2 shows a lower-frequency wave with a larger amplitude"
@@ -2991,7 +2991,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.92.2",
+  "packVersion": "2.95.2",
   "stemLanguages": [
     "ms",
     "en"
