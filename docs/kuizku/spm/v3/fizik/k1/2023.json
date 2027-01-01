@@ -601,9 +601,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2023/q13_o.webp",
-        "w": 615,
-        "h": 1516,
-        "sha256": "4d2067c0c2305812c732926c06dc4dec98d45c33e611b331219634179524f102",
+        "w": 1080,
+        "h": 699,
+        "sha256": "d4ab757dd9492aee7af40f3fcdbb60dfe3c17940b68f7f4d713936f7d3525d3f",
         "alt": {
           "ms": "Empat graf sesaran melawan jarak A, B, C dan D yang menunjukkan gerakan gelombang dari P ke Q",
           "en": "Four displacement against distance graphs A, B, C and D showing the wave motion from P to Q"
@@ -2043,7 +2043,7 @@
       }
     }
   ],
-  "packVersion": "2.81.0",
+  "packVersion": "2.95.4",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     5,

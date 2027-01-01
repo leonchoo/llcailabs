@@ -701,9 +701,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2022/q13_o.webp",
-        "w": 417,
-        "h": 1213,
-        "sha256": "d676992bacb3e9e1c07e4383bde0b540425d3ae65180db604b08657f5f040776",
+        "w": 874,
+        "h": 665,
+        "sha256": "27c7e5df82952d01da09c7d091d2d9a7e5f0a411b6056ed6bcafe8bfe2d10721",
         "alt": {
           "ms": "Empat situasi A, B, C, D: bola ping pong dalam air sejuk dan air panas, picagari, belon udara panas, mentol menyala",
           "en": "Four situations A, B, C, D: a ping pong ball in cold and hot water, a syringe, a hot air balloon, a lit bulb"
@@ -2216,7 +2216,7 @@
       "questionTextEn": "The formula below shows the equation of Einstein's Photoelectric Theory.\n\nhf = W + ½mv²\n\nh = Planck constant | m = mass of electron | f = threshold frequency | v = velocity of electron | W = minimum energy\n\nWhich of the statements describe the equation?"
     }
   ],
-  "packVersion": "2.92.4",
+  "packVersion": "2.95.4",
   "stemLanguages": [
     "ms",
     "en"
