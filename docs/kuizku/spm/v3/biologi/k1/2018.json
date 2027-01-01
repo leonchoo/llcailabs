@@ -1953,9 +1953,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2018/q34_f.webp",
-        "w": 642,
-        "h": 1039,
-        "sha256": "54aa51381989d1bfbe2ca11c8b19d51a7e6f2530e53b62badd7b858937abce55",
+        "w": 1080,
+        "h": 866,
+        "sha256": "4cbdfdc5aca1fad81fa8c6cecde05f75c1f3fc560daee4c417fdbb9df5c2a535",
         "alt": {
           "ms": "Rajah 21 — rangka manusia dengan tulang K",
           "en": "Diagram 21 — human skeleton with bone K"
@@ -2145,9 +2145,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2018/q37_f.webp",
-        "w": 492,
-        "h": 855,
-        "sha256": "2ed1265046dc3e1777651f14d27950e43c1dc67c37392bf20fae5da3036ccead",
+        "w": 1053,
+        "h": 844,
+        "sha256": "9a4d632910f54ac2ca363b6d7e47837ab60143bb0599917289492b22a665432b",
         "alt": {
           "ms": "Rajah 24 — satu sel khusus (neuron) bercabang",
           "en": "Diagram 24 — a specialised branching cell (neurone)"
@@ -2942,7 +2942,7 @@
       }
     }
   ],
-  "packVersion": "2.76.0",
+  "packVersion": "2.95.11",
   "stemLanguages": [
     "ms"
   ],
