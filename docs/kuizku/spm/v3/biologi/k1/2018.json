@@ -816,9 +816,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2018/q14_f.webp",
-        "w": 680,
-        "h": 995,
-        "sha256": "57bc60e83fb868c78ce17036fcb6c7345d4999a60c34847a6420ae6e2f597136",
+        "w": 1080,
+        "h": 866,
+        "sha256": "63882b7a97f7ee82991e383110240bc964c684a5b544feb8bbdca693d367f54f",
         "alt": {
           "ms": "Rajah 10 — lukisan vilus dengan struktur M dan N",
           "en": "Diagram 10 — drawing of a villus with structures M and N"
@@ -2942,7 +2942,7 @@
       }
     }
   ],
-  "packVersion": "2.95.11",
+  "packVersion": "2.95.12",
   "stemLanguages": [
     "ms"
   ],

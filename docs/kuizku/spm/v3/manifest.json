@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.95.11",
+  "packVersion": "2.95.12",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
   "files": [
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "biologi/k1/2018.json",
-      "bytes": 160431,
-      "sha256": "a4ffee5c8c9267221f5c9dda6eb70666424078b8ffc3160306eaf5024814a49f",
+      "bytes": 160432,
+      "sha256": "796692085d01b8e34ddc88e57f3adf717f7505c4798d6182e47edae63212fcca",
       "questionCount": 50
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "path": "biologi/k1/2017.json",
-      "bytes": 160993,
-      "sha256": "602145dacb01840b0abeccc4cb08e9944317d836a82f8aec21ae900572dee024",
+      "bytes": 160994,
+      "sha256": "a4232991ccf8b9269b7d37f607d44f9757122dd699dc2fcc2b966d4df19c1f0b",
       "questionCount": 50
     },
     {
@@ -403,6 +403,6 @@
   "index": {
     "path": "index.json",
     "bytes": 34262,
-    "sha256": "a180fa28dd802f4c1afac24ced3fa7dc224dca3d2e5cce7c1516521fffa74301"
+    "sha256": "6a614ffdc19d1d261f189a007952cf2c483a42baa2f78ddd2eee4e3f7f025765"
   }
 }
