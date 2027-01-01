@@ -1090,9 +1090,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2024/q22_o.webp",
-        "w": 505,
-        "h": 1118,
-        "sha256": "3d01de66681ba709fcf714991af18f535a57fb57e9bb74a1f0735f480bec7ace",
+        "w": 1050,
+        "h": 598,
+        "sha256": "c2b03be64cebcc10abd45635c96acc4937b5568d2642233c5f83d5219bebfce7",
         "alt": {
           "ms": "Empat rajah aplikasi Hukum Hooke: roket, busur dan panah, jengkaut serta belon udara panas",
           "en": "Four diagrams of Hooke's Law applications: rocket, bow and arrow, excavator and hot air balloon"
@@ -1652,9 +1652,9 @@
       },
       "optionsStrip": {
         "file": "figures/fizik/k1/2024/q34_o.webp",
-        "w": 566,
-        "h": 1006,
-        "sha256": "79487063504fb1f56f42eddd8a348fe3898fd86328d53414314d39417c085086",
+        "w": 1080,
+        "h": 522,
+        "sha256": "4fd7b5d418dce050764647a2d398659b8a183f5149c5274cfd1bc51b59caa321",
         "alt": {
           "ms": "Empat bentuk gelombang voltan melawan masa bagi keluaran penerus",
           "en": "Four voltage-time waveforms of rectifier output"
@@ -1991,7 +1991,7 @@
       }
     }
   ],
-  "packVersion": "2.95.5",
+  "packVersion": "2.95.6",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     4,
