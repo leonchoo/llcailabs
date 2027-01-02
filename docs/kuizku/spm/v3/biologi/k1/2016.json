@@ -880,9 +880,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2016/q15_f.webp",
-        "w": 507,
-        "h": 700,
-        "sha256": "3b159644d82cd4001fd81799b8c216710f796a690ac47bc194013d6e9b321d13",
+        "w": 876,
+        "h": 702,
+        "sha256": "c7240646669b7308bd0390df4559d87649b4d7d8dc9933ac7eb3035e667a2e5b",
         "alt": {
           "ms": "Kitar sel dengan fasa interfasa, fasa M dan label P pada peringkat akhir kitar",
           "en": "Cell cycle with interphase, M phase and label P at the final stage of the cycle"
@@ -2844,7 +2844,7 @@
       }
     }
   ],
-  "packVersion": "2.95.8",
+  "packVersion": "2.95.13",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [],
   "omittedNote": "Tiada soalan dikecualikan. Selepas semakan imej, kesemua 50 soalan Kertas 1 2016 boleh dimasukkan: 15 soalan membawa `figure`, 2 daripadanya (Q7, Q16) turut membawa `optionsStrip`, dan baki soalan teks biasa tanpa rajah. / No item is left out. After the image review all 50 questions of the 2016 Paper 1 can be included: 15 carry a `figure`, 2 of them (Q7, Q16) also carry an `optionsStrip`, and the rest are plain text items without figures. / 本卷无剔除题：2016 K1 全 50 题均可入库——15 题带 `figure`，其中 Q7、Q16 另带 `optionsStrip`，其余为无图的纯文字题。",
