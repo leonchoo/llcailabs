@@ -2220,9 +2220,9 @@
       "questionTextEn": "Diagram 30 shows the arrangement of apparatus to study the effect of force on a current carrying conductor in a magnetic field. The wire moves to the left at a small angle, when current, I, flows in the conductor in the direction shown in Diagram 30.\n\nDiagram 30: Conductor between the U and S poles of a magnet; current I flows downwards\n\nWhat needs to be done so that the wire move to the right with a bigger deflection?",
       "figure": {
         "file": "figures/fizik/k1/2015/q38_f.webp",
-        "w": 608,
+        "w": 976,
         "h": 782,
-        "sha256": "6c0d76de546e4928d09acc9cf25e221227cb0e0c3fb40dffad823be65474e36c",
+        "sha256": "c252841f073543dda7fd774a20d4f27cff14fb9a50a1af99ba0e668add6d9d2b",
         "alt": {
           "ms": "Rajah 30: konduktor pembawa arus digantung di antara kutub magnet U dan S, dengan arah arus I mengalir ke bawah",
           "en": "Diagram 30: a current-carrying conductor suspended between the poles of a U and S magnet, with current I flowing downwards"
@@ -2991,7 +2991,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.95.2",
+  "packVersion": "2.95.15",
   "stemLanguages": [
     "ms",
     "en"
