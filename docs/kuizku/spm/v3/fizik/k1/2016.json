@@ -307,9 +307,9 @@
       "questionTextEn": "Diagram 3 shows a trolley used in a supermarket.\n\nDiagram 3: An ordinary supermarket trolley with a basket and 4 small wheels\n\nWhich modification increases the inertia of the trolley?",
       "figure": {
         "file": "figures/fizik/k1/2016/q05_f.webp",
-        "w": 308,
+        "w": 525,
         "h": 421,
-        "sha256": "53e725c61fc257875a9c9b04d57a8e79c7cba0b17d784aa8cdf16613cb959ab6",
+        "sha256": "7b7d3e855c88b80bbf9fe1fec226e3db66f92ff7ca9e667af6497989f49bb210",
         "alt": {
           "ms": "Rajah 3: sebuah troli pasar raya dengan bakul, pemegang dan empat roda kecil",
           "en": "Diagram 3: a supermarket trolley with a basket, a handle and four small wheels"
@@ -3003,7 +3003,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.95.3",
+  "packVersion": "2.95.14",
   "stemLanguages": [
     "ms",
     "en"

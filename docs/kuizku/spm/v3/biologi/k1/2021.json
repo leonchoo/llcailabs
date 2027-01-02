@@ -883,9 +883,9 @@
    "figureRequired": true,
    "figure": {
     "file": "figures/biologi/k1/2021/q16_f.webp",
-    "w": 426,
-    "h": 550,
-    "sha256": "2a7c2387536d4866f0e0c6872582f3c4f85bba377e383ebaa9d7975a58eb1d6e",
+    "w": 693,
+    "h": 555,
+    "sha256": "fc9af5201586e64991039aabd2344a86ee796baf75cc3631833c7440a914794c",
     "alt": {
      "ms": "Torso manusia dengan label R pada organ di bahagian kiri atas abdomen",
      "en": "Human torso with label R on an organ in the upper left abdomen"
@@ -2286,7 +2286,7 @@
    "questionTextEn": "Genetic engineering is a genes manipulation technique.\n\nWhich of the following genetic engineered products uses bacteria to sustain human's health?"
   }
  ],
- "packVersion": "2.77.0",
+ "packVersion": "2.95.14",
  "stemLanguages": [
   "ms",
   "en"
