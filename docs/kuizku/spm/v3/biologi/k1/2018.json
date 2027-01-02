@@ -582,9 +582,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2018/q10_f.webp",
-        "w": 731,
-        "h": 911,
-        "sha256": "8e3747df843aa5f50c64237e02a2676e7eca26b5a3cd0d44c66d532856c59d5f",
+        "w": 1080,
+        "h": 866,
+        "sha256": "1e0bcbe31a89037fcf737a2d1b30574d5f253a05eedbcde5d92c1c2042003b46",
         "alt": {
           "ms": "Rajah 8 — satu fasa pembahagian sel: kromosom dan gentian gelendong",
           "en": "Diagram 8 — a phase of cell division: chromosomes and spindle fibres"
@@ -2942,7 +2942,7 @@
       }
     }
   ],
-  "packVersion": "2.95.12",
+  "packVersion": "2.95.17",
   "stemLanguages": [
     "ms"
   ],

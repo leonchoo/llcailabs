@@ -61,9 +61,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2016/q01_f.webp",
-        "w": 623,
-        "h": 794,
-        "sha256": "1cf132fb5f528ea33ab2e316748147e5105808c21fc27a2691fc8385727c47ae",
+        "w": 1001,
+        "h": 802,
+        "sha256": "49d5e4190386dc7c1258619081989281fa754defd02789b8498cdaf4f96ee1bf",
         "alt": {
           "ms": "Struktur sel haiwan dengan label organel A, B, C dan D",
           "en": "Animal cell structure with organelle labels A, B, C and D"
@@ -2844,7 +2844,7 @@
       }
     }
   ],
-  "packVersion": "2.95.13",
+  "packVersion": "2.95.17",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [],
   "omittedNote": "Tiada soalan dikecualikan. Selepas semakan imej, kesemua 50 soalan Kertas 1 2016 boleh dimasukkan: 15 soalan membawa `figure`, 2 daripadanya (Q7, Q16) turut membawa `optionsStrip`, dan baki soalan teks biasa tanpa rajah. / No item is left out. After the image review all 50 questions of the 2016 Paper 1 can be included: 15 carry a `figure`, 2 of them (Q7, Q16) also carry an `optionsStrip`, and the rest are plain text items without figures. / 本卷无剔除题：2016 K1 全 50 题均可入库——15 题带 `figure`，其中 Q7、Q16 另带 `optionsStrip`，其余为无图的纯文字题。",

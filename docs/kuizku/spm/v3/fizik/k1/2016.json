@@ -387,9 +387,9 @@
       "questionTextEn": "Which situation shows the momentum is not conserved?",
       "figure": {
         "file": "figures/fizik/k1/2016/q06_f.webp",
-        "w": 668,
+        "w": 1053,
         "h": 844,
-        "sha256": "82c833ddbb4c578867dbf994de3d32cc27069eacb641e863f7387181e5a0d9ef",
+        "sha256": "c6f709ad0c62c88cca65eca37356e3be668b7c33b5033d80857ab0d59eb542fb",
         "alt": {
           "ms": "Empat situasi A, B, C, D: roket memecut di angkasa lepas, telur jatuh ke lantai dan pecah, kren mengangkat beban berminyak, bola boling menghentam pin di atas permukaan licin",
           "en": "Four situations A, B, C, D: a rocket accelerating in outer space, an egg falling onto the floor and breaking, a crane lifting an oily load, a bowling ball hitting a pin on a smooth surface"
@@ -3003,7 +3003,7 @@
       "questionTextEn": "A patient complained to the doctor that he suffered hair loss, fatigue and nausea. He worked in a factory for three years and had a handicapped child. The doctor suspected that he had leukemia caused by the negative effect of radiation.\n\nWhich classification is correct about the negative effects of radiation on the patient?"
     }
   ],
-  "packVersion": "2.95.14",
+  "packVersion": "2.95.17",
   "stemLanguages": [
     "ms",
     "en"

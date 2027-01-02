@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "packVersion": "2.95.16",
+  "packVersion": "2.95.17",
   "basePath": "https://leonchoo.github.io/llcailabs/kuizku/spm/v3/",
   "files": [
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "biologi/k1/2018.json",
-      "bytes": 160432,
-      "sha256": "796692085d01b8e34ddc88e57f3adf717f7505c4798d6182e47edae63212fcca",
+      "bytes": 160433,
+      "sha256": "113fa73a7d14195f55e2f17e7aaae60234face3771b1be038e5fc9314d65860a",
       "questionCount": 50
     },
     {
@@ -186,13 +186,13 @@
     {
       "path": "biologi/k1/2024.json",
       "bytes": 109975,
-      "sha256": "37258dfb71522b9f0bca5943ad6705f7fffb8ff45edb6af16575d4522f82aa24",
+      "sha256": "17d8b05c6b5c3e043eb80fd2c4662d003a4659f887cb605d1f5d4f75da117637",
       "questionCount": 40
     },
     {
       "path": "biologi/k1/2016.json",
-      "bytes": 146596,
-      "sha256": "86d738dbacdcc385a6d483da627b3f85db041d0d71b1020b951b6ad92f8b6480",
+      "bytes": 146597,
+      "sha256": "87fe201251788ec162f6fa292a7ec869d86d0cd836a9af6974b6c1aeec7d9f76",
       "questionCount": 50
     },
     {
@@ -305,8 +305,8 @@
     },
     {
       "path": "fizik/k1/2016.json",
-      "bytes": 162989,
-      "sha256": "62b51c8d637c9de4cdff31a36ea88760cfaf72364ba30d8678f464fdb5b87d9e",
+      "bytes": 162990,
+      "sha256": "e68332e3832d3ab9b6bfdb37d57f5496f0abce654e479ca9a91e727501c217ef",
       "questionCount": 48
     },
     {
@@ -403,6 +403,6 @@
   "index": {
     "path": "index.json",
     "bytes": 34262,
-    "sha256": "127ca2a6fd12a0f2130ea34bcfbeb79c2627b5a1a623f3615c910e52b4e48e4d"
+    "sha256": "91e79f8ee43c3ba0cd8893155f2c5cdfbe7c84fd78dd7f79c1236b1f908658ae"
   }
 }
