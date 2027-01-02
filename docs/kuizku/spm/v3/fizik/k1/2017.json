@@ -2480,9 +2480,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/fizik/k1/2017/q44_f.webp",
-        "w": 355,
-        "h": 453,
-        "sha256": "a1642b68037de2ded5953a35f8bbea23ccd7abfb419338e383ae566aaacc6697",
+        "w": 572,
+        "h": 458,
+        "sha256": "51c05738324e714e9c3d35d7829a4e341764cc84d41340f53bea19c25a72a5ea",
         "alt": {
           "ms": "Rajah 34: satu litar elektrik dengan dua mentol P dan Q, setiap satu bersiri dengan satu diod, disambung ke bateri",
           "en": "Diagram 34: an electric circuit with two bulbs P and Q, each in series with a diode, connected to a battery"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.95.10",
+  "packVersion": "2.95.16",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,

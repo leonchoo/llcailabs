@@ -626,9 +626,9 @@
    "figureRequired": true,
    "figure": {
     "file": "figures/biologi/k1/2023/q10_f.webp",
-    "w": 285,
+    "w": 434,
     "h": 348,
-    "sha256": "99212c4ce2e4816c7aa5839bd8b70fd8ba41fc3d9a09d349f38981966515a56a",
+    "sha256": "073fa1d30810ec48ffcfb0abae6ec483b6365ac33d2666821d6b602cda8909a2",
     "alt": {
      "ms": "Struktur alveolus dan kapilari peparu",
      "en": "Structure of an alveolus and pulmonary capillary"
@@ -2222,7 +2222,7 @@
    }
   }
  ],
- "packVersion": "2.77.0",
+ "packVersion": "2.95.16",
  "answerBasis": "publisher_key",
  "omittedFigureQuestions": [
   12,
