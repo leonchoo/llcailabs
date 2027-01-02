@@ -1537,9 +1537,9 @@
       "questionTextEn": "A tsunami is a series of water waves caused by the displacement of a large volume of water, usually occurs in an ocean or a large lake. This displacement of water is usually contributes to earthquakes, landslides, volcanic eruptions and glacier calving. It is found that the wavelength, λ, of the tsunami becomes smaller towards the beach as shown in the Diagram 22.\n\nDiagram 22: The wavelength of the tsunami becomes shorter towards the beach\n\nIt is due to",
       "figure": {
         "file": "figures/fizik/k1/2015/q28_f.webp",
-        "w": 675,
-        "h": 950,
-        "sha256": "0ef3323edd6625b02ab6c581aceaeb5f49f19bb2f374f7940a7eb095fca03e3e",
+        "w": 1080,
+        "h": 865,
+        "sha256": "25a97bc6837f4bb9914fd9b078d07b954166c1b13201a1a4263bbc1a14e62dd7",
         "alt": {
           "ms": "Rajah 22: panjang gelombang tsunami semakin pendek apabila menghampiri pantai, dengan peringkat laut dalam, laut cetek dan pantai",
           "en": "Diagram 22: tsunami wavelength becoming shorter as it approaches the beach, showing the deep sea, shallow sea and beach stages"
@@ -1737,9 +1737,9 @@
       "questionTextEn": "Diagram 25.1 and Diagram 25.2 show a display of wave formed on cathode ray oscilloscope screen from two different sources.\n\nDiagram 25.1: about 5 complete cycles across 10 horizontal divisions; amplitude about 1 vertical division\n\nDiagram 25.2: about 1 complete cycle across 10 horizontal divisions; amplitude about 3 vertical divisions\n\nWhich pair of amplitude and frequency is correct to explain Diagram 25.2 if compare with Diagram 25.1?",
       "figure": {
         "file": "figures/fizik/k1/2015/q31_f.webp",
-        "w": 668,
-        "h": 980,
-        "sha256": "008b2f6ad5ec930f6a63b67a9f8f4361a3eda9dfe7c8713cac70e43fbefea2eb",
+        "w": 1080,
+        "h": 865,
+        "sha256": "a765db1041cdec854ccb684fc589f40d56c1a126c719d618fad343fe63b88cba",
         "alt": {
           "ms": "Rajah 25.1 dan Rajah 25.2: dua paparan gelombang pada skrin osiloskop sinar katod daripada dua sumber berbeza; Rajah 25.1 menunjukkan gelombang berfrekuensi lebih tinggi dengan amplitud lebih kecil, Rajah 25.2 menunjukkan gelombang berfrekuensi lebih rendah dengan amplitud lebih besar",
           "en": "Diagram 25.1 and Diagram 25.2: two wave traces on a cathode-ray oscilloscope screen from two different sources; Diagram 25.1 shows a higher-frequency wave with a smaller amplitude, Diagram 25.2 shows a lower-frequency wave with a larger amplitude"
@@ -2991,7 +2991,7 @@
       "questionTextEn": "During a nuclear fission, the amount of energy released is 1.650 × 10⁻³ J.\n\nWhat is the mass defect in the nuclear reaction? (Speed of light, c = 3.00 × 10⁸ m s⁻¹)"
     }
   ],
-  "packVersion": "2.95.15",
+  "packVersion": "2.95.18",
   "stemLanguages": [
     "ms",
     "en"

@@ -61,9 +61,9 @@
       "figureRequired": true,
       "figure": {
         "file": "figures/biologi/k1/2019/q01_f.webp",
-        "w": 458,
+        "w": 840,
         "h": 673,
-        "sha256": "ca6bd758484365faf4101b57770bd385767c6b1625a03f5641091b57b043e42b",
+        "sha256": "d779df1a38a164b171cf5e3dec2255ee362c0702c5115ec2fb8bd6d5a49852ed",
         "alt": {
           "ms": "Rajah 1 — struktur sistem dalam badan manusia",
           "en": "Figure 1 — a structure in a human body system"
@@ -2842,7 +2842,7 @@
       }
     }
   ],
-  "packVersion": "2.95.0",
+  "packVersion": "2.95.18",
   "stemLanguages": [
     "ms"
   ],

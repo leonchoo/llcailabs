@@ -1398,9 +1398,9 @@
       "figureRequired": true,
       "optionsStrip": {
         "file": "figures/fizik/k1/2017/q26_o.webp",
-        "w": 701,
-        "h": 974,
-        "sha256": "cefd335b84fd716f287470500c13a68ad61cb7c17bb91b21ce4f9690529d695a",
+        "w": 1080,
+        "h": 389,
+        "sha256": "a0c762096b9b4ac37d3e5c8f1d85896fbdf9eb80cb3714fad53c2e39b9cd3358",
         "alt": {
           "ms": "Empat rajah sinar kanta cembung A, B, C, D, setiap satu dengan objek di sebelah kiri kanta dan imej yang berbeza",
           "en": "Four convex lens ray diagrams A, B, C, D, each with the object on the left of the lens and a different image"
@@ -2811,7 +2811,7 @@
       }
     }
   ],
-  "packVersion": "2.95.16",
+  "packVersion": "2.95.18",
   "answerBasis": "publisher_key",
   "omittedFigureQuestions": [
     16,

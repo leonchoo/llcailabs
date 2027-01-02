@@ -1073,9 +1073,9 @@
    },
    "optionsStrip": {
     "file": "figures/biologi/k1/2023/q20_o.webp",
-    "w": 592,
-    "h": 933,
-    "sha256": "00920d41f7e27634dea771aec967897d7ef7aa2abe0b485e03c5a83c725aa69c",
+    "w": 1080,
+    "h": 433,
+    "sha256": "cffdaeb0ce010ef3d07fd11ee646708e4ae0e743aee8f2ff93a7b212daf93146",
     "alt": {
      "ms": "Empat pilihan A hingga D: komposisi makanan dalam bentuk carta pai",
      "en": "Options A to D: food composition shown as pie charts"
@@ -2222,7 +2222,7 @@
    }
   }
  ],
- "packVersion": "2.95.16",
+ "packVersion": "2.95.18",
  "answerBasis": "publisher_key",
  "omittedFigureQuestions": [
   12,
